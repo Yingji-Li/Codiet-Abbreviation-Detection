@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "898441",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/898441/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "898441",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Experiences with lavage cytology from renal pelvis and ureter (author's transl)]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 82,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In 41 cases of roentgenologic filling defects in renal pelvis and ureter, which could not be determined exactly preoperatively, we could confirm the diagnostic value of cytology from washings of renal pelvis and ureter (lavage cytology), especially in preoperative diagnosis of carcinoma of renal pelvis and ureter. Ten of fourteen tumors (71%) were detected by this method. The diagnostic reliability increased with tumor-stage and was more accurate than the normal exfoliative urinary cytology. In five cases of hypernephromas invading the renal pelvis lavage cytology was not successful and we had obtained only false negative results. In roentgenologic filling defects that were not tumor-induced especially uric acid stones, inflammatory processes, blood clots and renal cysts, we had no false positive results. Our findings are discussed together with the literature.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

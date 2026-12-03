@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10202149",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10202149/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10202149",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning and characterization of a cDNA encoding an A-kinase anchoring protein located in the centrosome, AKAP450. A combination of protein kinase A type II (RII) overlay screening, database searches and PCR was used to identify a centrosomal A-kinase anchoring protein. A cDNA with an 11.7 kb open reading frame was characterized and found to correspond to 50 exons of genomic sequence on human chromosome 7q21-22. This cDNA clone encoded a 3908 amino acid protein of 453 kDa, that was designated AKAP450 (DDBJ/EMBL/GenBank accession No. AJ131693). Sequence comparison demonstrated that the open reading frame contained a previously characterized cDNA encoding Yotiao, as well as the human homologue of AKAP120. Numerous coiled-coil structures were predicted from AKAP450, and weak homology to pericentrin, giantin and other structural proteins was observed. A putative RII-binding site was identified involving amino acid 2556 of AKAP450 by mutation analysis combined with RII overlay and an amphipatic helix was predicted in this region. Immunoprecipitation of RII from RIPA-buffer extracts of HeLa cells demonstrated co-precipitation of AKAP450. By immunofluorecent labeling with specific antibodies it was demonstrated that AKAP450 localized to centrosomes. Furthermore, AKAP450 was shown to co-purify in centrosomal preparations. The observation of two mRNAs and several splice products suggests additional functions for the AKAP450 gene.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

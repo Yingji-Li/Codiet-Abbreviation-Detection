@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3826306",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3826306/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3826306",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The effects of day care participation on parent-infant interaction at home.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 76,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This study assessed how parents who placed their children in a model infant and toddler center were, over time, influenced by three salient features of the center: its child-centered focus, its social orientation, and its support for men in nurturing roles.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

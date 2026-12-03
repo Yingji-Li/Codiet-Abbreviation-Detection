@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10490823",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10490823/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10490823",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification of a chromosome 3p14.3-21.1 gene, APPL, encoding an adaptor molecule that interacts with the oncoprotein-serine/threonine kinase AKT2. AKT2 is a serine/threonine kinase implicated in human ovarian and pancreatic cancers. AKT2 is activated by a variety of growth factors and insulin via phosphatidylinositol 3-kinase (PI3K). However, its normal cellular role is not well understood. To gain insight into the function of AKT2, we performed yeast two-hybrid system to screen for interacting proteins. Using this technique, we identified a novel interactor, designated APPL, which contains a pleckstrin homology (PH) domain, a phosphotyrosine binding (PTB) domain and a leucine zipper, classes of motifs defined in signaling molecules as functional interaction domains with specific targets. The PH domain of APPL shows similarity to those found in GTPase-activating proteins such as oligophrenin-1 and Graf, whereas its PTB domain exhibits homology with CED-6, an adaptor protein that promotes engulfment of apoptotic cells, and IB1, a transactivator of the GLUT2 gene. APPL is highly expressed in skeletal muscle, heart, ovary and pancreas, tissues in which AKT2 mRNA is abundant. APPL interacts with the inactive form of AKT2; moreover, APPL binds to the PI3K catalytic subunit, p110alpha. These data suggest that APPL is an adaptor that may tether inactive AKT2 to p110alpha in the cytoplasm and thereby may expedite recruitment of AKT2 and p110alpha to the cell membrane upon mitogenic stimulation. Furthermore, the APPL gene was mapped to human chromosome 3p14.3-p21.1, where deletions and other rearrangements have often been reported in a variety of tumor types. The identification of APPL may facilitate further analysis of the physiological and oncogenic activities of AKT2.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

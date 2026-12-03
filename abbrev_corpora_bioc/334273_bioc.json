@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "334273",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/334273/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "334273",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Enzyme immunoassay for the serodiagnosis of parasitic infections.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 66,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A review of some applications of the Enzyme-Linked Immunosorbent Assay (ELISA) for the serodiagnosis of parasitic infections is presented. Examples are given of applications with trichinellosis, hydatidosis, schistosomiasis, toxoplasmosis, african trypanosomiasis and amoebiasis. ELISA is believed to be a valuable addition to existing serological tools, especially due to its sensitivity and ease of performance.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

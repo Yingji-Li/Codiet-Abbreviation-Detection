@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1381503",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1381503/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "1381503",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Structure of the CD59-encoding gene: further evidence of a relationship to murine lymphocyte antigen Ly-6 protein. The gene for CD59 [membrane inhibitor of reactive lysis (MIRL), protectin], a phosphatidylinositol-linked surface glycoprotein that regulates the formation of the polymeric C9 complex of complement and that is deficient on the abnormal hematopoietic cells of patients with paroxysmal nocturnal hemoglobinuria, consists of four exons spanning 20 kilobases. The untranslated first exon is preceded by a G+C-rich promoter region that lacks a consensus TATA or CAAT motif. The second exon encodes the hydrophobic leader sequence of the protein, and the third exon encodes the amino-terminal portion of the mature protein. The fourth exon encodes the remainder of the mature protein, including the hydrophobic sequence necessary for glycosyl-phosphatidylinositol anchor attachment. The structure of the CD59 gene is very similar to that encoding Ly-6, a murine glycoprotein with which CD59 has some structural similarity. The striking similarity in gene structure is further evidence that the two proteins belong to a superfamily of proteins that may also include the urokinase plasminogen-activator receptor and a squid glycoprotein of unknown function.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

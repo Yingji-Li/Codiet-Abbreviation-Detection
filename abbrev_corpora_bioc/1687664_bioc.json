@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1687664",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1687664/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1687664",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Brain glutamine synthetase activity and hyperoxia in neonatal rats.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 68,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We have previously shown that exposure to 100% oxygen for 2 h results in a two-fold decrease in the brain glutamine synthetase activity of neonatal rats. The present study examines whether this decrement in enzyme activity leads to a global accumulation of glutamate, an excitotoxin which is a substrate for this enzyme. Despite a demonstrable decrement in whole brain glutamine synthetase activity, whole brain glutamate content is unaltered in animals exposed to 100% oxygen for 2 h. Furthermore, despite a persistent two-fold decrement in glutamine synthetase activity in animals exposed to 100% oxygen for 6 h, there remained no significant difference in glutamate content or in the glutamate/glutamine ratio between these animals and animals similarly exposed to room air. These results imply that the observed decrease in glutamine synthetase activity does not globally influence the glutamate content of the brain.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10402461",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10402461/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10402461",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "GBF1: A novel Golgi-associated BFA-resistant guanine nucleotide exchange factor that displays specificity for ADP-ribosylation factor 5. Expression cloning from a cDNA library prepared from a mutant CHO cell line with Golgi-specific resistance to Brefeldin A (BFA) identified a novel 206-kD protein with a Sec7 domain termed GBF1 for Golgi BFA resistance factor 1. Overexpression of GBF1 allowed transfected cells to maintain normal Golgi morphology and grow in the presence of BFA. Golgi- enriched membrane fractions from such transfected cells displayed normal levels of ADP ribosylation factors (ARFs) activation and coat protein recruitment that were, however, BFA resistant. Hexahistidine-tagged-GBF1 exhibited BFA-resistant guanine nucleotide exchange activity that appears specific towards ARF5 at physiological Mg2+concentration. Characterization of cDNAs recovered from the mutant and wild-type parental lines established that transcripts in these cells had identical sequence and, therefore, that GBF1 was naturally BFA resistant. GBF1 was primarily cytosolic but a significant pool colocalized to a perinuclear structure with the beta-subunit of COPI. Immunogold labeling showed highest density of GBF1 over Golgi cisternae and significant labeling over pleiomorphic smooth vesiculotubular structures. The BFA-resistant nature of GBF1 suggests involvement in retrograde traffic.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

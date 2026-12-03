@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8871183",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8871183/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8871183",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Responses of somatostatin, beta-endorphin and dynorphin A to a glucose load in two groups of women with polycystic ovarian syndrome.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 133,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "To investigate the relationship between elevated LH, hyperinsulinemia and neuropeptides in polycystic ovarian syndrome (PCOS), we measured the endogenous levels of insulin, somatostatin (SS), beta-endorphin (beta-EP) and dynorphin A (Dyn A) before and after a glucose load in three groups: group 1 (LH/ FSH > or = 3, n = 30); group 2 (LH/FSH < 3, n = 25), and controls (n = 15). In the basal state, significantly negative correlations were found between LH and SS (r = -0.51, p < 0.05) in group 1 and between LH and beta-EP (r = -0.49, p < 0.05) in group 2. After a glucose load, PCOS women had greater beta-EP and Dyn A responses in group 1 and impaired SS response in group 2 as compared with the control. The data suggest endogenously lower SS, higher beta-EP and Dyn A may contribute to the elevation of LH and insulin secretions in PCOS.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

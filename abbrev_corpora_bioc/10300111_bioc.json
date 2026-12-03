@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10300111",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10300111/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10300111",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Strategies one hospital group has developed for successful change.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 67,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Evangelical Health Systems has developed its own patient care software program and is marketing it to other hospitals under the name FasTrack Systems, Inc. The hospital communications and software package was installed in three EHS hospitals in 18 months.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

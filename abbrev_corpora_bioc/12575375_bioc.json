@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12575375",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12575375/",
+    "dataset": "ALICE",
+    "journal": "Zhongguo Zhong xi yi jie he za zhi Zhongguo Zhongxiyi jiehe zazhi = Chinese journal of integrated traditional and Western medicine",
+    "year": "2001"
+  },
+  "documents": [
+    {
+      "id": "12575375",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Effect of qidan tongmai tablet on glucose and lipid metabolism in patients with diabetes mellitus type 2].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 108,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: To study the effect of Qidan Tongmai tablet (QDTMT) on glucose and lipid metabolism in patients with diabetes mellitus (DM) type 2. METHODS: Patients of DM, with or without hyperlipidemia complication (HLC) were divided into 4 groups, Group A (33 cases without HLC) and B (33 cases with HLC) were treated by QDTMT, Group C (31 cases without HLC) and D (31 cases with HLC) were not treated by QDTMT. The treatment was carried out on the previous basic hypoglycemic treatment with a therapeutic course of 2 months. RESULTS: The levels of fasting glucose, 2 hrs postprandial blood glucose and glycosylated hemoglobin, as well as the levels of total cholesterol and triglyceride lowered, and the high density lipoprotein increased in Group A and B after treatment, as compared with those before treatment, the difference was significant (P < 0.01). While in Group C and D, the above-mentioned indexes were not changed significantly (P > 0.05). No apparent side-effect was found in the QDTMT treatment period. CONCLUSION: Besides regulating abnormal blood lipid, QDTMT has also a hypoglycemic effect in certain degree in patients with DM type 2.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

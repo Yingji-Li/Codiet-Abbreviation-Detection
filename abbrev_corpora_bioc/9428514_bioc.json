@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9428514",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9428514/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9428514",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The Rho GTPase and a putative RhoGEF mediate a signaling pathway for the cell shape changes in Drosophila gastrulation",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 119,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The Rho GTPases mediate actin rearrangements that are likely to be required for the numerous cell shape changes in a developing embryo. In a genetic screen for Rho signaling pathway components in Drosophila, we identified a gene, DRhoGEF2, that encodes a predicted Rho-specific guanine nucleotide exchange factor. Embryos lacking DRhoGEF2 fail to gastrulate due to a defect in cell shape changes required for tissue invagination, and expression of a dominant-negative Rho GTPase in early embryos results in similar defects. Evidence is also presented that DRhoGEF2 mediates these specific cell shape changes in response to the extracellular ligand, Fog. Together, these results establish a Rho-mediated signaling pathway that is essential for the major morphogenetic events in Drosophila gastrulation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

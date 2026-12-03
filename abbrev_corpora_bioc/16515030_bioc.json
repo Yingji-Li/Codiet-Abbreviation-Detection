@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "16515030",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/16515030/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "16515030",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Role of blood glucose in prediction of cardiovascular risk]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 61,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Increased cardiovascular risk in diabetes mellitus has been well-documented. In contrast, it is not widely known, that the relation between degree of hyperglycemia and mortality of diabetics or nondiabetics with acute coronary syndromes (ACS) shows a positive correlation. Insulin treatment significantly improves survival of patients with both ACS and septicemia. New onset diabetes or impaired glucose tolerance can be detected in significant proportion of patients with AMI or coronary artery disease. New onset disturbance of carbohydrate metabolism has a powerful negative influence on clinical prognosis, therefore it's early diagnosis is considered an important new challenge for clinicians. The authors discuss prognostic significance of hyperglycemia-induced macroangiopathy, postprandial blood glucose, and concomitant metabolic state, respectively, furthermore potential therapeutic role of insulin in treatment of ischemic, reperfusional, and toxic metabolic disturbances.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

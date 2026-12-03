@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7920658",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7920658/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "7920658",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Germline mutations in the thyrotropin receptor gene cause non-autoimmune autosomal dominant hyperthyroidism. The thyrotropin receptor (TSHR), a member of the large family of G protein-coupled receptors, controls both the function and growth of thyroid cells via stimulation of adenylyl cyclase. We report two different mutations in the TSHR gene of affected members of two large pedigrees with non-autoimmune autosomal dominant hyperthyroidism (toxic thyroid hyperplasia), that involve residues in the third (Val509Ala) and seventh (Cys672Tyr) transmembrane segments. When expressed by transfection in COS-7 cells, the mutated receptors display a higher constitutive activation of adenylyl cyclase than wild type. This new disease entity is the germline counterpart of hyperfunctioning thyroid adenomas, in which different somatic mutations with similar functional characteristics have been demonstrated.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

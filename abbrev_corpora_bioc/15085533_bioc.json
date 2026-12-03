@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15085533",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15085533/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15085533",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Relationships between the fossil colobine Mesopithecus pentelicus and extant cercopithecoids, based on dental metrics.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 119,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Maxillary dental measurements from six specimens of Mesopithecus pentelicus, 64 cercopithecines, 59 African colobines, and 64 Asian colobines were analyzed by means of a \"nested research design\" that was specifically designed to explore the affiliation between fossils and extant cercopithecoids at different systematic levels. The results showed that the variation among taxonomic groups was mainly associated with size; however, in addition, interesting shape differences emerged, molars were shown to be important discriminators, Mesopithecus was confirmed as a colobine (as expected) and found to be closer to Asian species than to African ones, and the odd-nosed colobines were found to share more dental similarities with Mesopithecus than other colobines. The last finding is in contrast to previous studies, in which it was proposed that M. pentelicus is morphologically closely related to the African colobus and the gray langur (Semnopithecus).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

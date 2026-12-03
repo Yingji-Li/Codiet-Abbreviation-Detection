@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3298650",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3298650/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3298650",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Glycosaminoglycan composition of tight skin and control mouse skins.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 69,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Tight skin (TSK) mouse skin has previously been shown to contain increased amounts of collagen and glycosaminoglycans (GAG). We now report on the GAG composition of TSK mouse skin. Using an electrophoretic and an enzymatic HPLC method, skin from 99 TSK and control mice (newborn, 1 month-old, and 6 months-old) were analyzed for GAG composition. There was no significant difference between TSK and control GAG.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

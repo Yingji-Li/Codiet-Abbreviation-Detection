@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2547289",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2547289/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2547289",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Fine needle aspiration cytology in the assessment of breast lumps in Ibadan.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 77,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Within the period August 1984 to January 1987, 209 needle aspirates of breast lumps were examined cytologically. One hundred and forty-four smears had histological confirmation. The diagnostic accuracy of fine needle aspiration cytology for malignancy is 79% in this study, with a specificity of 97%. The role of fine needle aspiration cytology, as a useful diagnostic tool and a necessary adjunct to clinical examination in the assessment of breast lumps is discussed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10783259",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10783259/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10783259",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Sequence and expression pattern of a novel human orphan G-protein-coupled receptor, GPRC5B, a family C receptor with a short amino-terminal domain. Query of GenBank with the amino acid sequence of human metabotropic glutamate receptor subtype 2 (mGluR2) identified a predicted gene product of unknown function on BAC clone CIT987SK-A-69G12 (located on chromosome band 16p12) as a homologous protein. The transcript, entitled GPRC5B, was cloned from an expressed sequence tag clone that contained the entire open reading frame of the transcript encoding a protein of 395 amino acids. Analysis of the protein sequence reveal that GPRC5B contains a signal peptide and seven transmembrane alpha-helices, which is a hallmark of G-protein-coupled receptors (GPCRs). GPRC5B displays homology to retinoic acid-inducible gene 1 (RAIG1, 33% sequence identity) and to several family C (mGluR-like) GPCRs (20-25% sequence identity). Both RAIG1 and GPRC5B have short extracellular amino-terminal domains (ATDs) that contrast the very long ATDs characterizing the receptors currently assigned to family C. However, our results strongly indicate that RAIG1 and GPRC5B form a new subgroup of family C characterized by short ATDs. GPRC5B mRNA is widely expressed in peripheral and central tissues with highest abundance in kidney, pancreas, and testis. This mRNA expression pattern is markedly different from that of RAIG1, which shows a slightly more restricted expression pattern with highest abundance in lung tissue.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

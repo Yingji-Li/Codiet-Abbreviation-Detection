@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9234444",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9234444/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9234444",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The use of a mass-action model to validate the output from a stochastic simulation model of bovine viral diarrhoea virus spread in a closed dairy herd.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 152,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The spread of bovine virus diarrhoea virus (BVDV) in a closed dairy herd maintained under typical management conditions is studied using two approaches. In the first instance a stochastic computer model is used to simulate the month-to-month changes in the infection status of each animal. These results are contrasted with the results of a mass-action model which uses three differential equations. A comparison of the two approaches indicates that the results are in broad agreement. The stochastic approach has the benefit of providing an estimate of the probability of the infection becoming extinct and the herd becoming BVDV-free for different herd sizes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

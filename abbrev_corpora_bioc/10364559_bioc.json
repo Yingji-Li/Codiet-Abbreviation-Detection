@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10364559",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10364559/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10364559",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Specific coupling of NMDA receptor activation to nitric oxide neurotoxicity by PSD-95 protein. The efficiency with which N-methyl-D-aspartate receptors (NMDARs) trigger intracellular signaling pathways governs neuronal plasticity, development, senescence, and disease. In cultured cortical neurons, suppressing the expression of the NMDAR scaffolding protein PSD-95 (postsynaptic density-95) selectively attenuated excitotoxicity triggered via NMDARs, but not by other glutamate or calcium ion (Ca2+) channels. NMDAR function was unaffected, because receptor expression, NMDA currents, and 45Ca2+ loading were unchanged. Suppressing PSD-95 blocked Ca2+-activated nitric oxide production by NMDARs selectively, without affecting neuronal nitric oxide synthase expression or function. Thus, PSD-95 is required for efficient coupling of NMDAR activity to nitric oxide toxicity, and imparts specificity to excitotoxic Ca2+ signaling.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

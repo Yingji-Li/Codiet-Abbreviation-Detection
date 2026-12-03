@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10521921",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10521921/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10521921",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A novel human stress response-related gene with a potential role in induced radioresistance. We have isolated a novel gene, DIR1, from L132 cells that is transiently repressed after exposure to low radiation doses and has a potential role in induced radioresistance. Molecular and cellular characterization of this gene reveals that it is unique but has similarities to a family of heat-shock-related proteins known as immunophilins. These have been implicated in various cellular functions including general stress responses and control of the cell cycle. Antisense strategies have demonstrated that the DIR1 gene also appears to have some involvement in the control of the cell cycle. Furthermore, there appears be a potential role for this gene product in the phenomenon of induced radioresistance through a mechanism that increases the rate of DNA repair in cells exposed to X rays and subsequently increases the cells' resistance to radiation. This is the first description of an immunophilin-like gene that has a possible role in adaptive/inducible responses to X rays in mammalian cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

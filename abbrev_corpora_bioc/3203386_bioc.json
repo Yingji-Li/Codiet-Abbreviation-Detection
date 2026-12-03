@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3203386",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3203386/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "3203386",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Isolation and properties of cDNA clones encoding SRF, a transcription factor that binds to the c-fos serum response element. The serum response element (SRE) is a sequence required for transient transcriptional activation of genes in response to growth factors. We have isolated cDNA clones encoding serum response factor (SRF), a ubiquitous nuclear protein that binds to the SRE. The SRF gene is highly conserved through evolution, and in cultured cells its transcription is itself transiently increased following serum stimulation. A cDNA clone of SRF expressed in vitro generates protein that forms complexes indistinguishable from those formed with HeLa cell SRF, as judged by DNA binding specificity and the ability to promote SRE-dependent in vitro transcription. SRF binds DNA as a dimer, and the DNA binding/dimerization domain of the protein exhibits striking homology to two yeast regulatory proteins.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

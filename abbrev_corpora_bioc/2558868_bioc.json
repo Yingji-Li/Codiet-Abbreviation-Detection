@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2558868",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2558868/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "2558868",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Isolation and sequence of a cDNA clone for human calcineurin B, the Ca2+-binding subunit of the Ca2+/calmodulin-stimulated protein phosphatase. We have identified and cloned human cDNA for the Ca2+-binding subunit of calcineurin, the brain isozyme of the Ca2+/calmodulin-stimulated protein phosphatase. The 2.5-kb cDNA has an open reading frame of 510 bp, a leader sequence of at least 500 bp, and a 1,277-bp 3'-noncoding sequence. The deduced sequence of the human protein differs from bovine brain calcineurin B by an additional valine at the carboxyl terminus and substitution of Met-11 and Ser-153 by cysteine. A partial clone of the mouse protein corresponding to amino acids 75-150 was also isolated. This portion of the human and mouse protein sequence is identical, with the DNA sequences showing 94% identity. The respective mRNAs in human and mouse are also of similar size. As was observed with protein levels, mRNA abundance in brain is 20-60 times that found in other tissues with the exception of HeLa cells which, like brain, contain abundant calcineurin B mRNA.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10102268",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10102268/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10102268",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Slit proteins bind Robo receptors and have an evolutionarily conserved role in repulsive axon guidance. Extending axons in the developing nervous system are guided in part by repulsive cues. Genetic analysis in Drosophila, reported in a companion to this paper, identifies the Slit protein as a candidate ligand for the repulsive guidance receptor Roundabout (Robo). Here we describe the characterization of three mammalian Slit homologs and show that the Drosophila Slit protein and at least one of the mammalian Slit proteins, Slit2, are proteolytically processed and show specific, high-affinity binding to Robo proteins. Furthermore, recombinant Slit2 can repel embryonic spinal motor axons in cell culture. These results support the hypothesis that Slit proteins have an evolutionarily conserved role in axon guidance as repulsive ligands for Robo receptors.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

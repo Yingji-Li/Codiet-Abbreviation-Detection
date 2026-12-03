@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7960758",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7960758/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7960758",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Angioimmunoblastic lymphadenopathy accompanied by Duhring disease-like lesions ]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 82,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A 62-year-old female patient presented with bullous, intensely itching cutaneous lesions, which clinically and histopathologically resembled dermatitis herpetiformis (Duhring's disease). Therapy with DADPS was unsuccessful. Because of associated cervical lymph node enlargement and splenomegaly, a lymph node biopsy was taken. Histopathology of a lymph node and of the bone marrow confirmed the diagnosis: angioimmunoblastic lymphadenopathy (AILD)-type T-cell lymphoma. Intensely pruritic associated skin eruptions are typical for this peculiar kind of lymphoma. These skin lesions are due to inflammatory cells and not to neoplastic infiltrations. This case report is the first report of AILD with bullous skin lesions to appear in the literature.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

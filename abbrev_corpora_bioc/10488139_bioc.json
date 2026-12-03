@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10488139",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10488139/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10488139",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Y receptor-mediated induction of CD63 transcripts, a tetraspanin determined to be necessary for differentiation of the intestinal epithelial cell line, hBRIE 380i cells. Peptide YY (PYY) and neuropeptide Y (NPY) are peptides that coordinate intestinal activities in response to luminal and neuronal signals. In this study, using the rat hybrid small intestinal epithelial cell line, hBRIE 380i cells, we demonstrated that PYY- and NPY-induced rearrangement of actin filaments may be in part through a Y1alpha and/or a nonneuronal Y2 receptor, which were cloned from both the intestinal mucosa and the hBRIE 380i cells. A number of PYY/NPY-responsive genes were also identified by subtractive hybridization of the hBRIE 380i cells in the presence or absence of a 6-h treatment with PYY. Several of these genes coded for proteins associated with the cell cytoskeleton or extracellular matrix. One of these proteins was the transmembrane-4 superfamily protein CD63, previously shown to associate with beta(1)-integrin and implicated in cell adhesion. CD63 immunoreactivity, using antibody to the extracellular domain, was highest in the differentiated cell clusters of the hBRIE 380i cells. The hBRIE 380i cells transfected with antisense CD63 cDNA lost these differentiated clusters. These studies suggest a new role for NPY and PYY in modulating differentiation through cytoskeletal associated proteins.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

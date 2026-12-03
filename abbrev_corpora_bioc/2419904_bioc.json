@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2419904",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2419904/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "2419904",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Primary structure of the human melanoma-associated antigen p97 (melanotransferrin) deduced from the mRNA sequence. p97 is a cell-surface glycoprotein that is present in most human melanomas but only in trace amounts in normal adult tissues. To determine the structure of this tumor-associated antigen and to identify its functional domains, we have purified and cloned p97 mRNA and determined its nucleotide sequence. The mRNA encodes a 738-residue precursor, which contains the previously determined N-terminal amino acid sequence of p97. After removal of a 19-residue signal peptide, the mature p97 molecule comprises extracellular domains of 342 and 352 residues and a C-terminal 25-residue stretch of predominantly uncharged and hydrophobic amino acids, which we believe acts as a membrane anchor. Each extracellular domain contains 14 cysteine residues, which form seven intradomain disulfide bridges, and one or two potential N-glycosylation sites. Protease digestion studies show that the three major antigenic determinants of p97 are present on the N-terminal domain. The domains are strikingly homologous to each other (46% amino acid sequence homology) and to the corresponding domains of human serum transferrin (39% homology). Conservation of disulfide bridges and of amino acids thought to compose the iron binding pockets suggests that p97 is also related to transferrin in tertiary structure and function. We propose that p97 be renamed melanotransferrin to denote its original identification in melanoma cells and its evolutionary relationship to serotransferrin and lactotransferrin, the other members of the transferrin superfamily.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

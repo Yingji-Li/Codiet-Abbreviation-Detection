@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10702669",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10702669/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10702669",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "VPREB3: cDNA characterization and expression in human and chromosome mapping in human and mouse. The pre-B cell receptor (pre-BCR) regulates pre-B cell expansion and allelic exclusion at the immunoglobulin (Ig) heavy chain locus and mediates the selection of Ig heavy chain variable gene segments. During the early phase of pre-BCR assembly in the mouse, the membrane Ig mu heavy chain transiently associates with the VPREB3 protein in the endoplasmic reticulum. Here, we present the human VPREB3 cDNA sequence and its B cell-specific expression in hematopoietic cell lines. We have localized this gene to chromosome 22q11 close to IGLL genes in human and to chromosome 10C in mouse.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6125333",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6125333/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6125333",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The combined effect of DDT and polychlorinated biphenyls on the blood and heart rate of the white leghorn cockerel (Gallus domesticus).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 136,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "1. The joint action of DDT and PCB (Aroclor 1254) on blood parameters and heart rate was studied in the White Leghorn cockerel (Gallus domesticus). 2. PCB alone or combined with DDT reduced heart rate, this change being non-permanent since it returned to normal values when the contaminated diet was replaced by normal diet. 3. PCB alone or combined with DDT had a detrimental effect on packed cell volume, hemoglobin concentration and total erythrocyte count. Hemoglobin concentrations from the experimental group remained lower than control values after removal of the contaminated diet. 4. An antagonistic action rather than a synergistic or additive effect in blood parameter was observed in birds after being exposed to PCB-DDT mixture.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

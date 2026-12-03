@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12554809",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12554809/",
+    "dataset": "ALICE",
+    "journal": "Journal of leukocyte biology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12554809",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "An apoptosis-differentiation program in human polymorphonuclear leukocytes facilitates resolution of inflammation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 115,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Human polymorphonuclear leukocytes (PMNs) are an essential part of innate immunity and contribute significantly to inflammation. Although much is understood about the inflammatory response, the molecular basis for termination of inflammation in humans is largely undefined. We used human oligonucleotide microarrays to identify genes differentially regulated during the onset of apoptosis occurring after PMN phagocytosis. Genes encoding proteins that regulate cell metabolism and vesicle trafficking comprised 198 (98 genes induced, 100 genes repressed) of 867 differentially expressed genes. We discovered that complex cellular pathways involving glutathione and thioredoxin detoxification systems, heme catabolism, ubiquitin-proteasome degradation, purine nucleotide metabolism, and nuclear import were regulated at the level of gene expression during the initial stages of PMN apoptosis. Eleven genes encoding key regulators of glycolysis, the hexose monophosphate shunt, the glycerol-phosphate shuttle, and oxidative phosphorylation were induced. Increased levels of cellular reduced glutathione and gamma-glutamyltransferase and glycolytic activity confirmed that several of these metabolic pathways were up-regulated. In contrast, seven genes encoding critical enzymes involved in fatty acid beta-oxidation, which can generate toxic lipid peroxides, were down-regulated. Our results indicate that energy metabolism and oxidative stress-response pathways are gene-regulated during PMN apoptosis. We propose that changes in PMN gene expression leading to programmed cell death are part of an apoptosis-differentiation program, a final stage of transcriptionally regulated PMN maturation that is accelerated significantly by phagocytosis. These findings provide new insight into the molecular events that contribute to the resolution of inflammation in humans.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

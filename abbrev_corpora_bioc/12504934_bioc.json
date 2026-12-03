@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12504934",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12504934/",
+    "dataset": "ALICE",
+    "journal": "BJOG : an international journal of obstetrics and gynaecology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12504934",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Pharmacokinetics of anti-D IgG in pregnant RhD-negative women.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 63,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: To assess the pharmacokinetics of anti-D IgG in pregnant Rhesus D-negative women after intramuscular and intravenous administration of 300 microg of Rhophylac. DESIGN: An open, randomised, multicentre study. SETTING: Seven gynaecological practices in Germany. SAMPLE: Fourteen RhD-negative pregnant women at risk of becoming Rhesus D immunised received study drug at 28th week of pregnancy either by intramuscular or intravenous route. MAIN OUTCOME MEASURES: Anti-D IgG concentrations of serum samples obtained up to 11 weeks following antenatal Rhesus D prophylaxis were quantified by flow cytometry. RESULTS: Mean anti-D IgG concentrations after intravenous and intramuscular administration differed up to seven days post-injection, from two weeks onwards they were comparable to each other. Irrespective of the administration route, anti-D IgG in serum was detectable in all women up to at least nine weeks post-administration. CONCLUSIONS: The serum concentrations of anti-D IgG measured after administration of Rhophylac were very similar to those obtained with 300 microg of a different anti-D immunoglobulin product.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

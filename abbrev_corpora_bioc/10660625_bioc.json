@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10660625",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10660625/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10660625",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Molecular cloning and characterization of multispecific organic anion transporter 4 expressed in the placenta. A cDNA encoding a novel multispecific organic anion transporter, OAT4, was isolated from a human kidney cDNA library. The OAT4 cDNA consisted of 2210 base pairs that encoded a 550-amino acid residue protein with 12 putative membrane-spanning domains. The amino acid sequence of OAT4 showed 38 to 44% identity to those of other members of the OAT family. Northern blot analysis revealed that OAT4 mRNA is abundantly expressed in the placenta as well as in the kidney. When expressed in Xenopus oocytes, OAT4 mediated the high affinity transport of estrone sulfate (K(m) = 1.01 microM) and dehydroepiandrosterone sulfate (K(m) = 0.63 microM) in a sodium-independent manner. OAT4 also mediated the transport of ochratoxin A. OAT4-mediated transport of estrone sulfate was inhibited by several sulfate conjugates, such as p-nitrophenyl sulfate, alpha-naphthyl sulfate, beta-estradiol sulfate, and 4-methylumbelliferyl sulfate. By contrast, glucuronide conjugates showed little or no inhibitory effect on the OAT4-mediated transport of estrone sulfate. OAT4 interacted with chemically heterogeneous anionic compounds, such as nonsteroidal anti-inflammatory drugs, diuretics, sulfobromophthalein, penicillin G, and bile salts, whereas tetraethylammonium, an organic cation, did not. OAT4 is the first member of the multispecific organic anion transporter family, which is expressed abundantly in the placenta. OAT4 might be responsible for the elimination and detoxification of harmful anionic substances from the fetus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8218624",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8218624/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8218624",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Comparative measures of systolic ejection during treadmill exercise by impedance cardiography and Doppler echocardiography.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 124,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Measurements of systolic ejection dynamics by impedance cardiography were compared with simultaneous Doppler echocardiography in normal subjects and coronary artery disease patients. Patients with chest pain admitted for elective coronary angiography were monitored by simultaneous impedance cardiography and Doppler echocardiography before, during, and after treadmill exercise. Ensemble-averaged ECG, impedance cardiogram (ICG), the first derivative of ICG (dZ/dt), and Doppler waveforms were analyzed to identify systolic ejection variables. The timing of aortic valve opening was well correlated (r = 0.78) the timing of peak ejection velocity was very well correlated (r = 0.86), and the timing of aortic valve closure was moderately correlated (r = 0.69 and r = 0.73) in these subjects. The thoracic electrical impedance acceleration and normalized impedance acceleration indices were moderately correlated with Doppler model acceleration (r = 0.74, r = 0.79). The impedance cardiogram waveforms are of complex origin and are related to both aortic blood velocity and aortic blood acceleration. Users of dZ/dt timing features for determining aortic valvular events might consider alternative impedance features to improve ejection time accuracy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

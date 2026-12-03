@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10089132",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10089132/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10089132",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The mitogen-activated protein kinase p38 is necesssary for interleukin 1beta-induced monocyte chemoattractant protein 1 expression by human mesangial cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 157,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Mitogen-activated protein (MAP) kinases have been suggested as potential mediators for interleukin 1beta (IL-1beta)-induced gene activation. This study investigated the role of the MAP kinases p38 and ERK2 in IL-1beta-mediated expression of the chemokine MCP-1 by human mesangial cells. Phosphorylation of p38 kinase, which is necessary for activation, increased significantly after IL-1beta treatment. p38 kinase immunoprecipitated from IL-1beta-treated cells phosphorylated target substrates to a greater extent than p38 kinase from controls. SB 203580, a selective p38 kinase inhibitor, was used to examine the role of p38 kinase in MCP-1 expression. SB 203580 decreased IL-1beta-induced MCP-1 mRNA and protein levels, but did not affect MCP-1 mRNA stability. Because NF-kappaB is necessary for MCP-1 gene expression, the effect of p38 kinase inhibition on IL-1beta induction of NF-kappaB was measured. SB 203580 (up to 25 microM) had no effect on IL-1beta-induced NF-kappaB nuclear translocation or DNA binding activity. Our previous work showed that IL-1beta also activates the MAP kinase ERK2 in human mesangial cells. PD 098059, a selective inhibitor of the ERK activating kinase MEK1, had no effect on IL-1beta-induced MCP-1 mRNA or protein levels, or on IL-1beta activation of NF-kappaB. These data indicate that p38 kinase is necessary for the induction of MCP-1 expression by IL-1beta, but is not involved at the level of cytoplasmic activation of NF-kappaB. In contrast, ERK2 does not mediate IL-1beta induced MCP-1 gene expression.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

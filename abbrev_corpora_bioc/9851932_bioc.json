@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9851932",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9851932/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9851932",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Defective T cell differentiation in the absence of Jnk1",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 56,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The c-Jun NH2-terminal kinase (JNK) signaling pathway has been implicated in the immune response that is mediated by the activation and differentiation of CD4 helper T (TH) cells into TH1 and TH2 effector cells. JNK activity observed in wild-type activated TH cells was severely reduced in TH cells from Jnk1-/- mice. The Jnk1-/- T cells hyperproliferated, exhibited decreased activation-induced cell death, and preferentially differentiated to TH2 cells. The enhanced production of TH2 cytokines by Jnk1-/- cells was associated with increased nuclear accumulation of the transcription factor NFATc. Thus, the JNK1 signaling pathway plays a key role in T cell receptor-initiated TH cell proliferation, apoptosis, and differentiation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

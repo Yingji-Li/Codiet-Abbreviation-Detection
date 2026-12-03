@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10601354",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10601354/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10601354",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A new antigen recognized by cytolytic T lymphocytes on a human kidney tumor results from reverse strand transcription. By stimulating blood lymphocytes from a renal cell carcinoma patient in vitro with the autologous tumor cells, we obtained cytolytic T lymphocyte (CTL) clones that killed several autologous and allogeneic histocompatibility leukocyte antigen (HLA)-B7 renal carcinoma cell lines. We identified the target antigen of these CTLs by screening COS cells transfected with the HLA-B7 cDNA and with a cDNA library prepared with RNA from the tumor cells. The antigenic peptide recognized by the CTLs has the sequence LPRWPPPQL and is encoded by a new gene, which we named RU2. This gene is transcribed in both directions. The antigenic peptide is not encoded by the sense transcript, RU2S, which is expressed ubiquitously. It is encoded by an antisense transcript, RU2AS, which starts from a cryptic promoter located on the reverse strand of the first intron and ends up on the reverse strand of the RU2S promoter, which contains a polyadenylation signal. This mechanism of antigen expression is unprecedented and further illustrates the notion that many peptides recognized by T cells cannot be predicted from the primary structure of the major product of the encoding gene. Antisense transcript RU2AS is expressed in a high proportion of tumors of various histological types. It is absent in most normal tissues, but is expressed in testis and kidney, and, at lower levels, in urinary bladder and liver. Short-term cultures of normal epithelial cells from the renal proximal tubule expressed significant levels of RU2AS message and were recognized by the CTLs. Therefore, this antigen is not tumor specific, but corresponds to a self-antigen with restricted tissue distribution.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

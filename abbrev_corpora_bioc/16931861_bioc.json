@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "16931861",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/16931861/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "16931861",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Remineralization of enamel caries can decrease optical reflectivity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 69,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The remineralization of enamel caries can lead to distinct optical changes within a lesion. We hypothesized that the restoration of mineral volume would result in a measurable decrease in the depth-resolved reflectivity of polarized light from the lesion. To test this hypothesis, we measured optical changes in artificial caries undergoing remineralization as a function of depth, using Polarization-sensitive Optical Coherence Tomography (PS-OCT). Lesions were imaged non-destructively before and after exposure to a remineralization regimen. After imaging, microradiographs of histological thin sections indicated that the significant reflectivity reduction measured by PS-OCT accurately represented the increase in mineral content within a larger repaired surface zone. Mineral volume changes arising from remineralization can be measured on the basis of the optical reflectivity of the lesion.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

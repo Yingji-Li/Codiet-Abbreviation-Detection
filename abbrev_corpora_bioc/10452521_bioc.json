@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10452521",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10452521/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10452521",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Molecular cloning and functional expression of a human peptide methionine sulfoxide reductase (hMsrA). Oxidation of methionine residues in proteins to methionine sulfoxide can be reversed by the enzyme peptide methionine sulfoxide reductase (MsrA, EC 1.8.4.6). We cloned the gene encoding a human homologue (hMsrA) of the enzyme, which has an 88% amino acid sequence identity to the bovine version (bMsrA). With dot blot analyses based on RNA from human tissues, expression of hMsrA was found in all tissues tested, with highest mRNA levels in adult kidney and cerebellum, followed by liver, heart ventricles, bone marrow and hippocampus. In fetal tissue, expression was highest in the liver. No expression of hmsrA was detected in leukemia and lymphoma cell lines. To test if hMsrA is functional in cells, we assayed its effect on the inactivation time course of the A-type potassium channel ShC/B since this channel property strongly depends on the oxidative state of a methionine residue in the N-terminal part of the polypeptide. Co-expression of ShC/B and hMsrA in Xenopus oocytes significantly accelerated inactivation, showing that the cloned enzyme is functional in an in vivo assay system. Furthermore, the activity of a purified glutathione-S-transferase-hMsrA fusion protein was demonstrated in vitro by measuring the reduction of [3H]N-acetyl methionine sulfoxide.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

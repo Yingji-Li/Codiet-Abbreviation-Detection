@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6870256",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6870256/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6870256",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Acylhydrolases from parsley (Petroselinum hortense). Relative distribution and properties of four esterases hydrolyzing malonic acid hemiesters of flavonoid glucosides.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 169,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In parsley, malonylated flavonoid glycosides are formed in response to ultraviolet irradiation and accumulate in the vacuoles. Involvement of malonyltransferases, which catalyze the transfer of malonic acid from malonyl-coenzyme A to either flavone/flavonol 7-O-glucosides or flavonol 3-O-glucosides, has been described previously. These enzymes are present in very young leaf buds, and their activities decrease rapidly when leaves begin to unfold, while at the same time esterase activity is developing. The latter enzyme activity continues to increase with tissue age. Four esterases, distinguished by pI's of 3.8, 3.9, 4.0, and 4.05, were purified to apparent homogeneity from parsley leaves and shown to hydrolyze malonic acid hemiesters of flavonoid glucosides. These esterases are unspecific and are best described as one acetyl- and three arylesterases on the basis of inhibition studies by 4-chloromercuribenzoic acid and diisopropyl fluorophosphate. Esterases and malonic acid hemiesters appear to be separated from each other within the parsley leaf cell, and only on disruption of the cells do the respective substrates become available to the enzymes. Involvement of esterases in formation of wound periderm in parsley plants is suggested.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

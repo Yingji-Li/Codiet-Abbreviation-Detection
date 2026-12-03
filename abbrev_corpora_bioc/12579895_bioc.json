@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12579895",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12579895/",
+    "dataset": "ALICE",
+    "journal": "Yao xue xue bao = Acta pharmaceutica Sinica",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12579895",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Synthesis and anti-inflammatory analgesic activities of phenylfuroxan-coupled diclofenac].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 92,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "AIM: To search for new derivatives of diclofenac (DC) having higher potency than the parent drug and lacking its undesirable effects. METHODS: Coupling DC with NO donor 3-hydroxymethyl-4-phenylfuroxan and its isomer through esterification, evaluating anti-inflammatory and analgesic activities, observing side effects in the rat gastrointestinal (GI) tract and assessing NO releasing ability both in vitro and in vivo. RESULTS: Fifteen new compounds including nine target ones (II1-9) were synthesized, and their structures were determined by IR, 1HNMR, MS and elemental analysis. Compounds II3 and II9 showed anti-inflammatory activity comparable to DC. Compound II2 showed stronger anti-inflammatory and analgesic activities and less GI side effect than DC, and released NO in vivo. CONCLUSION: Compound II2 is worthy to be intensively studied.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

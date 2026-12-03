@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12920570",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12920570/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12920570",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Risk for cytomegalovirus infection following reduced intensity allogeneic stem cell transplantation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 101,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Preliminary data suggest a faster immune recovery following non-myeloablative stem cell transplantation because of the persistence of recipient T cells, but the real impact on post-transplant infectious complications remains unknown. We retrospectively analysed the incidence of cytomegalovirus (CMV) infection in twenty patients following reduced intensity conditioning with busulfan/fludarabine+/-thiotepa and post-transplant immunosuppression with cyclosporine A/mycophenolate mofetil. Results were compared with 20 patients receiving myeloablative transplants during the same time period and who were matched for CMV risk group and for donor origin. The cumulative incidence of CMV infection following reduced intensity vs. myeloablative transplants was 60.4% vs. 40.0%, respectively (p value 0.1, log rank test). The risk for CMV infection in both cohorts was increased after in vivo T cell depletion with antithymocyte globulin (75% and 60%, respectively). Acute GVHD preceded the diagnosis of CMV infection by a median of 25 (range, 9-61) days following reduced intensity transplants and a median of 14 (range, 10-34) days in myeloablative transplants. Recurrent CMV infections were observed only in patients receiving reduced intensity transplants. Using multivariate analysis only reduced intensity transplantation and in vivo T cell depletion had a significant impact on the risk of CMV infection. In our series the incidence for CMV infection following reduced intensity transplants seems to be increased as compared with risk-matched myeloablative transplants. When adding anti-T cell antibodies to the conditioning regimen, the risk for CMV infection increases by up to 75%. Thorough studies of the risk of post-transplant viral infection are necessary to optimize surveillance as well as pre-emptive and/or prophylactic treatment strategies in the non-myeloablative transplantation setting.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

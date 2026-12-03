@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "976498",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/976498/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "976498",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Pregnancy during the hysterogram cycle.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 40,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Because of potential mutagenic effects of radiation on the soon-to-be fertilized ovum, we questioned whether we should advise against conception during the cycle in which a hysterosalpingogram is performed. Our results do not suggest any increase in the incidence of spontaneous abortion or congenital anomalies in these patients. Therefore, we see no need to advise against conception during the cycle in which a hysterosalpingogram is performed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

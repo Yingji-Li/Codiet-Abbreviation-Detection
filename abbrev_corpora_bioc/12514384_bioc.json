@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12514384",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12514384/",
+    "dataset": "ALICE",
+    "journal": "The Laryngoscope",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12514384",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Endoscopic staple diverticulostomy for recurrent Zenker's diverticulum.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 72,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVES: The purpose of this study was to evaluate the technical feasibility, effectiveness, and morbidity of using endoscopic staple diverticulostomy (ESD) as treatment for Zenker's diverticulum (ZD) recurring after either prior endoscopic treatment or external diverticulectomy or diverticulopexy. STUDY DESIGN: A retrospective review of a case series of 18 patients with recurrent ZD. METHODS: All patients cared for with ZD were evaluated to identify those patients with recurrent ZD. The clinical records of patients with recurrent ZD were reviewed for: demographics, prior treatment, time to recurrence, factors associated with recurrence, technical feasibility of treatment, complications, effectiveness and duration of symptom relief. RESULTS: Between March 1995 and July 2001, a total of 127 consecutive patients with ZD received care. Eighteen of these patients were treated for recurrent ZD: nine treated originally by ESD, and nine by external approach (seven by diverticulectomy and two by diverticulopexy), with three of these patients treated twice. Seventeen patients had partial or complete relief of symptoms after their initial treatment, with recurrence of symptoms noted 0 to 60 months later. Specific factors associated with recurrence of symptoms were identified in only one patient. Treatment of recurrent ZD by ESD was technically feasible in 16 of the patients. Complete or improved symptom relief has been reported by 16 of the patients after revision ESD, with follow-up from 9 to 69 months. No significant treatment complications occurred. Fifteen patients resumed clear liquid diet on the day of surgery, and one on the day after surgery. All patients were discharged from the hospital by the second postoperative day (mean = 0.6 d). CONCLUSIONS: ESD is an effective, technically feasible, and safe treatment for patients with ZD recurring after prior endoscopic or external treatment, and it should be the initial treatment of choice for these patients.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

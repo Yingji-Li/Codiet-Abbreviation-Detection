@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10637769",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10637769/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10637769",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Phosphoserine aminotransferase, the second step-catalyzing enzyme for serine biosynthesis. As a step toward analyzing the serine biosynthetic pathway in mammals, we have studied the properties of phosphoserine aminotransferase, the second step-catalyzing enzyme. The K(m) values for 3-phosphohydroxypyruvate and L-phosphoserine are 5 and 35 microM, respectively, and those for glutamate and alpha-ketoglutarate are 1.2 and 0.8 mM, respectively. The product inhibition studies strengthened the support for a ping-pong mechanism and allowed evaluation of Ki values for the four substrates. The equilibrium constant evaluated from the kinetic parameters is approximately 40. Additionally, some physical properties relative to the bound coenzyme and the secondary structure were investigated. The results are consistent with a structural relationship between the Escherichia coli enzyme and the mammalian enzyme. The mammalian enzyme has specific kinetic parameters, the determination of which is a prerequisite to analyzing the serine biosynthetic pathway in mammals.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

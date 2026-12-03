@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2360884",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2360884/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2360884",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Upbeat nystagmus influenced by posture: report of two cases.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 61,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Two cases of vertical gaze nystagmus, which were influenced by posture are reported. In both cases, upbeat nystagmus (UBN) on forward gaze in upright and supine positions changed to downbeat nystagmus (DBN) in prone position. Convergence had no influence on the vertical nystagmus. A CT scan revealed an atrophy of the anterior vermis of the cerebellum in the first case. The UBN of the second case was suspected to be associated with lesions in the brachium conjunctivum. The authors concluded that both UBN and DBN were not completely separate, but they could coexist in cases with certain lesions in the posterior cranial fossa.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

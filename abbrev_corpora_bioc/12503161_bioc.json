@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12503161",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12503161/",
+    "dataset": "ALICE",
+    "journal": "Chemphyschem : a European journal of chemical physics and physical chemistry",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12503161",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Experimental and theoretical evidence of C-H...O hydrogen bonding in liquid 4-fluorobenzaldehyde.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 98,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The presence of C-H...O hydrogen bonds in liquid 4-fluorobenzaldehyde has been studied by a combination of theoretical and spectroscopic methods. Ab initio calculations yielded bond energies and preferred bonding geometries, and the calculated spectroscopic properties have been compared with the experimental results. The presence of C-H...O hydrogen bonds in the liquid phase is strongly supported by vibrational and NMR spectroscopic data. Particular attention is paid to the spectroscopic effects related to the predicted shortening of the C-H bond engaged in the C-H...O contact. The concentration-dependent intensity in the C-H stretching region is tentatively assigned to a blue-shift effect due to C-H...O hydrogen bonding.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

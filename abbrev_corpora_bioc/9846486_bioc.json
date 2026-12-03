@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9846486",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9846486/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9846486",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "On the role of the pre-T cell receptor in alphabeta versus gammadelta T lineage commitment",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 91,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The role of the pre-T cell receptor (TCR) in lineage commitment to the gammadelta versus alphabeta lineage of T cells was addressed by analyzing TCRbeta chain rearrangements in gammadelta T cells from wild-type and pre-TCR-deficient mice by single cell polymerase chain reaction. Results show that the pre-TCR selects against gammadelta T cells containing rearranged Vbeta genes and that gammadelta T cell precursors but not gammadelta T cells express the pre-TCRalpha protein. Furthermore, pre-TCR-induced proliferation could not be detected in gammadelta T cells. We propose that the pre-TCR commits developing T cells to the alphabeta lineage by an instructive mechanism that has largely replaced an evolutionary more ancient stochastic mechanism of lineage commitment.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12583529",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12583529/",
+    "dataset": "ALICE",
+    "journal": "Mayo Clinic proceedings",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12583529",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Polycythemia vera: a comprehensive review and clinical recommendations.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 72,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "More than a century has elapsed since the appearance of the modern descriptions of polycythemia vera (PV). During this time, much has been learned regarding disease pathogenesis and PV-associated molecular aberrations. New information has allowed amendments to traditional diagnostic criteria. Phlebotomy remains the cornerstone treatment of PV, whereas myelosuppressive agents may augment the benefit of using phlebotomy for thrombosis prevention in high-risk patients. Excessive aspirin use is contraindicated in PV, although the use of lower-dose aspirin has been shown to be safe and effective in alleviating microvascular symptoms including erythromelalgia and headaches. Recent studies have shown the utility of selective serotonin receptor antagonists for treating PV-associated pruritus. Nevertheless, many questions remain unanswered. What is the specific genetic mutation or altered molecular pathway that is causally related to the disease? In the absence of a specific molecular marker, how is a working diagnosis of PV made? What evidence supports current practice in the management of PV? This article summarizes both old and new information on PV; proposes a modern diagnostic algorithm to formulate a working diagnosis; and provides recommendations for patient management, relying whenever possible on an evidence-based approach.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

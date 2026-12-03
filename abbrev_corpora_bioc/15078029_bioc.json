@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15078029",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15078029/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15078029",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Shape invariance and a universal form for the Gouy phase.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 58,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "It is shown that Hermite-Gaussian beams, Laguerre-Gaussian beams, and certain linear combinations thereof are the only finite-energy coherent beams that propagate, on free propagation, in a shape-invariant manner. All shape-invariant beams have Gouy phase of the universal c arctan(z/zR) form, with quantized values for the prefactor c. It is also shown that, as limiting cases, even two- and three-dimensional nondiffracting beams belong to this class when the Rayleigh distance goes to infinity. The results are deduced from the transport-of-intensity equations, by elementary means as well as by use of the Iwasawa decomposition. A pivotal role in the analysis is the finding that the only possible change in the phase front of a shape-invariant beam from one transverse plane to another is quadratic.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

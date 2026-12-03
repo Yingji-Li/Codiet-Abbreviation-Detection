@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12554973",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12554973/",
+    "dataset": "ALICE",
+    "journal": "Acta crystallographica. Section B, Structural science",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12554973",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "influence of the molecular structures on the high-pressure and low-temperature phase transitions of plastic crystals.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 118,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The crystal structures of tert-butyl-tris(trimethylsilyl)silane, Si[C(CH(3))(3)](1)[Si(CH(3))(3)](3) (Bu1), and di-tert-butyl-bis(trimethylsilyl)silane, Si[C(CH(3))(3)](2)[Si(CH(3))(3)](2) (Bu2), at room temperature and at 105 K have been determined by X-ray powder diffraction; the high-pressure behavior for pressures between 0 and 5 GPa is reported. The room-temperature structures have cubic Fm3m symmetry (Z = 4) with a = 13.2645 (2) A, V = 2333.87 (4) A(3) for Bu1 and a = 12.9673 (1) A, V = 2180.46 (3) A(3) for Bu2. The molecules are arranged in a cubic close packing (c.c.p.) and exhibit at least 48-fold orientational disorder. Upon cooling both compounds undergo a first-order phase transition at temperatures T(c) = 230 (5) K (Bu1) and T(c) = 250 (5) K (Bu2) into monoclinic structures with space group P2(1)/n. The structures at 105 K have a = 17.317 (1), b = 15.598 (1), c = 16.385 (1) A, gamma = 109.477 (4) degrees, V = 4172.7 (8) A(3) and Z = 8 for Bu1and a = 17.0089 (9), b = 15.3159 (8), c = 15.9325 (8) A, gamma = 110.343 (3) degrees, V = 3891.7 (5) A(3) and Z = 8 for Bu2. The severe disorder of the room-temperature phase is significantly decreased and only a two- or threefold rotational disorder of the molecules remains at 105 K. First-order phase transitions have been observed at pressures of 0.13-0.28 GPa for Bu1 and 0.20-0.24 GPa for Bu2. The high-pressure structures are isostructural to the low-temperature structures. The pressure dependencies of the unit-cell Volumes were fitted with Vinet equations of state and the bulk moduli were obtained. At still higher pressures further anomalies in the pressure dependencies of the lattice parameters were observed. These anomalies are explained as additional disorder-order phase transitions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

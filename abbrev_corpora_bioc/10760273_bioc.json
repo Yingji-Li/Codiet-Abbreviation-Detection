@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10760273",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10760273/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10760273",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The polycystic kidney disease protein PKD2 interacts with Hax-1, a protein associated with the actin cytoskeleton. Despite the recent positional cloning of the PKD1 and PKD2 genes, which are mutated in the great majority of patients with autosomal-dominant polycystic kidney disease (PKD), the pathogenic mechanism for cyst formation is still unclear. The finding, that the PKD1 and PKD2 proteins interact with each other through their COOH termini, suggests that both proteins are part of the same protein complex or signal transduction pathway. Using a yeast two-hybrid screen with the PKD2 protein, we isolated the PKD2-interacting protein Hax-1. The specificity of the interaction was demonstrated by the fact that PKD2L, a protein closely related to PKD2, failed to interact with Hax-1. Immunofluorescence experiments showed that in most cells PKD2 and Hax-1 colocalized in the cell body, but in some cells PKD2 and Hax-1 also were sorted into cellular processes and lamellipodia. Furthermore we demonstrated an association between Hax-1 and the F-actin-binding protein cortactin, which suggests a link between PKD2 and the actin cytoskeleton. We speculate that PKD2 is involved in the formation of cell-matrix contacts, which are dysfunctional without a wild-type PKD2 protein, thus leading to cystic enlargement of tubular structures in the kidney, liver, and pancreas.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

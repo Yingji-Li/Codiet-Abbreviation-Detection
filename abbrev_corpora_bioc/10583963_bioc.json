@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10583963",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10583963/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10583963",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Use of chemokine receptors by poxviruses. Chemokine receptors serve as portals of entry for certain intracellular pathogens, most notably human immunodeficiency virus (HIV). Myxoma virus is a member of the poxvirus family that induces a lethal systemic disease in rabbits, but no poxvirus receptor has ever been defined. Rodent fibroblasts (3T3) that cannot be infected with myxoma virus could be made fully permissive for myxoma virus infection by expression of any one of several human chemokine receptors, including CCR1, CCR5, and CXCR4. Conversely, infection of 3T3-CCR5 cells can be inhibited by RANTES, anti-CCR5 polyclonal antibody, or herbimycin A but not by monoclonal antibodies that block HIV-1 infection or by pertussis toxin. These findings suggest that poxviruses, like HIV, are able to use chemokine receptors to infect specific cell subtypes, notably migratory leukocytes, but that their mechanisms of receptor interactions are distinct.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

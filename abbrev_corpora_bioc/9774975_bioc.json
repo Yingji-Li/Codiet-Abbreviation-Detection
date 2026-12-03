@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9774975",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9774975/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9774975",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Migration of a Holliday junction through a nucleosome directed by the E. coli RuvAB motor protein.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 99,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Chromatin plays a critical role in regulating access to DNA by proteins that direct recombination and repair. The E. coli RuvAB protein complex promotes branch migration of the Holliday junction recombination intermediate. The ability of RuvAB to negotiate passage of the junction through nucleosomal DNA is examined. The model system involves the formation of a Holliday junction positioned upstream of a nucleosome. Unassisted, the junction is blocked by a histone octamer. In the presence of RuvAB and ATP, rapid branch migration through the nucleosome is observed. It results in disruption of the histone-DNA interactions leading to the removal of the octamer from the junction intermediate. These results suggest that eukaryotic DNA motor proteins analogous to RuvAB could function during recombination to promote branch migration through chromatin.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

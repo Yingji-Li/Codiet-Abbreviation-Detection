@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10377386",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10377386/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10377386",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Substrate-induced closure of the flap domain in the ternary complex structures provides insights into the mechanism of catalysis by 3-hydroxy-3-methylglutaryl-CoA reductase.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 174,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "3-hydroxy-3-methylglutaryl-CoA (HMG-CoA) reductase is the rate-limiting enzyme and the first committed step in the biosynthesis of cholesterol in mammals. We have determined the crystal structures of two nonproductive ternary complexes of HMG-CoA reductase, HMG-CoA/NAD+ and mevalonate/NADH, at 2.8 A resolution. In the structure of the Pseudomonas mevalonii apoenzyme, the last 50 residues of the C terminus (the flap domain), including the catalytic residue His381, were not visible. The structures of the ternary complexes reported here reveal a substrate-induced closing of the flap domain that completes the active site and aligns the catalytic histidine proximal to the thioester of HMG-CoA. The structures also present evidence that Lys267 is critically involved in catalysis and provide insights into the catalytic mechanism.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10348742",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10348742/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10348742",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Defective angiogenesis in mice lacking endoglin. Endoglin is a transforming growth factor-beta (TGF-beta) binding protein expressed on the surface of endothelial cells. Loss-of-function mutations in the human endoglin gene ENG cause hereditary hemorrhagic telangiectasia (HHT1), a disease characterized by vascular malformations. Here it is shown that by gestational day 11.5, mice lacking endoglin die from defective vascular development. However, in contrast to mice lacking TGF-beta, vasculogenesis was unaffected. Loss of endoglin caused poor vascular smooth muscle development and arrested endothelial remodeling. These results demonstrate that endoglin is essential for angiogenesis and suggest a pathogenic mechanism for HHT1.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

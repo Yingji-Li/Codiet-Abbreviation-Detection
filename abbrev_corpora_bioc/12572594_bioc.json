@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12572594",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12572594/",
+    "dataset": "ALICE",
+    "journal": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12572594",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Late-onset fetal cardiac decelerations associated with fetal breathing movements.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 82,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: While late decelerations are regarded as signs of fetal hypoxemia, fetal breathing movements (FBM) associated with late decelerations invariably have normal outcomes. Could late decelerations sometimes represent FBM? MATERIALS AND METHODS: Six patients between 37 and 42 weeks' gestation with 'late decelerations' associated with FBM (by ultrasound or tocodynamometer) during ante- or intrapartum monitoring were evaluated. Three were at high risk (diabetes, postdates, intrauterine growth restriction) and three were at low-risk. RESULTS: 'Late decelerations' arose in previously reassuring tracings. Oxygen or positional change had no effect. The decelerations were variable in length and shallow, and contained increased variability. Normal baseline rate and variability were maintained after the deceleration. Neonatal outcomes were normal. CONCLUSION: 'Late decelerations' as described are associated with normal outcome and may represent FBM. This understanding may reduce unnecessary interventions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

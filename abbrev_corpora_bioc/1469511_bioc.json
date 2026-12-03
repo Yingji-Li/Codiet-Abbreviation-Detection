@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1469511",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1469511/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1469511",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Polycystic kidney disease in the CBA/N immunodeficient mouse.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 62,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We describe a polycystic lesion of the kidney in the CBA/N mouse with an X-linked recessive immunodeficient syndrome. There is progressive cystic dilatation affecting all parts of the nephron. The cyst lining is composed of a single layered epithelium with focal nuclear crowding and the formation of micropapillary structures. The cystic epithelial cells show subnuclear vacuolation. Focal basement membrane thickening is also a feature. There is no significant inflammatory infiltrate present within these kidneys. Electron microscopic examination reveals that the subnuclear vacuolation is due to loss of the membrane infoldings at the basal pole of the epithelial cell with fluid accumulation within the extracellular space. The basement membrane thickening is due to expansion of the lamina densa. These changes are not present at birth but develop progressively with age. The finding of a polycystic kidney lesion in these mice offers an opportunity to investigate the relationship between the immune system and renal cyst formation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

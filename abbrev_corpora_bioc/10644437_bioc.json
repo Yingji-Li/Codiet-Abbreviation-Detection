@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10644437",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10644437/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10644437",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "USP25, a novel gene encoding a deubiquitinating enzyme, is located in the gene-poor region 21q11.2. We have identified a new gene, USP25, spanning over 150 kb at 21q11. 2, one of the lowest gene-density regions of the human genome. USP25 is made up of 25 exons and encodes a 1087-aa protein. Database comparisons reveal high homology with members of the ubiquitin protease family (UBP). Basal expression was observed in all human tissues tested, and two main transcripts were identified. The homologous murine gene has also been characterized. In situ hybridization in mouse embryonic brains showed a clear correlation of expression with proliferative neuroepithelial cells and postmitotic neurons. Moreover, high expression was observed in adult mouse testis. UBPs belong to a complex family of deubiquitinating enzymes that specifically cleave ubiquitin conjugates on a great variety of substrates. These enzymes have an essential role in protein degradation via the 26S proteasome and thus regulate many cellular pathways. An increase in USP25 gene dosage in Down syndrome patients could seriously disturb the balance between ubiquitinated and deubiquitinated substrates.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

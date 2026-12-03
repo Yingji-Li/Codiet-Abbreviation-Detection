@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11330986",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11330986/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11330986",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Adiabatic dipolar recoupling in solid-state NMR: the DREAM scheme.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 67,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A theoretical treatment of the DREAM adiabatic homonuclear recoupling experiment is given using Floquet theory. An effective Hamiltonian is derived analytically and the time evolution of the density operator in the adiabatic limit is described. Shape cycles are proposed and characterized experimentally. Application to spin-pair filtering and as a mixing period in a 2D correlation experiment is explored and the experimental results are compared to theoretical predictions and exact numerical simulations.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

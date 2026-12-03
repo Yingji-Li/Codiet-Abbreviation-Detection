@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12564120",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12564120/",
+    "dataset": "ALICE",
+    "journal": "Neurological research",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12564120",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Posterior microendoscopic surgical approach for the degenerative cervical spine.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 81,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We describe the advantages and clarify the technical key points of a microendoscopic, minimally invasive technique to the posterior surgical approach for cervical degenerative disease. The authors studied the microendoscopic posterior approach using the METRx system in both cadaver models and in clinical cases. This new technique needs only a small surgical route thus reducing damage to the paraspinous muscles. Moreover, this technique provides a clear view of the operating points, because of the oblique view angle of the endoscope. This technique is feasible for not only radiculopathy but also myelopathy caused by segmental canal stenosis. Posterior cervical decompression with this system is technically feasible and should be beneficial for reducing post-operative morbidity and spine deformity. This report deals with cases of cervical radiculopathy and segmental canal stenosis operated on with this system as well as the key points of this surgical procedure.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

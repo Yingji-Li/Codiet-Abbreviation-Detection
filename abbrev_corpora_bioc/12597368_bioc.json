@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12597368",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12597368/",
+    "dataset": "ALICE",
+    "journal": "Journal of animal science",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12597368",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Ractopamine treatment biases in the prediction of pork carcass composition.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 76,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Carcass and live measurements of 45 barrows were used to evaluate the magnitude of ractopamine (RAC) treatment prediction biases for measures of carcass composition. Barrows (body weight = 69.6 kg) were allotted by weight to three dietary treatments and fed to an average body weight of 114 kg. Treatments were: 1) 16% crude protein, 0.82% lysine control diet (CON); 2) control diet + 20 ppm RAC (RAC16); 3) a phase feeding sequence with 20 ppm RAC (RAC-P) consisting of 18% crude protein (1.08% lysine) during wk 1 and 4, 20% crude protein (1.22% lysine) during wk 2 and 3, 16% crude protein (0.94% lysine) during wk 6, and 16% crude protein (0.82% lysine) during wk 6. The four lean cuts from the right side of the carcasses (n = 15/treatment) were dissected into lean and fat tissue. The other cut soft tissue was collected from the jowl, ribs, and belly. Proximate analyses were completed on these three tissue pools and a sample of fat tissue from the other cut soft tissue. Prediction equations were developed for each of five measures of carcass composition: fat-free lean, lipid-free soft tissue, dissected lean in the four lean cuts, total carcass fat tissue, and soft-tissue lipid mass. Ractopamine treatment biases were found for equations in which midline backfat, ribbed carcass, and live ultrasonic measures were used as single technology sets of measurements. Prediction equations from live or carcass measurements underpredicted the lean mass of the RAC-P pigs and underpredicted the lean mass of the CON pigs. Only 20 to 50% of the true difference in fat-free lean mass or lipid-free soft-tissue mass between the control pigs and pigs fed RAC was predicted from equations including standard carcass measurements. The soft-tissue lipid and total carcass fat mass of RAC-P pigs was overpredicted from the carcass and live ultrasound measurements. Prediction equations including standard carcass measurements with dissected ham lean alone or with dissected loin lean reduced the residual standard deviation and magnitude of biases for the three measures of carcass leanmass. Prediction equations including the percentage of lipid of the other cut soft tissue improved residual standard deviation and reduced the magnitude of biases for total carcass fat mass and soft-tissue lipid. Prediction equations for easily obtained carcass or live ultrasound measures will only partially predict the true effect of RAC to increase carcass leanness. Accurate prediction of the carcass composition of RAC-fed pigs requires some partial dissection, chemical analysis, or alternative technologies.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

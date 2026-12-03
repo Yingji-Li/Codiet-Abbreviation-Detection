@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10799517",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10799517/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10799517",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Protein kinase A associates with cystic fibrosis transmembrane conductance regulator via an interaction with ezrin. The cystic fibrosis transmembrane conductance regulator (CFTR) is an epithelial Cl(-) channel whose activity is controlled by cAMP-dependent protein kinase (PKA)-mediated phosphorylation. We found that CFTR immunoprecipitates from Calu-3 airway cells contain endogenous PKA, which is capable of phosphorylating CFTR. This phosphorylation is stimulated by cAMP and inhibited by the PKA inhibitory peptide. The endogenous PKA that co-precipitates with CFTR could also phosphorylate the PKA substrate peptide, Leu-Arg-Arg-Ala-Ser-Leu-Gly (kemptide). Both the catalytic and type II regulatory subunits of PKA are identified by immunoblotting CFTR immunoprecipitates, demonstrating that the endogenous kinase associated with CFTR is PKA, type II (PKA II). Phosphorylation reactions mediated by CFTR-associated PKA II are inhibited by Ht31 peptide but not by the control peptide Ht31P, indicating that a protein kinase A anchoring protein (AKAP) is responsible for the association between PKA and CFTR. Ezrin may function as this AKAP, since it is expressed in Calu-3 and T84 epithelia, ezrin binds RII in overlay assays, and RII is immunoprecipitated with ezrin from Calu-3 cells. Whole-cell patch clamp of Calu-3 cells shows that Ht31 peptide reduces cAMP-stimulated CFTR Cl(-) current, but Ht31P does not. Taken together, these data demonstrate that PKA II is linked physically and functionally to CFTR by an AKAP interaction, and they suggest that ezrin serves as an AKAP for PKA-mediated phosphorylation of CFTR.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

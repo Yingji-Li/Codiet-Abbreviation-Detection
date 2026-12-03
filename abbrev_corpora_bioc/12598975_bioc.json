@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12598975",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12598975/",
+    "dataset": "ALICE",
+    "journal": "Pediatric surgery international",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12598975",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Ruptured adrenocortical carcinoma as a cause of paediatric acute abdomen.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 74,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Adrenocortical carcinoma (ACC) is rare in children. Its presentation is usually related to hormonal activity of the tumour. We report a case of childhood ACC that presented as an acute abdomen due to tumour rupture. This is the first reported case of a ruptured ACC as a cause of paediatric acute abdomen.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

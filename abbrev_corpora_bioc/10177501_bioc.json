@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10177501",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10177501/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10177501",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Civilian Health and Medical Program of the Uniformed Services (CHAMPUS); TRICARE program; nonavailability statement requirements--DoD. Final rule.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 147,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This final rule revises certain requirements and procedures for the TRICARE Program, the purpose of which is to implement a comprehensive managed health care delivery system composed of military medical treatment facilities and CHAMPUS. Issues addressed in this rule include priority for access to care in military treatment facilities and requirements for payment of enrollment fees. This rule also includes provisions revising the requirement that certain beneficiaries obtain a non-availability statement from a military treatment facility commander prior to receiving certain health care services from civilian providers.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

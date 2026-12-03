@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10742099",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10742099/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10742099",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Mutations in ATRX, encoding a SWI/SNF-like protein, cause diverse changes in the pattern of DNA methylation. A goal of molecular genetics is to understand the relationship between basic nuclear processes, epigenetic changes and the numerous proteins that orchestrate these effects. One such protein, ATRX, contains a highly conserved plant homeodomain (PHD)-like domain, present in many chromatin-associated proteins, and a carboxy-terminal domain which identifies it as a member of the SNF2 family of helicase/ATPases. Mutations in ATRX give rise to characteristic developmental abnormalities including severe mental retardation, facial dysmorphism, urogenital abnormalities and alpha-thalassaemia. This circumstantial evidence suggests that ATRX may act as a transcriptional regulator through an effect on chromatin. We have recently shown that ATRX is localized to pericentromeric heterochromatin during interphase and mitosis, suggesting that ATRX might exert other chromatin-mediated effects in the nucleus. Moreover, at metaphase, some ATRX is localized at or close to the ribosomal DNA (rDNA) arrays on the short arms of human acrocentric chromosomes. Here we show that mutations in ATRX give rise to changes in the pattern of methylation of several highly repeated sequences including the rDNA arrays, a Y-specific satellite and subtelomeric repeats. Our findings provide a potential link between the processes of chromatin remodelling, DNA methylation and gene expression in mammalian development.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

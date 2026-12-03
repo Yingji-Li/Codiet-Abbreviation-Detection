@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12586462",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12586462/",
+    "dataset": "ALICE",
+    "journal": "Journal of the American Society for Mass Spectrometry",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12586462",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Why CH3CH3+* formation competes with H* loss from CCCO C3H6O+* isomers.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 72,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "How formation of CH3CH3+* competes with H* loss from C3H6O+* isomers with the CCCO framework has been a puzzle of gas phase ion chemistry because the first reaction has a substantially higher threshold and a supposedly tighter transition state. These together should make CH3CH3+* formation much the slower of the two reactions at all internal energies. However, the rates of the two reactions become comparable at about 20 kJ x mol(-1) above the threshold for CH3CH3+* formation. It was recently shown that losses of atomic fragments increase in rate much more slowly with increasing internal energy than do the rates of competing dissociations to two polyatomic fragments. This occurs because fewer frequencies are substantially lowered in transition states for the former type of reaction than for the latter. The resulting lower transition state sums of states cause the rates of dissociations producing atoms as fragments to increase much more slowly than competing processes with increasing energy. Here we show that this is why CH3CH3+* formation competes with H* loss from CH3CH2CHO+*. These results further establish that the dependence on energy of the rate of a simple unimolecular dissociation is usually directly related to the number of rotational degrees of freedom in the products, a newly recognized factor in determining the dependence of unimolecular reaction rates on internal energy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

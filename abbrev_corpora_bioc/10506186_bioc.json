@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10506186",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10506186/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10506186",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Melusin is a new muscle-specific interactor for beta(1) integrin cytoplasmic domain. Here we describe the isolation and partial characterization of a new muscle-specific protein (Melusin) which interacts with the integrin cytoplasmic domain. The cDNA encoding Melusin was isolated in a two-hybrid screening of a rat neonatal heart library using beta(1)A and beta(1)D integrin cytoplasmic regions as baits. Melusin is a cysteine-rich cytoplasmic protein of 38 kDa, with a stretch of acidic amino acid residues at the extreme carboxyl-terminal end. In addition, putative binding sites for SH3 and SH2 domains are present in the amino-terminal half of the molecule. Chromosomic analysis showed that melusin gene maps at Xq12.1/13 in man and in the synthenic region X band D in mouse. Melusin is expressed in skeletal and cardiac muscles but not in smooth muscles or other tissues. Immunofluorescence analysis showed that Melusin is present in a costamere-like pattern consisting of two rows flanking alpha-actinin at Z line. Its expression is up-regulated during in vitro differentiation of the C2C12 murine myogenic cell line, and it is regulated during in vivo skeletal muscle development. A fragment corresponding to the tail region of Melusin interacted strongly and specifically with beta(1) integrin cytoplasmic domain in a two-hybrid test, but the full-length protein did not. Because the tail region of Melusin contains an acidic amino acid stretch resembling high capacity and low affinity calcium binding domains, we tested the possibility that Ca(2+) regulates Melusin-integrin association. In vitro binding experiments demonstrated that interaction of full-length Melusin with detergent-solubilized integrin heterodimers occurred only in absence of cations, suggesting that it can be regulated by intracellular signals affecting Ca(2+) concentration.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

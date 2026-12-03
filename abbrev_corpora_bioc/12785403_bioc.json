@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12785403",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12785403/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12785403",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "An outbreak of methicillin-resistant Staphylococcus aureus in a neonatal intensive care unit.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 94,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: To describe the epidemiologic and molecular investigations that successfully contained an outbreak of methicillin-resistant Staphylococcus aureus (MRSA) in a neonatal intensive care unit (NICU). DESIGN: Isolates of MRSA were typed by pulsed-field gel electrophoresis (PFGE) and S. aureus protein A (spa). SETTING: A level III-IV, 45-bed NICU located in a children's hospital within a medical center. PATIENTS: Incident cases had MRSA isolated from clinical cultures (eg, blood) or surveillance cultures (ie, anterior nares). INTERVENTIONS: Infected and colonized infants were placed on contact precautions, cohorted, and treated with mupirocin. Surveillance cultures were performed for healthcare workers (HCWs). Colonized HCWs were treated with topical mupirocin and hexachlorophene showers. RESULTS: From January to March 2001, the outbreak strain of MRSA, PFGE clone B, was harbored by 13 infants. Three (1.3%) of 235 HCWs were colonized with MRSA. Two HCWs, who rotated between the adult and the pediatric facility, harbored clone C. One HCW, who exclusively worked in the children's hospital, was colonized with clone B. From January 1999 to November 2000, 22 patients hospitalized in the adult facility were infected or colonized with clone B. Spa typing and PFGE yielded concordant results. PFGE clone B was identified as spa type 16, associated with outbreaks in Brazil and Hungary. CONCLUSIONS: A possible route of MRSA transmission was elucidated by molecular typing. MRSA appears to have been transferred from our adult facility to our pediatric facility by a rotating HCW. Spa typing allowed comparison of our institution's MRSA strains with previously characterized outbreak clones.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

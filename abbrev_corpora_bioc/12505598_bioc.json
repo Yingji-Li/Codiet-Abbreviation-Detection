@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12505598",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12505598/",
+    "dataset": "ALICE",
+    "journal": "Critical reviews in oncology/hematology",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12505598",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Role of weekly paclitaxel in the treatment of advanced ovarian cancer.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 71,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Dose-dense weekly administration of paclitaxel has the potential advantage of allowing a larger percentage of cancer cells to enter the vulnerable phase of their cell cycle when cytotoxic paclitaxel concentrations are present. The lower doses and shorter infusion times used with weekly dosing should also minimize bone marrow suppression and other toxicities associated with standard paclitaxel 3-weekly administration. Clinical studies have confirmed that paclitaxel can be safely delivered on a weekly schedule as a 1-h infusion to patients with advanced ovarian cancer. Weekly administration of paclitaxel also appears to be better tolerated than 3-weekly administration. Single-agent weekly paclitaxel is associated with response rates of 20-65%. Combination therapy with weekly paclitaxel has mainly involved carboplatin and response rates with such regimens range from 60-88%. Triple-drug combination therapy has produced response rates of 42-67.5%. Such therapy has included weekly paclitaxel in combination with carboplatin/cisplatin plus topotecan, and carboplatin plus doxorubicin. In an attempt to avoid problems with high corticosteroid doses, dexamethasone doses of 10 and 8 mg have been used successfully in premedication regimens for weekly paclitaxel in ovarian cancer.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

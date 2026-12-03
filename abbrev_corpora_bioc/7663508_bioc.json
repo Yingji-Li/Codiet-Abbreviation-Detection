@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7663508",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7663508/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "7663508",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Hyperproinsulinaemia in obese fat/fat mice associated with a carboxypeptidase E mutation which reduces enzyme activity. Mice homozygous for the fat mutation develop obesity and hyperglycaemia that can be suppressed by treatment with exogenous insulin. The fat mutation maps to mouse chromosome 8, very close to the gene for carboxypeptidase E (Cpe), which encodes an enzyme (CPE) that processes prohormone intermediates such as proinsulin. We now demonstrate a defect in proinsulin processing associated with the virtual absence of CPE activity in extracts of fat/fat pancreatic islets and pituitaries. A single Ser202Pro mutation distinguishes the mutant Cpe allele, and abolishes enzymatic activity in vitro. Thus, the fat mutation represents the first demonstration of an obesity-diabetes syndrome elicited by a genetic defect in a prohormone processing pathway.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

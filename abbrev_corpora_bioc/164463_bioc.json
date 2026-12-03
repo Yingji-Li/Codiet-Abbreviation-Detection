@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "164463",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/164463/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "164463",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Temperature sensitivity of cyclic adenosine 3':5'-monophosphate-binding proteins and the regulation of growth and differentiation in neuroblastoma cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 154,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The apparent association constant (K-a) of cAMP to the binding proteins from resistant and nonresistant cells was 7.4 times 10-7 M-1 and 8.2 times 10-7 M-1, respectively, and the specific activity of cAMP BINDING TO THESE PROTEINS WAS SIMILAR FOR BOTH TYPES OF CELLS.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

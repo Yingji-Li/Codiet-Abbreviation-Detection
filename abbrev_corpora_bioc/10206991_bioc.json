@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10206991",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10206991/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10206991",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Cloning of a new mouse two-P domain channel subunit and a human homologue with a unique pore structure.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 104,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Mouse KCNK6 is a new subunit belonging to the TWIK channel family. This 335-amino acid polypeptide has four transmembrane segments, two pore-forming domains, and a Ca2+-binding EF-hand motif. Expression of KCNK6 transcripts is principally observed in eyes, lung, stomach and embryo. In the eyes, immunohistochemistry reveals protein expression only in some of the retina neurons. Although KCNK6 is able to dimerize as other functional two-P domain K+ channels when it is expressed in COS-7 cells, it remains in the endoplasmic reticulum and is unable to generate ionic channel activity. Deletions, mutations, and chimera constructions suggest that KCNK6 is not an intracellular channel but rather a subunit that needs to associate with a partner, which remains to be discovered, in order to reach the plasma membrane. A closely related human KCNK7-A subunit has been cloned. KCNK7 displays an intriguing GLE sequence in its filter region instead of the G(Y/F/L)G sequence, which is considered to be the K+ channel signature. This subunit is alternatively spliced and gives rise to the shorter forms KCNK7-B and -C. None of the KCNK7 structures can generate channel activity by itself. The KCNK7 gene is situated on chromosome 11, in the q13 region, where several candidate diseases have been identified.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

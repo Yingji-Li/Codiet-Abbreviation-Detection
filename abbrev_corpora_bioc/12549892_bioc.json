@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12549892",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12549892/",
+    "dataset": "ALICE",
+    "journal": "The American journal of occupational therapy : official publication of the American Occupational Therapy Association",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12549892",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Using participant observation to study the meaning of occupations of young children with autism and other developmental disabilities.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 134,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Understanding the individual meaning of daily activities for children with developmental disabilities such as autism is both important and challenging for researchers and practitioners. Rigorous participant observation offers a method for developing this knowledge base by including the child's perspective. Through literature and examples from an ethnography of young children with autism, this article illustrates the application of participant observation to children with developmental disabilities. Specific strategies can promote valid interpretations despite developmental, linguistic, and perceptual differences between adult researchers and child participants.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

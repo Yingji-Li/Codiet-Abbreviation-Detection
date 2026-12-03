@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12565052",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12565052/",
+    "dataset": "ALICE",
+    "journal": "Journal of magnetic resonance (San Diego, Calif. : 1997)",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12565052",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Inversion of self-diffusion anisotropy by chemical substitution in smectic A liquid crystals as evidenced by PGSE experiment combined with a quadrupole-coil rotation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 167,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A technique of pulsed-field-gradient spin-echo (PGSE) NMR combined with a quadrupole-coil rotation was applied to the study of anisotropic self-diffusion in smectic A liquid crystals. Diffusion anisotropy was found to be inverted by chemical substitution of the terminal groups in homologous compounds: Namely, the diffusion across the layer is faster for the cyano compound, whereas the diffusion within the layer is faster for the trifluoromethoxy compound.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

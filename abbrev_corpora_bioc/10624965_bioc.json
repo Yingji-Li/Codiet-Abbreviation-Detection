@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10624965",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10624965/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10624965",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Caspr2, a new member of the neurexin superfamily, is localized at the juxtaparanodes of myelinated axons and associates with K+ channels. Rapid conduction in myelinated axons depends on the generation of specialized subcellular domains to which different sets of ion channels are localized. Here, we describe the identification of Caspr2, a mammalian homolog of Drosophila Neurexin IV (Nrx-IV), and show that this neurexin-like protein and the closely related molecule Caspr/Paranodin demarcate distinct subdomains in myelinated axons. While contactin-associated protein (Caspr) is present at the paranodal junctions, Caspr2 is precisely colocalized with Shaker-like K+ channels in the juxtaparanodal region. We further show that Caspr2 specifically associates with Kv1.1, Kv1.2, and their Kvbeta2 subunit. This association involves the C-terminal sequence of Caspr2, which contains a putative PDZ binding site. These results suggest a role for Caspr family members in the local differentiation of the axon into distinct functional subdomains.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

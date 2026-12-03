@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10520747",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10520747/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10520747",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Isolation of two human cDNAs, HLP3 and HLP4, homologous to the neuron-specific calcium-binding protein genes. We have cloned and sequenced two types of human cDNA, HLP3 and HLP4, encoding a protein of 191 amino acid residues with four EF-hand calcium-binding motifs. The HLP3 and HLP4 proteins are homologous to the neuron-specific calcium-binding proteins and are likely human counterparts of the neural visinin-like protein(NVP) 1 and NVP2 identified in the rat brain (Kajimoto et al. 1993), displaying 98% and 99% amino acid identities with these sequences, respectively. The human HLP3 and 4 mRNAs are detected only in the brain and found at high amount in the cerebral cortex and cerebellum by Northern blot analysis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

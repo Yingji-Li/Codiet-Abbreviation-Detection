@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12595691",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12595691/",
+    "dataset": "ALICE",
+    "journal": "Science (New York, N.Y.)",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12595691",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Impact of genetic manipulation on the fitness of Anopheles stephensi mosquitoes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 81,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Genetic modification of mosquitoes offers exciting possibilities for controlling malaria, but success will depend on how transformation affects the fitness of modified insects. The expression of an exogenous gene, the mutations caused by its insertion, and inbreeding while transformed lines are established can all lead to reductions in fitness. Factors influencing fitness were investigated in cage experiments with four lines of transgenic Anopheles stephensi, a vector species of human malaria. The results indicate direct costs of the introduced transgene in at least three out of the four lines, as well as an apparent cost of the inbreeding involved in making transgenic homozygotes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

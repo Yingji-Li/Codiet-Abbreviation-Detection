@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "17053265",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/17053265/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "17053265",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Hemodynamic changes during discontinuation of mechanical ventilation in medical intensive care unit patients.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 110,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: Cardiac dysfunction can prevent successful discontinuation of mechanical ventilation. Critically ill patients may have undetected cardiac disease, and cardiac dysfunction can be produced or exacerbated by underlying pathophysiology. OBJECTIVE: To describe and compare hemodynamic function and cardiac rhythm during baseline mechanical ventilation with function and rhythm during a trial of continuous positive airway pressure in medical intensive care patients. METHODS: A convenience sample of 43 patients (53% men; mean age 51.1 years) who required mechanical ventilation were recruited for this pilot study. Cardiac output, stroke volume, arterial blood pressure, heart rate, cardiac rhythm, and plasma catecholamine levels were measured during mechanical ventilation and during a trial of continuous positive airway pressure. RESULTS: One third of the patients had difficulty discontinuing mechanical ventilation. Successful patients had significantly increased cardiac output and stroke volume without changes in heart rate or arterial pressure during the trial of continuous positive airway pressure. Unsuccessful patients had no significant changes in cardiac output, stroke volume, or heart rate but had a significant increase in mean arterial pressure. The 2 groups of patients also had different patterns in ectopy. Concurrently, catecholamine concentrations decreased in the successful patients and significantly increased in the unsuccessful patients during the trial. CONCLUSIONS: Patterns of cardiac function and plasma catecholamine levels differed between patients who did or did not achieve spontaneous ventilation with a trial of continuous positive airway pressure. Cardiac function must be systematically considered before and during the return to spontaneous ventilation to optimize the likelihood of success.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

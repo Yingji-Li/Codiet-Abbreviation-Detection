@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12585130",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12585130/",
+    "dataset": "ALICE",
+    "journal": "Yao xue xue bao = Acta pharmaceutica Sinica",
+    "year": "2001"
+  },
+  "documents": [
+    {
+      "id": "12585130",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Effects of different phospholipids on the stabilities of doxorubicin liposomes in vitro and in vivo].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 103,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "AIM: To study the effects of egg phosphatidylcholine (EPC) and hydrogenated egg phosphatidylcholine (HEPC) on the leakage of doxorubicin liposome in vitro and the resident time in blood. METHODS: By the means of dialysis, the leakage of EPC (EPC-NL) and HEPC normal liposomes (HEPC-NL) in fetal cattle serum (FCS) was determined at 37 degrees C and in phosphate buffer solution (PBS) at 37 degrees C, 20 degrees C and 4 degrees C. Furthermore, the pharmacokinetics of EPC and HEPC sterically stabilized liposomes (EPC-SSL and HEPC-SSL) were studied by HPLC. RESULTS: The leakage of doxorubicin from HEPC-NL is slower than that of EPC-NL in FCS at 37 degrees C. But in PBS at all of three different temperatures, the results are completely reversed, i.e., the leakage of EPC-NL is slower than that of HEPC-NL. Further studies on pharmacokinetics showed that the mean residence time of HEPC-SSL in blood is 23.3 h, while that of EPC-SSL is 12.0 h, and the area under the curve (AUC) of concentration of HEPC-SSL is larger than that of EPC-SSL. CONCLUSION: HEPC-SSL is a better carrier in delivering the drugs to the extravascular sites than EPC-SSL.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

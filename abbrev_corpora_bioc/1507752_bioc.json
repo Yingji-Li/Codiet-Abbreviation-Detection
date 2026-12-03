@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1507752",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1507752/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1507752",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Radical surgical treatment of patients with cancer of the stomach]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 68,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The results of surgical treatment of 158 patients with gastric cancer, using the original techniques for the esophago-gastric and esophago-intestinal anastomoses formation, have been summarized. Gastrectomy was performed in 65.2%, subtotal proximal reaction of the stomach--in 8.9%, subtotal distal resection--in 25.9% of the patients. The postoperative lethality was 3.2%. At late complex examination, I stage reflux esophagitis after gastrectomy was observed in 3 (3.4%) patients, after proximal gastric resection--in 1 (8.3%). After the operation, 32 (20.3%) patients are alive for 5 and more years.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

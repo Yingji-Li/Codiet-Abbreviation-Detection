@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9662397",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9662397/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "9662397",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BRCA1 protein is linked to the RNA polymerase II holoenzyme complex via RNA helicase A. The breast cancer specific tumour suppressor protein, BRCA1 (refs 1,2), activates transcription when linked with a DNA-binding domain and is a component of the RNA polymerase II (Pol II) holoenzyme. We show here that RNA helicase A (RHA) protein links BRCA1 to the holoenzyme complex. The region of BRCA1 which interacts with RHA and, thus, the holoenzyme complex, corresponds to subregions of the BRCT domain of BRCA1 (ref. 9). This interaction was shown to occur in yeast nuclei, and expression in human cells of a truncated RHA molecule which retains binding to BRCA1 inhibited transcriptional activation mediated by the BRCA1 carboxy terminus. These data are the first to identify a specific protein interaction with the BRCA1 C-terminal domain and are consistent with the model that BRCA1 functions as a transcriptional coactivator.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11137999",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11137999/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "11137999",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Insertion of beta-satellite repeats identifies a transmembrane protease causing both congenital and childhood onset autosomal recessive deafness. Approximately 50% of childhood deafness is caused by mutations in specific genes. Autosomal recessive loci account for approximately 80% of nonsyndromic genetic deafness. Here we report the identification of a new transmembrane serine protease (TMPRSS3; also known as ECHOS1) expressed in many tissues, including fetal cochlea, which is mutated in the families used to describe both the DFNB10 and DFNB8 loci. An 8-bp deletion and insertion of 18 monomeric (approximately 68-bp) beta-satellite repeat units, normally present in tandem arrays of up to several hundred kilobases on the short arms of acrocentric chromosomes, causes congenital deafness (DFNB10). A mutation in a splice-acceptor site, resulting in a 4-bp insertion in the mRNA and a frameshift, was detected in childhood onset deafness (DFNB8). This is the first description of beta-satellite insertion into an active gene resulting in a pathogenic state, and the first description of a protease involved in hearing loss.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "392771",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/392771/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "392771",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Pregnancy and lactation in relation to breast cancer risk.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 59,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In the past, numerous efforts have been made to define risk and protective factors of breast cancer. Among these, pregnancy and lactation have been extensively discussed in connection with breast cancer. Unfortunately, many of the reports on the protective effects of pregnancy and lactation are equivocal; caution needs to be exercised when interpreting the results of a single publication. Development of breast cancer is often preceded by the occurrence of preneoplastic mammary lesions, which may be the result of long-term exposure to estrogens and prolactin. Since endogenous estrogen levels regulate pituitary prolactin secretion to some extent, it has been postulated that a hormonal imbalance exists in early mammary carcinogenesis. Exogenous estrogens directly increase pituitary prolactin secretion. During gestation, greatly increased levels of endogenous sex steroids efficiently stimulate pituitary prolactin secretion; during lactation, the stimulus of suckling is responsible for hyperprolactinemia. However, most studies did not reveal a cause-effect relationship between prolactin levels and enhanced risk of breast cancer. At present, the role of pregnancy and lactation in the development and prognosis of breast cancer is not determined.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

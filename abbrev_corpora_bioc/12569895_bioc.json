@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12569895",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12569895/",
+    "dataset": "ALICE",
+    "journal": "Reproductive health matters",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12569895",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "WHO/CONRAD technical consultation on nonoxynol-9, World Health Organization, Geneva, 9-10 October 2001: summary report.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 120,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This report summarises the evidence presented to a technical consultation on the safety of N-9 and its effectiveness for protection against pregnancy, sexually transmitted infections and HIV, organized by the World Health Organization Department of Reproductive Health and Research with CONRAD in October 2001. Key conclusions from the meeting include: 1. Although Nonoxynol-9 has been shown to increase the risk of HIV infection when used frequently by women at high risk of infection, it remains a contraceptive option for women at low risk. 2. Nonoxynol-9 offers no protection against sexually transmitted infections such as gonorrhoea or chlamydia. 3. There is no evidence that condoms lubricated with nonoxynol-9 are any more effective in preventing pregnancy or infection than condoms lubricated with silicone, and such condoms should no longer be promoted. However, it is better to use a nonoxynol-9 lubricated condom than no condom at all. 4. Nonoxynol-9 should not be used rectally.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

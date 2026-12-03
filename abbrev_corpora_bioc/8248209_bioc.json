@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8248209",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8248209/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "8248209",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Molecular cloning and centrosomal localization of human caltractin. Caltractin, a 20-kDa calcium-binding protein, was previously purified and cloned at the DNA level from the unicellular green alga Chlamydomonas. It is a structural component of the basal body complex, the major microtubule-organizing center in Chlamydomonas and the functional homolog of the centrosome in the animal cell. Here we report the characterization of a cDNA encoding a human caltractin that shares a high degree of amino acid identity (70%) with its algal counterpart. Caltractin was identified in both HeLa and BHK cells as a 21-kDa polypeptide specifically localized to the centrosome of interphase and mitotic cells. The high level of conservation in the amino acid sequence of caltractin from algae to humans and its association with the major microtubule-organizing center in the cell suggest that caltractin plays a fundamental role in microtubule-organizing center structure and function.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

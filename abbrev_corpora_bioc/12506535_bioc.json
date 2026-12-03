@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12506535",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12506535/",
+    "dataset": "ALICE",
+    "journal": "Hospital quarterly",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12506535",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Making choices in healthcare: the reality of scarcity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 55,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Processes are required to aid decision-makers in better managing existing resources in healthcare. To date, limited research has informed priority setting at the macro level, across broad service areas, within health organizations. As part of a participatory action research project, a macro-level resource allocation framework was developed and implemented in the Calgary Health Region (CHR). The approach relies on an expert panel of managers and clinicians who are charged with identifying, on the basis of evidence and local information, how resources might be reallocated to improve population well-being. The framework developed was seen as an improvement over historical allocation processes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

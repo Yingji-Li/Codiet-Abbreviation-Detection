@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12554918",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12554918/",
+    "dataset": "ALICE",
+    "journal": "Indian pediatrics",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12554918",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Psedohypoparathyroidism in newborn - a rare presentation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 58,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A 7-day-old male baby was referred with history of persistent multifocal convulsions from second day of life. He was found to have hypocalcemia, hyperphosphatemia, normal serum magnesium and normal renal function tests. Serum parathormone was found to be elevated. Baby was diagnosed as case of pseudohypoparathyroidism and was treated with calcium supplementation and calcitriol. At 9 months he was asymptomatic on treatment, with normal serum calcium and phosphorus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

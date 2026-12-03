@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12516277",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12516277/",
+    "dataset": "ALICE",
+    "journal": "Sudebno-meditsinskaia ekspertiza",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12516277",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Purification of extracts from biological material using aluminum oxide].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 74,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "An effective, rapid, and safe operation is suggested for purification of extracts from biological material from co-extractive substances during testing for barbiturates, benzophenones, and nichlofolane. The purification is carried out on a column packed with aluminum oxide.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

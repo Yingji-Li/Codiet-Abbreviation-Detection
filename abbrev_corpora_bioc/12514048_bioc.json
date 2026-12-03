@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12514048",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12514048/",
+    "dataset": "ALICE",
+    "journal": "Applied and environmental microbiology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12514048",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Bacteria associated with cysts of the soybean cyst nematode (Heterodera glycines).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 83,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The soybean cyst nematode (SCN), Heterodera glycines, causes economically significant damage to soybeans (Glycine max) in many parts of the world. The cysts of this nematode can remain quiescent in soils for many years as a reservoir of infection for future crops. To investigate bacterial communities associated with SCN cysts, cysts were obtained from eight SCN-infested farms in southern Ontario, Canada, and analyzed by culture-dependent and -independent means. Confocal laser scanning microscopy observations of cyst contents revealed a microbial flora located on the cyst exterior, within a polymer plug region and within the cyst. Microscopic counts using 5-(4,6-dichlorotriazine-2-yl)aminofluorescein staining and in situ hybridization (EUB 338) indicated that the cysts contained (2.6 +/- 0.5) x 10(5) bacteria (mean +/- standard deviation) with various cellular morphologies. Filamentous fungi were also observed. Live-dead staining indicated that the majority of cyst bacteria were viable. The probe Nile red also bound to the interior polymer, indicating that it is lipid rich in nature. Bacterial community profiles determined by denaturing gradient gel electrophoresis analysis were simple in composition. Bands shared by all eight samples included the actinobacterium genera Actinomadura and STREPTOMYCES: A collection of 290 bacteria were obtained by plating macerated surface-sterilized cysts onto nutrient broth yeast extract agar or on actinomycete medium. These were clustered into groups of siblings by repetitive extragenic palindromic PCR fingerprinting, and representative isolates were tentatively identified on the basis of 16S rRNA gene sequence. Thirty phylotypes were detected, with the collection dominated by Lysobacter and Variovorax spp. This study has revealed the cysts of this important plant pathogen to be rich in a variety of bacteria, some of which could presumably play a role in the ecology of SCN or have potential as biocontrol agents.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

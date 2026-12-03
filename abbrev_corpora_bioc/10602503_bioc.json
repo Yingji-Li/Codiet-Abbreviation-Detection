@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10602503",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10602503/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10602503",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The cloning, mapping and expression of a novel gene, BRL, related to the AF10 leukaemia gene. The MLL gene is reciprocally translocated with one of a number of different partner genes in a proportion of human acute leukaemias. The precise mechanism of oncogenic transformation is unclear since most of the partner genes encode unrelated proteins. However, two partner genes, AF10 and AF17 are related through the presence of a cysteine rich region and a leucine zipper. The identification of other proteins with these structures will aid our understanding of their role in normal and leukaemic cells. We report the cloning of a novel human gene (BRL) which encodes a protein containing a cysteine rich region related to that of AF10 and AF17 and is overall most closely related to the previously known protein BR140. BRL maps to chromosome 22q13 and shows high levels of expression in testis and several cell lines. The deduced protein sequence also contains a bromodomain, four potential LXXLL motifs and four predicted nuclear localization signals. A monoclonal antibody raised to a BRL peptide sequence confirmed its widespread expression as a 120 Kd protein and demonstrated localization to the nucleus within spermatocytes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

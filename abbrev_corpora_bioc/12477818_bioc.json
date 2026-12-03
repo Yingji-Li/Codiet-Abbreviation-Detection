@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12477818",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12477818/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12477818",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Disulfide-linked integrase oligomers involving C280 residues are formed in vitro and in vivo but are not essential for human immunodeficiency virus replication.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 161,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The human immunodeficiency virus type 1 integrase (IN) forms an oligomer that integrates both ends of the viral DNA. The nature of the active oligomer is unclear. Recombinant IN obtained under reducing conditions is always in the form of noncovalent oligomers. However, disulfide-linked oligomers of IN were recently observed within viral particles. We show that IN produced from a baculovirus expression system can form disulfide-linked oligomers. We investigated which residues are responsible for the disulfide bridges and the relationship between the ability to form covalent dimers and IN activity. Only the mutation of residue C280 was sufficient to prevent the formation of intermolecular disulfide bridges in oligomers of recombinant IN. IN activity was studied under and versus nonreducing conditions: the formation of disulfide bridges was not required for the in vitro activities of the enzyme. Moreover, the covalent dimer does not dissociate into individual protomers on disulfide bridge reduction. Instead, IN undergoes a spontaneous multimerization process that yields a homogenous noncovalent tetramer. The C280S mutation also completely abolished the formation of disulfide bonds in the context of the viral particle. Finally, the replication of the mutant virus was investigated in replicating and arrested cells. The infectivity of the virus was not affected by the C280S IN mutation in either dividing or nondividing cells. The disulfide-linked form of the IN oligomers observed in the viral particles is thus not required for viral replication.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

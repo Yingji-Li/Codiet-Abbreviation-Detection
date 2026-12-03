@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "17930560",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/17930560/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "17930560",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Generalized Stern-Gerlach effect for chiral molecules.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 55,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The Stern-Gerlach effect is well known as spin-dependent splitting of a beam of atoms with magnetic moments by a magnetic-field gradient. Here, we show that an induced gauge potential may lead to a similar effect for chiral molecules. In the presence of three inhomogeneous light fields, the center of mass of a three-level chiral molecule is subject to an optically induced gauge potential, and the internal dynamics of the molecule can be described as an adiabatic evolution in the reduced pseudospin subspace of the two lowest energy levels. We demonstrate numerically that such an induced gauge potential can lead to observable pseudospin-dependent and chirality-dependent generalized Stern-Gerlach effects for mixed left- and right-handed chiral molecules under realistic conditions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

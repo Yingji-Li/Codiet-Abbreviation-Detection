@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9575392",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9575392/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9575392",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Outcome of coronary artery bypass surgery in diabetic transplant candidates.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 77,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Insulin-dependent diabetic (IDDM) patients with end-stage renal disease and coronary artery stenoses > or = 75% have a poor prognosis. However, information is lacking on the morbidity and mortality of the coronary artery bypass operation in this group. We studied 30 consecutive IDDM transplant candidates undergoing a bypass operation to determine the incidence of complications and long-term outcome. Perioperative mortality was 3% and the complication rate was 60%. During follow-up, five patients experienced six myocardial infarctions, the majority within six months of operation. Twenty-one patients underwent successful kidney transplantation after the bypass operation. Overall patient survival was 80%, 73%, and 66% at 1, 2 and 4 yr. In summary, the coronary artery bypass procedure in IDDM transplant candidates has a high morbidity, but the long-term outcome is good. Appropriately counseled IDDM transplant candidates with coronary artery disease should be considered for coronary revascularization and subsequent transplantation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

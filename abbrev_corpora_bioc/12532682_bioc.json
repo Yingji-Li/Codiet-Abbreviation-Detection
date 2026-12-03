@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12532682",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12532682/",
+    "dataset": "ALICE",
+    "journal": "Journal of public health policy",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12532682",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "State medical marijuana laws: understanding the laws and their limitations.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 76,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Significant attention has been given to the debate regarding allowances for medical marijuana use since the 1996 California and Arizona ballot initiatives. State medical marijuana allowances, however, have existed since the mid-1970s. Much of the current debate stems from confusion about the various ways states approach the issue. In this paper, we present original legal research on current state medical marijuana laws identifying four different ways states statutorily enable the medical use of marijuana. We discuss the tension these approaches have with federal law as well as their implications regarding real access for patients. In addition, we present information on how a small number of states are trying to deal with the issue of access within the context of their medical marijuana laws, and discuss the implication of various supply approaches on the enforcement of other state marijuana laws.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

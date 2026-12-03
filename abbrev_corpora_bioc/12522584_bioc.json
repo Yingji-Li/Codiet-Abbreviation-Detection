@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12522584",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12522584/",
+    "dataset": "ALICE",
+    "journal": "World journal of urology",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12522584",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Botanical medicines for the urinary tract.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 43,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Four important categories of urologic herbs, their history, and modern scientific investigations regarding them are reviewed. Botanical diuretics are discussed with a focus on Solidago spp (goldenrod) herb, Levisticum officinale (lovage) root, Petroselinum crispus (parsley) fruit, and Urtica dioica (stinging nettle) herb. Urinary antiseptic and anti-adhesion herbs, particularly Arctostaphylos uva-ursi (uva-uri) leaf, Juniperus spp (juniper) leaf, and Vaccinium macrocarpon (cranberry) fruit are reviewed. The antinephrotoxic botanicals Rheum palmatum (Chinese rhubarb) root and Lespedeza capitata (round-head lespedeza) herb are surveyed, followed by herbs for symptoms of benign prostatic hyperplasia, most notably Serenoa repens (saw palmetto) fruit, Urtica dioica root, and Prunus africana (pygeum) bark.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

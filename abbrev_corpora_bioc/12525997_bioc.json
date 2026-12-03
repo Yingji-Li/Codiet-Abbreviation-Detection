@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12525997",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12525997/",
+    "dataset": "ALICE",
+    "journal": "Progress in cardiovascular diseases",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12525997",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Emerging medical therapies for pulmonary arterial hypertension.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 64,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Until a few years ago, \"conventional\" treatment for pulmonary arterial hypertension (PAH) included oral anticoagulants, calcium channel blockers, diuretics, digoxin, and oxygen. In the 1990s, 3 randomized studies demonstrated that the continuous intravenous infusion of epoprostenol improved functional capacity, cardiopulmonary hemodynamics, and survival in patients with severe PAH. Recently, the thromboxane inhibitor terbogrel, the prostacyclin analogues treprostinil, beraprost, and iloprost, and the endothelin receptor antagonist bosentan have been tested in clinical trials in more than 1,100 patients. Except for terbogrel, all compounds have improved by different degrees the mean exercise capacity as assessed by 6 minutes walking distance. Conversely, these trials differ for the severity and etiology of included PAH patients as well as for the effects on combined clinical events, on quality of life, and on hemodynamics. No trials have shown effects on mortality, and each new compound presents different side effects that seem unpredictable in the individual patient. At present, additional new compounds such as sitaxentan, ambisentan, L-arginine, and sildenafil are studied in clinical trials. The new therapeutic options are currently in different phases of approval by regulatory agencies, and when they will become available we will have the opportunity to select the most appropriate treatment for the single patient, according to an individualized benefit-to-risk ratio.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

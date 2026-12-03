@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12585361",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12585361/",
+    "dataset": "ALICE",
+    "journal": "Bratislavske lekarske listy",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12585361",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Limited versus total stripping of vena saphena magna.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 54,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: There are two different ways to operate on patients with varicose veins. OBJECTIVES: Prospective evaluation of two groups of patients operated on in two different ways to find out more convenient procedure for varicose veins surgery. METHODS: The results of 577 patients operated on for lower limbs varicose veins were evaluated. The patients were divided into two groups. The first group comprised of 125 patients in whom limited stripping of vena saphena magna was performed. The second group comprised of 397 patients in whom total stripping of vena saphena magna was applied. In the remaining 55 patients an operation other than VSM was performed in the venous system of lower limbs. During the follow-up three months after the operation the main attention was paid to a possible neurological disturbance. RESULTS: Much better results were observed in the group of patients treated with the method of limited stripping. Neurological disturbances occurred in two patients only (i.e. 1.6%). Within the other group disturbances were encountered in 28 patients (i.e. 7%). CONCLUSIONS: Limited stripping of vena saphena magna results in lower number of neurological disturbances. (Tab. 1, Ref. 10.).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

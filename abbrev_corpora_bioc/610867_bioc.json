@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "610867",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/610867/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "610867",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Temperature sensitivity of the erythrocyte membrane potential as determined by cyanine dye fluorescence.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 105,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We have used the cyanine dye fluorescence technique to measure the membrane potential of human erythrocytes as a function of temperature. With erythrocytes starved of glucose, there is an abrupt decrease in membrane potential centered at 38 degrees which is reversible up to 41 degrees, and irreversible at higher temperatures. With erythrocytes supplemented with glucose, the thermally induced transition is centered at 41 degrees and is reversible up to the highest temperature measured, 45 degrees. These results extend previous spectroscopic studies with erythrocyte membranes which demonstrated a thermally induced transition in protein tertiary or quaternary structure that is irreversible above 42 degrees.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

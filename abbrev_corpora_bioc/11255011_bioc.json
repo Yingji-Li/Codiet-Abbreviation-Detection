@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11255011",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11255011/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "11255011",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "MMP-28, a new human matrix metalloproteinase with an unusual cysteine-switch sequence is widely expressed in tumors. We report the discovery, cloning, and characterization of a novel human matrix metalloproteinase (MMP-28) cDNA gene. The deduced 520-amino-acid sequence of MMP-28 includes a signal peptide, a prodomain with an unusual cysteine-switch PRCGVTD motif followed by the furin cleavage RRKKR site, a catalytic domain, a hinge-region and a hemopexin-like domain. On the basis of their structural characteristics, MMP-28 belongs to the MMP-19 subfamily. The genomic MMP-28 gene uniquely mapped to chromosome 17q11.2 includes eight exons and seven introns. The broad range of expression in carcinomas as well as normal adult and fetal tissues suggests an important functional role for MMP-28.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

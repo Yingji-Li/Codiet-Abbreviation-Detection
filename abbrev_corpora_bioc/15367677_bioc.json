@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15367677",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15367677/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15367677",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "FANCG is phosphorylated at serines 383 and 387 during mitosis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 63,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Fanconi anemia (FA) is an autosomal recessive disease marked by congenital defects, bone marrow failure, and high incidence of leukemia and solid tumors. Eight genes have been cloned, with the accompanying protein products participating in at least two complexes, which appear to be functionally dependent upon one another. Previous studies have described chromatin localization of the FA core complex, except at mitosis, which is associated with phosphorylation of the FANCG protein (F. Qiao, A. Moss, and G. M. Kupfer, J. Biol. Chem. 276:23391-23396, 2001). The phosphorylation of FANCG at serine 7 by using mass spectrometry was previously mapped. The purpose of this study was to map the phosphorylation sites of FANCG at mitosis and to assess their functional importance. Reasoning that a potential kinase might be cdc2, which was previously reported to bind to FANCC, we showed that cdc2 chiefly phosphorylated a 14-kDa fragment of the C-terminal half of FANCG. Mass spectrometry analysis demonstrated that this fragment contains amino acids 374 to 504. Kinase motif analysis demonstrated that three amino acids in this fragment were leading candidates for phosphorylation. By using PCR-directed in vitro mutagenesis we mutated S383, S387, and T487 to alanine. Mutation of S383 and S387 abolished the phosphorylation of FANCG at mitosis. These results were confirmed by use of phosphospecific antibodies directed against phosphoserine 383 and phosphoserine 387. Furthermore, the ability to correct FA-G mutant cells of human or hamster (where S383 and S387 are conserved) origin was also impaired by these mutations, demonstrating the functional importance of these amino acids. S387A mutant abolished FANCG fusion protein phosphorylation by cdc2. The FA pathway, of which FANCG is a part, is highly regulated by a series of phosphorylation steps that are important to its overall function.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

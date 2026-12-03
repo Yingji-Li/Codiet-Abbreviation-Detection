@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10391213",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10391213/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10391213",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Regulation of anterior/posterior patterning of the axial skeleton by growth/differentiation factor 11. The bones that comprise the axial skeleton have distinct morphological features characteristic of their positions along the anterior/posterior axis. We previously described a novel TGF-beta family member, myostatin (encoded by the gene Mstn, formerly Gdf8), that has an essential role in regulating skeletal muscle mass. We also identified a gene related to Mstn by low-stringency screening. While the work described here was being completed, the cloning of this gene, designated Gdf11 (also called Bmp11), was also reported by other groups. Here we show that Gdf11, a new transforming growth factor beta(TGFbeta) superfamily member, has an important role in establishing this skeletal pattern. During early mouse embryogenesis, Gdf11 is expressed in the primitive streak and tail bud regions, which are sites where new mesodermal cells are generated. Homozygous mutant mice carrying a targeted deletion of Gdf11 exhibit anteriorly directed homeotic transformations throughout the axial skeleton and posterior displacement of the hindlimbs. The effect of the mutation is dose dependent, as Gdf11+/- mice have a milder phenotype than Gdf11-/- mice. Mutant embryos show alterations in patterns of Hox gene expression, suggesting that Gdf11 acts upstream of the Hox genes. Our findings suggest that Gdf11 is a secreted signal that acts globally to specify positional identity along the anterior/posterior axis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

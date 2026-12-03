@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1521837",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1521837/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1521837",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Genotoxicity studies of the food additive ester gum.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Ester gum (EG) is used in citrus oil-based beverage flavourings as a weighting or colouring agent. In the present study, concentrations of 50, 100 and 150 mg/kg body weight were administered orally to male Swiss albino mice, and sister chromatid exchange and chromosomal aberration were used as the cytogenetic endpoints to determine the genotoxic and clastogenic potential of the food additive. Although EG was weakly clastogenic and could induce a marginal increase in sister chromatid exchange frequencies, it was not a potential health hazard at the doses tested.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

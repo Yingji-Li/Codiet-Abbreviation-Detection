@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10320375",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10320375/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10320375",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Action of DNA repair endonuclease ERCC1/XPF in living cells. To study the nuclear organization and dynamics of nucleotide excision repair (NER), the endonuclease ERCC1/XPF (for excision repair cross complementation group 1/xeroderma pigmentosum group F) was tagged with green fluorescent protein and its mobility was monitored in living Chinese hamster ovary cells. In the absence of DNA damage, the complex moved freely through the nucleus, with a diffusion coefficient (15 +/- 5 square micrometers per second) consistent with its molecular size. Ultraviolet light-induced DNA damage caused a transient dose-dependent immobilization of ERCC1/XPF, likely due to engagement of the complex in a single repair event. After 4 minutes, the complex regained mobility. These results suggest (i) that NER operates by assembly of individual NER factors at sites of DNA damage rather than by preassembly of holocomplexes and (ii) that ERCC1/XPF participates in repair of DNA damage in a distributive fashion rather than by processive scanning of large genome segments.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

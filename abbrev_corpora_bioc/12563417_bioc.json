@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12563417",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12563417/",
+    "dataset": "ALICE",
+    "journal": "Anais da Academia Brasileira de Ciencias",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12563417",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Role of laminin bioavailability in the astroglial permissivity for neuritic outgrowth.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 87,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The mechanisms involved in the failure of an adult brain to regenerate post-lesion remain poorly understood. The reactive gliosis which occurs after an injury to the CNS and leads to the glial scar has been considered as one of the major impediments to neurite outgrowth and axonal regeneration. A glial scar consists mainly of reactive, hypertrophic astrocytes. These reactive cells acquire new properties, leading to A non-permissive support for neurons. Astrogial reactivity is mainly characteriized by a high overexpression of the major component of the gliofilaments, the glial fibrillary acidic protein (GFAP). This GFAP overexpression is related to the astroglial morphological response to injury. We hypothesized that modulation of GFAP synthesis, reversing the hypertrophic phenotype, might also reverse the blockage of neuritic outgrowth observed after a lesion. In this article, we review findings of our group, confirming our hypothesis in a model of lesioned neuron-astrocyte cocultures. We demonstrate that permissivity for neuritic outgrowth is related to phenotypic changes induced in reactive astrocytes transfected by antisense GFAP-mRNA. We also found that this permissivity was related to a neuron-regulated extracellular laminin bioavailability.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

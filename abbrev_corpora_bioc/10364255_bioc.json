@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10364255",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10364255/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10364255",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification of a general transcription factor TFIIAalpha/beta homolog selectively expressed in testis. In this paper we describe the isolation of a cDNA that encodes a human TFIIAalpha/beta-like factor (ALF). The open reading frame of ALF predicts a protein of 478 amino acids that contains characteristic N- and C-terminal conserved domains separated by an internal nonconserved domain. In addition, a rare ALF-containing cDNA, which possesses an extended N terminus (Stoned B/TFIIAalpha/beta-like factor; SALF) has also been identified. The results of Northern and dot blot analyses show that ALF is expressed almost exclusively in testis; in contrast, TFIIAalpha/beta and TFIIAgamma are enriched in testis but are also widely expressed in other human tissues. Recombinant ALF (69 kDa) and TFIIAgamma (12 kDa) polypeptides produced in Escherichia coli form an ALF/gamma complex that can stabilize TBP-TATA interactions in an electrophoretic mobility shift assay. The ALF/gamma complex is also able to restore transcription from the adenovirus major late promoter using HeLa cell nuclear extracts that have been depleted of TFIIA. Overall, the data show that ALF is a functional homolog of human general transcription factor TFIIAalpha/beta that may be uniquely important to testis biology.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

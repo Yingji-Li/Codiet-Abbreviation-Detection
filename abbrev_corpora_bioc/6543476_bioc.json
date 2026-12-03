@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6543476",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6543476/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6543476",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Immunological characteristics of cells entering the liver with portal blood.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 77,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The mononuclear cell populations were characterized phenotypically and functionally in the splenic, mesenteric, portal, sinusoidal, and hepatic venous blood. We found higher concentrations of mononuclear cells in splenic than mesenteric and portal blood; splenic blood contained high numbers of cells with Fc, C3b receptors and surface immunoglobulin and OX8+ (cytotoxic/suppressor) cells. Liver sinusoidal blood was enriched, compared with inflowing portal blood, in cells with Fc, C3b receptors and surface immunoglobulin, OX+8 cells, and natural killer and killer cells. These findings indicate that the spleen may be the main source of migrating streams of cells to the liver and that cytotoxic subsets of these cells are retained in that organ.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12503496",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12503496/",
+    "dataset": "ALICE",
+    "journal": "Journal of environmental management",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12503496",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "An approach to integrated ecological assessment of resource condition: the Mid-Atlantic estuaries as a case study.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 115,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The complex and interconnected nature of ecological systems often makes it difficult to understand and prevent multiresource, multistressor problems. This article describes a process to assess ecological condition at regional scales. The article also describes how the approach was applied to the Mid-Atlantic estuaries, where it focused on characterizing the current state of the environment rather than on predicting future effects from humans. The necessity for iteration during the exercise showed how important it was to identify the purpose of the assessment and its users, that appropriate, consistent data are lacking for large-scale assessments, and that it remains a challenge to communicate succinctly the results of such an assessment.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

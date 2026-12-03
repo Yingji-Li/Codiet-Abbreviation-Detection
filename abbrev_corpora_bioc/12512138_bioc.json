@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12512138",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12512138/",
+    "dataset": "ALICE",
+    "journal": "Hinyokika kiyo. Acta urologica Japonica",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12512138",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Erectile dysfunction arising from polyarteritis nodosa: a case report].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 73,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A 30-year-old male was referred to our department during the examination and treatment for hypertension, because he had not achieved complete erection since the age of 26 years. After detailed examination, he was diagnosed to be suffering from nodal polyarteritis. Since erectile dysfunction persisted, the patient was hospitalized to investigate the cause of erectile dysfunction. Measurement of the penile brachial index (PBI) and cavernous infusion of papaverine hydrochloride strongly suggested the presence of arterial erectile dysfunction. Internal-pudendal angiography revealed multiple microaneurysms in the bilateral internal pudendal arteries, suggesting that nodal polyarteritis caused arterial erectile dysfunction.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6977636",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6977636/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6977636",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Physiologic model for the pharmacokinetics of 2'deoxycoformycin in normal and leukemic mice.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 93,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A flow-limited physiologic mathematical model has been developed to describe the time course of 2'deoxycoformycin (2'dCF) concentrations in the plasma and tissues of mice following iv and ip doses. Urinary excretion is modeled as a linear involving filtration and secretion, since kidney clearance exceeded estimated glomerular filtration rate. Intracellular binding is described as the sum of linear nonspecific binding plus strong saturable binding to adenosine deaminase. Pharmacokinetic parameters are determined by a sequential optimization scheme in which each tissue is studied by means of a hybrid model. The model has been used to predict pharmacokinetic behaviour of 2'dCF in both normal and leukemic mice, and model simulations are compared with published data.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10799540",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10799540/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10799540",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Mammalian Sec61 is associated with Sec62 and Sec63. In yeast, efficient protein transport across the endoplasmic reticulum (ER) membrane may occur co-translationally or post-translationally. The latter process is mediated by a membrane protein complex that consists of the Sec61p complex and the Sec62p-Sec63p subcomplex. In contrast, in mammalian cells protein translocation is almost exclusively co-translational. This transport depends on the Sec61 complex, which is homologous to the yeast Sec61p complex and has been identified in mammals as a ribosome-bound pore-forming membrane protein complex. We report here the existence of ribosome-free mammalian Sec61 complexes that associate with two ubiquitous proteins of the ER membrane. According to primary sequence analysis both proteins display homology to the yeast proteins Sec62p and Sec63p and are therefore named Sec62 and Sec63, respectively. The probable function of the mammalian Sec61-Sec62-Sec63 complex is discussed with respect to its abundance in ER membranes, which, in contrast to yeast ER membranes, apparently lack efficient post-translational translocation activity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

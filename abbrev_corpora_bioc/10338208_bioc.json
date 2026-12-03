@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10338208",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10338208/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10338208",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A coat protein on phagosomes involved in the intracellular survival of mycobacteria. Mycobacteria are intracellular pathogens that can survive within macrophage phagosomes, thereby evading host defense strategies by largely unknown mechanisms. We have identified a WD repeat host protein that was recruited to and actively retained on phagosomes by living, but not dead, mycobacteria. This protein, termed TACO, represents a component of the phagosome coat that is normally released prior to phagosome fusion with or maturation into lysosomes. In macrophages lacking TACO, mycobacteria were readily transported to lysosomes followed by their degradation. Expression of TACO in nonmacrophages prevented lysosomal delivery of mycobacteria and prolonged their intracellular survival. Active retention of TACO on phagosomes by living mycobacteria thus represents a mechanism preventing cargo delivery to lysosomes, allowing mycobacteria to survive within macrophages.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

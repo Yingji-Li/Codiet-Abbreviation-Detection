@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12574225",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12574225/",
+    "dataset": "ALICE",
+    "journal": "The Journal of clinical endocrinology and metabolism",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12574225",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Leukemia inhibitory factor regulates prolactin secretion in prolactinoma and lactotroph cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 95,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Leukemia inhibitory factor (LIF) stimulates the hypothalamic-pituitary-adrenal axis, and transgenic mice overexpressing pituitary LIF develop Cushing-like syndrome accompanied by reduced prolactin (PRL) expression. Effects of LIF were, therefore, tested on PRL expression in human prolactinomas and normal and tumorous rat lactotrophs. Normal human pituitary tissue expressed LIF, as well as the LIF receptor (LIFR) signaling subunits, gp130 and LIFR. Although all of 19 prolactinomas tested expressed gp130 and LIFR subunit mRNA and immunoreactive protein, only 3 of 19 prolactinomas expressed LIF mRNA. All of four prolactinomas had no detectable LIF immunoreactivity, in contrast to all other pituitary tumor types that expressed LIF. LIF (5 nM) treatment reduced PRL secretion in primary human prolactinoma cultures by up to 42% (P < 0.0005), an effect that was surprisingly blocked by sulpiride, a D2-like dopamine receptor antagonist. LIF (5 nM) also suppressed PRL levels in primary rat pituitary cultures by 70% (P < 0.005), and in rat MMQ pituitary tumor cells, and this effect was also reversed by sulpiride (200 micro M). D2R agonist suppression of PRL was not additive with LIF. GH levels in these cells were unchanged by LIF, consistent with a selective effect on PRL. Transfection of human long-form D2R into an LIF-resistant MMQ cell clone restored LIF responsiveness. These results show that even though human prolactinomas express gp130 and LIFR, and respond to exogenous LIF, albeit less than normal lactotrophs, they are largely devoid of LIF. These observations indicate a role for LIF in loss of autocrine PRL suppression contributing to unrestrained prolactinomas PRL secretion. Moreover, PRL suppression by LIF may be mediated by gp130 and D2R interaction.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

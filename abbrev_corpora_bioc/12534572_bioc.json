@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12534572",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12534572/",
+    "dataset": "ALICE",
+    "journal": "Cephalalgia : an international journal of headache",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12534572",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A review of intractable facial pain secondary to underlying lung neoplasms.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 76,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We describe a 63-year-old smoker who suffered from intractable facial pain secondary to an underlying lung neoplasm. Data from 30 previously reported and similar cases are also summarized. The clinical triad of a smoker suffering from periauricular pain and an elevated ESR should alert the clinician to the possibility of an occult lung mass. In these cases a computed tomography of the chest should always be obtained. Previously refractory pain typically responds to surgical resection of the mass and/or radiation therapy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

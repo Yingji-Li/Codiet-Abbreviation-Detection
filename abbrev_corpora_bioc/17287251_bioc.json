@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "17287251",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/17287251/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "17287251",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "R1R2R3-Myb proteins positively regulate cytokinesis through activation of KNOLLE transcription in Arabidopsis thaliana.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 120,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "G2/M phase-specific gene transcription in tobacco cells is mediated by R1R2R3-Myb transcriptional activators, NtmybA1 and NtmybA2, which bind to mitosis-specific activator (MSA) elements. We show here that two structurally related genes, MYB3R1 and MYB3R4, which encode homologs of NtmybA1 and NtmybA2, play a partially redundant role in positively regulating cytokinesis in Arabidopsis thaliana. The myb3r1 myb3r4 double mutant often fails to complete cytokinesis, resulting in multinucleate cells with gapped walls and cell wall stubs in diverse tissues. These defects correlate with the selective reduction of transcript levels of several G2/M phase-specific genes, which include B2-type cyclin (CYCB2), CDC20.1 and KNOLLE (KN). These genes contain MSA-like motifs in their promoters and were activated by MYB3R4 in transient expression assays in tobacco cells. The KN gene encodes a cytokinesis-specific syntaxin that is essential for cell plate formation. The cytokinesis defects of myb3r1 myb3r4 double mutants were partially rescued by KN gene expression from heterologous promoters. In addition, a kn heterozygous mutation enhanced cytokinesis defects resulting from heterozygous or homozygous mutations in the MYB3R1 and MYB3R4 genes. Our results suggest that a pair of structurally related R1R2R3-Myb transcription factors may positively regulate cytokinesis mainly through transcriptional activation of the KN gene.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

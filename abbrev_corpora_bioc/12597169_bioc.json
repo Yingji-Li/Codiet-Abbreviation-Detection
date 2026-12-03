@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12597169",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12597169/",
+    "dataset": "ALICE",
+    "journal": "The Journal of the Acoustical Society of America",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12597169",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Nonlinear scattering of acoustic waves by natural and artificially generated subsurface bubble layers in sea.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 110,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The paper describes nonlinear effects due to a biharmonic acoustic signal scattering from air bubbles in the sea. The results of field experiments in a shallow sea are presented. Two waves radiated at frequencies 30 and 31-37 kHz generated backscattered signals at sum and difference frequencies in a bubble layer. A motorboat propeller was used to generate bubbles with different concentrations at different times, up to the return to the natural subsurface layer. Theoretical consideration is given for these effects. The experimental data are in a reasonably good agreement with theoretical predictions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

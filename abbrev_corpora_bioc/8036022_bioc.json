@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8036022",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8036022/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "8036022",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning and characterisation of cDNAs encoding a novel non-receptor tyrosine kinase, brk, expressed in human breast tumours. Using a polymerase chain reaction based differential screening approach, we have isolated and characterised a cDNA from a human metastatic breast tumour representing a novel protein tyrosine kinase (brk). Sequencing of brk cDNAs isolated from T-47D and MCF-7 human breast tumour cell lines indicate that they encode a protein with the features of a novel nonreceptor tyrosine kinase, including amino terminal SH3 and SH2 domains. When synthesised in recombinant baculovirus and bacterial expression systems, brk protein products are capable of autophosphorylation on tyrosine residues. Initial expression studies have detected low levels of brk transcripts in some human breast tumours and breast tumour cell lines, but not in normal breast tissue.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

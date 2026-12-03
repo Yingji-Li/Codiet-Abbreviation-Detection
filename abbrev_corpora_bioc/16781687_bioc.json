@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "16781687",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/16781687/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "16781687",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Taurine attenuates D-[3H]aspartate release evoked by depolarization in ischemic corticostriatal slices.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 104,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Taurine is thought to be protective in ischemia due to its neuroinhibitory effects. The present aim was to assess the ability of taurine to attenuate glutamate release evoked by ischemia and to determine which component of this release is affected. The release of preloaded D-[(3)H]aspartate (a non-metabolized analog of glutamate) from superfused murine corticostriatal slices was used as index of glutamate release. Preincubation of corticostriatal slices with 10 mM taurine reduced the D-[(3)H]aspartate release evoked by either chemical ischemia (0.5 mM NaCN in glucose-free medium) or oxygen-glucose deprivation. The taurine uptake inhibitor guanidinoethanesulfonate (5 mM), the glycine receptor antagonist strychnine (0.1 mM) and the GABA(A) receptor antagonist bicuculline (0.1 mM) did not block the taurine effect. To determine which component of ischemia-induced glutamate release is affected by taurine, three pathways of this release were pharmacologically modeled. Unlabeled D-aspartate (0.5 mM) and hypo-osmotic medium (NaCl reduced by 50 mM) evoked D-[(3)H]aspartate release via homoexchange and hypo-osmotic release pathways, respectively. Taurine did not influence these pathways. However, it suppressed the synaptic release of D-[(3)H]aspartate evoked by the voltage-gated sodium channel opener veratridine (0.1 mM). Taurine thus reduces glutamate release under ischemic conditions by affecting the depolarization-evoked component.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

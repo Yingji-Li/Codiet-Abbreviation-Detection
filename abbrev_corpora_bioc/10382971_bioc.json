@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10382971",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10382971/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10382971",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Complete DNA sequence and characterization of a 330-kb VNTR-rich region on chromosome 6q27 that is commonly deleted in ovarian cancer. We report the complete genomic DNA sequence and the characterization of a 330-kb region on chromosome 6q27 that is often deleted in ovarian cancers. Using computer programs to predict exonic sequences, we isolated four novel genes, HGC6.1-4, as well as the known AF-6 gene. None of the deduced products of the novel genes exhibited significant homology to previously known proteins. We also identified ten microsatellites and 12 different VNTR sequences within the target region. HGC6.3 contained a VNTR within a coding exon, each repeat consisting of 42 nucleotides; the predicted 14-amino-acid consensus unit is MTPTVFSSQHTAGG. At least nine different sizes of this VNTR locus were detected among 20 unrelated DNA samples from caucasians. The polymorphic markers and the transcript map documented here may contribute to identification of novel genes or allelic aberrations associated with the development of ovarian cancers.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

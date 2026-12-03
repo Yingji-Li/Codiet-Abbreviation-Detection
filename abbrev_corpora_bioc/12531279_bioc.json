@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12531279",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12531279/",
+    "dataset": "ALICE",
+    "journal": "Water research",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12531279",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Haloacetic acids and trihalomethanes in finished drinking waters from heterogeneous sources.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 93,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Trihalomethanes (THM) and haloacetic acids (HAA) are the most frequent chlorination by-products (CBP) in finished drinking waters. Traditionally, THM have been used as surrogates for CBP although the quantitative association between THM and other CBP is not well established. This problem is addressed in the present study from the analysis of THM and HAA in drinking water samples from four Spanish regions, representing areas with very different CBP composition, e.g. between 86 and 8.0 microg/l of THM and 50-3.0 microg/l of HAA. The resulting dataset exhibit a statistically significant correlation between total THM and HAA (Pearson's correlation coefficient, r(p)=0.815,p<0.0005). Furthermore, specific HAA are highly correlated with specific THM or their combinations. Accordingly, multivariate linear regression analysis of the concentrations observed show that the levels in total and specific HAA can be predicted from the THM content. These results are relevant for epidemiological studies on health effects from CBP exposure since they usually involve comparison of populations consuming waters of very distinct quality.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

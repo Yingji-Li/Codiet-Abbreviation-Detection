@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12557943",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12557943/",
+    "dataset": "ALICE",
+    "journal": "Journal of the Egyptian Society of Parasitology",
+    "year": "2001"
+  },
+  "documents": [
+    {
+      "id": "12557943",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Surface topography of Erilepturus hamati Manter, 1947 (Digenea, Family: Hemiuridae) by scanning electron microscopy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 117,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The tegumental ultrastructure of adult Erilepturus hamati was studied by scanning electron microscopy (SEM). Adult worms were recovered from intestine of Red Sea fishes, Pherapon jarbua and Lethrinus mahsena collected at Hurghada, Red Sea, governorate. The study revealed the presence of three types of sensory papillae: type I button papillae around suckers, type II ciliated dome papillae scattered on tegumental surface of soma and type III domed papillae distributed on tegument of posterior extremity of soma. High magnification of tegumental surface of the pit in which the ecsoma is retracted showed that it has a number of small dermal outgrowths. Many pores are scattered on the tegumental surface. The tegumental ultrastructure of the present genus was compared with those of other genera of trematodes, previously described from the Red Sea fishes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

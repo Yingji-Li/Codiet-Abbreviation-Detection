@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12500552",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12500552/",
+    "dataset": "ALICE",
+    "journal": "Ontogenez",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12500552",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[The role of H+/- ATPase and alternative oxidase in the regulation of intracellular pH at the different stages of development of the tobacco male gametophyte].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 160,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In order to determine the role of the plasma membrane H(+)-ATPase and alternative oxidase (alternative pathway of respiration) in the regulation of intracellular pH during development of the tobacco male gametophyte, we studied the changes in pH due to the inhibition of these enzymes by orthovadanate and benzhydroxamic acid, respectively. The inhibition of these enzymes decreased the intracellular pH at all three studied stages of the male gametophyte development: middle and late binuclear pollen grains and activated mature pollen grain. The data obtained suggest that H(+)-ATPase and alternative oxidase are involved in the regulation of intracellular pH of the pollen grain during its differentiation and activation that precede germination. At the same time, during the recovery of intracellular pH after its acidification by propionic acid, it was found that other mechanisms, not related to the above mentioned, greatly contribute to the regulation of pH.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

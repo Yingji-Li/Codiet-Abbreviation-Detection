@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12560472",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12560472/",
+    "dataset": "ALICE",
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12560472",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Tadpole skin dies autonomously in response to thyroid hormone at metamorphosis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 80,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Transgenic tadpoles that express a dominant negative thyroid hormone (TH) receptor specifically in their skin undergo normal metamorphosis, with one exception: they retain a larval epidermis over the developing adult epithelium. TH-induced death of the tadpole epidermis is inhibited by the dominant negative TH receptor whereas the TH-induced response of the neighboring fibroblasts and the cells that form the adult skin occur normally. Therefore death of the tadpole skin is a direct and cell autonomous target of TH, and its protection has no detectable influence on TH-induced changes of other cell types.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

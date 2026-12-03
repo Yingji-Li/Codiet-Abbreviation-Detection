@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10521507",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10521507/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10521507",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Characterization of a mammalian gene related to the yeast CCR4 general transcription factor and revealed by transposon insertion. Murine intracisternal A-particles (IAPs) are reiterated retrovirus-like transposable elements that can act as insertional mutagens. Accordingly, we previously identified a chimeric transcript initiated at an IAP promoter and extending through a 3'-located open reading frame with significant similarity to the C-terminal domain of the yeast CCR4 general transcription factor. In this report, we characterize the corresponding murine gene, mCCR4, and its human homologue, thus providing the first description of CCR4-like factors in mammals. cDNA cloning revealed two mCCR4 mRNAs of 2.7 and 3.1 kilobases, differing by their transcription start sites within the native mCCR4 gene promoter, and encoding a putative 430-amino acid protein. The mCCR4 gene contains three exons and two introns spanning almost 27 kilobases. The IAP insertion, detected only in some laboratory mouse strains, is recent and lies within the first intron. The 5'-region of the gene has features of housekeeping gene promoters. It lacks a TATA box but contains a CpG island and Sp1 sites. This region discloses strong promoter activity in transient transfection assays and also stimulates transcription in the reverse orientation, a feature common to other CpG island-containing promoters. Transcripts were detected in all the organs tested, although at a variable level, and displayed no strain-dependent differences relative to the IAP insertion, suggesting the existence of mechanisms preserving mCCR4 transcription from the usually deleterious effects of intronic transposition. The strong amino acid conservation between the human, murine, and the previously identified Xenopus CCR4-like proteins, is consistent with an important and conserved role for this protein in vertebrates.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

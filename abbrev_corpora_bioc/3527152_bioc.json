@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3527152",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3527152/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3527152",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Monoclonal antibodies to monoamine oxidase B and another mitochondrial protein from human liver.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 97,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A monoclonal antibody has been generated to human liver monoamine oxidase (MAO) B by fusion of mouse myeloma cells with spleen cells from a mouse immunized with a mixture of semi-purified MAO A and MAO B. The antibody, 3F12/G10, an immunoglobulin G1, reacts with its antigen in cryostat sections of human liver, showing an intracellular particulate distribution as demonstrated by immunoperoxidase staining. The antibody indirectly precipitates [3H]pargyline-labelled human MAO B both from liver and platelet extracts but fails to precipitate MAO A from liver extracts. The antibody does not recognise rat liver MAO B, showing that the determinant is not universally expressed on MAO B. The antibody has no effect on the catalytic activity of MAO B. Other monoclonal antibodies were generated but they are directed to a protein with a subunit Mr of 54 000, a contaminant of the MAO preparation. One of these antibodies, A8/C2, an IgG2a, reacts with the same protein in both rat and human liver extracts.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

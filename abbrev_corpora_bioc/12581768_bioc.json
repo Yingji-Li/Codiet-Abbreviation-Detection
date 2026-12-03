@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12581768",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12581768/",
+    "dataset": "ALICE",
+    "journal": "The Journal of heart and lung transplantation : the official publication of the International Society for Heart Transplantation",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12581768",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Creatine kinase and troponin after myocardial preservation using HTK solution (Custoidol) for clinical heart transplantation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 126,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Myocardial preservation by Bretschneider histidine-tryptophan-ketoglutarate (HTK) solution (Custoidol) was studied in transplanted patients. Post-operative creatine kinase (CK), CK-MB and troponin I were higher in patients with an ischemic time of >or=4 hours; however, values were within the acceptable range for clinical heart transplantation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

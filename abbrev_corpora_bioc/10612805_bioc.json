@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10612805",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10612805/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10612805",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Isolation and mutational analysis of a novel human cDNA, DEC1 (deleted in esophageal cancer 1), derived from the tumor suppressor locus in 9q32. The long arm of chromosome 9 is thought to contain one or more putative tumor suppressor genes that are mutated in squamous cell carcinomas. This region shows frequent loss of heterozygosity (LOH) in carcinomas arising in several developmentally related tissues, including the esophagus, head and neck, lung, and urinary bladder. We previously delineated the commonly deleted region in a panel of esophageal squamous cell carcinomas to a approximately 200 kb genomic segment at 9q32. Here we report the isolation of a novel gene, DEC1 (deleted in esophageal cancer 1), from the target region. Mutational analysis of this gene by reverse-transcriptase polymerase chain reaction disclosed significantly reduced expression of DEC1 in 8 of 13 (62%) esophageal cancer cell lines and in 16 of 30 (53%) primary squamous cell carcinomas of the esophagus. However, no genetic alteration was detected in any of the cancers examined. Introduction of DEC1 cDNA into 3 cancer cell lines that lacked expression of DEC1 significantly suppressed cell growth, whereas antisense cDNA or the vector DNA alone did not. Given the reduced expression of the DEC1 gene in esophageal cancer, the high frequency of LOH at 9q32 in esophageal carcinomas, and the fact that the DEC1 cDNA can suppress growth of some cancer cells in vitro, we suggest that the DEC1 gene is a candidate tumor suppressor in 9q32. Genes Chromosomes Cancer 27:169-176, 2000.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

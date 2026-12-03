@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12544774",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12544774/",
+    "dataset": "ALICE",
+    "journal": "Journal of pediatric hematology/oncology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12544774",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Development of disease-specific health-related quality-of-life instruments for children with immune thrombocytopenic purpura and their parents.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 144,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "PURPOSE: Immune thrombopenic purpura (ITP) is an important childhood hematologic disorder that is often frightening to patients and their parents because of its acute onset and bleeding symptoms. There is no consensus on the management of ITP in children. Pediatric hematologists have differing management philosophies, yet most, explicitly or implicitly, incorporate into their management approach the potential impact on the child's and family's quality of life. There is no validated ITP-specific health-related quality-of-life instrument for use with children with ITP, nor is there one to evaluate the burden experienced by their parents. ITP is usually a self-limited disorder. With current controversy over management approaches, an evaluation of the disease burden experienced by the child and the family may assist with the assessment of alternative treatment approaches. METHODS: Using standard clinimetric methodology, 88 children with acute or chronic ITP, along with their parents, participated in the development of the instruments. RESULTS: The 26-item ITP-Child Quality-of-Life Questionnaire includes five domains: treatment side effect-related, intervention-related, disease-related, activity-related, and family-related. This instrument can be used as a self-completed instrument for most children older than 7 years or as a proxy-completed instrument by parents of children younger than 7 years. The 26-item ITP-Parental Burden Quality-of-Life Questionnaire includes six domains: concerns related to diagnosis/investigation, treatment/disease monitoring, monitoring of child's activities, interference with daily life, disease outcome, and emotional impacts. CONCLUSIONS: The first steps of the development of these formally developed instruments are complete. The instruments are available for study to validate and test their responsiveness through use in clinical research studies. Such instruments are increasingly recognized as important for comprehensive measurement of patient outcomes in this and other areas of pediatric hematology/oncology practice.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10199403",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10199403/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10199403",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Nef-induced CD4 degradation: a diacidic-based motif in Nef functions as a lysosomal targeting signal through the binding of beta-COP in endosomes. The Nef protein of primate lentiviruses downregulates the cell surface expression of CD4 through a two-step process. First, Nef connects the cytoplasmic tail of CD4 with adaptor protein complexes (AP), thereby inducing the formation of CD4-specific clathrin-coated pits that rapidly endocytose the viral receptor. Second, Nef targets internalized CD4 molecules for degradation. Here we show that Nef accomplishes this second task by acting as a connector between CD4 and the beta subunit of COPI coatomers in endosomes. A sequence encompassing a critical acidic dipeptide, located nearby but distinct from the AP-binding determinant of HIV-1 Nef, is responsible for beta-COP recruitment and for routing to lysosomes. A novel class of endosomal sorting motif, based on acidic residues, is thus revealed, and beta-COP is identified as its downstream partner.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

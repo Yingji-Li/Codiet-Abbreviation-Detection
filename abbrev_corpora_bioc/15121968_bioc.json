@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15121968",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15121968/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15121968",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Hospital stay for healthy term newborns.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 41,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Decisions regarding the length of hospital stays for newborns and their mothers became driven by financial reimbursement from third-party payers in the 1990s. The Newborns' and Mothers' Health Protection Act of 1996 and a report from the Secretary's Advisory Committee on Infant Mortality acknowledge the importance of physician assessment in determining the timing of each newborn's discharge. The pediatrician's primary role is to ensure the health and well-being of the newborn in the context of the family. It is within this context that this revised statement addresses the short hospital stay (<48 hours after birth) for healthy term newborns.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

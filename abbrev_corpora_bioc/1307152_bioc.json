@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1307152",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1307152/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1307152",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[The efficacy of preparations with antioxidant action in the combined treatment of phlegmons of the maxillofacial area]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 120,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The efficacy of hexamethylene tetramine (urotropin) was studied in 62 patients with maxillofacial phlegmons. The resultant good effect is explained by the pathogenetic action of the drug. The antiinflammatory effect of urotropin may be explained, on the one hand, by its known antiseptic effect, and, on the other hand, by its membrane-protective effect on the cellular elements, this creating the optimal conditions for the wound reparation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

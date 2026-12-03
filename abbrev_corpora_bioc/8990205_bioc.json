@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8990205",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8990205/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "8990205",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Functional expression of a novel human neurokinin-3 receptor homolog that binds [3H]senktide and [125I-MePhe7]neurokinin B, and is responsive to tachykinin peptide agonists. In 1992, Xie et al. identified a cDNA sequence in the expression cloning search for the kappa opioid receptor. When the cDNA was expressed in Cos-7 cells, binding of opioid compounds was observed to be of low affinity and without kappa, mu, or delta selectivity [Xie, G.-X., Miyajima, A. and Goldstein, A. (1992) Proc. Natl. Acad. Sci. USA 89, 4124-4128]. This cDNA was highly homologous to the human neurokinin-3 (NK-3) receptor sequence, and displayed lower homology to NK-1 and NK-2 sequences. This sequence was stably expressed in Chinese hamster ovary cells, which do not express neurokinin receptors naturally, and ligand binding and second messenger characteristics were compared with a human NK-3 receptor. The NK-3 receptor homolog bound [3H] senktide with a Kd of 39 nM, similar to that of the NK-3 receptor. The rank order of tachykinin peptides competing for [3H]senktide binding at the NK-3 receptor homolog was [MePhe7]neurokinin B > senktide > substance P = neurokinin A > neurokinin B. This cell line also bound [125I-MePhe7]neurokinin B; however, neurokinin B was an effective competitor. Tachykinin peptides stimulated both inositol phospholipid hydrolysis and arachidonic acid release at NK-3 and NK-3 receptor homolog cell lines, with similar rank orders of potency of [MePhe7] neurokinin B = neurokinin B = senktide > NKA = substance P. These results indicate that expression of the NK-3 receptor homolog cDNA in the Chinese hamster ovary cell system induces the expression of a receptor site with many similarities but certain key differences from that of the human NK-3 receptor. The results are discussed with reference to the existence of a novel human tachykinin receptor.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

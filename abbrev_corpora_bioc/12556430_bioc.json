@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12556430",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12556430/",
+    "dataset": "ALICE",
+    "journal": "The Journal of antimicrobial chemotherapy",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12556430",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Susceptibility patterns of bacteria causing community-acquired respiratory infections in Spain: the SAUCE project.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 115,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Multicentre surveillance is essential in order to monitor the prevalence of certain resistance phenotypes and to identify rapidly the emergence of new ones. However, many surveillance studies are based either on a relatively small number of isolates from a single country, or on a large number of isolates from many different countries and so are not equally meaningful. Extensive national multicentre surveillance would provide a more reliable strategy for assessing the extent of antimicrobial resistance in individual countries. This article describes Spanish experience with the surveillance network SAUCE, and summarizes the main results on antimicrobial resistance in the three key bacterial pathogens involved in community-acquired respiratory tract infections in Spain: Streptococcus pneumoniae, Haemophilus influenzae and Streptococcus pyogenes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12536164",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12536164/",
+    "dataset": "ALICE",
+    "journal": "Motor control",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12536164",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Further insights into post-exercise effects on H-reflexes and motor evoked potentials of the flexor carpi radialis muscles.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 124,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The present study investigated the relative contribution of the cortical and spinal mechanisms for post-exercise excitability changes in human motoneurons. Seven healthy right-handed adults with no known neuromuscular disabilities performed an isometric voluntary wrist flexion at submaximum continuous exertion. After the subjects continued muscle contraction until volitional fatigue, the H-reflexes induced by an electric stimulation and motor evoked potentials (MEPs) induced by a transcranial magnetic stimulation (TMS) from a flexor carpi radialis (FCR) muscle were recorded 7 times every 20 s. The H-reflex was used to assess excitability changes at the spinal level, and the MEP was used to study excitability changes at the cortical level. Hreflexes showed a depression (30% of control value) soon after the cessation of wrist flexion and recovered with time thereafter. On the other hand, an early (short latency) MEP showed facilitation immediately after the cessation of wrist flexion (50% of control value) and thereafter decreased. A possible mechanism for the contradictory results of the 2 tests, in spite of focusing on the same motoneuron pool, might be the different test potential sizes between them. In addition, a late (long latency) MEP response appeared with increasing exercise. With regard to the occurrence of late MEP response, a central mechanism may be proposed to explain the origin-that is, neural pathways with a high threshold that do not participate under normal circumstances might respond to an emergency level of muscle exercise, probably reflecting central effects of fatigue.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

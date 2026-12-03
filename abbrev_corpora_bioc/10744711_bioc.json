@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10744711",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10744711/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10744711",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A novel marker for vertebrate embryonic heart, the EH-myomesin isoform. Myomesin is a structural component of the M-band that is expressed in all types of striated muscle. Its primary function may be the maintenance of the thick filament lattice and its anchoring to the elastic filament system composed of titin. Different myomesin isoforms have been described in chicken and mice, but no particular function has been assigned to them. Here we investigate the spatio-temporal expression pattern of myomesin isoforms by means of reverse transcriptase-polymerase chain reaction and isoform-specific antibodies. We find that two alternative splicing events give rise to four myomesin isoforms in chicken contrary to only one splicing event with two possible isoforms in mice. A splicing event at the C terminus results in two splice variants termed H-myomesin and S-myomesin, which represent the major myomesin species in heart and skeletal muscle of avian species, respectively. In contrast, in mammalian heart and skeletal muscle only S-myomesin is expressed. In embryonic heart of birds and mammals, alternative splicing in the central part of the molecule gives rise to the isoform that we termed EH-myomesin. It represents the major myomesin isoform at early embryonic stages of heart but is rapidly down-regulated around birth. Thus, the strict developmental regulation of the EH-myomesin makes it an ideally suited marker for embryonic heart.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

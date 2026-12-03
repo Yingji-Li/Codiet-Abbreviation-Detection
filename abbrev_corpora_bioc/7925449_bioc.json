@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7925449",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7925449/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "7925449",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Bradykinin induces translocation of the protein kinase C isoforms alpha, epsilon, and zeta. Bradykinin exerts a broad spectrum of cellular effects on different tissues. It is believed that these effects are predominantly mediated by the recently cloned B2 receptor. The mechanism of post-receptor signal transduction is not known in detail. Involvement of protein kinase C (PKC) was suggested and activation of the classical PKC isoforms alpha and beta was recently demonstrated. The aim of the present study was to investigate whether the B2 receptor also activates new (delta, epsilon) and atypical (zeta) PKC isoforms. To investigate this, chinese hamster ovary (CHO) cells, stably transfected with human B2 receptor, were used. In these cells the PKC isoforms alpha, delta, epsilon and zeta were detected by immunoblotting with specific antibodies. To monitor hormone-induced PKC translocation plasma membranes were prepared. Stimulation of the cells with bradykinin resulted in a rapid (30-60 s) translocation of the PKC isoforms alpha, epsilon, and zeta. Translocation of PKC delta was not detected. The effect of bradykinin was reduced by simultaneous addition of the receptor antagonist HOE 140, a bradykinin-related decapeptide. The data show that the B2 receptor in this cell model is able to activate, in addition to the classical PKC isoform alpha, the new PKC isoform epsilon and the atypical PKC isoform zeta. To test whether these effects are as well observed in a non-transfected cell, the experiments were repeated in human foreskin fibroblasts which naturally express high levels of B2 receptors. In this cell system similar results on PKC alpha, epsilon, and zeta were observed, suggesting that all three PKC isoforms are involved in signal transduction of the B2 receptor.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

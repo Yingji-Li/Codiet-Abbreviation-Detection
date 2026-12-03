@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10226785",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10226785/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10226785",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning and sequencing of the complete cDNA encoding the human insulin receptor related receptor. The insulin receptor related receptor (IRR) is a heterotetrameric transmembrane receptor with intrinsic tyrosine kinase activity. The IRR shares large homology with the insulin and the insulin-like growth factor-1 (IGF-I) receptor with regard to amino acid sequence and protein structure. So far, only a partial human sequence containing the complete 3' end has been reported, although the full-length human IRR cDNA had been used for transfection studies and functional analysis of the receptor. We have isolated a full-length human IRR cDNA and report on the 5' translated and untranslated region of the human IRR gene. The full length IRR sequence contains 4150 bases and shares a high degree of homology with the guinea pig IRR cDNA sequence and rat IRR sequences that had been reported earlier on by others. Sequencing of the IRR cDNA revealed that the human IRR cDNA contains 341 bases corresponding to the IRR 5' end in addition to the bases that had been reported on before. Also, this sequence contains the start codon of translation. The full length cDNA for the human IRR can now be used for functional expression studies and to elucidate the nature of the ligand for this receptor type.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

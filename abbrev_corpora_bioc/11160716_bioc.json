@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11160716",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11160716/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11160716",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Self-assembly of nucleocapsid-like particles from recombinant hepatitis C virus core protein.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 94,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Little is known about the assembly pathway and structure of hepatitis C virus (HCV) since insufficient quantities of purified virus are available for detailed biophysical and structural studies. Here, we show that bacterially expressed HCV core proteins can efficiently self-assemble in vitro into nucleocapsid-like particles. These particles have a regular, spherical morphology with a modal distribution of diameters of approximately 60 nm. Self-assembly of nucleocapsid-like particles requires structured RNA molecules. The 124 N-terminal residues of the core protein are sufficient for self-assembly into nucleocapsid-like particles. Inclusion of the carboxy-terminal domain of the core protein modifies the core assembly pathway such that the resultant particles have an irregular outline. However, these particles are similar in size and shape to those assembled from the 124 N-terminal residues of the core protein. These results provide novel opportunities to delineate protein-protein and protein-RNA interactions critical for HCV assembly, to study the molecular details of HCV assembly, and for performing high-throughput screening of assembly inhibitors.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

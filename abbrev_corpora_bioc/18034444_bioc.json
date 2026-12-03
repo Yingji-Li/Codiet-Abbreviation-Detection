@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "18034444",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/18034444/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "18034444",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Rhodium-Complex-Catalyzed Asymmetric Hydrogenation: Transformation of Precatalysts into Active Species.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 104,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The use of diolefin-containing rhodium precatalysts leads to induction periods in asymmetric hydrogenation of prochiral olefins. Consequently, the reaction rate increases in the beginning. The induction period is caused by the fact that some of the catalyst is blocked by the diolefin and thus not available for hydrogenation of the prochiral olefin. Therefore, the maximum reaction rate cannot be reached initially. Due to the relatively slow hydrogenation of cyclooctadiene (cod) the share of active catalysts increases at first, and this leads to typical induction periods. The aim of this work is to quantify the hydrogenation of the diolefins cyclooctadiene (cod) and norborna-2,5-diene (nbd) for cationic complexes of the type [Rh(ligand)(diolefin)]BF(4) for the ligands Binap (1,1'-binaphthalene-2,2'-diylbis(phenylphosphine)), Me-Duphos (1,2-bis(2,5-dimethylphospholano)benzene, and Catasium in the solvents methanol, THF, and propylene carbonate. Furthermore, an approach is presented to determine the desired rate constant and the resulting respective pre-hydrogenation time from stoichiometric hydrogenations of the diolefin complexes via UV/Vis spectroscopy. This method is especially useful for very slow diolefin hydrogenations (e.g., cod hydrogenation with the ligands Me-Duphos, Et-Duphos (1,2-bis(2,5-diethylphospholano)benzene), and dppe (1,2-bis(diphenylphosphino)ethane).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

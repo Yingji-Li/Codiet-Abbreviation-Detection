@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12567408",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12567408/",
+    "dataset": "ALICE",
+    "journal": "American journal of medical genetics. Part A",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12567408",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Molecular characterization of a 12q22-q24 deletion associated with congenital deafness: confirmation and refinement of the DFNA25 locus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 137,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The DFNA25 locus for autosomal dominant nonsyndromic hereditary hearing loss has been mapped to 12q21-q24 by linkage analysis. A de novo deletion in a six-year-old boy with congenital hearing loss as well as mental and motor retardation now provides independent confirmation of this genetic localization and narrows the critical interval to 13 cM in the 12q22-q24.1 region. Mapping of the deletion was performed using fluorescence in situ hybridization (FISH) analysis with region-specific yeast artificial chromosome (YAC) clones. Ten YACs 929_e_4, 959_c_3, 746_h_7, 817_h_10, 886_a_6, 916_h_9, 969_c_12, 747_e_2, 812_h_12, and 959_f_8 were absent from one chromosome 12 from the patient. Molecular analyses of eight polymorphic markers helped to narrow down the breakpoints and demonstrated that the derivative chromosome 12 is of paternal origin. Several known genes including ATP2A2, UBE3B, and VR-OAC that map in the 12q22-q24.1 region are included in the deletion. These results provide evidence that haploinsufficiency for a gene or genes in 12q22-q24.1 is associated with autosomal dominant deafness.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

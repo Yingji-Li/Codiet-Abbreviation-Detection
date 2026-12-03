@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12517857",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12517857/",
+    "dataset": "ALICE",
+    "journal": "Journal of clinical microbiology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12517857",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Rapid detection of methicillin-resistant Staphylococcus aureus directly from sterile or nonsterile clinical samples by a new molecular assay.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 142,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A rapid procedure was developed for detection and identification of methicillin-resistant Staphylococcus aureus (MRSA) directly from sterile sites or mixed flora samples (e.g., nose or inguinal swabs). After a rapid conditioning of samples, the method consists of two main steps: (i) immunomagnetic enrichment in S. aureus and (ii) amplification-detection profile on DNA extracts using multiplex quantitative PCR (5'-exonuclease qPCR, TaqMan). The triplex qPCR assay measures simultaneously the following targets: (i) mecA gene, conferring methicillin resistance, common to both S. aureus and Staphylococcus epidermidis; (ii) femA gene from S. aureus; and (iii) femA gene from S. epidermidis. This quantitative approach allows discrimination of the origin of the measured mecA signal. qPCR data were calibrated using two reference strains (MRSA and methicillin-resistant S. epidermidis) processed in parallel to clinical samples. This 96-well format assay allowed analysis of 30 swab samples per run and detection of the presence of MRSA with exquisite sensitivity compared to optimal culture-based techniques. The complete protocol may provide results in less than 6 h (while standard procedure needs 2 to 3 days), thus allowing prompt and cost-effective implementation of contact precautions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

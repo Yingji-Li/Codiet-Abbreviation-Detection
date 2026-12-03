@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10667797",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10667797/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10667797",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification of the Nogo inhibitor of axon regeneration as a Reticulon protein. Adult mammalian axon regeneration is generally successful in the peripheral nervous system (PNS) but is dismally poor in the central nervous system (CNS). However, many classes of CNS axons can extend for long distances in peripheral nerve grafts. A comparison of myelin from the CNS and the PNS has revealed that CNS white matter is selectively inhibitory for axonal outgrowth. Several components of CNS white matter, NI35, NI250(Nogo) and MAG, that have inhibitory activity for axon extension have been described. The IN-1 antibody, which recognizes NI35 and NI250(Nogo), allows moderate degrees of axonal regeneration and functional recovery after spinal cord injury. Here we identify Nogo as a member of the Reticulon family, Reticulon 4-A. Nogo is expressed by oligodendrocytes but not by Schwann cells, and associates primarily with the endoplasmic reticulum. A 66-residue lumenal/extracellular domain inhibits axonal extension and collapses dorsal root ganglion growth cones. In contrast to Nogo, Reticulon 1 and 3 are not expressed by oligodendrocytes, and the 66-residue lumenal/extracellular domains from Reticulon 1, 2 and 3 do not inhibit axonal regeneration. These data provide a molecular basis to assess the contribution of Nogo to the failure of axonal regeneration in the adult CNS.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

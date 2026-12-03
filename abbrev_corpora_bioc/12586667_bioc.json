@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12586667",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12586667/",
+    "dataset": "ALICE",
+    "journal": "BMJ (Clinical research ed.)",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12586667",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Prognostic indicators of early and late death in children admitted to district hospital in Kenya: cohort study.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 112,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVES: To identify clinical indicators of immediate, early, and late mortality in children at admission to a sub-Saharan district hospital and to develop prognostic scores. DESIGN: Prospective cohort study. SETTING: One district hospital in Kenya. PARTICIPANTS: Children aged over 90 days admitted to hospital from 1 July 1998 to 30 June 2001. MAIN OUTCOME MEASURES: Prognostic indicators of mortality. RESULTS: Of 8091 children admitted up to 1 June 2000, 436 (5%) died. Sixty (14%) died within four hours after admission (immediate), 193 (44%) after 4-48 hours (early), and 183 (42%) after 48 hours (late). There were marked differences in the clinical features associated with immediate, early, and late death. Seven indicators (neurological status, respiratory distress (subcostal indrawing or deep breathing), nutritional status (wasting or kwashiorkor), severe anaemia, jaundice, axillary temperature, and length of history) were included in simplified prognostic scores. Data from 4802 children admitted from 1 July 2000 to 30 June 2001 were used to validate the scores. For simplified prognostic scores the areas under the receiver operating characteristic curves were 0.93 (95% confidence interval 0.92 to 0.94), 0.82 (0.80 to 0.83), and 0.82 (0.81 to 0.84) for immediate, early, and late death, respectively. CONCLUSION: In children admitted to a sub-Saharan hospital, the prognostic indicators of early and late deaths differ but a small number of simple clinical signs predict outcome well.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12502314",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12502314/",
+    "dataset": "ALICE",
+    "journal": "Journal of natural products",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12502314",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Araguspongines K and L, new bioactive bis-1-oxaquinolizidine N-oxide alkaloids from Red Sea specimens of Xestospongia exigua.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 126,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In addition to the previously reported (+)-araguspongine A, (+)-araguspongine C, (+)-araguspongine D, (-)-araguspongine E, and (+)-xestospongin B, two new N-oxide araguspongines, (+)-araguspongine K and (+)-araguspongine L, are described here. Their structures were established on the basis of spectral analyses including (1)H-(15)N HMBC. The promising in vitro antimalarial and antituberculosis activities of araguspongine C are reported.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

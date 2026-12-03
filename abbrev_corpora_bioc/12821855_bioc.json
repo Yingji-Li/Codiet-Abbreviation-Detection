@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12821855",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12821855/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12821855",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Effect of contrast dose and field strength in the magnetic resonance detection of brain metastases.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 100,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "PURPOSE: To compare the diagnostic efficacy of a standard and cumulative triple dose of magnetic resonance (MR) imaging contrast agent in the evaluation of brain metastases using a high-field 3.0 T MR unit versus a standard field 1.5 T MR unit. METHODS: Twenty-two patients with suspected brain metastases were examined at both field strengths using identical postcontrast coronal 3D gradient echo with magnetization preparation, which was adjusted separately for each field strength. In both groups initially, iv injection of 0.1 mmol/kg body weight gadolinium chelate (gadodiamide) and thereafter, 0.2 mmol/kg body weight gadodiamide were administered. Subjective assessment of the images was performed independently by 3 neuroradiologists. Objective measurement of signal-to-noise and contrast-to-noise ratios was obtained. RESULTS: The subjective assessment of cumulative triple-dose 3.0 T images obtained the best results compared with other sequences, detecting 84 metastases, followed by 1.5 T cumulative triple-dose enhanced images with 81 brain metastases. The objective assessment confirmed those results, showing significantly higher signal-to-noise and contrast-to-noise ratios with 3.0 T than with 1.5 T. CONCLUSIONS: Cumulative triple-dose images of both field strengths were superior to standard field strengths. However, administration of gadodiamide contrast agent produces higher contrast between tumor and normal brain on 3.0 T than on 1.5 T, resulting in better detection of brain metastases and leptomeningeal involvement.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

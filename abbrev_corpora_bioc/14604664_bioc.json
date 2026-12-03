@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "14604664",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/14604664/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "14604664",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Synthesis and biological evaluation of substituted quinolines: potential treatment of protozoal and retroviral co-infections.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 126,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We report the synthesis of substituted quinolines and their in vitro biological evaluation against the causal agents of cutaneous leishmaniasis, visceral leishmaniasis, African trypanosomiasis and Chagas' disease. Furthermore, several quinolines have also been tested for their anti-retroviral activity in HIV-1 infected cells. The structure-activity relationships of these new synthetic compounds are discussed and emphasis was placed on the treatment of leishmania/HIV co-infections.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12505982",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12505982/",
+    "dataset": "ALICE",
+    "journal": "The EMBO journal",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12505982",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Domain organization of the MscS mechanosensitive channel of Escherichia coli.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 78,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The major structural features of the Escherichia coli MscS mechanosensitive channel protein have been explored using alkaline phosphatase (PhoA) fusions, precise deletions and site-directed mutations. PhoA protein fusion data, combined with the positive-inside rule, strongly support a model in which MscS crosses the membrane three times, adopting an N(out)-C(in) configuration. Deletion data suggest that the C-terminal domain of the protein is essential for the stability of the MscS channel, whereas the protein will tolerate small deletions at the N-terminus. Four mutants that exhibit either gain-of-function (GOF) or loss-of-function have been identified: a double mutation I48D/S49P inactivates MscS, whereas the MscS mutants T93R, A102P and L109S cause a strong GOF phenotype. The similarity of MscS to the last two domains of MscK (formerly KefA) is reinforced by the demonstration that expression of a truncated MscK protein can substitute for MscL and MscS in downshock survival assays. The data derived from studies of the organization, conservation and the influence of mutations provide significant insights into the structure of the MscS channel.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

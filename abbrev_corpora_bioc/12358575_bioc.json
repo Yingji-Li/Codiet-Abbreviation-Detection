@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12358575",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12358575/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12358575",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Hormone replacement therapy after a diagnosis of breast cancer: cancer recurrence and mortality.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 97,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: To determine whether hormone replacement therapy (HRT) after treatment for breast cancer is associated with increased risk of recurrence and mortality. DESIGN: Retrospective observational study. PARTICIPANTS AND SETTING: Postmenopausal women diagnosed with breast cancer and treated by five Sydney doctors between 1964 and 1999. OUTCOME MEASURES: Times from diagnosis to cancer recurrence or new breast cancer, to death from all causes and to death from primary tumour were compared between women who used HRT for menopausal symptoms after diagnosis and those who did not. Relative risks (RRs) were determined from Cox regression analyses, adjusted for patient and tumour characteristics. RESULTS: 1122 women were followed up for 0-36 years (median, 6.08 years); 154 were lost to follow-up. 286 women used HRT for menopausal symptoms for up to 26 years (median, 1.75 years). Compared with non-users, HRT users had reduced risk of cancer recurrence (adjusted relative risk [RR], 0.62; 95% CI, 0.43-0.87), all-cause mortality (RR, 0.34; 95% CI, 0.19-0.59) and death from primary tumour (RR, 0.40; 95% CI, 0.22-0.72). Continuous combined HRT was associated with a reduced risk of death from primary tumour (RR, 0.32; 95% CI, 0.12-0.88) and all-cause mortality (RR, 0.27; 95% CI, 0.10-0.73). CONCLUSION: HRT use for menopausal symptoms by women treated for primary invasive breast cancer is not associated with an increased risk of breast cancer recurrence or shortened life expectancy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

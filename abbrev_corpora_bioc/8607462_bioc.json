@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8607462",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8607462/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8607462",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Software standards and the laboratory information system.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 58,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Software standards simplify communication and cooperation between applications provided by different software vendors. However, adherence to a rigid standard can stifle innovation. Open standards, which are not proprietary to any particular vendor, are particularly useful. Many standard-setting organizations have provided useful tools for laboratory informatics, including the American Society for Testing and Materials (ASTM), Institute of Electrical and Electronics Engineers, National Committee for Clinical Laboratory Standards, and the College of American Pathologists. Data communication standards, such as ASTM 1238, HL7, and Digital Image Communication of Medicine, have reduced the cost and improved the timeliness of interfaces. Nomenclatures, particularly the Systematized Nomenclature of Medicine (SNOMED), have facilitated the structuring of medical information, and decision rules can be communicated with ASTM E1460. Laboratory Observation Identifier Names and Codes has eased the problem of identifying tests during interchange of laboratory data. Implementation standards are useful references for those deploying information systems. Standards have provided multiple benefits to laboratories and to the health care organizations of which they are a component.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

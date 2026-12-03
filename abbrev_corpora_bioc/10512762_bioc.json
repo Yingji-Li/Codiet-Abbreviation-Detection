@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10512762",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10512762/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10512762",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Isolation of two novel metalloproteinase-disintegrin (ADAM) cDNAs that show testis-specific gene expression. Metalloproteinase-disintegrins (ADAMs) are type 1 transmembrane proteins that contain a unique domain structure including a zinc-binding metalloproteinase domain. We have isolated cDNAs encoding two novel members of this family, ADAM29 and ADAM30 which show testis-specific expression. Three forms of ADAM29 were found that encode proteins of 820, 786 and 767 amino acids. All of the amino acid differences are located in the cytoplasmic domain. Two forms of ADAM30 were isolated that encode proteins of 790 and 781 amino acids, with the difference in the coding region occurring in the cytoplasmic domain. ADAM29 and ADAM30 map to human chromosome 4q34 and 1p11-13, respectively. An ancestral analysis of all known mammalian ADAMs indicates that the zinc-binding motif in the catalytic domain arose once in a common ancestor and was subsequently lost by those members lacking this motif.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

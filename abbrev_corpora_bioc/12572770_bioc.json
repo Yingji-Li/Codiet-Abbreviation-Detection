@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12572770",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12572770/",
+    "dataset": "ALICE",
+    "journal": "Culture, medicine and psychiatry",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12572770",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Beyond the simple economics of cesarean section birthing: women's resistance to social inequality.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 99,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This research explored the reasons for women's preferences for cesarean section births in Pelotas, Brazil. It is argued that women strategize and appropriate both medical knowledge and the technology of cesarean sections as a creative form of responding to larger public debates (and the practices that produced them) on the need for and causes of (de)medicalization. Questioning the reasons why some women engage more actively in this process than others elucidates the ways local forms of power engage gender, economic and medical ideologies. The current debate on why some women prefer c-section deliveries, or indeed if they really do at all, has diverted attention from the utility of the technology itself. This paper argues that for some women, the effort to medicalize the birth process represents a practical solution to problems found within the medical system itself. I end by exploring the socio-biological conditions that have produced a need for the technology.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

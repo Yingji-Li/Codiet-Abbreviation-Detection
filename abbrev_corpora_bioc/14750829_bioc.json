@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "14750829",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/14750829/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "14750829",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Flexible bidentate pyridine and chiral ligands in the self-assembly of supramolecular 3-D cages.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 97,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Discrete, nanoscopic 3-D cages are prepared in high yield via coordination-driven self-assembly from a variety of building blocks, including bidentate 3-substituted pyridines, chiral, and silicon-based tripods. All are characterized by NMR ((31)P, (1)H) and electrospray ionization mass spectrometry.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12535848",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12535848/",
+    "dataset": "ALICE",
+    "journal": "Journal of chromatography. B, Analytical technologies in the biomedical and life sciences",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12535848",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Simultaneous determination of oleuropein and its metabolites in plasma by high-performance liquid chromatography.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 114,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A method based on high-performance liquid chromatography (HPLC) with a diode array detection system was developed and validated aiming at the simultaneous determination of oleuropein (OE) and its metabolites, hydroxytyrosol (HT) and tyrosol (T), in human plasma. These phenolic components are believed to play a vital role in the prevention of coronary artery disease and atherosclerosis. The proposed method includes a clean-up solid-phase extraction procedure (using a C(18) column) with high recovery efficiency (85-100%). The statistical evaluation of the method reveals good linearity, accuracy and reproducibility for all the compounds analyzed with RSD values less than 6.5%, while the detection limit is 50 ng/ml for both OE and T and 75 ng/ml for HT. This assay can be employed in bioavailability studies of olive oil phenolic compounds, thus assisting the evaluation of their pharmacological role.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

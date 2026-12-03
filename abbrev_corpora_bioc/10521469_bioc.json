@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10521469",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10521469/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10521469",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification of a new member of the tryptase family of mouse and human mast cell proteases which possesses a novel COOH-terminal hydrophobic extension. Mapping of the tryptase locus on chromosome 17 revealed a novel gene 2.3 kilobase 3' of the mouse mast cell protease (mMCP) 6 gene. This 3.7-kilobase gene encodes the first example of a protease in the tryptase family that contains a membrane-spanning segment located at its COOH terminus. Comparative structural studies indicated that the putative transmembrane tryptase (TMT) possesses a unique substrate-binding cleft. As assessed by RNA blot analyses, mTMT is expressed in mice in both strain- and tissue-dependent manners. Thus, different transcriptional and/or post-transcriptional mechanisms are used to control the expression of mTMT in vivo. Analysis of the corresponding tryptase locus in the human genome resulted in the isolation and characterization of the hTMT gene. The hTMT transcript is expressed in numerous tissues and is also translated. Analysis of the tryptase family of genes in mice and humans now indicates that a primordial serine protease gene duplicated early and often during the evolution of mammals to generate a panel of homologous tryptases in each species that differ in their tissue expression, substrate specificities, and physical properties.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

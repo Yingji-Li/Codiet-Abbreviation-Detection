@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12557967",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12557967/",
+    "dataset": "ALICE",
+    "journal": "Indian journal of pediatrics",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12557967",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Sirenomelia dipus in a dizygotic twin.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 39,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A rare case of sirenomelia in a LBW, IUGR & second of a dizygotic twin having multiple congenital anomalies is being reported. Apart from the features of sirenomelia, the newborn had a single umbilical artery, radial hypoplasia, total anorectal & urogenital agenesis and undetermined sex. The single umbilical artery had a normal origin from the iliac artery. There was no Vitelline arterial steal phenomenon. Theories put forward regarding etiopathogenesis are discussed. We conclude that the anomalies in the present case are difficult to be explained with earlier proposed theories. This puts an emphasis on reconsideration of old theory of genetic injury to the embryo by unknown factors.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

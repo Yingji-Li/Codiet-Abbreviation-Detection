@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15208635",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15208635/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15208635",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Separate blue and green cone networks in the mammalian retina.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 63,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The distinct absorbance spectra of the cone photopigments form the basis of color vision, but ultrastructural and physiological evidence shows that mammalian cones are electrically coupled. Coupling between cones of the same spectral type should average voltage noise in adjacent photoreceptors and improve the ability to resolve low-contrast spatial patterns. However, indiscriminate coupling between spectral types could compromise color vision by smearing chromatic information across channels. Here we show, by measuring the junctional conductance between green-green and blue-green cone pairs in slices from the dichromatic ground-squirrel retina, that green-green cone pairs are routinely coupled with an average conductance of 220 pS, whereas coupling is undetectable in blue-green cone pairs. Together with a lack of tracer coupling and the selective localization of connexin proteins, our results show that signals in blue and green cones are processed separately in the photoreceptor layer.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

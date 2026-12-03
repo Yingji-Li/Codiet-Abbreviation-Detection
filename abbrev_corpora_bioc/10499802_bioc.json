@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10499802",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10499802/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10499802",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cdk phosphorylation triggers sequential intramolecular interactions that progressively block Rb functions as cells move through G1. We present evidence that phosphorylation of the C-terminal region of Rb by Cdk4/6 initiates successive intramolecular interactions between the C-terminal region and the central pocket. The initial interaction displaces histone deacetylase from the pocket, blocking active transcriptional repression by Rb. This facilitates a second interaction that leads to phosphorylation of the pocket by Cdk2 and disruption of pocket structure. These intramolecular interactions provide a molecular basis for sequential phosphorylation of Rb by Cdk4/6 and Cdk2. Cdk4/6 is activated early in G1, blocking active repression by Rb. However, it is not until near the end of G1, when cyclin E is expressed and Cdk2 is activated, that Rb is prevented from binding and inactivating E2F.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

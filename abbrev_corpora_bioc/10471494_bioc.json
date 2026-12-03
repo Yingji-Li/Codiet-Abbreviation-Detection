@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10471494",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10471494/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10471494",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A new member of the IL-1 receptor family highly expressed in hippocampus and involved in X-linked mental retardation. We demonstrate here the importance of interleukin signalling pathways in cognitive function and the normal physiology of the CNS. Thorough investigation of an MRX critical region in Xp22.1-21.3 enabled us to identify a new gene expressed in brain that is responsible for a non-specific form of X-linked mental retardation. This gene encodes a 696 amino acid protein that has homology to IL-1 receptor accessory proteins. Non-overlapping deletions and a nonsense mutation in this gene were identified in patients with cognitive impairment only. Its high level of expression in post-natal brain structures involved in the hippocampal memory system suggests a specialized role for this new gene in the physiological processes underlying memory and learning abilities.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

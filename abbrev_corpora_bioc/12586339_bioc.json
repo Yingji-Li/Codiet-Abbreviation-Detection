@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12586339",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12586339/",
+    "dataset": "ALICE",
+    "journal": "FEBS letters",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12586339",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Prion-like protein Doppel expression is not modified in scrapie-infected cells and in the brains of patients with Creutzfeldt-Jakob disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 141,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Doppel protein has been discovered in prnp knock-out mouse lines, with overproduction of this protein in the brain causing ataxia and neurodegeneration. We investigated whether Doppel expression (i) affected or was affected by the course of prion propagation in neuroblastoma cells, or (ii) modulated Creutzfeldt-Jakob disease pathogenesis. No change in Doppel production was detected in N2a cells, before or after infection. Transient murine Doppel gene expression had no effect on N2a viability or PrP(Sc) production. A sensitive immunometric assay revealed low levels of Doppel in human brain, reflecting weak transcription of the corresponding gene. No difference in brain Doppel levels was observed between Creutzfeldt-Jakob disease patients and controls, adding further evidence that Doppel is unlikely to be involved in prion disease pathogenesis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

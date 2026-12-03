@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12592785",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12592785/",
+    "dataset": "ALICE",
+    "journal": "Revista brasileira de enfermagem",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12592785",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Usefulness and significance of King's theory of goal attainment].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 67,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The present research focuses on the analysis model of three theories: Meleis Theory, Goal Achievement Theory (King, 1981) and on a study by Silveira. Its objective is to analyze the usefulness and social significance of King's Theory. After a comprehensive reading of the theories mentioned, the excerpt \"Theory Criticism\" was selected from Melei's model to serve as the analytical support. The study \"To be naked in the intensive therapy unit: perceptions and an encounter\" (Silveira, 1996), which has as its theoretical framework the theories mentioned above, was chosen. Through critical analysis, and based on the interaction of those constructs, we concluded that: King's Theory is useful in research because it propitiates perception and interpretation of objective-subjective data from concrete reality. Its social significance is related to the application of the theory by representatives of several social segments. It encourages re-socialization of people and groups aiming at a more humane and solidary world.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

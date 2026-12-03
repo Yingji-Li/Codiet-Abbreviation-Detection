@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12567657",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12567657/",
+    "dataset": "ALICE",
+    "journal": "Zhongguo ji sheng chong xue yu ji sheng chong bing za zhi = Chinese journal of parasitology & parasitic diseases",
+    "year": "2000"
+  },
+  "documents": [
+    {
+      "id": "12567657",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Plasmodium falciparum: antimalarial activities of antisense oligodeoxyribonucleotides targeted to histidine-rich protein genes in vitro].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 139,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: To study the inhibition of growth of Plasmodium falciparum cultured in vitro with antisense oligodeoxyribonucleotide (AS ODN) against histidine-rich proteins (HRP). METHODS: The ODNs against HRP II and HRP III were synthesized and used to study the antimalarial activities in vitro. Plasmodium falciparum (FCC1/HN strain, China) were exposed to AS DONs for 48 h, and the growth inhibition was determined by microscopic examination. RESULTS: At 1 mumol/L, all ODNs inhibited parasite growth and development in a target-independent manner. However, when the ODN concentrations were between 0.01 and 0.5 mumol/L, the AS ODN significantly inhibited the growth and development of P. falciparum compared with ODN controls (P < 0.01). Inhibition by the sense strand ODN did not differ significantly from the control group (P > 0.05). CONCLUSION: Blockade of the expression of HRP II and HRP III AS ODN could inhibit P. falciparum cultured in vitro.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

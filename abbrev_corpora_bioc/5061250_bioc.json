@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "5061250",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/5061250/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "5061250",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Iodine metabolism: preferential renal excretion of iodide derived from triiodothyronine deiodination.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 102,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Measurements were made in rats of the relative rates of accumulation in urine or in the thyroid of radioactive iodide derived from simultaneous injections of (131)I-labeled triiodothyronine and (125)I-labeled iodide. The data indicate that deiodination of triiodothyronine by the kidney results in a loss into the urine of iodine which does not enter the general body iodide pool. This renal \"iodide leak\" should be considered in kinetic models of iodine metabolism.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

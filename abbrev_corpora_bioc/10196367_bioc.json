@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10196367",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10196367/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10196367",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A novel imprinted gene, encoding a RING zinc-finger protein, and overlapping antisense transcript in the Prader-Willi syndrome critical region. We describe a complex imprinted locus in chromosome 15q11-q13 that encodes two genes, ZNF127 and ZNF127AS. The ZNF127 gene encodes a protein with a RING (C3HC4) zinc-finger and multiple C3H zinc-finger motifs, the former being closely related to a protein from variola major virus, the smallpox etiological agent. These motifs allow prediction of ZNF127 function as a ribonucleoprotein. The intronless ZNF127 gene is expressed ubiquitously, but the entire coding sequence and 5' CpG island overlaps a second gene, ZNF127AS, that is transcribed from the antisense strand with a different transcript size and pattern of expression. Allele-specific analysis shows that ZNF127 is expressed only from the paternal allele. Consistent with this expression pattern, in the brain the ZNF127 5' CpG island is completely unmethylated on the paternal allele but methylated on the maternal allele. Analyses of adult testis, sperm and fetal oocytes demonstrates a gametic methylation imprint with unmethylated paternal germ cells. Recent findings indicate that ZNF127 is part of the coordinately regulated imprinted domain affected in Prader-Willi syndrome patients with imprinting mutations. Therefore, ZNF127 and ZNF127AS are novel imprinted genes that may be associated with some of the clinical features of the polygenic Prader-Willi syndrome.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

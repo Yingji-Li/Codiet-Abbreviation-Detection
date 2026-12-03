@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9846494",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9846494/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9846494",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Local expression of TNFalpha in neonatal NOD mice promotes diabetes by enhancing presentation of islet antigens",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 112,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The relationship of inflammation to autoimmunity has been long observed, but the underlying mechanisms are unclear. Here, we demonstrate that islet-specific expression of TNFalpha in neonatal nonobese diabetic mice accelerated diabetes. In neonatal transgenic mice, disease was preceded by apoptosis of some beta cells, upregulation of MHC class I molecules on residual islet cells, and influx and activation of both antigen-presenting cells bearing MHC-islet peptide complexes and T cells. Infiltrating dendritic cells/macrophages, but not B cells, from neonatal islets activated islet-specific T cells in vitro. Thus, inflammation can trigger autoimmunity by recruiting and activating dendritic cells/macrophages to present self-antigens to autoreactive T cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12564131",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12564131/",
+    "dataset": "ALICE",
+    "journal": "Neurological research",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12564131",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Ischemia-induced changes in monocarboxylate transporter 1 reactive cells in rat hippocampus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 93,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This study aims to demonstrate the responses of monocarboxylate transporter 1 (MCT1) immunoreactive cells to transient global ischemia in rat hippocampus using confocal and electron microscopy. The MCT1 staining in CA1 pyramidal cells of the sham-operated controls appeared evenly distributed. Most of the MCT1 immunoreactive products were associated with the cell surface; however, some intracellular reaction products are also found. This pattern of stain was not altered in the first three days after an ischemic episode. As the neuronal demise progressed, the MCT1 immunoreactive cells became patchy in the 21-day post-ischemic rats. Besides the neuronal labeling, MCT1 immunoreactivity was found in astroglia, in endothelial cells and in the adjacent ependymal lining. The latter exhibited intense labeling both in the acute and long-term surviving rats. These data suggest that MCT1 plays a role in the initial and long-term neuronal survival in the hippocampus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

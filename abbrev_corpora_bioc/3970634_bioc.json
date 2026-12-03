@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3970634",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3970634/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3970634",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Reversible Pelger-Huet anomaly associated with ibuprofen therapy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 66,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A patient had a case of acquired-reversible pseudo-Pelger-Huet anomaly associated with a hypersensitivity reaction. Seven weeks after the illness, the hematologic anomaly was no longer present.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

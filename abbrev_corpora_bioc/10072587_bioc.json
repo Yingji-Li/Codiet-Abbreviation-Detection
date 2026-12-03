@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10072587",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10072587/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10072587",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning of a novel gene (ING1L) homologous to ING1, a candidate tumor suppressor. The ING1 gene encodes p33(ING1), a putative tumor suppressor for neuroblastomas and breast cancers, which has been shown to cooperate with p53 in controlling cell proliferation. We have isolated a novel human gene, ING1L, that potentially encodes a PHD-type zinc-finger protein highly homologous to p33(ING1). Fluorescence in situ hybridization and radiation-hybrid analyses assigned ING1L to human chromosome 4. Both ING1 and ING1L are expressed in a variety of human tissues, but we found ING1L expression to be significantly more pronounced in tumors from several colon-cancer patients than in normal colon tissues excised at the same surgical sites. Although the significance of this observation with respect to carcinogenesis remains to be established, the data suggest that ING1L might be involved in colon cancers through interference with signal(s) transmitted through p53 and p33(ING1).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

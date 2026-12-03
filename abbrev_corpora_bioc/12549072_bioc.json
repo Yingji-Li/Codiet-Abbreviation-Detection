@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12549072",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12549072/",
+    "dataset": "ALICE",
+    "journal": "Shi yan sheng wu xue bao",
+    "year": "2000"
+  },
+  "documents": [
+    {
+      "id": "12549072",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[TGF-beta 1 rapidly reduced hepatocarcinoma cells adhesion on to fibronectin and stimulated FAK dephosphorylation].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 116,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In order to investigate whether TGF-beta 1 could rapidly regulate integrin induced signaling, we treated SMMC-7721 human hepatocellular carcinoma cells with human recombinant TGF-beta 1 for 10 min, and examined cell adhesion, integrin amount and FAK tyrosine phosphorylation. We used cell adhesion assay to estimate the affinity of alpha 5 beta 1 integrin with fibronectin, and analyzed the amount of integrin alpha 5 and beta 1 subunits by performing FACS analysis. Then western blot analysis was carried out to examine tyrosine phosphorylation level of FAK. Our results showed that TGF-beta 1 could rapidly attenuated cell adhesion onto Fn without changing the expression of alpha 5 beta 1 integrin, and at the meantime dephosphorylated FAK. It suggested that TGF-beta 1 rapidly regulated the activation of integrin, and stimulated FAK dephosphorylation, which might induce depolarization in SMMC-7721 hepatocellular carcinoma cells, then facilitates the detachment of tumor cells at early stages of migration.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

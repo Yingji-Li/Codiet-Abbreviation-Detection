@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15358026",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15358026/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15358026",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Sublingual nitroglycerin used in routine tilt testing provokes a cardiac output-mediated vasovagal response.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 109,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVES: We set out to determine the effect of sublingual nitroglycerin (NTG), as used during routine tilt testing in patients with unexplained syncope, on hemodynamic characteristics and baroreflex control of heart rate (HR) and systemic vascular resistance (SVR). BACKGROUND: Nitroglycerin is used in tilt testing to elicit a vasovagal response. It is known to induce venous dilation and enhance pooling. Also, NTG is lipophilic and readily passes cell membranes, and animal studies suggest a sympatho-inhibitory effect of NTG on circulatory control. METHODS: Routine tilt testing was conducted in 39 patients with suspected vasovagal syncope (age 36 +/- 16 years, 18 females). Patients were otherwise healthy and free of medication. Before a loss of consciousness set in, oncoming syncope was cut short by tilt-back or counter-maneuvers. Finger arterial pressure was monitored continuously (Finapres). Left ventricular stroke volume (SV) was computed from the pressure pulsations (Modelflow). Spontaneous baroreflex control of HR was estimated in the time and frequency domains. RESULTS: During tilt testing, 22 patients developed presyncope. After NTG administration but before presyncope, SV and cardiac output (CO) decreased (p < 0.001), whereas SVR and HR increased (p < 0.001) in all patients. Arterial pressure was initially maintained. Baroreflex sensitivity decreased after NTG. On Cox regression analysis, the occurrence of a vasovagal response was related to a drop in SV after NTG (hazard ratio 0.86, p = 0.005). CONCLUSIONS: The cardiovascular response to NTG is similar in vasovagal and non-vasovagal patients, but more pronounced in those with tilt-positive results. The NTG-facilitated presyncope appears to be CO-mediated, and there is no evidence of NTG-induced sympathetic inhibition.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

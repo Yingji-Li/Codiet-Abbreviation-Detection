@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10734230",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10734230/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10734230",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Fibromodulin and lumican bind to the same region on collagen type I fibrils. Fibromodulin and lumican are closely related members of the extracellular matrix leucine-rich repeat glycoprotein/proteoglycan family. Similar to decorin, another member of this protein family, they bind to fibrillar collagens and function in the assembly of the collagen network in connective tissues. We have studied the binding of recombinant fibromodulin, lumican and decorin, expressed in mammalian cells, to collagen type I. Using a collagen fibril formation/sedimentation assay we show that fibromodulin inhibits the binding of lumican, and vice versa. Fibromodulin and lumican do not affect the binding of decorin to collagen, nor does decorin inhibit the binding of fibromodulin or lumican. Binding competition experiments and Scatchard plot analysis indicate that fibromodulin binds to collagen type I with higher affinity than lumican.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

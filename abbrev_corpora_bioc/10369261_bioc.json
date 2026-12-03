@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10369261",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10369261/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10369261",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Mutations in MVK, encoding mevalonate kinase, cause hyperimmunoglobulinaemia D and periodic fever syndrome. Hyperimmunoglobulinaemia D and periodic fever syndrome (HIDS; MIM 260920) is an autosomal recessive disorder characterized by recurrent episodes of fever associated with lymphadenopathy, arthralgia, gastrointestinal dismay and skin rash. Diagnostic hallmark of HIDS is a constitutively elevated level of serum immunoglobulin D (IgD), although patients have been reported with normal IgD levels. To determine the underlying defect in HIDS, we analysed urine of several patients and discovered increased concentrations of mevalonic acid during severe episodes of fever, but not between crises. Subsequent analysis of cells from four unrelated HIDS patients revealed reduced activities of mevalonate kinase (MK; encoded by the gene MVK), a key enzyme of isoprenoid biosynthesis. Sequence analysis of MVK cDNA from the patients identified three different mutations, one of which was common to all patients. Expression of the mutant cDNAs in Escherichia coli showed that all three mutations affect the activity of the encoded proteins. Moreover, immunoblot analysis demonstrated a deficiency of MK protein in patient fibroblasts, indicating a protein-destabilizing effect of the mutations.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

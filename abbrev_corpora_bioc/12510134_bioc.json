@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12510134",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12510134/",
+    "dataset": "ALICE",
+    "journal": "Journal of interventional cardiac electrophysiology : an international journal of arrhythmias and pacing",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12510134",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Pulmonary vein bigeminy: electrophysiological characteristics and results of catheter ablation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 96,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Pulmonary vein bigeminy is the pair of a second, late and ectopic pulmonary vein potential following atrial far-field activation and a first passive pulmonary vein potential during sinus rhythm. The aim of this study was to determine the electrophysiological characteristics of pulmonary vein bigeminy and to evaluate its relevance as a trigger for paroxysmal atrial fibrillation. METHODS AND RESULTS: Pulmonary vein bigeminy was recorded in 8 of 45 patients (18%) who underwent mapping of pulmonary veins for ablation of focal atrial fibrillation. The premature ectopic pulmonary vein potentials were conducted to the atria in 5 patients and were not conducted (concealed bigeminy) in 3 patients. The coupling interval of the ectopic pulmonary vein potential to the preceding atrial signal during sinus rhythm was significantly longer in patients with conducted bigeminy (375 +/- 25 ms) than with concealed bigeminy (230 +/- 17 ms). The pulmonary vein bigeminy was driven by coronary sinus pacing with the pacing cycle length at lower stimulation rates and was suppressed by overdrive pacing. Coronary sinus pacing led to a separation of the first pulmonary vein potential from the atrial signal but the interval between the atrial signal and the second pulmonary vein potential remained unchanged. Focal ablation at the site of earliest ectopic pulmonary vein activity in 5 patients induced rapid repetitive firing before elimination of the pulmonary vein bigeminy. Ostial disconnection of the arrhythmogenic pulmonary vein in 3 patients was associated with elimination of the pulmonary vein bigeminy. During the follow-up of 9 +/- 5 months after ablation of the pulmonary vein bigeminy, 5 of the 8 patients (63%) were free of atrial fibrillation without antiarrhythmic medication. CONCLUSIONS: The response of pulmonary vein bigeminy to atrial pacing and ostial ablation suggests that pulmonary vein bigeminy depends on an intact electrophysiological breakthrough between the left atrium and the pulmonary vein. Ablation targeting the pulmonary vein bigeminy is a possible limited approach for this subgroup of patients with paroxysmal atrial fibrillation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12506229",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12506229/",
+    "dataset": "ALICE",
+    "journal": "Acta crystallographica. Section C, Crystal structure communications",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12506229",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "N6-furfuryladenine (kinetin) hydrochloride.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 44,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In the title compound, N(6)-furfuryladenin-3-ium chloride, C(10)H(10)N(5)O(+).Cl(-), the adenine moiety exists as the N3-protonated N7-H tautomer. The orientation of the N6 substituent (furfuryl moiety) is distal to the imidazole ring of the adenine base. The dihedral angle between the adenine plane and the furfuryl ring plane is 76.1 (2) degrees. Three N-H...Cl hydrogen bonds are responsible for the formation of a supramolecular chain-like pattern. These supramolecular chains are interconnected by C-H...Cl hydrogen bonds to form a hydrogen-bonded sheet and a three-dimensional hydrogen-bonded network.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

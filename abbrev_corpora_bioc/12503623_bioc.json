@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12503623",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12503623/",
+    "dataset": "ALICE",
+    "journal": "Journal of receptor and signal transduction research",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12503623",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Methionine proximity assay, a novel method for exploring peptide ligand-receptor interaction.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 94,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Probing G-protein coupled receptor (GPCR) structures is a priority in the functional and structural understanding of GPCRs. In the past, we have used several approaches around photoaffinity labeling in order to establish contact points between peptide ligands and their cognate receptors. Such contact points are helpful to build reality based molecular models of GPCRs and to elucidate their activation mechanisms. Most studies of peptidergic GPCRs have been done with photolabeling peptides containing the benzophenone moiety as a reputedly non-selective probe. However our recent results are now showing that p-benzoylphenylalanine (Bpa) has some selectivity for Met residues in the receptor protein, reducing the accuracy of this method. Turning a problem into an asset, modified analogues of Bpa, e.g. p,p'-nitrobenzoylphenylalanine (NO2Bpa), display increased selectivity for such Met residues. It means a photoprobe containing such modified benzophenone-moieties does not label a receptor protein unless a Met residue is in the immediate vicinity. This unique property allows us to propose and show the feasibility and utility of a new method for scanning the contact areas of peptidergic GPCRs, the Methionine Proximity Assay (MPA). Putative contact residues of the receptor are exchanged to Met residues by site-directed mutagenesis and are subjected to photoaffinity labeling with such modified benzophenone-containing peptides. Successful incorporation indicates physical proximity of those residues. This principle is established and explored with benzophenone-containing analogues of angiotensin II and the two known human angiotensin II receptors AT1 and AT2, determining contact points in both receptors. This approach has several important advantages over other scanning approaches, e.g., the SCAM procedure, since the MPA-method can be used in the hydrophobic core of receptors.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12563973",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12563973/",
+    "dataset": "ALICE",
+    "journal": "Lin chuang er bi yan hou ke za zhi = Journal of clinical otorhinolaryngology",
+    "year": "1999"
+  },
+  "documents": [
+    {
+      "id": "12563973",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Surgical reconstruction of laryngeal and tracheal stenosis].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 62,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: Reconstruction of laryngotracheal stenosis. METHOD: According to the pathologic condition of the larynx and trachea, various surgical procedures were designed for the treatment of laryngotracheal stenosis. These techniques included endoscopic management, laser therapy and laryngotrachoetomy with autogenous tissue and stent. RESULT: Among 36 patients, 32 were decannulated. The success rate was 88.8%. CONCLUSION: In order to improve the curation effects of laryngjotrachal stenosis, the choice of surgical procedure must be individualized to the pathologic condition of larynx and trachea, as well as the experience of the surgeon. Learning previous successful experience is also very important for a good result.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

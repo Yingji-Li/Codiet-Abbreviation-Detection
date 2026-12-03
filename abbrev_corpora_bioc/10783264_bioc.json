@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10783264",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10783264/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10783264",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning and chromosomal mapping of human glucuronyltransferase involved in biosynthesis of the HNK-1 carbohydrate epitope. The HNK-1 carbohydrate is expressed on various cell adhesion molecules in the nervous system and is suggested to play a role in cell-cell and cell-substrate interactions. Here we describe the isolation of a cDNA encoding human glucuronyltransferase (GlcAT-P), which is a key enzyme in the biosynthesis of the HNK-1 carbohydrate. The primary structure deduced from the cDNA sequence predicted a type II transmembrane protein of 334 amino acids. Human GlcAT-P was 98.2% identical with rat GlcAT-P in amino acid sequence, the exception being the length of the cytoplasmic tail. Northern blot analysis indicated that human GlcAT-P is expressed mainly in the brain. There is a single copy of the human GlcAT-P gene (HGMW-approved symbol B3GAT1), and it was mapped to chromosome 11q25.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

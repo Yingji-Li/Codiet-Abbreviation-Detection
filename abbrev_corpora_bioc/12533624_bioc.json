@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12533624",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12533624/",
+    "dataset": "ALICE",
+    "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12533624",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Intrinsic role of polysialylated neural cell adhesion molecule in photic phase resetting of the Mammalian circadian clock.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 123,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The suprachiasmatic nuclei (SCN), the location of the mammalian circadian clock, are one of the few adult brain regions that express the highly polysialylated form of neural cell adhesion molecule (PSA-NCAM). A role for the polysialic acid (PSA) component of PSA-NCAM, which is known to promote tissue plasticity, has been reported for photic entrainment of circadian rhythmicity in vivo. The in vivo results, however, do not discriminate between PSA acting upstream or downstream of the glutamatergic synapses that convey photic information to the SCN. To address this key issue, we exploited an in vitro rat brain slice preparation that retains robust circadian function. As in the intact SCN, PSA levels in the isolated SCN are rhythmic, with higher levels during the early subjective day and lower levels during subjective night. Importantly, bath application of glutamate to SCN slices rapidly and transiently increases PSA levels during both the subjective day and night. Pretreating the slices with endoneuraminidase, which selectively removes PSA from NCAM and thereby prevents this increase, abolishes glutamate- and optic chiasm stimulation-induced phase delays of the SCN circadian neuronal activity rhythm. These results support the hypothesis that PSA expression in the SCN is controlled by both the circadian clock and photic input to the clock and that expression of PSA in the SCN is critical for photic-like phase shifts of the clock. Together, these results establish that such actions of PSA are manifested downstream from presynaptic retinohypothalamic terminals and therefore are intrinsic to the SCN itself.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

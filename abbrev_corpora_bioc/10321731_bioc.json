@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10321731",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10321731/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10321731",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Mrvi1, a common MRV integration site in BXH2 myeloid leukemias, encodes a protein with homology to a lymphoid-restricted membrane protein Jaw1. Ecotropic MuLVs induce myeloid leukemia in BXH2 mice by insertional mutagenesis of cellular proto-oncogenes or tumor suppressor genes. Disease genes can thus be identified by viral tagging as common sites of viral integration in BXH2 leukemias. Previous studies showed that a frequent common integration site in BXH2 leukemias is the Nf1 tumor suppressor gene. Unexpectedly, about half of the viral integrations at Nf1 represented a previously undiscovered defective nonecotropic virus, termed MRV. Because other common integration sites in BXH2 leukemias encoding proto-oncogenes contain ecotropic rather than MRV viruses, it has been speculated that MRV viruses may selectively target tumor suppressor genes. To determine if this were the case, 21 MRV-positive BXH2 leukemias were screened for new MRV common integration sites. One new site, Mrvi1 was identified that was disrupted by MRV in two of the leukemias. Ecotropic virus did not disrupt Mrvi1 in 205 ecotropic virus-positive leukemias, suggesting that Mrvi1 is specifically targeted by MRV. Mrvi1 encodes a novel protein with homology to Jaw1, a lymphoid restricted type II membrane protein that localizes to the endoplasmic reticulum. MRV integration occurs at the 5' end of the gene between two differentially used promoters. Within hematopoietic cells, Mrvi1 expression is restricted to megakaryocytes and some myeloid leukemias. Like Jaw1, which is down-regulated during lymphoid differentiation, Mrv1 is downregulated during monocytic differentiation of BXH2 leukemias. Taken together, these data suggest that MRV integration at Mrvi1 induces myeloid leukemia by altering the expression of a gene important for myeloid cell growth and/or differentiation. Experiments are in progress to test whether Mrvi1 is a tumor suppressor gene.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

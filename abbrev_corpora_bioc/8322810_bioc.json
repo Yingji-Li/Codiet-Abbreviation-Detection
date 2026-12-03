@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8322810",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8322810/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8322810",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Hematologic abnormalities in children with Down syndrome.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 58,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We compared the hematologic parameters of 18 otherwise healthy children with Down syndrome (DS) in the age range of 2-6 years to those of 18 healthy non-DS controls matched for age and gender. The children with DS had MCVs and hematocrits increased significantly compared to controls and decreased WBCs compared to controls; 66% of the children with DS compared to 11% of non-DS controls had MCVs greater than the 97th percentile for age (P < 0.0001); the mean MCVs were 86.9 and 80.6, respectively. Although hematocrits were within normal limits for age for all DS and non-DS subjects, the DS patients had significantly higher hematocrits (39.1% vs. 36.9%, P < 0.014). We also found that 33% of the children had WBCs < 5% for age compared to 6% of controls. To determine whether folate deficiency contributed to these observations, we measured serum and RBC folate concentrations: these were not significantly different between the 2 groups. We conclude that macrocytosis and leukopenia are common in children with DS.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

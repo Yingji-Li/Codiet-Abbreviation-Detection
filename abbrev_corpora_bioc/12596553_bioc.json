@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12596553",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12596553/",
+    "dataset": "ALICE",
+    "journal": "Morfologiia (Saint Petersburg, Russia)",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12596553",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Cytoarchitechtonics of the lymphoid tissue associated with the cecum wall in man in adolescence].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 99,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cytoarchitectonics of lymphoid nodules (including apex, central zone and basis) and mucosal lamina propria cellular composition were studied in histological sections of cecum wall (dome area) in adolescents aged 12-16 years. It is shown that within lymphoid nodules the lowest cell concentration per unit section area is found in the apical area. The latter is also a region containing significant number of plasma cells. Apparent rarefication of cells in the central part of lymphoid nodules, high content of eosinophils, plasma cells and macrophages, increased cell destruction in lamina propria of cecal mucosa collectively indicate the changes in barrier function in intestinal wall of adolescents. Timing of these changes coincides with hormonal reorganization of the whole organism.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

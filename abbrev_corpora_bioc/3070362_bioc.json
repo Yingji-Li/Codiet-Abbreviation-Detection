@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3070362",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3070362/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3070362",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Neutrocytopenia in childhood]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 31,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In the paediatric patient neutropenia most often appears to be a transient symptom due to different non-haematological disorders. Persistent neutropenia, however, indicates a genuine disturbance of haemotopoiesis and myelopoiesis, respectively. The corresponding defects are either congenital or acquired, with clinical courses varying from asymptotic to life threatening disease. Diagnostic evaluation should comprise all methods available in order to obtain detailed classification of the type of neutropenic disorder. Therapeutic management is based on supprotive care. Immunosuppressive agents are discussed in patients with autoimmun neutropenia. For patients with severe congenital agranulocytosis bone marrow transplantation should be considered. In the future the availability of recombinant haematopoietic growth factors may provide a further therapeutic advantage.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

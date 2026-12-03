@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9473669",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9473669/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "9473669",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Characterization and functional expression of the cDNA encoding human brain quinolinate phosphoribosyltransferase. Mammalian quinolinate phosphoribosyltransferase (QPRTase) (EC 2.4.2.19) is a key enzyme in catabolism of quinolinate, an intermediate in the tryptophan-nicotinamide adenine dinucleotide (NAD) pathway. Quinolinate acts as a most potent endogenous exitotoxin to neurons. Elevation of quinolinate levels in the brain has been linked to the pathogenesis of neurodegenerative disorders. As the first step to elucidate molecular basis underlying the quinolinate metabolism, the cDNA encoding human brain QPRTase was cloned and characterized. Utilizing partial amino acid sequences obtained from highly purified porcine kidney QPRTase, a human isolog was obtained from a human brain cDNA library. The cDNA encodes a open reading frame of 297 amino acids, and shares 30 to 40% identity with those of bacterial QPRTases. To confirm that the cDNA clone encodes human QPRTase, its functional expression was studied in a bacterial host. Introduction of the human cDNA into a QPRTase defective (nadC) E. coli strain brought about an abrupt increase in QPRTase activity and allowed the cells to grow in the absence of nicotinic acid. It is concluded that the cloned cDNA encodes human QPRTase which is functional beyond the phylogenic boundary.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

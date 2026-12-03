@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12593931",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12593931/",
+    "dataset": "ALICE",
+    "journal": "International journal of food microbiology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12593931",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Occurrence and resistance to antibiotics of Campylobacter jejuni and Campylobacter coli in animals and meat in northeastern Italy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 131,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A study was carried out in northeastern Italy during 2000 and 2001 to investigate the occurrence of Campylobacter jejuni and Campylobacter coli in animals, cattle, pigs, and broilers, and raw meat, beef, pork, and chicken. Campylobacter spp. were detected in 53.9% of the cattle, 63.5% of the pigs, and 82.9% of the broilers examined. Chicken meat was frequently contaminated (81.3%), while lower rates were found in pork meat (10.3%) and beef (1.3%). The resistance to antibiotics of the strains was also investigated, and compared to that of human clinical isolates. C. coli was generally more resistant than C. jejuni. Resistance to quinolones was frequently observed in C. coli isolated in chicken meat (78.6%); slightly lower rates were found in C. jejuni isolated in broilers (42.2%), chicken meat (52.8%), and humans (38.2%). C. coli was also frequently resistant to tetracycline in all sources, while resistance to streptomycin was most frequently observed in pig isolates (89.4%).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8037366",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8037366/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8037366",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Pharyngeal lipoma]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 20,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We present a 40-year-old male patient with a lump in the parapharyngeal space protruding in the oro- and hypopharynx and obstructing the airway. Diagnosis lipoma. The pathology is reviewed and the surgical approach is commented upon.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

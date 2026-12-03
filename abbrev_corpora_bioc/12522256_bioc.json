@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12522256",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12522256/",
+    "dataset": "ALICE",
+    "journal": "Science (New York, N.Y.)",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12522256",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Control of regulatory T cell development by the transcription factor Foxp3.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 76,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Regulatory T cells engage in the maintenance of immunological self-tolerance by actively suppressing self-reactive lymphocytes. Little is known, however, about the molecular mechanism of their development. Here we show that Foxp3, which encodes a transcription factor that is genetically defective in an autoimmune and inflammatory syndrome in humans and mice, is specifically expressed in naturally arising CD4+ regulatory T cells. Furthermore, retroviral gene transfer of Foxp3 converts naive T cells toward a regulatory T cell phenotype similar to that of naturally occurring CD4+ regulatory T cells. Thus, Foxp3 is a key regulatory gene for the development of regulatory T cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

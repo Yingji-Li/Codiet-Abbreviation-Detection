@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8128599",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8128599/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8128599",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Isolation of different non-cytopathogenic bovine viral diarrhoea (BVD) viruses from cytopathogenic BVD virus stocks using reverse plaque formation method.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 155,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Non-cytopathogenic (NCP) bovine viral diarrhoea (BVD) viruses were isolated from three cytopathogenic (CP) BVD virus stocks using the reverse plaque formation method, which was based on intrinsic interference. By means of an exaltation of Newcastle disease virus (END) test, these NCP BVD viruses were divided into two groups; END phenomenon positive (END+) and END phenomenon negative (END-) viruses. Additionally, the END+ NCP BVD viruses interfered only with CP BVD virus whereas the END- NCP BVD viruses interfered with vesicular stomatitis virus as well as CP BVD virus. Differences in antigenicity existed among the three CP strains, however, each group of parent CP BVD virus and derivative NCP BVD virus was antigenically indistinguishable.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

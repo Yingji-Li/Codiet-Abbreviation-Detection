@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6893444",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6893444/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6893444",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Helping people evaluate health plans: the Minnesota Hospital Association criteria.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 83,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The MHA Criteria for Evaluating Plans are a tool to help simplify the process of impacting on a plan. This simplified process facilitates input, which provides for a better planning process, and a better plan.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

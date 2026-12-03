@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7612189",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7612189/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7612189",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Selective recognition of the activated form of transcription factor NF-kappa B by a monoclonal antibody.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 105,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Transcription factor NF-kappa B is a central regulator of inflammatory, immune and acute phase reactions. It rapidly initiates the transcription of a wide variety of target genes in response to various pathogenic stimuli. Because NF-kappa B is predominantly controlled at a posttranscriptional level through association with the inhibitory I kappa B subunits, its activation cannot be monitored directly at a cellular level by means of detecting new mRNA or protein synthesis. In this study, we describe a monoclonal antibody, designated alpha-p65MAb, that recognizes an epitope which includes the nuclear location signal (NLS) of p65, the DNA binding subunit mainly responsible for the strong gene-inductory potential of NF-kappa B. alpha-p65MAb recognized human and rodent p65 only when I kappa B alpha was not bound to p65. Thus, the IgG3 selectively stained the activated, nuclear form of NF-kappa B in cultured cells. Unlike I kappa B, the MAb and its Fab fragments did not inhibit the DNA binding activity of NF-kappa B in mobility shift assays. We show that alpha-p65MAb is suitable to study the activation state of NF-kappa B in cryosections of tissues.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10390370",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10390370/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10390370",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Regulation of NMDA receptors by an associated phosphatase-kinase signaling complex. Regulation of N-methyl-D-aspartate (NMDA) receptor activity by kinases and phosphatases contributes to the modulation of synaptic transmission. Targeting of these enzymes near the substrate is proposed to enhance phosphorylation-dependent modulation. Yotiao, an NMDA receptor-associated protein, bound the type I protein phosphatase (PP1) and the adenosine 3',5'-monophosphate (cAMP)-dependent protein kinase (PKA) holoenzyme. Anchored PP1 was active, limiting channel activity, whereas PKA activation overcame constitutive PP1 activity and conferred rapid enhancement of NMDA receptor currents. Hence, yotiao is a scaffold protein that physically attaches PP1 and PKA to NMDA receptors to regulate channel activity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

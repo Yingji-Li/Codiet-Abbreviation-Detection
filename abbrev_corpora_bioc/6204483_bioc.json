@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6204483",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6204483/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6204483",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Psoriasis in first-degree relatives of psoriatic twins.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 56,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Analysis of the presence of psoriasis in all first-degree relatives of psoriatic twin probands, 38 monozygotic (MZ) and 24 dizygotic (DZ), has been performed in order to clarify if genetic heterogeneity might be present (the twin-family method). The probands were derived from a population based sample of like-sexed twin pairs. An almost identical frequency of psoriasis in parents, siblings and children, with no sex difference, was found. By comparisons of empirical risk figures for psoriasis in first-degree relatives of concordant as compared with discordant MZ probands and HLA-B 13 and/or HLA-B 17 positive MZ probands compared with MZ probands lacking these antigens, no clue to the presence of genetic heterogeneity was found. An almost identical risk in co-twins and ordinary siblings of DZ-probands was found. The data were incompatible with autosomal recessive or X-linked inheritance, but not incompatible with autosomal dominant inheritance with reduced penetrance or with multifactorial inheritance.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

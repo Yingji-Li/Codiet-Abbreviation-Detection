@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9393860",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9393860/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9393860",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "MAP kinases with distinct inhibitory functions impart signaling specificity during yeast differentiation",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 105,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Filamentous invasive growth of S. cerevisiae requires multiple elements of the mitogen-activated protein kinase (MAPK) signaling cascade that are also components of the mating pheromone response pathway. Here we show that, despite sharing several constituents, the two pathways use different MAP kinases. The Fus3 MAPK regulates mating, whereas the Kss1 MAPK regulates filamentation and invasion. Remarkably, in addition to their kinase-dependent activation functions, Kss1 and Fus3 each have a distinct kinase-independent inhibitory function. Kss1 inhibits the filamentation pathway by interacting with its target transcription factor Ste12. Fus3 has a different inhibitory activity that prevents the inappropriate activation of invasion by the pheromone response pathway. In the absence of Fus3, there is erroneous crosstalk in which mating pheromone now activates filamentation-specific gene expression using the Kss1 MAPK.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

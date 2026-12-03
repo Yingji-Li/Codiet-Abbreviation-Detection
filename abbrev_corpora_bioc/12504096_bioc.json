@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12504096",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12504096/",
+    "dataset": "ALICE",
+    "journal": "Biochemical and biophysical research communications",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12504096",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Point mutations in BCL6 DNA-binding domain reveal distinct roles for the six zinc fingers.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 91,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The B-cell lymphoma 6 (BCL6) gene encodes a transcriptional repressor containing six C-terminal Kruppel-like zinc fingers. The zinc finger (ZF) cluster is necessary and sufficient for interaction with both DNA and several proteins and for nuclear targeting. However, the functional specificity of the six ZFs in these cellular roles is unknown. To characterize this domain, we mutated individually each ZF of BCL6. Our results reveal that mutation of the two N-terminal ZFs does not impair cognate DNA-binding, cellular localization of the protein nor the transcriptional repression capacity of BCL6. By contrast, mutation of any of the remaining ZFs abolishes the binding of BCL6 to DNA in vitro and the transrepressive function of the protein in vivo. Finally, none of the six mutations affect the interaction between BCL6 and class II histone deacetylases. Thus our experiments demonstrate that BCL6 uses each of the four C-terminus ZFs for binding to a target sequence while the two amino terminal fingers are likely engaged in other unknown function(s).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

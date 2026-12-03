@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12540952",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12540952/",
+    "dataset": "ALICE",
+    "journal": "Thrombosis and haemostasis",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12540952",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The influence of exogenous magnesium chloride on the apparent INR determined with human, rabbit, and bovine thromboplastin reagents.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 133,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Magnesium ions can shorten the tissue factor-induced coagulation time. Some blood collection systems with sodium citrate are contaminated with variable amounts of magnesium and influence the results of the prothrombin time (PT) test. The aim of the study was to determine the dose-response relationship between exogenous magnesium chloride added to blood and the PT and the international normalized ratio (INR). Blood specimens from twenty patients on oral anticoagulant therapy were investigated. Four different types of thromboplastin reagents were used: recombinant human, human placenta, rabbit brain, and bovine brain combined with adsorbed bovine plasma. With all four reagents, exogenous magnesium induced a reduction of the apparent INR. Bovine thromboplastin was not as responsive to magnesium as the human and rabbit reagents. The magnitude of the INR deviation induced by 0.1 mmol/l magnesium in the blood was smaller than 10% in all patient samples. At 0.5 mmol/l magnesium in the blood, 10-35% of the patient samples had INR deviations greater than 10%, depending on the thromboplastin reagent used.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

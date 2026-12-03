@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11545741",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11545741/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "11545741",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Two closely related human nuclear export factors utilize entirely distinct export pathways. Nuclear mRNA export mediated by the human protein TAP requires a carboxy-terminal domain that directly interacts with components of the nuclear pore complex. Here we demonstrate that NXF3, a human RNA binding protein related to TAP, lacks this domain yet retains the ability to export tethered RNA transcripts and to shuttle between the nucleus and the cytoplasm. NXF3 contains a novel Crm1-dependent nuclear export signal that compensates in cis for the loss of the nuclear pore targeting domain. NXF3-dependent RNA export is therefore blocked by Crm1-specific inhibitors that do not affect TAP function. Thus, while the related TAP and NXF3 proteins are both capable of mediating nuclear RNA export, they do so via unrelated export pathways.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

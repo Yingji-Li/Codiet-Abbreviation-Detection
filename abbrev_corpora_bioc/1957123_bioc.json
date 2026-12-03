@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1957123",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1957123/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1957123",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Sucralfate--safety and side effects.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 37,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The safety of sucralfate in terms of aluminium absorption, excretion, tissue accumulation, and toxicity is discussed, with special reference to the small amount of aluminium absorbed, its ready excretion by the normal kidney, and the hazard of toxicity in patients with advanced renal failure. The various manifestations of aluminium toxicity are described, and the notion that Alzheimer's disease should be included in this category is refuted. The clinical relevance of possible intraluminal binding and drug-drug interactions in patients receiving sucralfate therapy is also considered. Evidence is presented to show that sucralfate reduces the hyperphosphataemia in chronic uraemia, albeit at the risk of raised blood aluminium levels, but has no measurable effect on normal phosphate levels in patients with good renal function. The bioavailability of phenytoin, fluoroquinolone antibiotics, and H2-receptor blockers may be impaired by concomitant dosing with sucralfate, but normal kinetics are restored by administering the drug 2 h before sucralfate.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

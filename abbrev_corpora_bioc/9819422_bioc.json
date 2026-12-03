@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9819422",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9819422/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9819422",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Cns1 is an essential protein associated with the hsp90 chaperone complex in Saccharomyces cerevisiae that can restore cyclophilin 40-dependent functions in cpr7Delta cells",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 172,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Saccharomyces cerevisiae harbors two cyclophilin 40-type enzymes, Cpr6 and Cpr7, which are components of the Hsp90 molecular chaperone machinery. Cpr7 is required for normal growth and is required for maximal activity of heterologous Hsp90-dependent substrates, including glucocorticoid receptor (GR) and the oncogenic tyrosine kinase pp60(v-src). In addition, it has recently been shown that Cpr7 plays a major role in negative regulation of the S. cerevisiae heat shock transcription factor (HSF). To better understand functions associated with Cpr7, a search was undertaken for multicopy suppressors of the cpr7Delta slow-growth phenotype. The screen identified a single gene, designated CNS1 (for cyclophilin seven suppressor), capable of suppressing the cpr7Delta growth defect. Overexpression of CNS1 in cpr7Delta cells also largely restored GR activity and negative regulation of HSF. In vitro protein retention experiments in which Hsp90 heterocomplexes were precipitated resulted in coprecipitation of Cns1. Interaction between Cns1 and the carboxy terminus of Hsp90 was also shown by two-hybrid analysis. The functional consequences of CNS1 overexpression and its physical association with the Hsp90 machinery indicate that Cns1 is a previously unidentified component of molecular chaperone complexes. Thus far, Cns1 is the only tetratricopeptide repeat-containing component of Hsp90 heterocomplexes found to be essential for cell viability under all conditions tested.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

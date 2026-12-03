@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9883729",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9883729/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9883729",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Dissatisfaction encodes a tailless-like nuclear receptor expressed in a subset of CNS neurons controlling Drosophila sexual behavior",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 133,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The dissatisfaction (dsf) gene is necessary for appropriate sexual behavior and sex-specific neural development in both sexes. dsf males are bisexual and mate poorly, while mutant females resist male courtship and fail to lay eggs. Males and females have sex-specific neural abnormalities. We have cloned dsf and rescued both behavioral and neural phenotypes. dsf encodes a nuclear receptor closely related to the vertebrate Tailless proteins and is expressed in both sexes in an extremely limited set of neurons in regions of the brain potentially involved in sexual behavior. Expression of a female transformer cDNA under the control of a dsf enhancer in males leads to dsf-like bisexual behavior.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

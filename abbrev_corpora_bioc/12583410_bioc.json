@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12583410",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12583410/",
+    "dataset": "ALICE",
+    "journal": "Historia, ciencias, saude--Manguinhos",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12583410",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Rockefeller Foundation and health assistance in Sao Paulo (1920-30): historical perspectives].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 96,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The present paper aims at presenting a short history of health policies implemented in Sao Paulo in the 1920's and 1930's, trying to reach a more accurate understanding of the processes that led to the formulation of governmental health policies. The paper emphasizes Geraldo Horacio de Paula Sousa's contribution to the history of health administration in Sao Paulo in the first half of the twentieth century and his proposition of a new model of health assistance based on health units that would work as the structural axis of all public health activities in the state. Finally, it focuses on the support given by Rockefeller Foundation to Paula Sousa's activities and on the disputes involved in the establishment of public health policies.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

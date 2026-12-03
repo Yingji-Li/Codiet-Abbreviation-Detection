@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12570074",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12570074/",
+    "dataset": "ALICE",
+    "journal": "AIHA journal : a journal for the science of occupational and environmental health and safety",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12570074",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Partition coefficients for benzene in human skin.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 50,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The contribution of benzene to body burden after skin absorption compared with that due to inhalation absorption is of potential interest in the setting and interpretation of benzene (inhalation) exposure standards. However, an understanding of the quantitative relationship between skin and inhalation absorption, under different exposure conditions, is required. Such knowledge may be gained through physiological based pharmacokinetic (PBPK) modeling. The intake of benzene to the body via inhalation has been studied extensively. Physiological parameters enabling the calculation of amounts of benzene entering the blood stream per unit time are readily available for use in a PBPK model. Unfortunately, some data (i.e., partition coefficients) that would enable biologically plausible calculation of amounts of benzene entering the blood stream via skin absorption in a PBPK model are not available. Hence, the aim of this research was to determine partition coefficients across the epidermal and dermal layers of human skin so that these could be used within a PBPK model to determine quantitatively the flow rate of benzene per unit time through intact skin into the blood stream. The partition coefficients found for blood substitute: viable epidermis and blood substitute: dermis were, respectively, 2.4 and 11.2. Partition coefficients for benzene : stratum corneum (4.2), whole skin : blood substitute (2.2), benzene : water (109/126), and benzene : blood substitute (55/59) also were determined for the purposes of validating the blood substitute: viable epidermis and blood substitute : dermis partition coefficients.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

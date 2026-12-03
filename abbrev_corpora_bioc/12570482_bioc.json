@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12570482",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12570482/",
+    "dataset": "ALICE",
+    "journal": "Physical review letters",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12570482",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Black hole evaporation with separated fermions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 48,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In models with a low quantum gravity scale, fast proton decay can be avoided by localizing quarks and leptons to separated positions in an extra 1/TeV sized dimension with gauge and Higgs fields living throughout. Black holes with masses of the order of the quantum gravity scale are therefore expected to evaporate nonuniversally, preferentially radiating directly into quarks or leptons but not both. Should black holes be copiously produced at a future hadron collider, we find the ratio of final state jets to charged leptons to photons is 113:8:1, which differs from previous analyses that assumed all standard model fields live at the same point in the extra dimensional space.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

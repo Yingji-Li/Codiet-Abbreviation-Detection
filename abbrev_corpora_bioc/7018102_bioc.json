@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7018102",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7018102/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7018102",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Circadian variations in insulin concentrations and blood glucose in non-diabetics as well as insulin requirements in insulin-dependent diabetics.]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 148,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "On the basis of the estimation of the plasma glucose and the insulin concentrations in 10-minute intervals during 24 hours by the mathematical analysis (multiple regression) over relations between the behaviour of plasma glucose and insulin concentration insulin secretion rates independent of plasma glucose can be calculated. In non-diabetics a circadian rhythm of the disposal of insulin - independent of food - is established. Thus the secretion rate increases in the early morning hours still before before the first meal and is maintained in different size up to nearly 18 o'clock. Then it established itself to the level of the nocturnal basal rate. Adequate changes of the insulin need during night are proved in diabetics without endogenic residual insulin secretion by means of the artificial B-cell Biostator. The circadian rhythm of the disposal of insulin take place parallel with adequate changes of other biological parameters and is of importance for the practice of the conventional insulin therapy as well as in the future use of non-measuring value-regulated insulin infusions (open-loop system).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

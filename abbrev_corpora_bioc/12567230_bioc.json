@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12567230",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12567230/",
+    "dataset": "ALICE",
+    "journal": "Journal of mathematical biology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12567230",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Year class coexistence or competitive exclusion for strict biennials?",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 70,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We consider a discrete time model of semelparous biennial population dynamics. Interactions between individuals are modelled with the aid of an \"environmental\" variable I. The impact on and the sensitivity to the environmental condition is age specific. The main result is that competitive exclusion between the year classes is possible as is their coexistence. For moderate values of the basic reproduction ratio R(0) there is a strict dichotomy: depending on the other parameters we either find competitive exclusion or coexistence. We characterize rather precisely the patterns of age specific impact and sensitivity that lead to either of these outcomes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9846482",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9846482/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9846482",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Regulation of PAK activation and the T cell cytoskeleton by the linker protein SLP-76",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 86,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Tyrosine phosphorylation of linker proteins enables the T cell antigen receptor (TCR)-associated protein tyrosine kinases to phosphorylate and regulate effector molecules that generate second messengers. We demonstrate here that the SLP-76 linker protein interacts with both nck, an adaptor protein, and Vav, a guanine nucleotide exchange factor for Rho-family GTPases. The assembly of this tri-molecular complex permits the activated Rho-family GTPases to regulate target effectors that interact through nck. In turn, assembly of this complex mediates the enzymatic activation of the p21-activated protein kinase 1 and facilitates actin polymerization. Hence, phosphorylation of linker proteins not only bridges the TCR-associated PTK, ZAP-70, with downstream effector proteins, but also provides a scaffold to integrate distinct signaling complexes to regulate T cell function.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11407236",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11407236/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11407236",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Treatment of anaphylactic shock]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 34,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Anaphylaxis is a life-threatening allergological emergency: it has to be recognized and treated immediately by the physician. Most often anaphylaxis is caused by drugs, foods and insect stings. Emergency treatment consists in intramuscular application of adrenaline and volume substitution. Only afterwards antihistamines and corticosteroids should be administered. All patients have to be hospitalized immediately and treated on an intensive care unit. After anaphylaxis the following preventive measures are most important: consultation with an allergist, including instruction for allergen avoidance and emergency medications. In anaphylaxis induced by insect stings specific immunotherapy should be started.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10207075",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10207075/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10207075",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Rec8p, a meiotic recombination and sister chromatid cohesion phosphoprotein of the Rad21p family conserved from fission yeast to humans. Our work and that of others defined mitosis-specific (Rad21 subfamily) and meiosis-specific (Rec8 subfamily) proteins involved in sister chromatid cohesion in several eukaryotes, including humans. Mutation of the fission yeast Schizosaccharomyces pombe rec8 gene was previously shown to confer a number of meiotic phenotypes, including strong reduction of recombination frequencies in the central region of chromosome III, absence of linear element polymerization, reduced pairing of homologous chromosomes, reduced sister chromatid cohesion, aberrant chromosome segregation, defects in spore formation, and reduced spore viability. Here we extend the description of recombination reduction to the central regions of chromosomes I and II. We show at the protein level that expression of rec8 is meiosis specific and that Rec8p localizes to approximately 100 foci per prophase nucleus. Rec8p was present in an unphosphorylated form early in meiotic prophase but was phosphorylated prior to meiosis I, as demonstrated by analysis of the mei4 mutant blocked before meiosis I. Evidence for the persistence of Rec8p beyond meiosis I was obtained by analysis of the mutant mes1 blocked before meiosis II. A human gene, which we designate hrec8, showed significant primary sequence similarity to rec8 and was mapped to chromosome 14. High mRNA expression of mouse and human rec8 genes was found only in germ line cells, specifically in testes and, interestingly, in spermatids. hrec8 was also expressed at a low level in the thymus. Sequence similarity and testis-specific expression indicate evolutionarily conserved functions of Rec8p in meiosis. Possible roles of Rec8p in the integration of different meiotic events are discussed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

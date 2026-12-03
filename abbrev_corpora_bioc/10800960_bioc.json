@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10800960",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10800960/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10800960",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Hydrophobic protein that copurifies with human brain acetylcholinesterase: amino acid sequence, genomic organization, and chromosomal localization. The mechanism of attachment of acetylcholinesterase (AChE) to neuronal membranes in interneuronal synapses is poorly understood. We have isolated, sequenced, and cloned a hydrophobic protein that copurifies with AChE from human caudate nucleus and that we propose forms a part of a complex of membrane proteins attached to this enzyme. It is a short protein of 136 amino acids and has a molecular mass of 18 kDa. The sequence contains stretches of both hydrophobic and hydrophilic amino acids and two cysteine residues. Analysis of the genomic sequence reveals that the coding region is divided among five short exons. Fluorescence in situ hybridization localizes the gene to chromosome 6p21.32-p21.2. Northern blot analysis shows that this gene is widely expressed in the brain with an expression pattern that parallels that of AChE.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

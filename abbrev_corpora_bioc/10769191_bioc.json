@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10769191",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10769191/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10769191",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A novel 50 kDa protein forms complexes with protein phosphatase 4 and is located at centrosomal microtubule organizing centres. Protein phosphatase 4 (PPP4) is a protein serine/threonine phosphatase that has been implicated in microtubule organization at centrosomes. Complexes of PPP4 with high apparent molecular masses (450 and 600 kDa) were purified from mammalian skeletal muscle and testis to near homogeneity. Amino acid sequences derived from a protein component present in both complexes were utilized to identify a human cDNA. The encoded putative PPP4 regulatory subunit (termed PPP4R2), comprising 453 amino acids, had a molecular mass of 50.4 kDa. The interaction of PPP4R2 with PPP4 catalytic subunit (PPP4c) was confirmed by co-sedimentation of PPP4c with PPP4R2 expressed in bacteria and human cells. PPP4c formed a complex of 450 kDa with baculovirus expressed His(6)-tagged PPP4R2. Immunocytological detection of PPP4R2 at centrosomes suggests that it may target PPP4c to this location. Native 450 kDa and 600 kDa PPP4 complexes are inactive, but can be activated by basic proteins, suggesting that PPP4R2 may also regulate the activity of PPP4c at centrosomal microtubule organising centres.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

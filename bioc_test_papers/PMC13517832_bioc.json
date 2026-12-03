@@ -1,0 +1,1409 @@
+{
+  "source": "Auto-CORPus (XML)",
+  "date": "20261102",
+  "key": "autocorpus_fulltext.key",
+  "infons": {
+    "pmcid": "PMC13517832",
+    "pmid": "42646984",
+    "doi": "10.3390/toxics14080702",
+    "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13517832/",
+    "journal": "Toxics",
+    "pub_type": "Article",
+    "year": "2026",
+    "license": "Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license."
+  },
+  "documents": [
+    {
+      "id": "PMC13517832",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Comparative Carcinogenic Risk Assessment of Polycyclic Aromatic Hydrocarbons Accumulation in Normal and Cancerous Lung Tissues of Patients from Northern Thailand",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 162,
+          "infons": {
+            "section_title_1": "Keywords",
+            "iao_name_1": "keywords section",
+            "iao_id_1": "IAO:0000630"
+          },
+          "text": "lung cancer; PAHs; smoking; environmental exposure; air pollution",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 228,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Lung cancer mortality is a critical issue in Northern Thailand, where incidence rates significantly exceed the national average. Key risk factors include tobacco smoking and seasonal air pollution from biomass burning, which releases carcinogenic polycyclic aromatic hydrocarbons (PAHs). This study aims to analyze the accumulation of 16 priority PAHs in human lung tissues to explore links between environmental exposure, smoking habits, and cancer development. Tissue samples (normal, para-cancerous, and adenocarcinoma) were collected from 30 surgical participants (15 lung cancer patients, 15 non-cancer controls) at Chiang Mai University Hospital. Compounds were extracted via ultrasonication and quantified using gas chromatography-mass spectrometry. Carcinogenic potency was evaluated using Benzo[a]pyrene equivalents, with concentrations compared across tissue types and patient groups using generalized estimating equations. High-molecular-weight PAHs were the dominant species, accounting for over 50% of total accumulation in all tissues, aligning with regional biomass burning profiles. Total concentrations and carcinogenic potency were significantly higher in smokers, particularly within normal lung tissues. Furthermore, high-molecular-weight PAH concentrations positively correlated with tissue cholesterol levels (R = 0.66). Source analysis indicated exposure primarily from pyrogenic sources, alongside petroleum emissions. In conclusion, high-molecular-weight carcinogens significantly accumulate in human lungs in Northern Thailand, reflecting substantial environmental exposure, while tissue lipid content modulates toxin bioaccumulation. Smoking facilitates compound retention in normal tissues, underscoring an urgent need for targeted public health strategies addressing both environmental pollution and tobacco use.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 2070,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Cancer remains a leading cause of death worldwide, accounting for nearly 10 million deathsâor approximately one in six deathsâin 2020 [1]. Among all malignancies, lung cancer is one of the most frequently diagnosed cancers and remains the leading cause of cancer-related mortality globally among both men and women [2,3,4,5]. In Thailand, lung cancer ranks second in both incidence and mortality, surpassed only by liver cancer. Notably, Northern Thailand exhibits the highest annual mean age-standardized incidence rates (ASR) in the country, reaching 24.7 per 100,000 for men and 15.5 per 100,000 for women in 2025ârates that are 1.2 and 1.6 times higher than the respective national averages [6].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 2770,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Air pollution and tobacco smoking are well-established environmental risk factors for lung carcinogenesis [7,8,9]. In Northern Thailand, severe ambient air pollution recurs annually during the dry season (typically February through April), primarily driven by widespread biomass burning from forest fires and agricultural practices, which accounts for approximately 50% of the ambient fine particulate matter (PM2.5) mass [10,11]. During these peak months, daily average PM2.5 concentrations frequently exceed the national ambient air quality standard of Thailand () by 1.3- to 2.0-fold (http://air4thai.pcd.go.th/webV3/#/Home (accessed on 24 May 2026)). Notably, atmospheric PM2.5 levels in this region demonstrate a strong positive correlation () with carcinogenic polycyclic aromatic hydrocarbons (PAHs) [11,12]. In parallel, tobacco smoke represents another major source of toxic inhalation, releasing complex mixtures of metals, nicotine, aromatic amines, nitrosamines, phenols, BTEX (Benzene-Toluene-Ethylbenzene-Xylene), and PAHs [13,14,15].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 3819,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "PAHs are pervasive environmental pollutants generated through the incomplete combustion of organic materials, including fossil fuels, wood, and biomass [16,17]. They are of paramount public health concern due to their environmental persistence, tissue bioaccumulation, and well-documented mutagenic, carcinogenic, and teratogenic properties [14]. Low-molecular-weight PAHs (LMW-PAHs), particularly naphthalene (NAP), fluorene (FLU), and phenanthrene (PHE), predominate in mainstream tobacco smoke [18]. Furthermore, tobacco smoke and indoor cooking emissions contribute substantially to LMW-PAH fractions in pulmonary particulate matter (representing 60â75% of total PAHs), whereas atmospheric PM2.5 serves as the primary vector for high-molecular-weight PAHs (HMW-PAHs) [19]. Among the 16 parent PAHs designated as priority pollutants by the US Environmental Protection Agency (US EPA), individual compounds exhibit distinct physical, chemical, and toxicological profiles, ranging from non-carcinogenic to potent mutagenic agents [20].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 4856,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "The route of exposure critically determines the internal dose and tissue distribution of PAHs. Following inhalation, PAHs deposit directly in the respiratory tract, where the lungs serve as both the primary organ of accumulation and a major site for local metabolic processing [20]. The tissue retention of individual PAHs is heavily governed by their physicochemical characteristics, particularly the octanolâwater partition coefficient (). HMW-PAHs possess higher values and greater hydrophobicity, driving them to partition preferentially into lipid-rich cellular environments [21,22]. Consequently, organic lipid content plays a central role in governing PAH bioaccumulation and retention within tissue samples [20]. Although HMW-PAHs bind tightly to lipophilic matrices, their biological availability differs from LMW-PAHs, which are more water-soluble and readily bioavailable [20]. Upon biological uptake, PAHs undergo biotransformation, particularly in tissues rich in metabolic phase I and phase II enzymes, with HMW-PAHs generally undergoing enzymatic clearance at faster rates than LMW-PAHs [20,23].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 5967,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Despite the compelling epidemiological links between environmental pollution, tobacco smoke, and pulmonary disease, direct evidence characterizing internal PAH accumulation within human lung tissue remains limited. Therefore, this study aimed to evaluate and characterize the profile of the 16 US EPA priority PAHs directly in human lung tissue specimens obtained from lung cancer patients and non-cancer control patients in Northern Thailand. Additionally, we sought to evaluate differences in tissue PAH burden between smokers and non-smokers across matched tissue samples. Findings from this investigation provide rare, tissue-level insights into PAH bioaccumulation dynamics, contributing to a better understanding of environmental exposure pathways and informing public health policy in endemic high-exposure regions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 6790,
+          "infons": {
+            "section_title_1": "Materials and Methods",
+            "section_title_2": "Human Lung Tissue Samples",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "This study was conducted in accordance with the Declaration of Helsinki and was approved by the Research Ethics Committee of the Faculty of Medicine, Chiang Mai University (Approval No. 414/2023). Prior to surgical intervention and tissue collection, written informed consent was obtained from all participating patients for the research use of their resected biological specimens and associated clinical data. Matched lung cancer tissue samples were obtained from the institutional tissue biobank. Non-cancerous control lung tissues were acquired under identical consent protocols from patients undergoing surgical resection for benign, non-malignant pulmonary conditions. Sample retrieval, processing, and tissue analyses were performed between 1 December 2023, and 30 October 2024. Because no prior studies have evaluated polycyclic aromatic hydrocarbon (PAH) profiles directly in human lung tissue from this high-exposure region, this investigation was designed as an exploratory pilot study (n = 15 per group) to establish baseline tissue parameters and preliminary effect sizes. A total of 30 participants were prospectively enrolled, comprising 15 patients with histologically confirmed lung cancer (LC) and 15 control patients without lung cancer (NC). Surgical lung tissue specimens (5 mm3 each) were obtained intraoperatively during video-assisted thoracoscopic surgery (VATS) or open thoracotomy. For each patient in the LC group, three matched, paired tissue specimens were harvested from the same resected lung specimen: (i) normal lung tissue from the cancer patient (LC-NT), (ii) pre-cancerous/para-cancerous tissue (LC-PC), and (iii) lung cancer tissue (LC-AC). Para-cancerous tissue was defined as non-tumorous lung parenchymal tissue located within a 2 cm margin from the primary tumor border [24]. This yielded a total of 45 tissue specimens from the LC cohort. For each patient in the NC group, a single non-cancerous normal lung tissue specimen (NC-NT) was collected during surgery for benign pulmonary conditions, yielding 15 control tissue specimens. In total, the study evaluated 60 lung tissue specimens across 30 individual participants (45 specimens from the LC group and 15 from the NC group). Because multiple matched tissue specimens were collected from each lung cancer patient, intra-individual tissue observations were treated as correlated repeated measures and analyzed using Generalized Estimating Equations (GEE) models with appropriate correlation structures.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 9288,
+          "infons": {
+            "section_title_1": "Materials and Methods",
+            "section_title_2": "Human Lung Tissue Samples",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "Histological identification and tissue type demarcation (normal, pre-cancerous, and tumor) were confirmed under the direct guidance of an experienced pulmonary pathologist. Accordingly, three matched tissue specimens were collected from each lung cancer patient (LC-NT, LC-PC, and LC-AC), and a single control tissue specimen (NC-NT) was harvested from each non-cancer participant for quantitative PAH bioaccumulation analysis. Baseline demographic and clinical characteristicsâincluding age, sex, smoking status, cumulative smoking pack-years, comorbidities, Charlson Comorbidity Index (CCI), mask usage, residential air purifier use, and occupational environmental exposuresâwere comparable between the lung cancer and non-cancer control groups, with no statistically significant differences observed (Table 1).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 10102,
+          "infons": {
+            "section_title_1": "Materials and Methods",
+            "section_title_2": "PAHs Extraction and Analysis",
+            "section_title_3": "Optimization of PAHs Extraction from Lung Tissues",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "Pig lung tissue",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 10118,
+          "infons": {
+            "section_title_1": "Materials and Methods",
+            "section_title_2": "PAHs Extraction and Analysis",
+            "section_title_3": "Optimization of PAHs Extraction from Lung Tissues",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "The PAH extraction protocol was adapted and modified from a previously established method for PM 2.5-bound PAHs [11]. Due to the limited availability and precious nature of human lung tissue, initial optimization of the extraction procedure was performed using pig lung tissue as a surrogate biological matrix. Sectioned pig lung tissue specimens (average wet weight approximately 50 mg were spiked with 100 ÂµL of a 16-PAH mixed standard solution (40 ng/mL) to achieve a target fortification concentration of 4 ng/mL. Acceptable analytical performance criteria for optimization were defined as a mean recovery rate of 80â120% and a relative standard deviation (RSD) of <15%.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 10793,
+          "infons": {
+            "section_title_1": "Materials and Methods",
+            "section_title_2": "PAHs Extraction and Analysis",
+            "section_title_3": "Optimization of PAHs Extraction from Lung Tissues",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "Human lung tissue",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 10811,
+          "infons": {
+            "section_title_1": "Materials and Methods",
+            "section_title_2": "PAHs Extraction and Analysis",
+            "section_title_3": "Optimization of PAHs Extraction from Lung Tissues",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "The optimized extraction conditions established in the surrogate pig lung matrix were subsequently applied to human lung tissue to evaluate method performance and matrix effects in clinical specimens. Approximately 50 mg of wet human lung tissue per sample was processed in two parallel analytical sets: (1) unfortified blank samples to determine baseline endogenous tissue concentrations, and (2) fortified matrix-spiked samples (4 ng/mL 16-PAH standard mixture) to evaluate analytical recovery and precision. Each tissue sample was transferred to a glass extraction tube containing 5 mL of a hexane: dichloromethane (1:1, v/v) solvent mixture. Ultrasonication-assisted extraction was performed at 10 Â°C for 45 min. The resulting extract was filtered through a 0.22 Âµm hydrophobic polytetrafluoroethylene (PTFE) syringe filter. The residual tissue matrix was rinsed twice with hexane, and the combined organic extracts were concentrated under a gentle stream of nitrogen gas to a volume of < 1 mL. Subsequently, 100 ÂµL of an internal standard mixture containing acenaphthene-d10 and perylene-12 (PER-d12) was added to yield final concentrations of 30 ng/mL and 60 ng/mL, respectively. Finally, the extract was reconstituted with the extraction solvent mixture to a total final volume of 1000 ÂµL prior to GC-MS analysis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 12132,
+          "infons": {
+            "section_title_1": "Materials and Methods",
+            "section_title_2": "PAHs and Cholesterol Analysis by GC-MS",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "Quantitative profiling of the 16 US EPA priority PAHs was performed using a gas chromatograph coupled with a mass spectrometer (GC-MS; Agilent 7820A GC system coupled to an Agilent 5977E MS detector; Agilent Technologies, Santa Clara, CA, USA). Chromatographic separation was achieved on an Rxi-5Sil MS capillary column (, film thickness; Restek, Bellefonte, PA, USA). High-purity helium was used as the carrier gas at a constant flow rate.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 12573,
+          "infons": {
+            "section_title_1": "Materials and Methods",
+            "section_title_2": "PAHs and Cholesterol Analysis by GC-MS",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "The GC oven temperature program was configured as follows: initial temperature held at for 2 min, ramped at to , increased at to , and finally ramped at to , where it was maintained for 8 min (total run time: 32.5 min). The mass spectrometer was operated in electron ionization (EI) mode with data acquisition conducted simultaneously in selective ion monitoring (SIM) mode for target PAH quantification and full-scan mode for non-targeted screening.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 13024,
+          "infons": {
+            "section_title_1": "Materials and Methods",
+            "section_title_2": "PAHs and Cholesterol Analysis by GC-MS",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "The target analyte panel comprised 16 priority PAHs: naphthalene (NAP), acenaphthylene (ACY), acenaphthene (ACE), fluorene (FLU), phenanthrene (PHE), anthracene (ANT), fluoranthene (FLA), pyrene (PYR), benz[]anthracene (BaA), chrysene (CHR), benzo[]fluoranthene (BbF), benzo[]fluoranthene (BkF), benzo[]pyrene (BaP), indeno [1,2,3-]pyrene (IND), dibenz[]anthracene (DbA), and benzo[]perylene (BPER).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 13424,
+          "infons": {
+            "section_title_1": "Materials and Methods",
+            "section_title_2": "PAHs and Cholesterol Analysis by GC-MS",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "Endogenous tissue cholesterol was incidentally detected during untargeted full-scan acquisition. Compound identity was confirmed via mass spectral matching against the National Institute of Standards and Technology (NIST) spectral library using MassHunter Software version E.02.02 (molecular ion ). Because an authentic cholesterol reference standard was not incorporated during initial batch processing, cholesterol levels were evaluated semi-quantitatively. Relative cholesterol abundance was expressed as a percentage, calculated from the ratio of the cholesterol peak area to the internal standard peak area () and normalized to wet tissue weight (). Consequently, reported cholesterol values represent a non-targeted, relative assessment rather than absolute tissue concentrations.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 14211,
+          "infons": {
+            "section_title_1": "Materials and Methods",
+            "section_title_2": "Quality Assurance and Quality Control for GC-MS Analysis",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "The concentrations of individual PAHs were determined using calibration curves constructed from standard solutions spanning a concentration range of 0.4â10 ng/mL. Analyte quantification was performed based on the ratio of the target analyte peak area to that of the corresponding internal standard. The instrumental limits of detection (LODs) for PAHs analysis were determined by analyzing seven replicate GC-MS injections of a 0.4 ng/mL mixed standard solution. The calculated LODs ranged from 0.06 to 0.54 ng/mL, while the limits of quantitation (LOQs) ranged from 0.21 to 1.82 ng/mL. As previously described, the analytical method was initially validated using pig lung tissue as a surrogate biological matrix to establish baseline method performance, successfully achieving mean recovery values of with relative standard deviations (RSDs) of . Subsequently, method verification was conducted using human lung tissue to rigorously evaluate matrix-specific effects in clinical specimens. Analytical accuracy and precision were assessed by fortifying human lung tissue samples with a known concentration of the PAH standard mixture () and processing them under the identical analytical protocol. Across replicate human tissue analyses (), the mean recoveries for the 16 target PAHs ranged from to , with RSDs ranging from to (Table 2).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 15548,
+          "infons": {
+            "section_title_1": "Materials and Methods",
+            "section_title_2": "Benzoapyrene Equivalents (BaPeq) Calculation",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "To assess the overall carcinogenic potential of the PAH mixtures detected in human lung tissue samples, total benzo[a]pyrene equivalents (BaPeq) concentrations were calculated (Equation (1)). This toxicity weighting approach accounts for the varying carcinogenic potencies of individual PAH compounds relative to benzo[a]pyrene (BaP), a well-established reference carcinogen. The BaPeq concentration for each sample was calculated using the following formula:BaPeq = â(Ci Ã TEFi)(1) where",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 16037,
+          "infons": {
+            "section_title_1": "Materials and Methods",
+            "section_title_2": "Benzoapyrene Equivalents (BaPeq) Calculation",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "Ci is concentration of the individual PAH in the sample (ng/g tissue).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 16108,
+          "infons": {
+            "section_title_1": "Materials and Methods",
+            "section_title_2": "Benzoapyrene Equivalents (BaPeq) Calculation",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "TEFi is toxic equivalency factor of the individual PAH relative to BaP (Table 2) [25].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 16195,
+          "infons": {
+            "section_title_1": "Materials and Methods",
+            "section_title_2": "Data Analysis",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "Baseline demographic and clinical characteristics between the lung cancer (LC) and non-cancer (NC) groups were compared using Fisherâs exact test or Pearsonâs chi-square test for categorical variables, and Studentâs t-test or the MannâWhitney U (Wilcoxon rank-sum) test for continuous variables, as appropriate based on data distribution normality. To account for intra-individual correlation among paired, repeated tissue measurements harvested from the same patient (LC-NT, LC-PC, and LC-AC), Generalized Estimating Equations (GEE) with an exchangeable correlation structure were employed. Multivariable linear regression and GEE regression models were constructed to evaluate differences in total and individual tissue PAH concentrations across tissue types while adjusting for potential biological and environmental confounders, including age, sex, smoking status, mask usage, and occupational exposure. Adjusted beta coefficients, 95% confidence intervals (95% CI), and adjusted p-values were calculated. Exploratory subgroup analyses stratified by smoking status (smokers vs. non-smokers) and cumulative smoking pack-years were conducted to evaluate subgroup-specific bioaccumulation patterns. Non-parametric Spearman rank correlation (r) was used to assess relationships between tissue cholesterol abundance and individual PAH classes. All statistical analyses were performed using Stata/SE software (version 17.0; StataCorp LLC, College Station, TX, USA). A two-tailed p-value of < 0.05 was considered statistically significant.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 17732,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Profile of Accumulated PAHs and Their Carcinogenic Potency in Human Lung Tissues",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "PAH concentrations were compared among lung tissues from lung cancer patients (LC-NT, LC-PC, and LC-AC) and non-lung cancer patients (NC-NT) in both non-smoking and smoking groups (see more details in Table S1).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 17944,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Profile of Accumulated PAHs and Their Carcinogenic Potency in Human Lung Tissues",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "To evaluate whether PAH accumulation differed across tissue types independently of potential confounders, multivariable linear regression and Generalized Estimating Equations (GEE) models were performed, adjusting for age, sex, smoking status, mask use, and occupation (Table S2). In the overall comparison of lung cancer versus non-cancer lung (NC-NT) tissue, total PAHs were significantly higher in lung cancer tissue, driven primarily by non-carcinogenic PAHs (ncPAHs). Among individual compounds, lung cancer tissue demonstrated significantly elevated levels of BbF, DbA, and BPER, as well as a significant inverse association with IND. In pairwise tissue-type comparisons, normal tissue from lung cancer patients (LC-NT) exhibited significantly higher levels of DbA, BPER, and overall ncPAHs compared with NC-NT controls. Pre-cancerous tissue from lung cancer patients (LC-PC) showed significantly higher accumulations of BbF, DbA, and BPER. Finally, direct comparison of lung cancer tissue (LC-AC) to NC-NT confirmed independently higher levels of BPER. Based on smoking status, tissue samples were categorized into a non-smoking group and a smoking group (the latter encompassing passive smokers, active smokers, and former smokers). In the non-smoking group (Figure 1a,b), higher total accumulated PHA (tPAH) concentrations were observed in tissue samples from lung cancer patients, particularly in LC-PC (142.72 Â± 55.60 ng/g) and LC-NT (140.60 Â± 49.53 ng/g). These tissue concentrations were approximately 1.6-fold higher than those observed in LC-AC (84.32 Â± 22.02 ng/g) and NC-NT controls (84.82 Â± 64.79 ng/g). Notably, accumulated tPAH levels in LC-AC and NC-NT were comparable. Evaluated by BaPeq levels, the carcinogenic potency of PAHs was highest in LC-NT, followed by LC-PC, NC-NT, and LC-AC (Figure 1b). However, the ratios of carcinogenic PAHs (cPAHs) to ncPAHs remained similar across all tissue types, ranging from 1.0 to 1.2. Compared with the non-smoking group, both tPAH and BaPeq levels in the smoking group were highest in LC-NT (166.20 Â± 90.16 ng/g and 47.56 Â± 23.55 ng/g, respectively), whereas concentrations in other tissues types were comparable, ranging from 107 to 125 ng/g for tPAHs and 27.55 to 34.34 ng/g for BaPeq (Figure 1c,d).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 20210,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Profile of Accumulated PAHs and Their Carcinogenic Potency in Human Lung Tissues",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "The detection frequencies of individual PAHs varied across tissue types, reflecting both compound-specific biological levels and analytical performance characteristics. Naphthalene (NAP), which exhibited the highest limit of quantification (LOQ = 1.82 ng/mL) and the greatest analytical variability (RSD â 26%) during method validation, was not detected in any human lung tissue samples. Similarly, acenaphthene (ACE), which demonstrated the lowest recovery rate during method verification (69 Â± 7%), was detected in only two samples: one adenocarcinoma tissue from a non-smoker (LC-AC) and one normal lung tissue specimen from a smoker (LC-NT). Benz[a]anthracene (BaA) and chrysene (CHR) were also detected infrequently, appearing only in isolated sample or specific subgroups, indicating that their concentrations were generally below the limit of detection (LOD) across this cohort. Overall, the sparse detection frequencies of these specific compounds confirm that they contributed minimally to total accumulated PAH concentrations and the calculated carcinogenic potency (BaPeq).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 21295,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Profile of Accumulated PAHs and Their Carcinogenic Potency in Human Lung Tissues",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "Figure 2 presents a detailed comparison of individual PAH compounds, classified by ring size and molecular weight, between the non-smoking and smoking groups. HMW-PAHs (5â6 rings) represented the most dominant group, comprising over 50% of tPAHs across all analyzed tissue samples.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 21577,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Profile of Accumulated PAHs and Their Carcinogenic Potency in Human Lung Tissues",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "The association between pack-years of smoking and total PAHs accumulation across three distinct lung tissue types was evaluated, and analyzed using Generalized Linear Models (GLM) with a Poisson family and log link function (Table S3). Overall, no statistically significant association was observed between pack-years and total PAHs accumulation in any of the tissue groups. In non-lung cancer tissue, each additional pack-year was associated with an incidence rate ratio (IRRs) of 0.99 (95% CI: 0.91â1.10, p = 0.961). Similarly, in para-cancerous tissue and lung cancer tissue, the estimated IRRs were both 1.01 (95% CI: 0.91â1.11, p = 0.915 and 95% CI: 0.92â1.11, p = 0.799, respectively). Across all tissue types, the 95% confidence intervals spanned 1.00, indicating that smoking history measured in pack-years was not significantly related to PAH levels in these tissues.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 22454,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Effect of Cholesterol on the Accumulation of PAHs",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "Driven by the lipophilic nature of tissue matrices and the physicochemical properties of organic pollutants, endogenous cholesterol was incidentally detected during GC-MS analysis of target PAHs. In this study, tissue cholesterol content is reported as relative percentage abundance due to the absence of an authentic reference standard. Notably, the lowest concentrations of accumulated PAHs were observed in LC-AC tissue specimens, representing malignant cancerous tissue. As shown in Figure 3a, relative cholesterol abundance was significantly lower in LC-AC compared to all other tissue samples in the non-smoking cohort. Conversely, within the smoking cohort, the highest relative cholesterol abundance coincided with the highest total accumulated PAH concentrations, both observed in LC-NT specimens. Evaluation of the relationship between tissue PAH concentrations and relative cholesterol levels demonstrated a statistically significant positive correlation across all compound classes (Figure 3b). This positive association was strongest for high-molecular-weight PAHs (HMW-PAHs; ), followed by medium-molecular-weight PAHs (MMW-PAHs; ) and low-molecular-weight PAHs (LMW-PAHs; ).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 23644,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Relationship Between the Carcinogenic Potency of PAHs (BaPeq) and Tobacco Markers (LMW-PAHs)",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "In this study, the relationship between BaPeq and LMW-PAHs, as well as their corresponding concentration ratios, was analyzed across all tissue samples. As shown in Figure 4, the BaPeq-to-LMW-PAHs ratio remained relatively consistent across most tissue types in both non-smoking and smoking patients; however, a distinct divergence emerged in NC-NT tissues among non-smoking individuals. In non-smokers (Figure 4a), BaPeq concentrations in NC-NT tissues remained stable (dashed circle), whereas BaPeq in other tissue types increased proportionally alongside rising LMW-PAH concentrations (dotted circle). In contrast, this distinct pattern was not observed in smokers (Figure 4b). Nevertheless, substantial carcinogenic potency was observed across samples, primarily driven by the accumulation of highly carcinogenic species such as BaP and DbA, which possess the highest toxic equivalency factors (TEF). Notably, three LC-AC specimens from smokers exhibited markedly elevated BaPeq values despite demonstrating LMW-PAH concentrations comparable to other tissue specimens (Figure 4b). Figure 5 presents scatter plots of the diagnostic ratios ANT/(ANT+PHE) versus FLU/(FLU+PYR) and FLA/(FLA+PYR) for both non-smoking and smoking groups. These specific diagnostic ratios were selected for source apportionment analysis because PHE was detected in 78% of the samples, while the remaining four target PAHs (FLU, ANT, FLA and PRY) were consistently detected in over 95% of the samples.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 25125,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "The association between tPAHs burden and human lung carcinogenesis remains a subject of intense investigation. We hypothesize that long-term exposure to ambient PM2.5 and inhaled combustion emissions promotes the direct accumulation of tPAHs within human lung tissue, contribution to a pro-carcinogenic microenvironment. In this study, we evaluated paired lung tissue specimens from both lung cancer patients and nonâlung cancer patients, observing significantly higher accumulated tPAHs concentrations in the lung cancer group. Our findings indicate that accumulated tPAH levels in LC-AC and NC-NT specimens from non-smoking individuals are comparable to tissue PAH concentrations previously reported in pulmonary cancer patients residing in urban areas of Romania (approximately 70 ng/g), while being markedly higher than those observed in rural Romanian populations (approximately 30 ng/g) [26]. Furthermore, non-cancer patient with normal lung tissue in our Northern Thailand cohort demonstrated substantially higher concentrations of individual target PAHs compared to cancer-free lung tissue from Caucasian and African-American autopsy donors in North America [27] as well as autopsy donors in Spain [22] (Table S4).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 26348,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Our study found that HMW-PAHs (5â6 rings) represented the predominant class in our cohort, accounting for more than 50% of tPAHs across all analyzed tissue samples. This profile aligns with the physicochemical characteristics of HMW-PAHs, which exhibit high octanolâwater partition coefficients (), lower volatility and a strong thermodynamic propensity to bind to airborne particulate matter (PM). Their tissue predominance mirrors atmospheric environmental distributions in Southeast Asia, particularly Northern Thailand, where seasonal smoke haze episodes during the dry season (MarchâApril) driven by extensive open biomass burning generate severe air pollution [11,28,29]. During these peak pollution periods, atmospheric PM are heavily enriched with HMW-PAHs (especially 5- and 6-ring compounds), displaying strong positive correlations with ambient PM2.5 concentrations (r = 0.6â0.7) [11]. Insian et al. [12] previously reported that BbF was the single most abundant PAH compound across all particle size fractions in Chiang Mai, contributing 23â24% of total priority PAHs, and attributed its primary origin to open biomass combustion [30]. Conversely, during non-haze periods, IND, BPER, and DbA predominate, reflecting vehicular traffic emissions [31,32,33]. Due to their high marked lipophilicity, inhaled HMW-PAHs preferentially partition into and persist within lipid-rich biological compartments. Furthermore, the overall tPAHs level observed in our lung cancer tissue are comparable to concentrations reported in lung cancer specimens from the Beijing-Tianjin-Hebei region of China (approximately 140 ng/g)-a heavily industrial urban center characterized by severe chronic air pollution (Table S4) [19].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 28066,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Accumulated pulmonary PAH concentrations were generally higher in the smoking group than in the non-smoking group, characterized by elevated levels of both LMW-PAHs and HMW-PAHs. Beyond the baseline presence of HMW-PAHs, LMW-PAHs are recognized as characteristic âfingerprintâ compounds of tobacco smoke [19]. We also observed a smoking-related increase in ncPAHs such as FLA and PYR, which tend to accumulate in parenchymal tissue with age [27]. However, LC-PC tissues exhibited similar PAH concentrations across both smoking and non-smoking groups, suggesting that local tissue architecture or microenvironmental factors beyond active smoking influence accumulation kinetics in pre-cancerous tissue zone. Nevertheless, tobacco smoking remains a major contributor that amplifies tissue PAH burden and accelerates carcinogenic risk.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 28899,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Evaluating the relationship between tissue PAH concentrations and relative cholesterol abundance revealed a statistically significant positive correlation across all compound classes, with the strongest correlation observed for HMW-PAHs, followed by MMW-PAHs and LMW-PAHs. This biological pattern is supported by in vivo tissue distribution studies demonstrating that PAHs and their lipophilic derivatives exhibit low tissue mobility and high retention in lipid matrices, making the lungs a primary target organ following inhalation exposure [20]. Similar, human autopsy studies have recorded the highest relative PAH accumulation in lipid-dense organ systems, including the liver and brain [22]. These findings clarify the differential accumulation patterns observed across tissue compartments and suggest that endogenous tissue lipid content serves as a key physicochemical âdepot capacityâ governing PAH retention. Furthermore, these observations intersect with the concept of lipid metabolic reprogrammingâan established hallmark of cancer reflecting adaptations that malignant cells undergo to meet bioenergetic and biosynthetic demands [2]. Within the tumor microenvironment, cancer cells frequently alter membrane phospholipid composition and upregulate de novo lipogenesis to support rapid proliferation and altered cell signaling [2]. The lower parent PAH concentrations observed in established adenocarcinoma tissues (LC-AC) compared to adjacent normal tissues (LC-NT) may therefore reflect the altered metabolic state of malignant cells, which can promote enhanced enzymatic biotransformation, cellular efflux, or tissue redistribution [2,3]. Crucially, reduced parent PAH levels in fully developed tumors do not negate their causative role in pathogenesis: PAHs act as pro-carcinogens that primarily initiate tumor formation during the initiation phase via CYP-mediated metabolic activation and subsequent formation of covalent DNA adducts [4,7]. Thus, while parent PAH levels in lung tissue largely reflect passive partitioning into a lipophilic tissue depot, malignant transformation alters this retention capacity through metabolic adaptation and microenvironmental remodeling. Tobacco smoke is a major cause of lung cancer worldwide [7,9]. Chemical analysis of tobacco smoke emissions indicates that LMW-PAHs constitute the predominant fraction, accounting for up to 82% of total emitted PAHs [18]. This aligns with extensive literature establishing LMW-PAHs as the primary PAH species in mainstream tobacco smoke due to their high volatility and preferential formation in the gas phase during cigarette combustion [19,34,35]. This is attributed to the fact that LMW-PAHs exist primarily in the gas phase and are readily formed during the combustion of tobacco products [18]. Consequently, LMW-PAHs serve as sensitive bio-markers for tobacco exposure [19]. Although individual LMW-PAHs are not formally classified as Group 1 human carcinogens by the International Agency for Research on Cancer (IARC) [36], they can act as co-carcinogens or tumor promoters by enhancing the potency of other carcinogenic agents [37,38]. Therefore, substantial accumulation of LMW-PAHs from tobacco exposure contributes meaningfully to cumulative toxic burden and overall toxic equivalency (BaPeq). PAH diagnostic ratios are widely applied in environmental sciences to evaluate pollution origins across atmospheric, soil, aquatic, and biological matrices [39,40,41,42,43]. In this study, PAHs diagnostic ratios were determined in lung tissue to provide preliminary insights into potential PAH exposure sources. An ANT/(ANT+PHE) diagnostic ratio has been widely used to distinguish between petrogenic and pyrogenic PAH sources, with values < 0.1 generally indicating petrogenic sources and values > 0.1 indicating pyrogenic sources [40,42]. In this study, the average ANT/(ANT+PHE) ratio was 0.51 Â± 0.06, which is consistent with a predominance of pyrogenic PAH exposure in both groups. [44]. However, because these diagnostic ratios were originally developed for environmental matrices, their interpretation in biological tissues should be considered preliminary, as differential uptake, metabolism, and elimination may alter the relative abundances of individual PAHs after accumulation in lung tissue. Nevertheless, the observed ANT/(ANT+PHE) ratios are comparable to those previously reported for ambient PM2.5 collected in Chiang Mai, Thailand, during the 2017â2018 smoke haze episodes, where values ranged from 0.14 to 0.36 and were likewise associated with pyrogenic emission sources [11]. The FLU/(FLU+PRY) diagnostic ratio was primarily associated with three main sources: petroleum emissions (<0.4), fossil fuel emissions (0.4â0.5), and biomass and coal combustion (>0.5) [43,45]. Additionally, a ratio in the range of 0.5â0.6 has been linked to tobacco smoking [39]. In the present study, FLU/(FLU+PYR) ratios ranged from 0.1 to 0.6 in both the non-smoking and smoking groups, suggesting exposure to multiple PAH sources. Higher ratios observed in some individuals may also be consistent with exposure to tobacco smoke, particularly among smokers, whereas exposure among non-smokers may reflect secondhand smoke. FLA/(FLA+PYR) ratios less than 0.5 indicate petroleum emissions, while values in the range of 0.5â0.6 are associated with mixed sources (either petroleum or combustion). Additionally, values greater than 0.6 represent biomass and coal combustion sources [19]. In this study, the average FLA/(FLA+PYR) ratio was 0.31 Â± 0.12, with values ranging from 0.07 to 0.50, suggesting that petroleum emissions and mixed combustion sources were the predominant contributors. These observations are generally consistent with previous studies reporting that ambient fine particulate matter in urban environments is influenced by a combination of traffic-related emissions and combustion sources [46]. However, because the diagnostic ratios were determined from lung tissue rather than environmental samples, these findings should be interpreted as preliminary evidence of potential exposure sources rather than definitive source attribution.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 35048,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "This study has several limitations that warrant consideration. First, as an exploratory pilot investigation, the overall sample size was modest (n = 30), leading to small numbers in specific subgroups after stratification by smoking history and tissue type. The relatively small number of participants (15 lung cancer patients and 15 non-lung cancer patients) may limit the generalizability of the results to the broader population. Although the repeated-measures design, in which three matched tissue types were obtained from each lung cancer patient, enhanced the efficiency of within-subject comparisons and reduced inter-individual variability, the modest sample size may have limited the ability to detect subtle differences among tissue types or individual PAH compounds. Therefore, non-significant findings should be interpreted with caution. Nevertheless, statistically significant differences in total PAH concentrations and BaPeq between smokers and non-smokers support the robustness of the observed associations within this cohort. Indeed, post hoc power for subgroup comparisons (18.1%) confirms that these secondary analyses are underpowered. Therefore, observed trends regarding smoking status must be interpreted with caution as preliminary pilot data aimed at guiding future larger multi-center cohorts; moreover, this study provides rare, direct evidence of PAH accumulation in human lung tissues from Northern Thailand, a region with a high burden of lung cancer and recurrent exposure to biomass burning. These findings fill an important knowledge gap and establish a valuable foundation for future studies with larger, multi-center cohorts to validate the findings and further investigate the relationship between PAH accumulation and lung carcinogenesis. Second, this study is that only the 16 priority parent PAHs were quantified in lung tissues, whereas hydroxylated PAH metabolites were not evaluated. Consequently, the measured PAH concentrations represent tissue accumulation rather than the biologically effective dose. Furthermore, inter-individual variability in the activity of PAH-metabolizing enzymes, including CYP1A1, CYP1B1, GSTM1, and GSTT1, may influence PAH bioactivation, detoxification, and tissue accumulation, thereby affecting individual susceptibility to carcinogenesis [1]. Future studies integrating PAH metabolites and genetic polymorphisms of metabolic enzymes would provide a more comprehensive assessment of PAH exposure and its role in lung cancer development. Despite these limitations, the findings underscore the complex interplay between environmental exposure, per sonal habits, and biological factors in influencing PAH accumulation and its associated health risks. They highlight the multifactorial nature of PAH bioaccumulation and the critical importance of mitigating both environmental and behavioral risk factors. Third, in this study, the cohort was predominantly composed of adenocarcinoma cases. This reflects contemporary epidemiological trends in northern Thailand and globally, where adenocarcinoma is the dominant histological subtype of non-small cell lung cancer (NSCLC), representing 68.48% compared to 14.86% for squamous cell carcinoma in our data [47]; therefore, our analysis was restricted to adenocarcinoma based on tissue availability within the biobank. Given that squamous cell carcinoma may exhibit a strong association with PAH exposure in smoking-related lung cancers, our findings cannot be generalized to all NSCLC. Future studies specifically targeting squamous cell carcinoma cohorts are warranted to elucidate these relationships further.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 38678,
+          "infons": {
+            "section_title_1": "Conclusions",
+            "iao_name_1": "conclusion section",
+            "iao_id_1": "IAO:0000615"
+          },
+          "text": "This study provides rare, direct baseline evidence characterizing the bioaccumulation dynamics and carcinogenic profiles of PAHs across matched tissue compartments in human lungs. HMW-PAHs represented the predominant class, accounting for over 50% of across all analyzed tissue specimensâa pattern consistent with regional ambient fine particulate matter PM2.5 profiles in Northern Thailand. Comparative analyses demonstrated elevated concentrations of both LMW-PAHs and HMW-PAHs in the lung tissues of smokers relative to non-smokers. Furthermore, the relationship between carcinogenic potency () and LMW-PAH accumulation in smokers displayed a 1:1 proportional trend between cancerous and non-cancerous tissue compartmentsâa pattern distinct from that observed in normal lung tissues of non-smokers. This finding suggests that tobacco smoking facilitates the systemic bioaccumulation of PAHs in non-malignant pulmonary parenchyma to levels comparable with those observed in tumor tissues, potentially heightening tissue susceptibility to malignant transformation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 39744,
+          "infons": {
+            "section_title_1": "Conclusions",
+            "iao_name_1": "conclusion section",
+            "iao_id_1": "IAO:0000615"
+          },
+          "text": "Additionally, a statistically significant positive correlation between relative tissue cholesterol abundance and PAH concentrationsâparticularly for HMW-PAHsâindicates that endogenous lipid content serves as a key physicochemical determinant of tissue âdepot capacityâ for lipophilic carcinogens. Source apportionment analysis identified exposure contributions from multiple sources, including biomass burning, traffic emissions, and tobacco smoke. While these findings offer critical tissue-level insights, the modest cohort size warrants validation in larger, prospective multi-center cohorts. Moreover, the precise cellular and molecular mechanisms governing lipid-mediated PAH retention and intra-tumoral metabolic clearance require further functional investigation. Overall, our findings underscore the multifactorial nature of pulmonary PAH bioaccumulationâdriven by a complex interplay between ambient air pollution, behavioral exposures, and biological tissue characteristicsâand highlight the urgent necessity of mitigating both environmental pollution and personal risk factors.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 40833,
+          "infons": {
+            "section_title_1": "Acknowledgments",
+            "iao_name_1": "acknowledgements section",
+            "iao_id_1": "IAO:0000324"
+          },
+          "text": "During the preparation of this manuscript, the authors used Gemini 3.6 Flash (an AI language model developed by Google) for English language editing and grammatical corrections. The authors have reviewed and edited the output and take full responsibility for the content of this publication.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 41125,
+          "infons": {
+            "section_title_1": "Funding Statement",
+            "iao_name_1": "funding source declaration section",
+            "iao_id_1": "IAO:0000623"
+          },
+          "text": "This research work is partially funded by Chiang Mai University (grant numbers R66IN00644). The funders had no role in the design of the study; in the collection, analyses, or interpretation of data; in the writing of the manuscript; or in the decision to publish the results.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 41402,
+          "infons": {
+            "section_title_1": "Footnotes",
+            "iao_name_1": "footnote section",
+            "iao_id_1": "IAO:0000325"
+          },
+          "text": "Disclaimer/Publisherâs Note: The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 41772,
+          "infons": {
+            "section_title_1": "Supplementary Materials",
+            "iao_name_1": "supplementary material section",
+            "iao_id_1": "IAO:0000326"
+          },
+          "text": "The following supporting information can be downloaded at https://www.mdpi.com/article/10.3390/toxics14080702/s1. Table S1: Average accumulated PAHs and BaPeq levels in human lung tissues from non-smoking and smoking groups; Table S2: Beta-coefficients and 95% confidence interval of Polycyclic aromatic hydrocarbons (PAHs) among non-cancer lung tissue (NC-NT), normal tissue from lung cancer patients (LC-NT), pre-cancerous tissues from lung cancer patients (LC-PC), and lung cancer tissue (LC-AC), adjusted by age, sex, smoking status, mask use, and occupation; Table S3: Association between Pack-year and total PAHs accumulation in each tissue in smoker patients analyzed by Generalized Linear Model (GLM) with a Poisson family and log link function; Table S4: Comparison of accumulated pulmonary PAHs (mean Â± SD) between this study and the previous literature [19,22,26,27].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 42651,
+          "infons": {
+            "section_title_1": "Author Contributions",
+            "iao_name_1": "author contributions section",
+            "iao_id_1": "IAO:0000323"
+          },
+          "text": "Conceptualization, A.T., Y.S., K.P., N.Y., P.T. and S.C.; methodology, A.T., Y.S., K.P., N.Y., P.T. and S.C.; software, A.T., N.Y., P.K. and J.K.; validation, A.T., S.S. (Sophon Siwachat), S.S. (Somcharoen Saeteng), A.S., P.T., N.Y., Y.S., K.P., J.K. and S.C.; formal analysis, A.T., N.Y., P.K. and J.K.; investigation, A.T., N.Y., P.K. and J.K.; resources, A.T., S.S. (Sophon Siwachat), S.S. (Somcharoen Saeteng) and A.S.; data curation, A.T., N.Y. and S.C.; writingâoriginal draft preparation, N.Y., J.K., P.K. and A.T.; writingâreview and editing, N.Y., Y.S., K.P., P.K., J.K., P.T., A.S., S.S. (Sophon Siwachat), S.S. (Somcharoen Saeteng), S.C. and A.T.; visualization, N.Y., Y.S., K.P., P.K., J.K., P.T., A.S., S.S. (Sophon Siwachat), S.S. (Somcharoen Saeteng), S.C. and A.T.; supervision, A.T. and S.C.; project administration, A.T.; funding acquisition, A.T. All authors have read and agreed to the published version of the manuscript.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 43594,
+          "infons": {
+            "section_title_1": "Institutional Review Board Statement",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "The study was conducted in accordance with the Declaration of Helsinki, and approved by the Institutional Research Ethics Committee of Faculty of Medicine, Chiang Mai University, Chiang Mai, Thailand. (protocol code SUR-2566-0461 and date of approval of 17 November 2023, Approval number 414/2023).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 43893,
+          "infons": {
+            "section_title_1": "Informed Consent Statement",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "Informed consent for collecting specimens for research purposes was obtained from all subjects involved in the study.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 44011,
+          "infons": {
+            "section_title_1": "Data Availability Statement",
+            "iao_name_1": "availability section",
+            "iao_id_1": "IAO:0000611"
+          },
+          "text": "All data supporting the findings of this study are available within the paper and its Supplementary Information.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 44124,
+          "infons": {
+            "section_title_1": "Conflicts of Interest",
+            "iao_name_1": "conflict of interest section",
+            "iao_id_1": "IAO:0000616"
+          },
+          "text": "The authors declare no conflicts of interest. ",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 44171,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "1. Cancer Available online: https://www.who.int/news-room/fact-sheets/detail/cancer (accessed on 24 May 2026)",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 44281,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "CA Cancer J. Clin.",
+            "year": "2024",
+            "volume": "74",
+            "doi": "10.3322/caac.21834",
+            "pmid": "38572751"
+          },
+          "text": "2. F. Bray, M. Laversanne, H. Sung, J. Ferlay, R.L. Siegel, I. Soerjomataram, A. Jemal, Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries, CA Cancer J. Clin., 2024;74",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 44517,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "3. Global Cancer Observatory: Cancer Today (Version 1.1) Available online: https://gco.iarc.who.int/today (accessed on 24 May 2026)",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 44649,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "CA Cancer J. Clin.",
+            "year": "2021",
+            "volume": "71",
+            "doi": "10.3322/caac.21660",
+            "pmid": "33538338"
+          },
+          "text": "4. H. Sung, J. Ferlay, R.L. Siegel, M. Laversanne, I. Soerjomataram, A. Jemal, F. Bray, Global Cancer Statistics 2020: GLOBOCAN Estimates of Incidence and Mortality Worldwide for 36 Cancers in 185 Countries, CA Cancer J. Clin., 2021;71",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 44885,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Int. J. Cancer",
+            "year": "2021",
+            "volume": "149",
+            "doi": "10.1002/ijc.33588",
+            "pmid": "33818764"
+          },
+          "text": "5. J. Ferlay, M. Colombet, I. Soerjomataram, D.M. Parkin, M. PiÃ±eros, A. Znaor, F. Bray, Cancer statistics for the year 2020: An overview, Int. J. Cancer, 2021;149",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 45049,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Cancers",
+            "year": "2017",
+            "volume": "9",
+            "doi": "10.3390/cancers9080108",
+            "pmid": "28817104"
+          },
+          "text": "6. S. Virani, S. Bilheem, W. Chansaard, I. Chitapanarux, K. Daoprasert, S. Khuanchana, A. Leklob, D. Pongnikorn, L.S. Rozek, S. Siriarechakul Et al., National and Subnational Population-Based Incidence of Cancer in Thailand: Assessing Cancers with the Highest Burdens, Cancers, 2017;9",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 45334,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Prev. Med.",
+            "year": "1997",
+            "volume": "26",
+            "doi": "10.1006/pmed.1997.0183",
+            "pmid": "9245661"
+          },
+          "text": "7. D. Hoffmann, M.V. Djordjevic, I. Hoffmann, The changing cigarette, Prev. Med., 1997;26",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 45424,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Eur. Respir. J.",
+            "year": "2016",
+            "volume": "48",
+            "doi": "10.1183/13993003.00359-2016",
+            "pmid": "27174888"
+          },
+          "text": "8. J. Malhotra, M. Malvezzi, E. Negri, C. La Vecchia, P. Boffetta, Risk factors for lung cancer worldwide, Eur. Respir. J., 2016;48",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 45556,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Cancer Epidemiol. Biomark. Prev.",
+            "year": "2019",
+            "volume": "28",
+            "doi": "10.1158/1055-9965.epi-19-0221",
+            "pmid": "31575553"
+          },
+          "text": "9. M.B. Schabath, M.L. Cote, Cancer Progress and Priorities: Lung Cancer, Cancer Epidemiol. Biomark. Prev., 2019;28",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 45672,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Atmos. Environ.",
+            "year": "2024",
+            "volume": "327",
+            "doi": "10.1016/j.atmosenv.2024.120517"
+          },
+          "text": "10. S. Chansuebsri, P. Kolar, P. Kraisitnitikul, N. Kantarawilawan, N. Yabueng, W. Wiriya, D. Thepnuan, S. Chantara, Chemical composition and origins of PM2.5 in Chiang Mai (Thailand) by integrated source apportionment and potential source areas, Atmos. Environ., 2024;327",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 45945,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Atmos. Environ.",
+            "year": "2020",
+            "volume": "232",
+            "doi": "10.1016/j.atmosenv.2020.117485"
+          },
+          "text": "11. N. Yabueng, W. Wiriya, S. Chantara, Influence of zero-burning policy and climate phenomena on ambient PM2.5 patterns and PAHs inhalation cancer risk during episodes of smoke haze in Northern Thailand, Atmos. Environ., 2020;232",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 46176,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Environ. Pollut.",
+            "year": "2022",
+            "volume": "293",
+            "doi": "10.1016/j.envpol.2021.118488",
+            "pmid": "34793907"
+          },
+          "text": "12. W. Insian, N. Yabueng, W. Wiriya, S. Chantara, Size-fractionated PM-bound PAHs in urban and rural atmospheres of northern Thailand for respiratory health risk assessment, Environ. Pollut., 2022;293",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 46378,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Sci. Total Environ.",
+            "year": "2022",
+            "volume": "813",
+            "doi": "10.1016/j.scitotenv.2021.152667",
+            "pmid": "34963586"
+          },
+          "text": "13. F. Soleimani, S. Dobaradaran, G.E. De-la-Torre, T.C. Schmidt, R. Saeedi, Content of toxic components of cigarette, cigarette smoke vs cigarette butts: A comprehensive systematic review, Sci. Total Environ., 2022;813",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 46598,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Chemosphere",
+            "year": "2023",
+            "volume": "335",
+            "doi": "10.1016/j.chemosphere.2023.139050",
+            "pmid": "37247679"
+          },
+          "text": "14. N. Solomou, E. FernÃ¡ndez, R. Szafnauer, E. Psillakis, Total and bioavailable polycyclic aromatic hydrocarbons in unused and operated heat-not-burn tobacco products and conventional cigarettes, Chemosphere, 2023;335",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 46817,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Environ. Sci. Technol.",
+            "year": "2002",
+            "volume": "36",
+            "doi": "10.1021/es015727h",
+            "pmid": "12099449"
+          },
+          "text": "15. Y.Y. Naumova, S.J. Eisenreich, B.J. Turpin, C.P. Weisel, M.T. Morandi, S.D. Colome, L.A. Totten, T.H. Stock, A.M. Winer, S. Alimokhtari Et al., Polycyclic Aromatic Hydrocarbons in the Indoor and Outdoor Air of Three Cities in the U.S., Environ. Sci. Technol., 2002;36",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 47089,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Environ. Int.",
+            "year": "2013",
+            "volume": "60",
+            "doi": "10.1016/j.envint.2013.07.019",
+            "pmid": "24013021"
+          },
+          "text": "16. K.H. Kim, S.A. Jahan, E. Kabir, R.J. Brown, A review of airborne polycyclic aromatic hydrocarbons (PAHs) and their human health effects, Environ. Int., 2013;60",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 47253,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Environ. Pollut.",
+            "year": "2021",
+            "volume": "290",
+            "doi": "10.1016/j.envpol.2021.117975",
+            "pmid": "34416499"
+          },
+          "text": "17. Z. Yang, C. Guo, Q. Li, Y. Zhong, S. Ma, J. Zhou, X. Li, R. Huang, Y. Yu, Human health risks estimations from polycyclic aromatic hydrocarbons in serum and their hydroxylated metabolites in paired urine samples, Environ. Pollut., 2021;290",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 47496,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "J. Hazard. Mater. Adv.",
+            "year": "2022",
+            "volume": "5",
+            "doi": "10.1016/j.hazadv.2022.100053"
+          },
+          "text": "18. O.A. Adesina, T.I. Olowolafe, A. Igbafe, Levels of polycyclic aromatic hydrocarbon from mainstream smoke of tobacco products and its risks assessment, J. Hazard. Mater. Adv., 2022;5",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 47682,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Environ. Int.",
+            "year": "2023",
+            "volume": "173",
+            "doi": "10.1016/j.envint.2023.107845",
+            "pmid": "36871324"
+          },
+          "text": "19. X. Zhang, S. Leng, M. Qiu, Y. Ding, L. Zhao, N. Ma, Y. Sun, Z. Zheng, S. Wang, Y. Li Et al., Chemical fingerprints and implicated cancer risks of Polycyclic aromatic hydrocarbons (PAHs) from fine particulate matter deposited in human lungs, Environ. Int., 2023;173",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 47951,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Environ. Health",
+            "year": "2023",
+            "volume": "1",
+            "doi": "10.1021/envhealth.3c00060",
+            "pmid": "39473616"
+          },
+          "text": "20. Y. Zhang, Q. Hu, J. Fu, X. Li, H. Mao, T. Wang, Influence of Exposure Pathways on Tissue Distribution and Health Impact of Polycyclic Aromatic Hydrocarbon Derivatives, Environ. Health, 2023;1",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 48147,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Environ. Int.",
+            "year": "2018",
+            "volume": "121",
+            "doi": "10.1016/j.envint.2018.10.037",
+            "pmid": "30376998"
+          },
+          "text": "21. J. Jean, S. Kar, J. Leszczynski, QSAR modeling of adipose/blood partition coefficients of Alcohols, PCBs, PBDEs, PCDDs and PAHs: A data gap filling approach, Environ. Int., 2018;121",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 48333,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Chem. Res. Toxicol.",
+            "year": "2019",
+            "volume": "32",
+            "doi": "10.1021/acs.chemrestox.9b00213",
+            "pmid": "31304742"
+          },
+          "text": "22. M. Pastor-Belda, N. Campillo, N. Arroyo-Manzanares, C. Torres, M.D. PÃ©rez-CÃ¡rceles, M. HernÃ¡ndez-CÃ³rdoba, P. ViÃ±as, Bioaccumulation of Polycyclic Aromatic Hydrocarbons for Forensic Assessment Using Gas Chromatography-Mass Spectrometry, Chem. Res. Toxicol., 2019;32",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 48602,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Toxicol. Sci.",
+            "year": "2011",
+            "volume": "124",
+            "doi": "10.1093/toxsci/kfr240",
+            "pmid": "21920951"
+          },
+          "text": "23. H.J. Renaud, J.Y. Cui, M. Khan, C.D. Klaassen, Tissue Distribution and Gender-Divergent Expression of 78 Cytochrome P450 mRNAs in Mice, Toxicol. Sci., 2011;124",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 48766,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Sci. Rep.",
+            "year": "2016",
+            "volume": "6",
+            "doi": "10.1038/srep24937",
+            "pmid": "27103487"
+          },
+          "text": "24. X.-F. Zhang, Z.-D. Long, X.-M. Liu, F. Ma, Q. Li, Y. Lv, Na+ Micro-Current Value Detection as a New Modality for Identification of Benign and Malignant Disease in Surgery, Sci. Rep., 2016;6",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 48960,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Regul. Toxicol. Pharmacol.",
+            "year": "1992",
+            "volume": "16",
+            "doi": "10.1016/0273-2300(92)90009-x",
+            "pmid": "1293646"
+          },
+          "text": "25. I.C.T. Nisbet, P.K. LaGoy, Toxic equivalency factors (TEFs) for polycyclic aromatic hydrocarbons (PAHs), Regul. Toxicol. Pharmacol., 1992;16",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 49105,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Chemosphere",
+            "year": "2013",
+            "volume": "92",
+            "doi": "10.1016/j.chemosphere.2013.02.014",
+            "pmid": "23541146"
+          },
+          "text": "26. B.I. Cioroiu, D. Tarcau, S. Cucu-Man, I. Chisalita, M. Cioroiu, Polycyclic aromatic hydrocarbons in lung tissue of patients with pulmonary cancer from Romania. Influence according as demographic status and ABO phenotypes, Chemosphere, 2013;92",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 49352,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Cancer Res.",
+            "year": "2001",
+            "volume": "61",
+            "pmid": "11522627"
+          },
+          "text": "27. R. Goldman, L. Enewold, E. Pellizzari, J.B. Beach, E.D. Bowman, S.S. Krishnan, P.G. Shields, Smoking increases carcinogenic polycyclic aromatic hydrocarbons in human lung tissue, Cancer Res., 2001;61",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 49556,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Chemosphere",
+            "year": "2022",
+            "volume": "286",
+            "doi": "10.1016/j.chemosphere.2021.131803",
+            "pmid": "34364233"
+          },
+          "text": "28. S. Chansuebsri, P. Kraisitnitikul, W. Wiriya, S. Chantara, Fresh and aged PM2.5 and their ion composition in rural and urban atmospheres of Northern Thailand in relation to source identification, Chemosphere, 2022;286",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 49778,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Atmos. Res.",
+            "year": "2013",
+            "volume": "124",
+            "doi": "10.1016/j.atmosres.2012.12.014"
+          },
+          "text": "29. W. Wiriya, T. Prapamontol, S. Chantara, PM10-bound polycyclic aromatic hydrocarbons in Chiang Mai (Thailand): Seasonal variations, source identification, health risk assessment and their relationship to air-mass movement, Atmos. Res., 2013;124",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 50026,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Chemosphere",
+            "year": "2021",
+            "volume": "262",
+            "doi": "10.1016/j.chemosphere.2020.127846",
+            "pmid": "32777615"
+          },
+          "text": "30. H. Samae, S. Tekasakul, P. Tekasakul, M. Furuuchi, Emission factors of ultrafine particulate matter (PM, Chemosphere, 2021;262",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 50157,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Atmos. Pollut. Res.",
+            "year": "2020",
+            "volume": "11",
+            "doi": "10.1016/j.apr.2019.09.003"
+          },
+          "text": "31. R. Janta, K. Sekiguchi, R. Yamaguchi, K. Sopajaree, S. Pongpiachan, T. Chetiyanukornkul, Ambient PM2.5, polycyclic aromatic hydrocarbons and biomass burning tracer in Mae Sot District, western Thailand, Atmos. Pollut. Res., 2020;11",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 50393,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Sci. Rep.",
+            "year": "2019",
+            "volume": "9",
+            "doi": "10.1038/s41598-019-47409-9",
+            "pmid": "31467297"
+          },
+          "text": "32. K. Miura, K. Shimada, T. Sugiyama, K. Sato, A. Takami, C.K. Chan, I.S. Kim, Y.P. Kim, N.H. Lin, S. Hatakeyama, Seasonal and annual changes in PAH concentrations in a remote site in the Pacific Ocean, Sci. Rep., 2019;9",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 50615,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Sci. Total Environ.",
+            "year": "2019",
+            "volume": "685",
+            "doi": "10.1016/j.scitotenv.2019.05.436",
+            "pmid": "31174111"
+          },
+          "text": "33. R. Shen, Y. Wang, W. Gao, X. Cong, L. Cheng, X. Li, Size-segregated particulate matter bound polycyclic aromatic hydrocarbons (PAHs) over China: Size distribution, characteristics and health risk assessment, Sci. Total Environ., 2019;685",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 50857,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Tob. Control",
+            "year": "2010",
+            "volume": "19",
+            "doi": "10.1136/tc.2009.032680",
+            "pmid": "20501495"
+          },
+          "text": "34. B.A. Hearn, Y.S. Ding, C. Vaughan, L. Zhang, G. Polzin, S.P. Caudill, C.H. Watson, D.L. Ashley, Semi-volatiles in mainstream smoke delivery from select charcoal-filtered cigarette brand variants, Tob. Control, 2010;19",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 51079,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Chem. Res. Toxicol.",
+            "year": "2008",
+            "volume": "21",
+            "doi": "10.1021/tx700275p",
+            "pmid": "18062674"
+          },
+          "text": "35. D. Moir, W.S. Rickert, G. Levasseur, Y. Larose, R. Maertens, P. White, S. Desjardins, A Comparison of Mainstream and Sidestream Marijuana and Tobacco Cigarette Smoke Produced under Two Machine Smoking Conditions, Chem. Res. Toxicol., 2008;21",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 51325,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "IARC Monogr. Eval. Carcinog. Risks Hum.",
+            "year": "2010",
+            "volume": "92",
+            "pmid": "21141735"
+          },
+          "text": "36., Some non-heterocyclic polycyclic aromatic hydrocarbons and some related exposures IARC monographs on the evaluation of carcinogenic risks to humans, IARC Monogr. Eval. Carcinog. Risks Hum., 2010;92",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 51528,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Toxicol. Lett.",
+            "year": "2015",
+            "volume": "232",
+            "doi": "10.1016/j.toxlet.2014.09.023",
+            "pmid": "25268939"
+          },
+          "text": "37. M. KabÃ¡tkovÃ¡, J. SvobodovÃ¡, K. PÄnÄÃ­kovÃ¡, D.S. Mohatad, L. Å merdovÃ¡, A. KozubÃ­k, M. Machala, J. VondrÃ¡Äek, Interactive effects of inflammatory cytokine and abundant low-molecular-weight PAHs on inhibition of gap junctional intercellular communication, disruption of cell proliferation control, and the AhR-dependent transcription, Toxicol. Lett., 2015;232",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 51888,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Cancers",
+            "year": "2019",
+            "volume": "11",
+            "doi": "10.3390/cancers11040572",
+            "pmid": "31018556"
+          },
+          "text": "38. D. Romo, K. Velmurugan, B.L. Upham, L.D. Dwyer-Nield, A.K. Bauer, Dysregulation of gap junction function and cytokine production in response to non-genotoxic polycyclic aromatic hydrocarbons in an in vitro lung cell model, Cancers, 2019;11",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 52132,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Atmosphere",
+            "year": "2020",
+            "volume": "11",
+            "doi": "10.3390/atmos11090904"
+          },
+          "text": "39. R. Ouyang, S. Yang, L. Xu, Analysis and Risk Assessment of PM2.5-Bound PAHs in a Comparison of Indoor and Outdoor Environments in a Middle School: A Case Study in Beijing, China, Atmosphere, 2020;11",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 52335,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Chemosphere",
+            "year": "2008",
+            "volume": "72",
+            "doi": "10.1016/j.chemosphere.2008.04.021",
+            "pmid": "18513782"
+          },
+          "text": "40. C. Pies, B. Hoffmann, J. Petrowsky, Y. Yang, T.A. Ternes, T. Hofmann, Characterization and source identification of polycyclic aromatic hydrocarbons (PAHs) in river bank soils, Chemosphere, 2008;72",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 52537,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Atmos. Environ.",
+            "year": "2008",
+            "volume": "42",
+            "doi": "10.1016/j.atmosenv.2007.12.010"
+          },
+          "text": "41. K. Ravindra, R. Sokhi, R. Van Grieken, Atmospheric polycyclic aromatic hydrocarbons: Source attribution, emission factors and regulation, Atmos. Environ., 2008;42",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 52704,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Environ. Pollut.",
+            "year": "2012",
+            "volume": "162",
+            "doi": "10.1016/j.envpol.2011.10.025",
+            "pmid": "22243855"
+          },
+          "text": "42. M. Tobiszewski, J. NamieÅnik, PAH diagnostic ratios for the identification of pollution emission sources, Environ. Pollut., 2012;162",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 52841,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Sci. Total Environ.",
+            "year": "2021",
+            "volume": "771",
+            "doi": "10.1016/j.scitotenv.2021.145411",
+            "pmid": "33524679"
+          },
+          "text": "43. W. Du, J. Wang, S. Zhuo, Q. Zhong, W. Wang, Y. Chen, Z. Wang, K. Mao, Y. Huang, G. Shen Et al., Emissions of particulate PAHs from solid fuel combustion in indoor cookstoves, Sci. Total Environ., 2021;771",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53050,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Emerg. Contam.",
+            "year": "2019",
+            "volume": "5",
+            "doi": "10.1016/j.emcon.2019.04.002"
+          },
+          "text": "44. J.E. Balmer, H. Hung, Y. Yu, R.J. Letcher, D.C.G. Muir, Sources and environmental fate of pyrogenic polycyclic aromatic hydrocarbons (PAHs) in the Arctic, Emerg. Contam., 2019;5",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53232,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Org. Geochem.",
+            "year": "2002",
+            "volume": "33",
+            "doi": "10.1016/s0146-6380(02)00002-5"
+          },
+          "text": "45. M.B. Yunker, R.W. Macdonald, R. Vingarzan, R.H. Mitchell, D. Goyette, S. Sylvestre, PAHs in the Fraser River basin: A critical appraisal of PAH ratios as indicators of PAH source and composition, Org. Geochem., 2002;33",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53455,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Atmos. Environ.",
+            "year": "2024",
+            "volume": "338",
+            "doi": "10.1016/j.atmosenv.2024.120845"
+          },
+          "text": "46. N. Yabueng, W. Insian, S. Chantara, Sources and formation of fine size-fractionated particulate matters during smoke haze episode in Northern Thailand in relation to polycyclic aromatic hydrocarbons and carbonaceous composition, Atmos. Environ., 2024;338",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53714,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "J. Clin. Med.",
+            "year": "2024",
+            "volume": "13",
+            "doi": "10.3390/jcm13175276",
+            "pmid": "39274489"
+          },
+          "text": "47. S. Saeteng, B. Chewaskulyong, C. Charoentum, N. Lertprasertsuke, J. Euathrongchit, P. Tajarernmuang, P. Klunklin, S. Siwachat, S. Kongkarnka, Y. Wannasopha Et al., The Impact of a Multidisciplinary Team Conference on Non-Small Cell Lung Cancer Care: Time Barriers and Long-Term Outcomes, J. Clin. Med., 2024;13",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

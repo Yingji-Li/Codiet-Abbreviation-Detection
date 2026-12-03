@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12589372",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12589372/",
+    "dataset": "ALICE",
+    "journal": "Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12589372",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Efficacy of repetitive transcranial magnetic stimulation (rTMS) in the treatment of affective disorders.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 105,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Transcranial magnetic stimulation (TMS) is a relatively noninvasive technique to interfere with the function of small cortical areas through currents induced by alternating magnetic fields emanating from a handheld coil placed directly above the targeted area. This technique has clear effects on a whole range of measures of brain function and has become an important research tool in neuropsychiatry. More recently, TMS has been studied in psychiatry mainly to assess its putative therapeutic effects in treatment refractory major depression. Most studies indicate that both low-frequency TMS and higher (20 Hz) frequency repetitive TMS may have some antidepressant properties. However, definite therapeutic effects of clinical significance still remain to be demonstrated.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

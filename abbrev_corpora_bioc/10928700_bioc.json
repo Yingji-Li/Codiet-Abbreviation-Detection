@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10928700",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10928700/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10928700",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Cellular volume determination of alginate-entrapped hepatocytes by MRI diffusion measurements.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 95,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cellular volume of hepatocytes entrapped in alginate gel beads were evaluated under in vivo conditions in samples having different cell densities by applying mathematical models to the diffusion data obtained by magnetic resonance imaging (MRI). The calculated average volume is in good agreement with the values from the literature-- being closer to the data relative to living tissue than to isolated cells. The non invasive characteristics of magnetic resonance imaging make this method particularly well suited to obtain information from the intact system.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

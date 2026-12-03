@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6779716",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6779716/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6779716",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Changes in the serine-specific transfer ribonucleic acid pattern of guinea pig epidermis after corticosteroid treatment.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 121,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The pattern of serine-specific tRNAs from guinea pig epidermis was determined and compared to that from liver by employing reversed phase chromatography on total tRNA preparations aminoacylated with 3H- or 14C-serine. Five tRNAserS (I-V) were found, two of which, tRNAserI and tRNAserV, appear to be \"typical\" for epidermis and in so far probably reflect in some way metabolic peculiarities of epidermal cell differentiation. This hypothesis was further corroborated by showing that the locally applied corticosteroid triamcinolon selectively increases tRNAserI and tRNAserV 2-3-fold. The implications of these findings were discussed in detail.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

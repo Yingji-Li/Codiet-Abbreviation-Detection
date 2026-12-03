@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12520579",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12520579/",
+    "dataset": "ALICE",
+    "journal": "The British journal of surgery",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12520579",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Lymphoedema and reduced shoulder function as indicators of quality of life after axillary lymph node dissection for invasive breast cancer.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 140,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: The aim was to explore measurements of arm circumference and shoulder abduction as indicators of quality of life after axillary lymph node dissection for invasive breast cancer. METHODS: Differences in arm circumference and shoulder abduction were measured in 465 consecutive women who underwent axillary lymph node dissection. These women received a treatment-specific questionnaire on the severity of physical disability and the effects on their daily life and well-being. RESULTS: The questionnaire was returned by 400 women (86 per cent). Of these 400, only the 332 women who did not receive axillary radiotherapy were included in the analysis. Their mean time since axillary lymph node dissection was 4.2 (range 0.3-28) years. For 86 patients (26 per cent) there was a difference in arm circumference of 2 cm or more, or a difference in abduction of 20 degrees or more. These patients found it more difficult to do household chores, were more likely to have given up hobbies, felt more disabled and were more likely to be treated by a physiotherapist. However, complaints also occurred among the women with smaller differences in arm circumference and shoulder abduction, although the frequency and severity of their complaints were similar to those in women without swelling of the arm or without restricted shoulder abduction. CONCLUSION: Measuring arm circumference and shoulder abduction during control visits identifies only some of the women whose daily life and well-being is affected by the side-effects of axillary lymph node dissection.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

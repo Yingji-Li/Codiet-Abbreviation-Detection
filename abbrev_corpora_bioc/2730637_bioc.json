@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2730637",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2730637/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "2730637",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Homology between a region of the human retinoblastoma gene and L1 family repetitive sequences. Five clones that hybridized weakly with the human retinoblastoma (Rb) gene were obtained by screening a human genomic library in a non-stringent condition. The DNAs of two of these clones were partially sequenced and found to contain a region with considerable homology to part of the Rb gene. These two clones were found to contain L1 family repeating sequences. This finding is discussed in relation with possible functions of the L1 family. As the L1 family is transposable, the Rb gene may be inactivated by recombination at this homologous region. Another possibility related with the DNA binding properties of Rb and L1 family proteins is also discussed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

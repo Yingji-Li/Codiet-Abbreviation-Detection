@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12584137",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12584137/",
+    "dataset": "ALICE",
+    "journal": "Bioinformatics (Oxford, England)",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12584137",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "KnowledgeEditor: a new tool for interactive modeling and analyzing biological pathways based on microarray data.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 113,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "KnowledgeEditor is a graphical workbench for biological experts to model biomolecular network graphs. The modeled network data are represented by SRML, and can be published via the internet with the help of plug-in module 'GSCope'. KnowledgeEditor helps us to model and analyze biological pathways based on microarray data. It is possible to analyze the drawn networks by simulating up-down regulatory cascade in molecular interactions. AVAILABILITY: KnowledgeEditor is available at http://gscope.gsc.riken.go.jp/.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

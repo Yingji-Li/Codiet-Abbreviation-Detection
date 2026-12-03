@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10310083",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10310083/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10310083",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Health economics--concepts and conceptual problems.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 52,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Awareness of the economic manifestation of health and diseases and the limited resources allocated to health care services has brought to the focus a new discipline - health economics. Cost accounting, cost benefit, cost effectiveness methods etc. are increasingly becoming an integral part of the health management and evaluation of health programmes. Various concepts and problems relating to health economics are discussed in the present paper. More efforts should be made to conduct health economic studies in hospitals and health centres by which the process of standardisation of the concepts, would be easier. Health economics should also find its due place in the medical curriculum.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

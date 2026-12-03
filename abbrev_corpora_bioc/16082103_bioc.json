@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "16082103",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/16082103/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "16082103",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "1-(4-Chlorophenyl)-2-methyl-4-nitro-5-(1-piperidyl)-1H-imidazole.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 66,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The only specific interactions that influence the crystal packing of the title compound, C15H17ClN4O2, are weak C-H...N and C-H...Cl hydrogen bonds, even though there is a possibility of, for example, pi-pi stacking or halogen bonding. The dihedral angle between the mean planes of the imidazole and benzene rings is 59.82 (5) degrees . The length of the C-N bond connecting the imidazole and piperidine fragments is correlated with the degree of pyramidalization of the piperidine N atom.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

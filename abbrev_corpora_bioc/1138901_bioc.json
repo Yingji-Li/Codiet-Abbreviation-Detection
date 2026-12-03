@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1138901",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1138901/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1138901",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Triester wax: a novel neutral lipid from the skin of the rhino mutant mouse.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 77,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A novel class of neutral lipids has been isolated from the skin of the rhino mutant mouse and has been characterized as a triester wax. The lipid, on saponification and transesterification, yielded fatty acids, omega-hydroxy fatty acids and 1,2-alkane diols. These products were identified by gas-liquid and thin-layer chromatography, infrared, nuclear magnetic resonance and mass spectroscopy, combined gas-liquid chromatography and mass spectrometry and chemical methods. Fatty acids were found to be predominantly of even chain length between C14 and C36 with highest concentration at C22 : 1. Hydroxy fatty acid methyl esters (trimethylsilyl ether derivatives) showed the presence of only three components in the relative abundance of 9: 70 : 21. The structure of the major component was established as 34-hydroxytetratricont-25-enoic acid and the other two components were characterized as 32-hydroxyditricont-23-enoic and 36-hydroxyhexatricont-27-enoic acids. In addition to these omega-9 unsaturates, other isomers having unsaturation at omega-7 and omega-8 were also present in small amounts. The 1,2-alkane diols were predominantly saturated in the range of C16-C24.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

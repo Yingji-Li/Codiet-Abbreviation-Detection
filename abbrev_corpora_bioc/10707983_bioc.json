@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10707983",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10707983/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10707983",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Syntaphilin: a syntaxin-1 clamp that controls SNARE assembly. Syntaxin-1 is a key component of the synaptic vesicle docking/fusion machinery that forms the SNARE complex with VAMP/synaptobrevin and SNAP-25. Identifying proteins that modulate SNARE complex formation is critical for understanding the molecular mechanisms underlying neurotransmitter release and its modulation. We have cloned and characterized a protein called syntaphilin that is selectively expressed in brain. Syntaphilin competes with SNAP-25 for binding to syntaxin-1 and inhibits SNARE complex formation by absorbing free syntaxin-1. Transient overexpression of syntaphilin in cultured hippocampal neurons significantly reduces neurotransmitter release. Furthermore, introduction of syntaphilin into presynaptic superior cervical ganglion neurons in culture inhibits synaptic transmission. These findings suggest that syntaphilin may function as a molecular clamp that controls free syntaxin-1 availability for the assembly of the SNARE complex, and thereby regulates synaptic vesicle exocytosis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

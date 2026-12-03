@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11754378",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11754378/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11754378",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Bone mineral density in well-differentiated thyroid cancer patients treated with suppressive thyroxine: a systematic overview of the literature.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 145,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: The effects of subclinical hyperthyroidism on bone mineral density (BMD) induced by suppressive thyroxine therapy in patients with well-differentiated thyroid cancer (WDTC) remains unclear. An overview of the current literature was undertaken to evaluate studies to date. METHODS: A systematic medline search yielded a total of 11 studies appropriate for review which included premenopausal women, postmenopausal women, and men on suppressive thyroxine post thyroidectomy for WDTC. Main outcome measures were bone mineral density and bone turnover markers. CONCLUSIONS: Although studies were limited by small numbers and varying degrees of control for confounding variables, results suggested no significant change in bone mineral density for premenopausal women or men. Findings for postmenopausal women remain unclear with two of the best controlled studies reporting opposing results. Further studies for this population are recommended to help guide clinical practice.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

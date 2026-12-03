@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10788493",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10788493/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10788493",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Export from the endoplasmic reticulum represents the limiting step in the maturation and cell surface expression of the human delta opioid receptor. Synthesis and maturation of G protein-coupled receptors are complex events that require an intricate combination of processes that include protein folding, post-translational modifications, and transport through distinct cellular compartments. Relatively little is known about the nature and kinetics of specific steps involved in these processes. Here, the human delta opioid receptor expressed in human embryonic kidney 293S cells is used as a model to delineate these steps and to establish the kinetics of receptor synthesis, glycosylation, and transport. We found that the receptor is synthesized as a core-glycosylated M(r) 45,000 precursor that is converted to the fully mature M(r) 55,000 receptor with a half-time of about 120 min. In addition to trimming and processing of two N-linked oligosaccharides, maturation involves addition of O-glycans containing N-acetylgalactosamine, galactose, and sialic acid. In contrast to N-glycosylation, which is initiated co-translationally and is completed when the protein reaches the trans-Golgi network, O-glycosylation was found to occur only after the receptor exits from the endoplasmic reticulum (ER) and was terminated as early as the trans-Golgi cisternae. Once the carbohydrates are fully processed and the receptor reaches the trans-Golgi network, it is transported to the cell surface in about 10 min. The exit from the ER was found to be the limiting step in overall processing of the receptor. This indicates that early events in the folding of the receptor are probably rate-limiting and that receptor folding intermediates are retained in the ER until they can adopt the correct conformation. The overall low efficiency of receptor maturation, less than 50% of the precursor being processed to the fully glycosylated protein, further suggests that only a fraction of the synthesized receptors attain properly folded conformation that allows exit from the ER. This indicates that folding and ER export are key events in control of receptor cell surface expression. Whether or not the low efficiency of the ER export is a general feature among G protein-coupled receptors remains to be investigated.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

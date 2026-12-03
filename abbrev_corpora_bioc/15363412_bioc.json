@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15363412",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15363412/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15363412",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The transcription factor FUSCA3 controls developmental timing in Arabidopsis through the hormones gibberellin and abscisic acid.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 129,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Although plants continually produce different organs throughout their life cycle, little is known about the factors that regulate the timing of a given developmental program. Here we report that the restricted expression of FUS3 to the epidermis is sufficient to control foliar organ identity in Arabidopsis by regulating the synthesis of two hormones, abscisic acid and gibberellin. These hormones in turn regulate the rates of cell cycling during organ formation to determine whether an embryonic or adult leaf will emerge. We also show that FUS3 expression is influenced by the patterning hormone, auxin, and therefore acts as a nexus of hormone action during embryogenesis. The identification of lipophillic hormones downstream of a heterochronic regulator in Arabidopsis has parallels to mechanisms of developmental timing in animals and suggests a common logic for temporal control of developmental programs between these two kingdoms.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

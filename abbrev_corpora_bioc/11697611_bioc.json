@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11697611",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11697611/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11697611",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Drug use and barriers to use of health care services.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 54,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This paper examines barriers to health care utilization and the correlates associated with these barriers. As part of a larger study of health services utilization, the study sample of 1085 including injection drug users, other chronic users of heroin or cocaine, and a demographically similar group who had used neither heroin nor cocaine, was selected based on the criterion of not having received health care for at least one health problem within the previous 12 months. Both categories of chronic drug users were more likely than non-users not to want health care treatment and to put off seeking needed health care.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

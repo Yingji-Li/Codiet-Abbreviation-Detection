@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12536411",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12536411/",
+    "dataset": "ALICE",
+    "journal": "Fa yi xue za zhi",
+    "year": "2000"
+  },
+  "documents": [
+    {
+      "id": "12536411",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[A study of HSP70 and NF in brain contusion timing].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The changes of HSP70 and NF after brain contusion were studied by the immunohistochemistry method. HSP70 and NF were seen at 30 min after injury around the wound area, but faded away after 12-24 h. The result suggests that these two proteins could be used to estimate brain contusion time, to diagnose brain wound and to distinguish antemortem and postmortem brain contusion.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12524458",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12524458/",
+    "dataset": "ALICE",
+    "journal": "Annual review of physiology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12524458",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Macula densa cell signaling.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Macula densa cells are renal sensor elements that detect changes in distal tubular fluid composition and transmit signals to the glomerular vascular elements. This tubuloglomerular feedback mechanism plays an important role in regulating glomerular filtration rate and blood flow. Macula densa cells detect changes in luminal sodium chloride concentration through a complex series of ion transport-related intracellular events. NaCl entry via a Na:K:2Cl cotransporter and Cl exit through a basolateral channel lead to cell depolarization and increases in cytosolic calcium. Na/H exchange (NHE2) results in cell alkalization, whereas intracellular [Na] is regulated by an apically located H(Na)-K ATPase and not by the traditional basolateral Na:K ATPase. Communication from macula densa cells to the glomerular vascular elements involves ATP release across the macula densa basolateral membrane through a maxi-anion channel. The adaptation of multi-photon microscopy is providing new insights into macula densa-glomerular signaling.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

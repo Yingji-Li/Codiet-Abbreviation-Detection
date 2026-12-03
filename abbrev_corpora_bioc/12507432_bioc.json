@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12507432",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12507432/",
+    "dataset": "ALICE",
+    "journal": "Neuropeptides",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12507432",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Sex-related variations in serum nerve growth factor concentration in humans.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 77,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A role of nerve growth factor (NGF) in the neuro-endocrine-immune interactions has been recently suggested by the presence of NGF and its receptors in cells of the immune and endocrine systems. The improvement in the comprehension of the role played by NGF in humans is linked to the availability of a sensitive and reliable method to quantify NGF concentrations in body fluids and tissues. As a consequence of different methods used, normal levels of human serum NGF reported in the literature show wide differences. The present results indicate that ELISA appears very sensitive (detection limit 1.4pg/ml) and allows the discrimination of subtle variations of serum NGF concentrations. ELISA performed in serum obtained from men indicated that NGF concentration was 40.8+/-10.8pg/ml, whereas women showed significantly lower levels that were influenced by the menstrual cycle. In particular, the mean value of this neurotrophin during the follicular phase was 8.2+/-1.4pg/ml; the luteal phase, in turn, showed levels up to 14.4+/-2.9pg/ml. The difference of serum NGF concentrations between the follicular and luteal phase in each woman was statistically significant. Differences in NGF concentrations between men and women (in both phases of the menstrual cycles) were also statistically significant. In conclusion, a possible role of sex steroids as modulators of NGF secretion in humans is strongly supported by the present paper. However, mechanisms underlying this phenomenon are still unknown. The evidence indicating physiological sex hormone-related variations in NGF levels would be of interest in view of the possible use of circulating NGF modifications as a laboratory biomarker in different diseases.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

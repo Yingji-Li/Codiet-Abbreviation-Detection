@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10783",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10783/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10783",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Immunologic study of viral hepatitis]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 39,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The author discusses the various immunological methods used to demonstrate antigen in serum hepatitis. This antigen is made up of three main types of particles: a spherical particle, a tub-like structure and a second larger spherical particle with a hexagonal centre, described by DANE. The centre of DANE's particle is immunologically distinct from its surface. The immune complexes thus formed by antibody links between surface antigens play a major role in extrahepatic manifestations of serum hepatitis. The various subtypes of antigen can be used as a basis for geographical and epidemiological study of the disease. The centre of DANE's particle is considered to be the virus itself. It cannot be cultured with current methods but it can be transmitted to chimpanzees. The antibody reacting with the surface antigen is protective. In conclusion, the author observed that an increase in serum transaminases in anesthetized patients occurred only after halothane. This suggests that liver damage after administration of halothane may be due to a direct effect of the product or its metabolites.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "101774",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/101774/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "101774",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Bone sarcoma (author's transl)]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 33,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Sarcogenesis essentially follows two laws: The frequency of sarcoma is distributed according to the mesenchymal cell content in the different sections of the body. The sites of predilection are found within the same tissue systems in zones of increased growth activity and cell division. Clinical oncogenic statistics show that other factors apart from quantity of sarcogenic noxae and latent period are important in producing the malignancy. The synopsis of histology, X-ray findings and clinical examination is significant for diagnosis and for prognosis the degree of spread (TNM classification), localization and therapy. Early operation is still the most successful and most decisive therapeutic measure. The necessity for a supervised cancer follow-up is also shown in these tumors.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

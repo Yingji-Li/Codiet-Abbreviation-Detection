@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9380751",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9380751/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "9380751",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "hSK4, a member of a novel subfamily of calcium-activated potassium channels. The gene for hSK4, a novel human small conductance calcium-activated potassium channel, or SK channel, has been identified and expressed in Chinese hamster ovary cells. In physiological saline hSK4 generates a conductance of approximately 12 pS, a value in close agreement with that of other cloned SK channels. Like other members of this family, the polypeptide encoded by hSK4 contains a previously unnoted leucine zipper-like domain in its C terminus of unknown function. hSK4 appears unique, however, in its very high affinity for Ca2+ (EC50 of 95 nM) and its predominant expression in nonexcitable tissues of adult animals. Together with the relatively low homology of hSK4 to other SK channel polypeptides (approximately 40% identical), these data suggest that hSK4 belongs to a novel subfamily of SK channels.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

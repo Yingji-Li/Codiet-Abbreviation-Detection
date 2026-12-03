@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12546882",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12546882/",
+    "dataset": "ALICE",
+    "journal": "Drug discovery today",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12546882",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Novel detection strategies for drug discovery.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 47,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The Human Genome Project is expected to increase the number of potential drug targets from the current figure of 500 to approximately 3,000-4,000. This increased number of targets, and increasing knowledge of signaling-pathway networks and their complexities, sets new demands for efficiency on HTS assay technologies. Assessment of the total efficacy of a given drug candidate requires not only the classical assays, but also a wide variety of assays related to signaling cascades and cellular functions. Discrete functional assays traditionally involved Ca(2+) flux, kinases and cAMP, but today extend to the whole signaling network, from ligand binding to expression. This review discusses emerging novel non-radioisotopic assays, such as ligand-stimulated GTP-binding, the inositol triphosphate assay, cellular receptor trafficking, and protein-protein interactions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

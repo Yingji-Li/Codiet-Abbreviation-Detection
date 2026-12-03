@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10749869",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10749869/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10749869",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "CaCo-2 cells treated with Clostridium perfringens enterotoxin form multiple large complex species, one of which contains the tight junction protein occludin. The previous model for the action of Clostridium perfringens enterotoxin (CPE) proposed that (i) CPE binds to host cell receptor(s), forming a small ( approximately 90 kDa) complex, (ii) the small complex interacts with other eucaryotic protein(s), forming a large ( approximately 160 kDa) complex, and (iii) the large complex triggers massive permeability changes, thereby inducing enterocyte death. In the current study, Western immunoblot analysis demonstrated that CPE bound to CaCo-2 human intestinal cells at 37 degrees C forms multiple large complex species, with apparent sizes of approximately 200, approximately 155, and approximately 135 kDa. These immunoblot experiments also revealed that occludin, an approximately 65-kDa tight junction protein, is present in the approximately 200-kDa large complex but absent from the other large complex species. Immunoprecipitation studies confirmed that occludin physically associates with CPE in large complex material and also indicated that occludin is absent from small complex. These results strongly suggest that occludin becomes associated with CPE during formation of the approximately 200-kDa large complex. A postbinding association between CPE and occludin is consistent with the failure of rat fibroblast transfectants expressing occludin to bind CPE in the current study. Those occludin transfectants were also insensitive to CPE, strongly suggesting that occludin expression is not sufficient to confer CPE sensitivity. However, the occludin-containing, approximately 200-kDa large complex may contribute to CPE-induced cytotoxicity, because nontoxic CPE point mutants did not form any large complex species. By showing that large complex material is comprised of several species (one containing occludin), the current studies indicate that CPE action is more complicated than previously appreciated and also provide additional evidence for CPE interactions with tight junction proteins, which could be important for CPE-induced pathophysiology.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

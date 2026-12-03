@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12573469",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12573469/",
+    "dataset": "ALICE",
+    "journal": "Neuroscience research",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12573469",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Toosendanin induces outgrowth of neuronal processes and apoptosis in PC12 cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 81,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In the present study, the effects of toosendanin on cell differentiation and apoptosis were investigated in PC12 cells. The results showed that after 24-48 h of culture in a medium containing toosendanin (approximately 1-10x10(-7) M), cell differentiation and outgrowth of neuronal processes were promoted. Combined treatment with toosendanin and a calcium channel blocker, nifedipine or omega-conotoxin GVIA, resulted in a significant inhibition of the toosendanin-induced effects. Pretreatment of PC12 cells with BAPTA-AM also inhibited the toosendanin-induced effects; however, these effects were not inhibited by pertussis toxin and H-7 in the medium. Toosendanin also induced cell apoptosis. Based on the DNA content determined by flow cytometric analysis, the number of apoptotic cells significantly increased when the incubation time in the toosendanin-containing medium was lasted up to 72 h. Toosendanin at a higher concentration (> or =1 x 10(-6) M) caused cell death while it had no effect on cell division at concentrations lower than 1 x 10(-7) M.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

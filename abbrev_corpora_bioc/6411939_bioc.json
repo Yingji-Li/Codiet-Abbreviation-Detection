@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6411939",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6411939/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6411939",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Long-term fate of 90 patients with superficial bladder cancer randomly assigned to receive or not to receive thiotepa.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 119,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We assigned randomly 90 patients treated previously for superficial transitional cell carcinoma to conventional followup or prophylactic treatment. This followup study details the late incidence of recurrence (29 of 45 patients in the prophylactic group and 34 of 45 controls), the progression of tumor grade and stage, the deaths and causes (24 patients), and the influence of initial stage, grade, carcinoma in situ and positive cytology on the outcome of treatment.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

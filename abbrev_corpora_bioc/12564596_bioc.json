@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12564596",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12564596/",
+    "dataset": "ALICE",
+    "journal": "Journal of the American Veterinary Medical Association",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12564596",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Vitamin D-dependent rickets type 2 in a four-month-old cat.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 60,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Vitamin D-dependent rickets type 2 in a four-month-old cat A 4-month-old male domestic shorthair cat was examined because of lethargy, vomiting, diarrhea, muscle tremors, and mydriasis. Laboratory evaluation revealed hypocalcemia, hyperphosphatemia, and high intact parathormone and calcitriol concentrations. Findings were compatible with a diagnosis of vitamin D-dependent rickets type 2. Treatment consisted of oral administration of calcium and calcitriol supplements. During the subsequent 18 months, the cat remained clinically normal. Treatment with oral calcium supplements was eventually discontinued, and the cat was able to maintain serum calcium concentrations within reference limits.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

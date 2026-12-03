@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10644330",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10644330/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10644330",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Respiratory syncytial virus infection and G and/or SH protein expression contribute to substance P, which mediates inflammation and enhanced pulmonary disease in BALB/c mice.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 175,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A distinct clinical presentation of respiratory syncytial virus (RSV) infection of humans is bronchiolitis, which has clinical features similar to those of asthma. Substance P (SP), a tachykinin neuropeptide, has been associated with neurogenic inflammation and asthma; therefore, we chose to examine SP-induced inflammation with RSV infection. In this study, we examined the production of pulmonary SP associated with RSV infection of BALB/c mice and the effect of anti-SP F(ab)(2) antibodies on the pulmonary inflammatory response. The peak production of pulmonary SP occurred between days 3 and 5 following primary RSV infection and day 1 after secondary infection. Treatment of RSV-infected mice with anti-SP F(ab)(2) antibodies suggested that SP may alter the natural killer cell response to primary and secondary infection. In mice challenged after formalin-inactivated RSV vaccination, SP appears to markedly enhance pulmonary eosinophilia as well as increase polymorphonuclear cell trafficking to the lung. Based on studies with a strain of RSV that lacks the G and SH genes, the SP response to RSV infection appears to be associated with G and/or SH protein expression. These data suggest that SP may be an important contributor to the inflammatory response to RSV infection and that anti-SP F(ab)(2) antibodies might be used to ameliorate RSV-associated disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

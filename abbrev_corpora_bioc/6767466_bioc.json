@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6767466",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6767466/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6767466",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Combined gentamicin-tobramycin-corticosteroid treatment. II. Effect on gentamicin-resistant Pseudomonas keratitis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 115,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In an experimental model of Pseudomonas keratitis produced by a gentamicin sulfate-resistant, tobramycin sulfate-sensitive strain of P aeruginosa, the results of two treatment regimens-(1) with gentamicin and tobramycin alone and (2) with gentamicin, tobramycin, and a steroid-were evaluated. All of the animals exhibited ultimately the same amount of corneal inflammation and corneal scarring. In the group receiving the antibiotic-steroid combination, the corneal lesions healed more slowly.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

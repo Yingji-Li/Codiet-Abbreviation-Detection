@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15064709",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15064709/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "15064709",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Aurora B -TACC1 protein complex in cytokinesis. Taxins are a family of centrosomal proteins important for the regulation of mitosis and microtubule dynamics. Cytokinesis, the last step of M phase, is essential for chromosomal integrity and cell division. It is highly regulated and involves a reorganization of microtubules and actin filaments. We show here that TACC1 localizes diffusely to the midzone spindle in anaphase and strongly to the midbody during cytokinesis, indicating a possible involvement of this protein in the exit of M phase. TACC1 also relocalizes to the nucleolus in interphase. We demonstrate that TACC1 and the mitotic kinase Aurora B belong to the same complex during cytokinesis. We further show that Aurora B knocked down by RNA-mediated interference prevents the formation of the midbody - and consequently affects TACC1 localization at this site - and leads to abnormal cell division and multinucleated cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6792239",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6792239/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6792239",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Sonography for diagnosis and follow-up of neonatal adrenal hemorrhage.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 71,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Neonatal adrenal hemorrhage was diagnosed by ultrasound as an echo-free mass superior to downward displaced normal kidneys in three newborns. In one, the adrenal hemorrhage was bilateral. Fine needle aspiration was performed to confirm the diagnosis in one case. The babies were followed-up until adrenal calcifications were seen on ultrasound as linear echoes with posterior acoustic shadowing. These calcifications were confirmed by plain films. It is suggested that the diagnosis of neonatal adrenal hemorrhage should be based on ultrasound and on one initial intravenous urogram. Follow-up examinations should be restricted to ultrasound and plain films. In doubtful cases fine needle aspiration can be added for confirmation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

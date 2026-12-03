@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12533139",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12533139/",
+    "dataset": "ALICE",
+    "journal": "Archives of facial plastic surgery",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12533139",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Radiofrequency cartilage reshaping: efficacy, biophysical measurements, and tissue viability.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 94,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVES: To assess the feasibility of reshaping cartilage using radiofrequency (RF) heating, and to examine the effects of this process on tissue biophysical properties (optical and thermal) and cellular viability. METHODS: Mechanically deformed porcine septal cartilage was reshaped using 2 RF-generating devices. We performed dynamic measurements of tissue thermal and optical properties while heating cartilage with one of these devices. Cellular viability was assessed immediately and 7 days after treatment. RESULTS: A characteristic change in the diffuse transmittance of light through the cartilage occurred during heating. Change in transmittance has been shown to accompany the onset of stress relaxation in cartilage. Peak radiometric surface temperature during heating was 88.6 degrees C. Specimens retained their user-specified curved shape for the observed period of 14 days. Chondrocyte viability in RF-heated tissue was 19% and 14% of that in untreated control specimens at days 0 and 7 after treatment, respectively. CONCLUSIONS: Radiofrequency heating has been shown to effectively reshape cartilage while maintaining cellular viability, illustrating a novel application for a widely used technology.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

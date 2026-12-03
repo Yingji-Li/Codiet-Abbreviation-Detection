@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9872316",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9872316/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9872316",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Heterodimerization is required for the formation of a functional GABA(B) receptor [see comments]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 97,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "GABA (gamma-aminobutyric acid) is the main inhibitory neurotransmitter in the mammalian central nervous system, where it exerts its effects through ionotropic (GABA(A/C)) receptors to produce fast synaptic inhibition and metabotropic (GABA(B)) receptors to produce slow, prolonged inhibitory signals. The gene encoding a GABA(B) receptor (GABA(B)R1) has been cloned; however, when expressed in mammalian cells this receptor is retained as an immature glycoprotein on intracellular membranes and exhibits low affinity for agonists compared with the endogenous receptor on brain membranes. Here we report the cloning of a complementary DNA encoding a new subtype of the GABAB receptor (GABA(B)R2), which we identified by mining expressed-sequence-tag databases. Yeast two-hybrid screening showed that this new GABA(B)R2-receptor subtype forms heterodimers with GABA(B)R1 through an interaction at their intracellular carboxy-terminal tails. Upon expression with GABA(B)R2 in HEK293T cells, GABA(B)R1 is terminally glycosylated and expressed at the cell surface. Co-expression of the two receptors produces a fully functional GABA(B) receptor at the cell surface; this receptor binds GABA with a high affinity equivalent to that of the endogenous brain receptor. These results indicate that, in vivo, functional brain GABA(B) receptors may be heterodimers composed of GABA(B)R1 and GABA(B)R2.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

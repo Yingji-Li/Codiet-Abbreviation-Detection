@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12535155",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12535155/",
+    "dataset": "ALICE",
+    "journal": "Journal of neuroendocrinology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12535155",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Bisphenol A increases progesterone receptor immunoreactivity in the hypothalamus in a dose-dependent manner and affects sexual behaviour in adult ovariectomized rats.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 167,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Recently, we reported that bisphenol A (BPA), an endocrine disrupter, increased progesterone receptor (PR) mRNA in the preoptic area (POA) in adult ovariectomized rats. In the present study, we examined whether BPA also induced expression of PR proteins in both the POA and the ventromedial hypothalamic nucleus (VMH), and whether those proteins were involved in the induction of sexual behaviour. Two weeks after ovariectomy, rats received a subcutaneous (s.c.) injection of BPA, 17 beta-oestradiol or vehicle. Twenty-four hours after the injection, the rats were killed and their tissues were examined by immunocytochemistry. Some rats that received a s.c. injection of BPA, E2 or vehicle alone on the day before were injected with progesterone at 15.00 h and examined for sexual behaviour 5-7 h later. As expected, injection of 10 microg E2 significantly increased the number of PR immunoreactive cells in both the POA and the VMH compared to the number after injection of vehicle alone. In both the POA and the VMH, injection of BPA at a dose of 10 mg also significantly increased the number of PR immunoreactive cells compared to the number after injection of sesame oil alone. Furthermore, BPA induced a dose-dependent increase in the number of PR immunoreactive cells in both the POA and the VMH, demonstrating that the number of PR cells was significantly increased by as little as 100 microg of BPA. Ovariectomized (OVX) rats that were primed with 10 mg of BPA, followed by 1 mg of progesterone, displayed mainly rejection behaviour, but not lordosis as typically observed in OVX rats primed with E2 followed by progesterone. The present study suggests that BPA influences reproductive functions, including sexual behaviour even in adulthood, by altering the PR system in the hypothalamus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

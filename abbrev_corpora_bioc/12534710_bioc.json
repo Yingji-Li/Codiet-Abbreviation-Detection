@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12534710",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12534710/",
+    "dataset": "ALICE",
+    "journal": "Artificial organs",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12534710",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Progress in the control system of the undulation pump total artificial heart.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 78,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The undulation pump total artificial heart (UPTAH) is a small implantable total artificial heart. As the UPTAH generates outflow and inflow at the same time, control of the UPTAH is very difficult. Therefore suitable control methods specifically for the UPTAH should be established. Various motor control, left-right flow balance control, and physiological control methods were examined and tried for the UPTAH control in this study. The control system is divided into seven categories. It has a hierarchical structure and all control modes work at the same time. The UPTAH with the newly developed control method has been implanted into the chest cavities of 48 goats. Until now, six goats survived for more than one month, including 63 days in the longest case. The good condition of the UPTAH implanted animal could be maintained with the newly developed control scheme, consisting of the 1/R control and several other additional controls.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

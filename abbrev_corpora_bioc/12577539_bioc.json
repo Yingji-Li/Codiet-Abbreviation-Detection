@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12577539",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12577539/",
+    "dataset": "ALICE",
+    "journal": "Rozhledy v chirurgii : mesicnik Ceskoslovenske chirurgicke spolecnosti",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12577539",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Major vascular injuries in laparoscopic operations].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 54,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The authors present three case-histories of major vascular injuries during laparoscopic operations. Subsequently they discuss causes and possible prevention of these rare but serious complications.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

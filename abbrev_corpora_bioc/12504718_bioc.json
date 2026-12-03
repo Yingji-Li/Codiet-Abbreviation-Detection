@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12504718",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12504718/",
+    "dataset": "ALICE",
+    "journal": "American journal of ophthalmology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12504718",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Resolution of diabetic cystoid macular edema associated with spontaneous vitreofoveal separation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 98,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "PURPOSE: To report spontaneous resolution of diabetic cystoid macular edema (CME) associated with spontaneous vitreofoveal separation. DESIGN: Interventional case series. METHODS: Optical coherence tomography (OCT) was performed on three eyes of three diabetic patients with CME before and after vitreofoveal separation. RESULTS: In all three eyes, OCT showed cystic changes at the fovea with a slightly detached posterior hyaloid, which remained attached to the optic disk and the fovea. After spontaneous separation of the hyaloid at the fovea, there was resolution of the cystic cavities and restoration of the foveal depression. CONCLUSIONS: In some eyes of diabetic patients, CME is caused by a vitreous traction. Resolution of CME may occur after spontaneous vitreofoveal separation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11051047",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11051047/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11051047",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "c-Jun targets amino terminus of androgen receptor in regulating androgen-responsive transcription.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 99,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The human androgen receptor (hAR) is a member of the nuclear receptor superfamily and functions as a ligand-inducible transcription factor. We have previously proposed that c-Jun mediates the transcriptional activity of this receptor. The modular nature of hAR was used in this study to generate several fusions with the heterologous DNA-binding domain of the yeast transcription factor GAL4 in an attempt to identify the c-Jun-responsive domains within the receptor. Our results suggest that the target of c-Jun action is the amino terminus (AB region) of the receptor and that hAR amino acids 502-521 are critical for the c-Jun response. Additionally, amino acids 503-555 were shown to harbor an autonomous transactivation that is stimulated by c-Jun. Furthermore, we demonstrated that transcription intermediary factor-2 (TIF-2), a coactivator that acts on the activation function-2, stimulates the full-length hAR. These results suggest that c-Jun and TIF-2 can work together as coactivators on the hAR by targeting distinct portions of the receptor.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

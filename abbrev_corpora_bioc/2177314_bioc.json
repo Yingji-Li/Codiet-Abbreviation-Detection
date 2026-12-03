@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2177314",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2177314/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2177314",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Non-A, non-B hepatitis: hepatitis C]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 38,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Non-A, non-B hepatitis (NANB), whether following the transfusion of blood products or occurring sporadically without percutaneous exposure, is complicated in approximately 50% of cases by the development of chronic hepatitis. Emerging as a consistent observation is the insidious progression of such cases of chronic NANB hepatitis to cirrhosis. Among patients with chronic NANB hepatitis followed for up to 10 years, cirrhosis is demonstrable in 20%. In May, 1988, the identification of the agent of NANB hepatitis was described by Houghton and colleagues of the Chiron Corporation. Hepatitis C, a 10,000 nucleotide single-stranded RNA virus with properties similar to those of flavivirus, was identified by developing a cDNA library from the genetic material in a chimpanzee inoculum of high infectivity and locating a clone which elaborated a virus-specific protein. Serologic evidence for HCV infection can be detected in 60-90% of cases of transfusion-associated hepatitis and 50% of cases of sporadic NANB hepatitis. Antibody to HCV (anti-HCV) can be detected in 30% of chronic hepatitis B, in 10-46% of alcoholic cirrhosis, in 40-70% of cases of hepatocellular carcinoma HBsAg negative and in 0-83% of patients with auto-immune chronic active hepatitis. Assays for HCV antigen will require technology more sensitive such than current immunoassays, such as the polymerase chain reaction. The introduction into blood banks of a screening test for anti-HCV is expected to reduce the risk of transfusion-associated NANB hepatitis and is highly recommended.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

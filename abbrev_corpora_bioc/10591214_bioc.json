@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10591214",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10591214/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10591214",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Purification and cloning of amyloid precursor protein beta-secretase from human brain. Proteolytic processing of the amyloid precursor protein (APP) generates amyloid beta (Abeta) peptide, which is thought to be causal for the pathology and subsequent cognitive decline in Alzheimer's disease. Cleavage by beta-secretase at the amino terminus of the Abeta peptide sequence, between residues 671 and 672 of APP, leads to the generation and extracellular release of beta-cleaved soluble APP, and a corresponding cell-associated carboxy-terminal fragment. Cleavage of the C-terminal fragment by gamma-secretase(s) leads to the formation of Abeta. The pathogenic mutation K670M671-->N670L671 at the beta-secretase cleavage site in APP, which was discovered in a Swedish family with familial Alzheimer's disease, leads to increased beta-secretase cleavage of the mutant substrate. Here we describe a membrane-bound enzyme activity that cleaves full-length APP at the beta-secretase cleavage site, and find it to be the predominant beta-cleavage activity in human brain. We have purified this enzyme activity to homogeneity from human brain using a new substrate analogue inhibitor of the enzyme activity, and show that the purified enzyme has all the properties predicted for beta-secretase. Cloning and expression of the enzyme reveals that human brain beta-secretase is a new membrane-bound aspartic proteinase.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10449901",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10449901/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10449901",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A novel human gene, encoding a potential membrane protein conserved from yeast to man, is strongly expressed in testis and cancer cell lines. We have characterized a novel human gene (C14orf1) which codes for a polypeptide homologous to the yeast protein Yer044c. Both the human and yeast proteins are predicted to be highly basic and to present several potential, evolutionarily conserved, transmembrane domains. C14orf1 mRNA was found to be particularly abundant in the adult testis and in several cancer cell lines. The gene maps to chromosome band 14q24. Further investigations should be performed to understand the role of C14orf1 in the testis and the significance of its strong expression in the cell lines studied here.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10580157",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10580157/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10580157",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Gene organization and sequence of the region containing the ribosomal protein genes RPL13A and RPS11 in the human genome and conserved features in the mouse genome. We have determined the organization and sequence of the region containing two ribosomal protein (rp) genes in the human and mouse genomes. The two genes, human RPL13A and RPS11, and mouse Rpl13a and Rps11, are tandemly located in both genomes with an interval of only 4.6kb in the case of the human genes and 1.6kb in the case of the mouse genes. The human RPL13A and RPS11 are 4236bp and 3254bp in length and comprise eight and five exons respectively, whereas the mouse Rps11 is 1951bp long and has five exons. Structural comparison of these genes, including previously reported mouse Rpl13a, revealed a significant conservation of sequences in the promoter regions. Although most rp genes are dispersed throughout the human genome, the conserved features and adjacent localization indicate possible coordinate transcription of the two genes. Furthermore, we have found that four small nucleolar RNA (snoRNA) genes are located in the introns of the two rp genes, both human and mouse. U32, U33, and U34 snoRNAs are encoded in introns 2, 4, and 5 of RPL13A respectively, and U35 in the sixth intron of RPL13A and the third intron of RPS11. The same organization of these snoRNA genes was also observed in the case of the mouse genes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

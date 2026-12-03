@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3541053",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3541053/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3541053",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Energy metabolism in demented brain.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 37,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The term dementia refers to a number of very complicated disorders of the brain with several morphological, biochemical and functional alterations. Several alterations occur in Alzheimer's disease. They include alteration in neurotransmitters related substances and changes in brain metabolic rate. Changes in metabolic activity are among the earliest and best documented of all modification reported in Alzheimer's brain. They appear to be correlate with the severity of the disease, and to be more marked in specific areas of the brain which appear to be clinically more involved. In this report will be discussed the observations on changes of cerebral glucose metabolic rate, cerebral oxygen consumption, cerebral blood flow reported in vivo in demented patients. The observations of changes in energy metabolism related enzymes and the relationship between these changes and those in neurotransmitters related substances will be also reviewed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

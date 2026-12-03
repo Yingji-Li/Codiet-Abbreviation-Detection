@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12570386",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12570386/",
+    "dataset": "ALICE",
+    "journal": "Journal of medicinal chemistry",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12570386",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Synthesis, structure-activity relationship, and evaluation of SR141716 analogues: development of central cannabinoid receptor ligands with lower lipophilicity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 160,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Exploration of the central CB1 cannabinoid receptors using positron emission tomography (PET) will allow for an understanding of the pharmacological and physiological role played by these receptors in the CNS. Current tracers are highly lipophilic compounds that exhibit very high nonspecific to specific binding ratios and as a result are inapt for use in humans. We have synthesized a series of less lipophilic analogues of SR141716 to serve as potential radioligands. Binding affinities of the series and a functional electrophysiological assay of three of our compounds have been presented.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

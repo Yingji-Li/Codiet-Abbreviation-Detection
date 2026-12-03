@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10583958",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10583958/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10583958",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "An essential role for BLNK in human B cell development. The signal transduction events that control the progenitor B cell (pro-B cell) to precursor B cell (pre-B cell) transition have not been well delineated. In evaluating patients with absent B cells, a male with a homozygous splice defect in the cytoplasmic adapter protein BLNK (B cell linker protein) was identified. Although this patient had normal numbers of pro-B cells, he had no pre-B cells or mature B cells, indicating that BLNK plays a critical role in orchestrating the pro-B cell to pre-B cell transition. The immune system and overall growth and development were otherwise normal in this patient, suggesting that BLNK function is highly specific.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

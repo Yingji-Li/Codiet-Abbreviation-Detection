@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "222084",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/222084/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "222084",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Density-dependent growth adaptation kinetics in 3T3 cell populations following sudden [Ca2+] and temperature changes. A comparison with SV40-3T3 cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 152,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Lowered extracellular [Ca2+] cause low growth rates and low stationary cell densities in 3T3 cell cultures as compared to physiological [Ca2%]. Under otherwise constant conditions the extracellular [Ca2+] determines a stable stationary cell density, which can be reached by increase of net cell number or decrease of net cell number, depending on cell density at the time of [Ca2+] adjustment. SV40-3T3 cells do not show this [Ca2+] dependency. At 39 degrees C 3T3 and SV40-3T3 cell populations show an increased growth rate at low cell densities as compared to cell populations at 35 degrees C. Approaching the stationary density the growth rate of both cell sorts is reduced faster at 39 degrees C than at 35 degrees C, leading to lower stationary cell densities at 39 degrees C than at 35 degrees C. A temperature change from 39 degrees C to 35 degrees C or in the opposite direction can affect the stationary cell density of 3T3 cell populations only if applied before reduction of growth rate by density-dependent growth-inhibiting principles has taken place.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

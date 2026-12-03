@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10744032",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10744032/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10744032",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Transforming growth factor-beta1 stimulates contraction of human glioblastoma cell-mediated collagen lattice through enhanced alpha2 integrin expression.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 154,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Rapid invasiveness is a feature of the highly malignant glioblastoma tumor and is closely related to patient prognosis. The interaction between extracellular matrix (ECM) and cell surface receptors such as integrin heterodimers play a key role in the process of tumor invasion. We investigated the effects of transforming growth factor-beta1 (TGF-beta1), which is a mitogenic factor for glial cells, on integrin expression in T98G human glioblastoma cells using an in vitro model 3-dimensional collagen lattice. Exogenously applied TGF-beta1 dose-dependently enhanced collagen lattice contraction. Among the inhibitory antibodies tested against alpha integrin subunits, the anti-alpha2 antibody, P1-E6, alone prevented the enhanced contractile response by TGF-beta1, whereas any alpha integrin antibody (including P1-E6) had little effect on lattice contraction when cultured without TGF-beta1. RT-PCR analysis revealed that TGF-beta1 strongly increased alpha2 integrin transcript level. Furthermore, pretreatment with antisense phosphorothioate oligodeoxynucleotides against human alpha2 integrin using hemagglutinating virus of Japan (HVJ) liposome-mediated transfer prevented the effects of TGF-beta1 and also reduced the lattice contraction even in the absence of TGF-beta1. This data indicates that increased expression of alpha2 integrin is responsive to enhanced collagen lattice contraction by TGF-beta1. We suggest that TGF-beta1 exerts its effects on the invasive property of glioblastoma cells via upregulation of the alpha2 integrin subunit expression.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

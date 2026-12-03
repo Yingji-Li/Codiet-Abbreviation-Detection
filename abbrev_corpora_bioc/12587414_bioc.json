@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12587414",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12587414/",
+    "dataset": "ALICE",
+    "journal": "Revista de investigacion clinica; organo del Hospital de Enfermedades de la Nutricion",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12587414",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Accuracy and diagnostic utility of the Hospital Anxiety and Depression Scale (HAD) in a sample of obese Mexican patients].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 124,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The Hospital Anxiety and Depression Scale (HAD) have been used in Mexico in drug abusers, burned patients, older people, with renal insufficiency and high-risk pregnant women. The aim of this study was to determine reproducibility and accuracy of the questionnaire in a sample of obese subjects. A group of 75 obese patients (BMI > 27) without diabetes mellitus were invited to participated in the study. Diagnosis of anxiety or depression was made by an structured interview based on the DSM-IV criteria, and they were requested to complete the HAD. All subjects were randomized for the manoeuvre sequence. Sensibility specificity, positive predictive value and negative value, and unweighted kappa coefficient (for concordance) were calculated for the two procedures. The questionnaire reproducibility was assessed buy test-retest with other 25 independent subjects. Internal validity was estimated by alpha Cronbach, Guttman and intraclass correlation coefficients. Mean age was 39.7 +/- 11.5 years and BMI 39.1 +/- 9.6. The best cut off point for anxiety was 8 points (Kappa 0.68) and for depression 7 points (Kappa 0.73). Mean age for test-retest was 39.2 +/- 14.5 years and BMI 45.3 +/- 14.6. The alpha-Cronbach was 0.84 for the first tes. and 0.86 for the second. Intraclass coefficient correlation was 0.946. The HAD is applicable for obese subjects, it is reproducible and concordant with a structured interview.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

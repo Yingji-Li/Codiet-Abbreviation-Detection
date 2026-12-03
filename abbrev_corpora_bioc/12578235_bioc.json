@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12578235",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12578235/",
+    "dataset": "ALICE",
+    "journal": "Developmental medicine and child neurology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12578235",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Motor, cognitive, and behavioural disorders in children born very preterm.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 75,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Children born preterm have been shown to exhibit poor motor function and behaviour that is associated with school failure in the presence of average intelligence. A geographically determined cohort of two-hundred and eighty preterm children (151 males, 129 females) born before 32 weeks' gestation and attending mainstream schools were examined at 7 to 8 years of age together with 210 (112 males, 98 females) age- and sex-matched control participants were tested for motor, cognitive, and behavioural problems. Tests applied were the Movement Assessment Battery for Children (MABC), Clinical Observations of Motor and Postural Skills (COMPS), Developmental Test of Visual-Motor Integration (VMI), Wechsler Intelligence Scale for Children, and Connors' Teacher Rating Scale for attention-deficit-hyperactivity disorder (ADHD). Control children scored significantly better than the preterm group on all motor, cognitive, and behavioural measures. The lowest birthweight and most preterm individuals tended to score the lowest. Motor impairment was diagnosed in 86 (30.7%) of the preterm group and 14 (6.7%) of the control children using the MABC; 97 (42.7%) and 18 (10.2%) using the COMPS; and 68 (24.3%) and 17 (8.1%) respectively using the VMI. Each test of motor function identified different children with disability, although 23 preterm children were identified as having motor disability by all three tests. Preterm children were more likely to have signs of inattention and impulsivity and have a diagnosis of ADHD. Minor motor disabilities persist in survivors of preterm birth despite improvements in care and are not confined to the smallest or most preterm infants. They may exist independently of cognitive and behavioural deficits, although they often co-exist. The condition is heterogeneous and may require more than one test to identify all children with potential learning problems.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

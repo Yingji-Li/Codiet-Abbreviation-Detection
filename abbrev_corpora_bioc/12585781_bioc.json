@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12585781",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12585781/",
+    "dataset": "ALICE",
+    "journal": "Biological research for nursing",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12585781",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Effects of exercise on bone density, balance, and self-efficacy in older women.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 80,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The effects of weighted vest walking and strength-training exercises on bone mineral density (BMD), balance, strength, and self-efficacy were tested in older women. Eighteen women, age 69.2 +/- 3.5 years, were randomly assigned to an exercise group (EG) (n = 9), or a sedentary control group (CG) (n = 9). The EG participated in 32 weeks (three 1-h sessions/week) of supervised strength training and walking, stair climbing, and balance exercises while wearing weighted vests. The CG did not exercise. All women took Ca2+ and vitamin D during the study period. Measures included 1) BMD of the hip and lumbar spine measured by dual-energy X-ray absorptiometry, 2) strength, 3) balance, and 4) scores on a self-efficacy instrument. The EG had significant improvements in bone density of the femoral neck and balance and a significant weight loss (P < 0.05). There were no changes in self-efficacy in either group.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

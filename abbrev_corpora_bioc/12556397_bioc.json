@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12556397",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12556397/",
+    "dataset": "ALICE",
+    "journal": "Investigative ophthalmology & visual science",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12556397",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Impaired killing of HCMV-infected retinal pigment epithelial cells by anti-pp65 CD8(+) cytotoxic T cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 106,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "PURPOSE: Host defense against infection by human cytomegalovirus (HCMV) is ensured in great part by cytotoxic CD8(+) T lymphocytes (CTLs) directed against the tegument protein pp65. The hyperimmediate release of incoming pp65 into the major histocompatibility complex (MHC) class I pathway after fusion of the virus with the cell membrane provides a very early mechanism of defense. In retinal pigment epithelial (RPE) cells HCMV is known to enter through endocytosis. This study was conducted to determine whether this means of penetration into the cells would allow the virus to elude immune surveillance. METHODS: Infection of RPE cells with HCMV AD169 was performed for 6 hours, 48 hours, and 8 days. Expression of intracellular pp65 in RPE cells and in the astrocytoma reference cell line U373MG was evaluated by flow cytometry, fluorescence microscopy, and Western blot analysis. Killing of both HCMV-infected cell lines by HLA-A2-restricted CD8(+) CTLs directed against pp65 was monitored by (51)Cr-release assays. RESULTS: RPE cells were not lysed by CTLs directed against incoming pp65, contrary to U373MG. Moreover, both cell lines were not killed by anti-pp65 CTLs later after infection, because of the MHC class-I-downregulating effect of HCMV unique short (US2-11) proteins. CONCLUSIONS: In RPE cells, both HCMV entry through endocytosis and the immunosuppressive effect of US proteins could allow the virus to evade immune surveillance at any stage of infection, which could promote viral spreading within the retina.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

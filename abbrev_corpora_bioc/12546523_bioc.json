@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12546523",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12546523/",
+    "dataset": "ALICE",
+    "journal": "Acta oncologica (Stockholm, Sweden)",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12546523",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Focus on the individual--quality of life assessments in oncology.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 66,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In this review we investigate how assessments of quality of life (QoL) can be used in daily clinical practice. The focus is on individualized QoL assessments, but computerized-adaptive testing and interpretation of QoL scores are also considered. Quality of life (QoL) measurements have been used relatively infrequently in clinical practice, although individualized care planning and follow-up based on QoL information may lead to better outcomes of treatment and informed and autonomous decision-making by patients. A recent approach in assessing QoL is by individualized measures, which tap QoL as defined by the individual patient. Individualized QoL instruments, such as the Schedule for the Evaluation of Individual Quality of Life (SEIQoL) and the Patient-Generated Index (PGI), have obvious appeal for use in clinical practice, since they incorporate topics of greatest concern to the individual patient, while also capturing their ratings and weightings. However, before general use in daily clinical practice can be recommended, some aspects of these instruments require further research, particularly issues concerning reliability, feasibility, interpretation and effectiveness.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

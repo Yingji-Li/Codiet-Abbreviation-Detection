@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11877432",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11877432/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11877432",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Crystal structure of Thermotoga maritima 0065, a member of the IclR transcriptional factor family.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 99,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Members of the IclR family of transcription regulators modulate signal-dependent expression of genes involved in carbon metabolism in bacteria and archaea. The Thermotoga maritima TM0065 gene codes for a protein (TM-IclR) that is homologous to the IclR family. We have determined the crystal structure of TM-IclR at 2.2 A resolution using MAD phasing and synchrotron radiation. The protein is composed of two domains: the N-terminal DNA-binding domain contains the winged helix-turn-helix motif, and the C-terminal presumed regulatory domain is involved in binding signal molecule. In a proposed signal-binding site, a bound Zn(2+) ion was found. In the crystal, TM-IclR forms a dimer through interactions between DNA-binding domains. In the dimer, the DNA-binding domains are 2-fold related, but the dimer is asymmetric with respect to the orientation of signal-binding domains. Crystal packing analysis showed that TM-IclR dimers form a tetramer through interactions exclusively by signal-binding domains. A model is proposed for binding of IclR-like factors to DNA, and it suggests that signal-dependent transcription regulation is accomplished by affecting an oligomerization state of IclR and therefore its affinity for DNA target.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

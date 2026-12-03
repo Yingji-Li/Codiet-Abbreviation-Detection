@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10364457",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10364457/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10364457",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification of eukaryotic parvulin homologues: a new subfamily of peptidylprolyl cis-trans isomerases. We report here the existence of a subfamily of eukaryotic parvulin proteins that have strong sequence homology with E. coli parvulin, but lack the WW domain found in previously described eukarytoic parvulins. We hence term members of this subfamily EPVH (eukaryotic parvulin homologue). We describe the characterisation of hEPVH (human eukaryotic parvulin homologue). Immunogold labelling transmission electron microscopy reveals that hEPVH is preferentially localised in the mitochondrial matrix. The homology of hEPVH with its prokaryotic ancestor supports the hypothesis that this protein may have a mitochondrial function. An essential role in this organelle may explain the need for a high degree of conservation of this protein between distantly related species.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

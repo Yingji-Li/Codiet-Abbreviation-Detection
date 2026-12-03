@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "17511001",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/17511001/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "17511001",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "RNA interference tolerates 2'-fluoro modifications at the Argonaute2 cleavage site.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 84,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Short interfering RNA (siRNA) molecules with good gene-silencing properties are needed for drug development based on RNA interference (RNAi). An initial step in RNAi is the activation of the RNA-induced silencing complex RISC, which requires degradation of the sense strand of the siRNA duplex. Although various chemical modifications have been introduced to the antisense strand, modifications to the Argonaute2 (Ago2) cleavage site in the sense strand have, so far, not been described in detail.In this work, novel 2'-F-purine modifications were introduced to siRNAs, and their biological efficacies were tested in cells stably expressing human tartrate-resistant acid phosphatase (TRACP). A validated siRNA that contains both purine and pyrimidine nucleotides at the putative Ago2 cleavage site was chemically modified to contain all possible combinations of 2'-fluorinated 2'-deoxypurines and/or 2'-deoxypyrimidines in the antisense and/or sense strands. The capacity of 2'-F-modified siRNAs to knock down their target mRNA and protein was studied, together with monitoring siRNA toxicity. All 2'-F-modified siRNAs resulted in target knockdown at nanomolar concentrations, despite their high thermal stability. These experiments provide the first evidence that RISC activation not only allows 2'-F modifications at the sense-strand cleavage site, but also increase the biological efficacy of modified siRNAs in vitro.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

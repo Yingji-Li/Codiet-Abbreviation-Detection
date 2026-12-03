@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12568936",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12568936/",
+    "dataset": "ALICE",
+    "journal": "Biophysical chemistry",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12568936",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Assembly of EcoKI DNA methyltransferase requires the C-terminal region of the HsdM modification subunit.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 105,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The methyltransferase component of type I DNA restriction and modification systems comprises three subunits, one DNA sequence specificity subunit and two DNA modification subunits. Limited proteolysis of the EcoKI methyltransferase shows that a 55-kDa N-terminal fragment of the 59-kDa modification subunit is resistant to degradation. We have purified this fragment and determined by mass spectrometry that proteolysis removes 43 or 44 amino acids from the C-terminus. The fragment fails to interact with the other subunits even though it still possesses secondary and tertiary structure and the ability to bind the S-adenosylmethionine cofactor. We conclude that the C-terminal region of the modification subunit of EcoKI is essential for the assembly of the EcoKI methyltransferase.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

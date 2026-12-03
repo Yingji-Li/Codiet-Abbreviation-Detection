@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12519784",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12519784/",
+    "dataset": "ALICE",
+    "journal": "The Journal of biological chemistry",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12519784",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Onset of carbon catabolite repression in Aspergillus nidulans. Parallel involvement of hexokinase and glucokinase in sugar signaling.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 134,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The role of hexose phosphorylating enzymes in the signaling of carbon catabolite repression was investigated in the filamentous fungus Aspergillus nidulans. A d-fructose non-utilizing, hexokinase-deficient (hxkA1, formerly designated frA1) strain was utilized to obtain new mutants lacking either glucokinase (glkA4) or both hexose kinases (hxkA1/glkA4). d-Glucose and d-fructose phosphorylation is completely abolished in the double mutant, which consequently cannot grow on either sugar. The glucokinase single mutant exhibits no nutritional deficiencies. Three repressible diagnostic systems, ethanol utilization (alcA and alcR genes), xylan degradation (xlnA), and acetate catabolism (facA), were analyzed in these hexose kinase mutants at the transcript level. Transcriptional repression by d-glucose is fully retained in the two single kinase mutants, whereas the hexokinase mutant is partially derepressed for d-fructose. Thus, hexokinase A and glucokinase A compensate each other for carbon catabolite repression by d-glucose in the single mutants. In contrast, both d-glucose and d-fructose repression are severely impaired for all three diagnostic systems in the double mutant. Unlike the situation in Saccharomyces cerevisiae, the hexose phosphorylating enzymes play parallel roles in glucose repression in A. nidulans.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

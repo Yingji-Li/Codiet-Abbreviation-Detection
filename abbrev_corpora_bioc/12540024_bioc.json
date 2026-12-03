@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12540024",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12540024/",
+    "dataset": "ALICE",
+    "journal": "International journal of gastrointestinal cancer",
+    "year": "2001"
+  },
+  "documents": [
+    {
+      "id": "12540024",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Phase I study of concomitant gemcitabine and IMRT for patients with unresectable adenocarcinoma of the pancreatic head.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 120,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "PURPOSE: We hypothesized that dynamic intensity-modulated radiotherapy (IMRT) would protect normal tissues enough to allow the escalation of either the gemcitabine or radiotherapy dose in unresectable pancreatic cancer patients. METHODS AND MATERIALS: The trial was designed to build on a previous phase I trial that determined the maximum tolerated dose (MTD) of gemcitabine (350 mg/m2) with concurrent radiotherapy (30 Gy/10 fractions). Only patients with unresectable disease based on established criteria were eligible. The plan was to alternate escalating the radiation dose by 3 Gy and the gemcitabine dose by 50 mg/m2. The starting dose of gemcitabine was 350 mg/m2 and 33 Gy/11 fractions of IMRT to the regional lymphatics and primary disease. The NCI Common Toxicity Criteria were used for dose-limiting toxicity (DLT). RESULTS: All three patients in the first cohort treated suffered DLT. Therefore, a second cohort of patients received a lower gemcitabine dose (250 mg/m2). Both patients treated at this dose level experienced DLT. The DLTs were all due to myelosuppression and upper gastrointestinal toxicity. All patients required a gemcitabine dose reduction. Also, four patients required hospital admission for supportive care, while the fifth died of an unrelated cause shortly after completing therapy. The trial was then closed due to excessive toxicity. CONCLUSION: Hypofractionated dynamic IMRT to the primary site and regional lymphatics did not permit escalation of either the radiation or gemcitabine dose. Dynamic IMRT requires further investigation before it can be applied to toxic combinations of chemotherapy and radiation in the upper abdomen.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

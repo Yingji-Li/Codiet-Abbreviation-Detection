@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12564294",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12564294/",
+    "dataset": "ALICE",
+    "journal": "Nederlands tijdschrift voor geneeskunde",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12564294",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Diagnostic image (120). A neonate with fever and a rash. Gianotti-Crosti-syndrome].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 85,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A 14-month-old boy presented with fever and an itching papulous skin eruption. Based on the clinical presentation and the histopathologic findings in the skin biopsy, the diagnosis of Gianotti-Crosti syndrome was made.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

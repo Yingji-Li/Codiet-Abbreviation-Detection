@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10770938",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10770938/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10770938",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In mouse alpha -methylacyl-CoA racemase, the same gene product is simultaneously located in mitochondria and peroxisomes. alpha-Methylacyl-CoA racemase, an enzyme of the bile acid biosynthesis and branched chain fatty acid degradation pathway, was studied at the protein, cDNA, and genomic levels in mouse liver. Immunoelectron microscopy and subcellular fractionation located racemase to mitochondria and peroxisomes. The enzymes were purified from both organelles with immunoaffinity chromatography. The isolated proteins were of the same size, with identical N-terminal amino acid sequences, and the existence of additional proteins with alpha-methylacyl-CoA racemase activity was excluded. A racemase gene of about 15 kilobases was isolated. Southern blot analysis and chromosomal localization showed that only one racemase gene is present, on chromosome 15, region 15B1. The putative initial ATG in the racemase gene was preceded by a functional promotor as shown with the luciferase reporter gene assay. The corresponding cDNAs were isolated from rat and mouse liver. The recombinant rat protein was overexpressed in active form in Pichia pastoris. The presented data suggest that the polypeptide encoded by the racemase gene can alternatively be targeted to peroxisomes or mitochondria without modifications. It is concluded that the noncleavable N-terminal sequence of the polypeptide acts as a weak mitochondrial and that the C-terminal sequence acts as a peroxisomal targeting signal.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

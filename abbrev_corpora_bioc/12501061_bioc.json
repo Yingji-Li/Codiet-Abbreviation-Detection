@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12501061",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12501061/",
+    "dataset": "ALICE",
+    "journal": "American journal of obstetrics and gynecology",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12501061",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Estradiol suppresses vascular monocyte chemotactic protein-1 expression during early atherogenesis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 100,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: This study was undertaken to determine whether estrogen down-regulates vascular monocyte chemotactic protein-1 expression during the development of atherosclerosis in vivo and to identify the cellular localization of monocyte chemotactic protein-1 expression under baseline conditions and in response to atherogenic stimuli. STUDY DESIGN: Female, homozygous low-density lipoprotein-receptor-deficient mice (n = 68) in a C57BL/6 background underwent ovariectomy, were implanted subcutaneously with 17beta-estradiol or placebo pellets, and were changed to a high cholesterol (1.25%) diet. Thereafter, four mice from each group were killed weekly for 8 weeks, and their aortae were frozen for immunohistochemical analysis. The lipid deposition was identified by Sudan black B staining. Monocyte chemotactic protein-1 expression was detected with a rabbit anti-mice monocyte chemotactic protein-1 antibody, and semiquantitative analysis was performed. RESULTS: Consistent with previous reports, estradiol resulted in diminished vascular lipid deposition (22% +/- 7% vs 15% +/- 6% at 8 weeks of gestation, P <.05). We found that the inhibition of lipid deposition in aortae of animals that were treated with estrogen is associated with a concomitant down-regulation of monocyte chemotactic protein-1 immunoreactivity in aortic endothelial and smooth muscle cells (P <.05). Serum total cholesterol concentrations did not differ between the two treatment groups, which suggests a direct effect of estradiol on the aorta. CONCLUSION: Our findings suggest that one of the mechanisms by which estrogen down-regulates atherogenesis is by the suppression of vascular monocyte chemotactic protein-1 expression, which leads to decreased macrophage recruitment to the arterial wall early in the process.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

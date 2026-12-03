@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12592665",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12592665/",
+    "dataset": "ALICE",
+    "journal": "Free radical research",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12592665",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Oxidative stress, mitochondrial dysfunction, and epilepsy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 59,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Epilepsy is a common and heterogeneous neurological disorder arising from biochemical and molecular events that are incompletely understood. To effectively manage epilepsies, it is important to understand the mechanisms underlying both seizure-induced brain damage as well as seizure initiation. Oxidative stress is emerging as a mechanism that may play an important role in the etiology of seizure-induced neuronal death. Conversely, epileptic seizures are a common occurrence in mitochondrial diseases arising from defects in oxidative phosphorylation. This review focuses on the emerging role of oxidative stress and mitochondrial dysfunction both as a consequence and cause of epileptic seizures.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

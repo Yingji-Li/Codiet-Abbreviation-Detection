@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10556287",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10556287/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10556287",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Two murine and human homologs of mab-21, a cell fate determination gene involved in Caenorhabditis elegans neural development. We report the cloning and genetic characterization of one human and two murine homologs of the mab-21 cell fate specification gene. mab-21 participates in the formation of sensory organs in the male nematode tail, and is essential for other developmental functions elsewhere in the Caenorhabditis elegans embryo. The expanding mab-21 gene family, which is strikingly conserved in evolution, includes two putative Drosophila members. The two mammalian genes, encoding 41 kDa nuclear basic proteins, are expressed in partially overlapping territories in the embryonic brain, eye and limbs, as well as in neural crest derivatives. Recent genetic data implicating mab-21 as a downstream target of TGF-beta signaling, together with the distribution of mab-21 transcripts in the mouse embryo, propose these novel genes as relevant factors in various aspects of vertebrate neural development.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

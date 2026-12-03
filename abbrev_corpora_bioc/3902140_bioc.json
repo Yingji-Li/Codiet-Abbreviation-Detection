@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3902140",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3902140/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3902140",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Hidradenitis suppurativa--a clinical review.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 45,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A retrospective review of 72 patients suffering from hidradenitis suppurativa treated surgically in one plastic surgery unit has been carried out. Treatment of the axilla by excision and suture was found to result in a high rate (54%) of reoperation for recurrence at the same site when compared to the groups treated by either excision and split skin grafting (13%) or excision and local flap cover (19%). It is recommended that axillary hidradenitis suppurativa is best treated surgically by excision of the affected skin and split skin grafting of the resultant defect.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

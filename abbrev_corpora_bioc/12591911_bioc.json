@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12591911",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12591911/",
+    "dataset": "ALICE",
+    "journal": "The Journal of cell biology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12591911",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Is all of the endoplasmic reticulum created equal? The effects of the heterogeneous distribution of endoplasmic reticulum Ca2+-handling proteins.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 146,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The endoplasmic reticulum is a heterogeneous compartment with respect to the distribution of its Ca2+-handling proteins, namely the Ca2+-binding proteins, the Ca2+ pumps and the Ca2+ release channels. The nonuniform distribution of these proteins may explain the functional heterogeneity of the endoplasmic reticulum, such as the generation of spatially complex Ca2+ signals, Ca2+ homeostasis, and protein folding and quality control.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

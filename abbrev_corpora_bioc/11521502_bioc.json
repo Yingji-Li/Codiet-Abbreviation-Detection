@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11521502",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11521502/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11521502",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Differences in inflammatory responses and cytotoxicity in RAW264.7 macrophages induced by Streptomyces Anulatus grown on different building materials.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 151,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Streptomyces anulatus, an indicator microbe of mold in buildings, was grown on different building materials in order to study the impact of growth conditions on the ability of the spores of this microbe to induce toxicity and inflammatory responses. The microbes were grown for 2 months on sterilized and unsterilized wood, chipboard, concrete, plaster board and mineral wool in tight glass vessels under humid conditions. The highest microbial spore concentration was detected on the sterilized mineral wool followed by the sterilized plaster board and the unsterilized mineral wool. Mouse RAW264.7 macrophages were exposed in vitro for 24 h to the spores of S. anulatus and the production of the inflammatory mediators, nitric oxide (NO), tumor necrosis factor alpha (TNF alpha), interleukin-6 (IL-6), interleukin-10 (IL-10) and cytotoxicity, were measured. The dose equivalent to 5 x 10(5) spores/ml of medium was used to compare the different materials. The most intense production of NO (11.6 microM), TNF alpha (560 pg/ml) and IL-6 (2800 pg/ml) in macrophages was induced by the spores grown on sterilized plaster board. They also caused the greatest loss of cell viability (39%). The spores grown on sterilized concrete induced significant production of NO (1.5 microM) and decreased cell viability (22%), and the spores grown on unsterilized and sterilized mineral wool increased production of NO (4.1 microM and 0.8 microM, respectively). The spores did not stimulate production of the anti-inflammatory cytokine IL-10. These results indicate that the ability of S. anulatus to induce inflammatory responses and cytotoxicity in macrophages is dependent on the growth conditions provided by different building materials.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

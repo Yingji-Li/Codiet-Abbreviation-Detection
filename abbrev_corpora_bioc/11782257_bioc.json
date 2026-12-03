@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11782257",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11782257/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11782257",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The rhesus model of Lyme neuroborreliosis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 43,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Similarity of pathology and disease progression make the non-human primate (NHP) model of Lyme neuroborreliosis appropriate and valuable. In the NHP model of Lyme neuroborreliosis, spirochetal density in the nervous system and other tissues has been measured by polymerase chain reaction and correlated to anti-Borrelia burgdorferi antibody in the serum and cerebrospinal fluid and to inflammation in tissues. Despite the demonstrable presence of Borrelia burgdorferi, the causative agent of Lyme borreliosis, only minor inflammation of the central nervous system occurs, though inflammation can be demonstrated in other tissues. Infected animals also develop anti-Borrelia burgdorferi antibody in the serum, although increased amplitude of antibody is not predictive of higher levels of infection. The NHP model continues to provide important insight into the disease process in humans.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

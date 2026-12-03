@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2440068",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2440068/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2440068",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Effects of deoxycorticosterone acetate on the electrical properties of rat large intestine: segmental differences.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 115,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The functional heterogeneity of different segments of the rat large intestine was investigated by means of transepithelial potential difference (PD), short-circuit current (Isc) and transepithelial resistance (Rt) measurements in control rats and after deoxycorticosterone acetate (DOCA) pretreatment. Rt and PD were low in caecum and proximal colon but higher in the distal colon and rectum. Isc was highest in the distal colon, lower in the caecum, proximal colon, and rectum. None of the electrical properties was sensitive to amiloride in control conditions. DOCA increased PD and Isc in the caecum, distal colon and rectum but had no effect in the proximal colon. The increase of the Isc after DOCA in the distal colon and rectum was reached by induction of the amiloride-sensitive Isc associated with reduction of the amiloride-insensitive Isc. The effect of DOCA could be completely prevented by concurrent spironolactone treatment. The results suggest that the epithelia of the proximal parts of the large intestine are \"leaky\" whereas those of the distal colon and rectum are relatively \"tight\". It is concluded that there is a marked quantitative and qualitative segmental heterogeneity along the rat large intestine.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

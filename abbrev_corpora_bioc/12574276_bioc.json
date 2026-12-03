@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12574276",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12574276/",
+    "dataset": "ALICE",
+    "journal": "Journal of clinical microbiology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12574276",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Evaluation of neuraminidase enzyme assays using different substrates to measure susceptibility of influenza virus clinical isolates to neuraminidase inhibitors: report of the neuraminidase inhibitor susceptibility network.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 223,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The increasing use of influenza virus neuraminidase (NA) inhibitors (NIs) necessitates the development of reliable methods for assessing the NI susceptibility of clinical isolates. We evaluated three NA inhibition assays against a panel of five clinical isolates each of influenza virus A/H1N1, A/H3N2, and B strains and four viruses with a defined resistance genotype (R292K, H274Y, R152K, and E119V). For fluorometric enzyme assay (FA) 1 (FA-1), 2'-(4-methylumbelliferyl)-alpha-D-N-acetylneuraminic acid (MUNANA) at 100 microM was used as the substrate, with pretitration of the virus input. For FA-2, MUNANA at 200 microM was used as the substrate, with a fixed 1:10 dilution of input virus. For the chemiluminescence (CL) assay, the 1,2-dioxetane derivative of sialic acid at 100 microM was used as the substrate, with pretitration of the virus. Four different operators repeated the assays several times in a blinded fashion with both zanamivir and oseltamivir carboxylate (GS4071) to determine intra- and interassay variations. Mean 50% inhibitory concentration (IC(50)) values were lower and generally less variable with the CL assay. FA-1 displayed greater variation than the CL assay or FA-2 and the highest IC(50) values with zanamivir; FA-2 showed the highest values with oseltamivir, particularly for influenza virus B, and was more variable with zanamivir than was the CL assay. All three assays detected 40-fold or greater changes in IC(50) values for the resistant viruses with at least one drug. Mixing experiments, whereby increasing fractions (0, 20, 40, 60, 80, and 100%) of NA from a known NI-resistant virus were mixed with the corresponding NI-sensitive parental NA, indicated that the resolution of IC(50) values was clearer with the CL assay than with FA-2 for two of the resistant variants (R152K and E119V). The FA and CL methods were reliable for the detection of NI resistance, but all assays have certain limitations. Based on reproducibility, ease of automation, time required for the assay, and greater sensitivity, the CL assay was selected for future susceptibility testing of influenza virus isolates circulating globally.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

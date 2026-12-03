@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8622780",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8622780/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8622780",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Increased proteolytic activity in lymphocytes from patients with early onset Alzheimer's disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 98,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The levels of calpains (m-calpain and mu-calpain) in peripheral blood lymphocytes from patients with Alzheimer's disease were determined via Western blotting. The Ca-dependent proteolytic activity and the calpastatin activity were estimated using incubation with exogenous substrate. Evidence was obtained for an increased Ca-dependent proteolytic activity in lymphocytes from patients with early onset Alzheimer's disease. There was also an increased level of membrane-bound mu-calpain in this group of patients. The observed changes may be caused by a general dysregulation of Ca homeostasis in peripheral cells of early onset Alzheimer victims.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

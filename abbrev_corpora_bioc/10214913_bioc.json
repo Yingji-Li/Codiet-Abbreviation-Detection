@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10214913",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10214913/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10214913",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The role of homologous recombination processes in the repair of severe forms of DNA damage in mammalian cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 111,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The role of homologous recombination processes in the repair of severe forms of DNA damage is reviewed, with particular attention to the functions of members of the recA/RAD51 family of genes. In the yeast Saccharomyces cerevisiae, several of the gene products involved in homologous recombination repair (HRR) have been studied in detail, and a picture is beginning to emerge of the repair mechanism for DNA double-strand breaks. Knowledge is fragmentary for other eukaryotic organisms and for other types of DNA damage. In mammalian cells, while it has been known for some years that HRR occurs, the relative importance of the process in repairing DNA damage is unknown and very few of the gene products involved have been identified. Very recently, a number of RAD51-like genes have been identified in mammals, either through cloning genes complementing cell lines sensitive to DNA-damaging agents (XRCC2, XRCC3), or through homology searches (RAD51L1, RAD51L2, RAD51L3). As yet the role of these genes and their possible functions are speculative, although the combination of sequence conservation and gene expression patterns suggest that they function in HRR pathways.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

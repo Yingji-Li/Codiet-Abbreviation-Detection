@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12519571",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12519571/",
+    "dataset": "ALICE",
+    "journal": "The Cochrane database of systematic reviews",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12519571",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Prophylactic antibiotic administration in pregnancy to prevent infectious morbidity and mortality.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 99,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: Some previous studies suggested that prophylactic antibiotics given during pregnancy improved maternal and perinatal outcomes, some did not show any benefit and some even reported adverse effects. OBJECTIVES: To determine the effect of prophylactic antibiotics during second and third trimester of pregnancy on maternal and perinatal outcomes. SEARCH STRATEGY: The Cochrane Pregnancy and Childbirth Group trials register (April 2002), the Cochrane Controlled Trials Register (The Cochrane Library, Issue 1, 2002) and reference lists of articles were searched. SELECTION CRITERIA: Randomized controlled trials comparing prophylactic antibiotic treatment with placebo or no treatment for women in the second or third trimester of pregnancy before labour. DATA COLLECTION AND ANALYSIS: Trial quality assessment and data extraction were done by the reviewers. MAIN RESULTS: There were six randomized controlled trials which recruited 2184 women to detect the effect of prophylactic antibiotic administration in the second or third trimester on pregnancy outcomes. Antibiotic prophylaxis in unselected pregnant women reduced the risk of prelabour rupture of membranes (Peto odds ratio (OR) 0.32, 95% confidence interval (CI) 0.14 to 0.73). In women with a previous preterm birth there was a risk reduction in low birth weight (OR 0.48, 95% CI 0.27 to 0.84) and postpartum endometritis (OR 0.46, 95% CI 0.24 to 0.89). There was a risk reduction in preterm delivery (OR 0.48, 95% CI 0.28 to 0.81) in pregnant women with a previous preterm birth associated with bacterial vaginosis (BV) during the current pregnancy but there was no risk reduction in pregnant women with previous preterm birth without BV during pregnancy (OR 1.06, 95% CI 0.68 to 1.64). However, vaginal antibiotic prophylaxis during pregnancy did not prevent infectious pregnancy outcomes and there is a possibility of adverse effects such as neonatal sepsis (OR 8.07, 95% CI 1.36 to 47.77). REVIEWER'S CONCLUSIONS: Antibiotic prophylaxis given during the second or third trimester of pregnancy reduces the risk of prelabour rupture of the membranes when given routinely to pregnant women. Beneficial effects on birth weight and the risk of postpartum endometritis were seen for high risk women.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

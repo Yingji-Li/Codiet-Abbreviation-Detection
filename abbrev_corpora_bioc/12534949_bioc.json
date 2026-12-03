@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12534949",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12534949/",
+    "dataset": "ALICE",
+    "journal": "Immunology and cell biology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12534949",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Maturation of dendritic cells with lipopeptides that represent vaccine candidates for hepatitis C virus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 105,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The ability of antigens to elicit immune responses depends upon their initial recognition, uptake, processing and presentation by dendritic cells. This fact has been recognized by many workers and dendritic cells are now regarded as natural 'adjuvants' in the business of vaccine design. One way of persuading dendritic cells to become interested in foreign material is to decorate it with lipid moieties found in bacteria. This approach has been used in the context of synthetic peptide-based immunogens and depending on the nature of the epitopes included, can provide highly immunogenic structures capable of eliciting antibody or cytotoxic T cell responses. In this paper we describe the results of experiments in which the stimulatory effects of peptide-based vaccine candidates on human dendritic cells are examined. Our findings indicate that lipidated structures comprising vaccine target sequences of viral origin coupled to the synthetic lipid groups of bacteria are able to induce the maturation of dendritic cells, as measured by the expression of cell surface MHC class II molecules.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

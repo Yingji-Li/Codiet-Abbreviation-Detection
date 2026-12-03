@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11945140",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11945140/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11945140",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "AMPA receptor antagonists with additional mechanisms of action: new opportunities for neuroprotective drugs?",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 109,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Ischaemic stroke of the brain accounts for about one third of all deaths in industrialized countries. Many of the patients who survive are severily impaired. Thus, there is an enormous need for pharmacotherapy for the treatment of ischaemic stroke. Why is such a treatment not available yet? Are the pathophysiological sequelae of brain ischaemia not well understood? Have there been no attempts for clinical development of neuroprotective drugs? Everyone who is engaged in stroke research knows that the opposite is true: The cellular processes occuring after brain ischaemia have been studied for a long time, and we have a thorough understanding of the cellular processes which are involved. Many compounds underwent clinical trials, but most of them failed. One hypothesis to explain this disappointing fact might be that the cellular consequences of stroke are manyfold, but that the clinically tested compounds were selective for only one molecular mechanism. The aim of this review is to give a summary of the pathophysiological mechanisms which occur during and after an ischaemic stroke, and to comment on the preclinical studies where multiple disease-related mechanisms were targeted pharmacologically. Moreover, a novel class of neuroprotective compounds, the oxadiazole derivatives, will be presented. Compounds of this chemical class target two key mechanisms which are important for the pathophysiology of stroke, namely voltage-gated sodium channels, as well as glutamate receptors of the alpha-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA) subtype.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

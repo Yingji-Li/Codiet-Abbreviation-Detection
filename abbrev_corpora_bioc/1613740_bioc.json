@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1613740",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1613740/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1613740",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "From aspirin to biologics: therapeutic implications for rheumatoid arthritis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 78,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "As effective antiinflammatory agents have been added to our armamentarium, 2 major treatment strategies for the treatment of rheumatoid arthritis have developed. The traditional pyramid strategy is based on initial, conservative measures, followed by more aggressive therapy as the disease progresses. The step-down bridge approach is an alternative, more aggressive strategy that favors earlier use of more potent agents. The longterm effects of disease modifying antirheumatic drugs (DMARD) and combination second line therapy on disease progression remain unclear. Advances in the development of more specific DMARD and in human recombinant proteins offer promising future therapies.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

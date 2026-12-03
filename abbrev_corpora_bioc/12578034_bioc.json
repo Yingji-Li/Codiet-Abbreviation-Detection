@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12578034",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12578034/",
+    "dataset": "ALICE",
+    "journal": "Journal of clinical monitoring and computing",
+    "year": "1999"
+  },
+  "documents": [
+    {
+      "id": "12578034",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Partial CO2 rebreathing cardiac output--operating principles of the NICO system.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 81,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The partial rebreathing method of cardiac output estimation is reviewed with a particular focus on its application for continuous monitoring, rebreathing and implementations and from both a historical and technical perspective. The assumptions of the method are discussed as well as the various implementations. The NICO monitor and rebreathing valve are described from a functional view. The clinical data including (a) comparisons between bolus thermodilution and continuous thermodilution in patients in the OR setting, (b) comparisons to continuous thermodilution with both the Baxter and Abbott continuous cardiac output devices and (c) comparison between different means of shunt correction are presented. Compared to conventional cardiac output methods, the partial CO2 rebreathing technique is non-invasive, can easily be automated and can provide real-time and continuous cardiac output monitoring. Taking advantage of modern sophisticated sensor and signal processing technology and integrating multiple monitored physiological variables the NICO monitor is the first commercially available cardiac output system making use of the partial rebreathing of CO2.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

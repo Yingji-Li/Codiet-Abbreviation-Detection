@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12515683",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12515683/",
+    "dataset": "ALICE",
+    "journal": "Environmental health perspectives",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12515683",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Restructuring nuclear regulations.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 35,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Nuclear regulations are a subset of social regulations (laws to control activities that may negatively impact the environment, health, and safety) that concern control of ionizing radiation from radiation-producing equipment and from radioactive materials. The impressive safety record among nuclear technologies is due, in no small part, to the work of radiation safety professionals and to a protection system that has kept pace with the rapid technologic advancements in electric power generation, engineering, and medicine. The price of success, however, has led to a regulatory organization and philosophy characterized by complexity, confusion, public fear, and increasing economic costs. Over the past 20 years, regulatory costs in the nuclear sector have increased more than 250% in constant 1995 U.S. dollars. Costs of regulatory compliance can be reduced sharply, particularly when health and environmental benefits of risk reduction are questionable. Three key regulatory areas should be closely examined and modified to improve regulatory effectiveness and efficiency: a) radiation protection should be changed from a risk-based to dose-based system; b) the U.S. government should adopt the modern metric system (International System of Units), and radiation quantities and units should be simplified to facilitate international communication and public understanding; and c) a single, independent office is needed to coordinate nuclear regulations established by U.S. federal agencies and departments.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

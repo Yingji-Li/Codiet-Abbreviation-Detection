@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12528590",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12528590/",
+    "dataset": "ALICE",
+    "journal": "The British journal of general practice : the journal of the Royal College of General Practitioners",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12528590",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The relationship between consultation length, process and outcomes in general practice: a systematic review.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 109,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The aim of the study was to examine differences in consultation process and health outcomes between primary care physicians who consult at different rates. A systematic review of observational studies was carried out, restricted to English language journal papers reporting original research or systematic reviews. Qualitative analysis with narrative overview of methodology and key results was undertaken, using MEDLINE (1966 to 1999), EMBASE (1981 to 1999), and the NHS National Research Register. Secondary references from this search were also considered for inclusion. Main outcome measures were objectively measured process or healthcare outcomes. Thirteen papers, describing ten studies, were identified. There were consistent differences in several elements of process and outcome between general practitioners (GPs) who consult at different rates. Although average consultation length may be a marker of other doctor attributes, the evidence suggests that patients seeking help from a doctor who spends more time with them are more likely to have a consultation that includes important elements of care.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

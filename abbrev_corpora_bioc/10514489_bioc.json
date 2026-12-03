@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10514489",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10514489/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10514489",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Purification, molecular cloning, and expression of a human stratum corneum trypsin-like serine protease with possible function in desquamation. A new human 33-kDa serine protease was purified from human epidermis, and its cDNA was cloned from a keratinocyte library, from mRNA from a human keratinocyte line (HaCat) and from mRNA from human skin. Polyclonal antibodies specific for the new protein detected three groups of proteins in partially purified extracts of cornified eptihelium of human plantar skin. The three components are proposed to correspond to proenzyme, active enzyme, and proteolytically modified active enzyme. After N-deglycosylation, there was a decrease in apparent molecular mass of all detected components. Expression of the cloned cDNA in a eukaryotic virus-derived system yielded a recombinant protein that could be converted to an active protease by treatment with trypsin. Polymerase chain reaction analyses of cDNA from a number of human tissues showed high expression of the new enzyme in the skin and low expression in brain, placenta, and kidney. Homology searches yielded the highest score for porcine enamel matrix protease (55% amino acid sequence homology). High scores were also obtained for human and mouse neuropsin and for human stratum corneum chymotryptic enzyme. The function of this new protease, tentatively named stratum corneum tryptic enzyme, may be related to stratum corneum turnover and desquamation in the epidermis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

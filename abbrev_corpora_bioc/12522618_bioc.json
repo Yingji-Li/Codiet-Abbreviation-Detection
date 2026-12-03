@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12522618",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12522618/",
+    "dataset": "ALICE",
+    "journal": "European radiology",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12522618",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Serial MR imaging studies in enlarged endolymphatic duct and sac syndrome.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 75,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Large vestibular aqueduct syndrome (LVAS) is a congenital disorder characterized by progressive or fluctuating sensorineural hearing loss of unknown etiology. Serial MR examinations were performed before and after the development of hearing loss in two patients with LVAS. The signal and volume of the enlarged endolymphatic sac (EES) vary even in ears with stable hearing. In ears with fluctuating hearing, changes in EES signals were observed in only one of two patients. The finding that the EES volume and signal intensity vary dynamically independently of hearing is important for future research into the pathophysiology of hearing loss in this syndrome.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

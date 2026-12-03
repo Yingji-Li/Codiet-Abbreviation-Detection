@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2117555",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2117555/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2117555",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Change in alpha-ketoglutarate dehydrogenase cooperative properties due to dihydrolipoate and NADH.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 99,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Reducing 2 SH-groups of KGD by dihydrolipoate leads to cooperativity in substrate binding. Cooperative properties of KGD in the KGD complex are modulated by NADH. Physiological significance of these observations is discussed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

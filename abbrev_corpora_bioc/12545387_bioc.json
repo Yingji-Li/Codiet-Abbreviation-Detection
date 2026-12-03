@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12545387",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12545387/",
+    "dataset": "ALICE",
+    "journal": "Journal of industrial microbiology & biotechnology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12545387",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Evaluation of Kluyveromyces marxianus as a source of yeast autolysates.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 72,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cells of Kluyveromyces marxianus FII 510700 and Saccharomyces cerevisiae CBS 1907 were autolysed in phosphate buffer, pH 4.5, for a maximum of 10 days to compare chemical changes that occur in the carbohydrate, protein, amino acid and nucleic acid content. Approximately 2.2-3% carbohydrate, 9.5-12% protein, 0.6-1.0% DNA and 6-7% RNA were recovered in the autolysates. The main amino acids were beta-alanine, phenylalanine, cysteine, methionine, glutamic acid and isoleucine. No significant differences in the yeast autolysates of K. marxianus and S. cerevisiae were observed. Consequently, K. marxianus produced from lactose-based media has potential as a source of yeast autolysates used in the food industry.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

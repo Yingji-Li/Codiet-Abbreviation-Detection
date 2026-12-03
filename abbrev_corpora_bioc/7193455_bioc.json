@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7193455",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7193455/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7193455",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A comparison of the relationships between progestin receptors and oestrogen receptors in neural and non-neural target tissues of the rat during the oestrous cycle.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 164,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Similar cyclic changes in the content of nuclear oestrogen receptor occurred in the hypothalamus, cerebral cortex, uterus and pituitary during the oestrous cycle. The relationship of the unoccupied to the total nuclear oestrogen receptor at each phase was similar in all these tissues. However, cyclic changes in the content of the cytosol progestin receptor occurred only in the uterus and pituitary (where they paralleled changes in the nuclear oestrogen receptor), but not in the hypothalamus or cerebral cortex.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

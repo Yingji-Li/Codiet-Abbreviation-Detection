@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12592931",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12592931/",
+    "dataset": "ALICE",
+    "journal": "Berliner und Munchener tierarztliche Wochenschrift",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12592931",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Occurrence of Salmonellae in retail raw chicken products in Ethiopia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 70,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A cross-sectional study was undertaken to determine the presence and prevalence of salmonellae in retail raw chicken meat and giblets (gizzard and liver) in supermarkets in Addis Ababa (Ethiopia). A total of 301 samples (244 chicken meat, 32 gizzards and 25 livers) were collected from 22 randomly selected supermarkets and examined for the presence of Salmonella. For the isolation and identification of salmonellae, the technique recommended by the International Organization for Standardization (ISO 6579, 1998) was used. Salmonellae were detected from 54 (17.9%) of the 301 samples examined. Chicken meat and giblet samples in 68.2% (15/22) of the supermarkets were contaminated with salmonellae. The contamination level of Salmonella was higher in chicken giblets as compared to chicken meat, which were respectively 12.3%, 53.1% and 28.0% in chicken meat, gizzard and liver samples. Out of the 54 Salmonella isolates, nine different serotypes were identified: Salmonella Braenderup (31.5%), S. Anatum (25.9%), S. Saintpaul (14.8%), S. Uganda (11.1%), S. Haifa, S. Group B, S. Rough form and S. Typhimurium (each 3.7%) and S. Virchow (1.8%). The high level of Salmonella contamination of chicken meat and giblets observed in the present study indicated the need in an improvement in the microbiological quality of retail chicken in Ethiopia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

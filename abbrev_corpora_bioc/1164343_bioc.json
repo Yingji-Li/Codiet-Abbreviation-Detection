@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1164343",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1164343/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1164343",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Medical aspects of supersonic travel.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 38,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "During the 1950s, military aircraft in France and the United Kingdom developed along almost identical lines in that supersonic fighters were developed together with delta-plan research aircraft capable of speeds twice the speed of sound (Mach 2). At the end of the decade, discussions between the British Aircraft Corp. (BAC) and Sub-Aviation of France (SUD) resulted in suggested designs for a supersonic transport (SST) aircraft. With official backing from both governments, the Anglo-French Concorde Agreement was signed in 1962. At first, the development costs were estimated to be between 150 and 170 million, the costs to be equally divided between both nations. The total costs for research and development are now expected to exceed 1065 million!",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12590774",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12590774/",
+    "dataset": "ALICE",
+    "journal": "Proceedings. Biological sciences",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12590774",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Copulatory courtship signals male genetic quality in cucumber beetles.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 71,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In the spotted cucumber beetle, Diabrotica undecimpunctata howardi (Coleoptera: Chrysomelidae), males court females during copulation by stroking them with their antennae. Stroking occurs exclusively during the first stages of copulation, after a male has penetrated a female's vaginal duct but before he is allowed access to her bursa copulatrix. Females accept the spermatophore of fast-stroking males and reject those of slow-stroking males by relaxing or constricting muscles distorting the vaginal duct. Here, we measure the repeatability of stroking behaviour within males, examine the effect of losing one antenna on male attractiveness and test whether such female control results in direct phenotypic benefits for the discriminating female or indirect genetic benefits that appear in her offspring. We also use a half-sibling design to quantify the variance and heritability of stroking speed and endurance. Female beetles were paired with a male that was known to stroke either quickly or slowly. No difference was found in the resulting fecundity or egg-hatching rate of the females, or in the survivorship, development rate, size, age at first reproduction or fecundity of their offspring indicating that no direct benefits are gained by discriminating among males on the basis of stroking speed. There were, however, good-genes benefits for the mates of fast-stroking males. Offspring of fast-stroking fathers were also fast strokers and were more likely to be accepted as mates than offspring of slow-stroking fathers. There was substantial variance among sires in stroking speed and endurance and the heritability of each trait was high. The antennal stroking rate was highly repeatable in successive mating attempts and males with only one antenna were not accepted as mates. The repeatability within males, variability between males and heritability between generations of copulatory stroking combine to provide females with a reliable and honest signal of the genetic quality of courting males.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

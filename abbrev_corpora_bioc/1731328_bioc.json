@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1731328",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1731328/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "1731328",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning and antisense oligodeoxynucleotide inhibition of a human homolog of cdc2 required in hematopoiesis. Mechanisms triggering the commitment of pluripotent bone marrow stem cells to differentiated lineages such as mononuclear macrophages or multinucleated megakaryocytes are still unknown, although several lines of evidence suggested correlation between cholinergic signaling and hematopoietic differentiation. We now present cloning of a cDNA coding for CHED (cholinesterase-related cell division controller), a human homolog of the Schizosaccharomyces pombe cell division cycle 2 (cdc2)-like kinases, universal controllers of the mitotic cell cycle. Library screening, RNA blot hybridization, and direct PCR amplification of cDNA reverse-transcribed from cellular mRNA revealed that CHED mRNA is expressed in multiple tissues, including bone marrow. The CHED protein includes the consensus ATP binding and phosphorylation domains characteristic of kinases, displays 34-42% identically aligned amino acid residues with other cdc2-related kinases, and is considerably longer at its amino and carboxyl termini. An antisense oligodeoxynucleotide designed to interrupt CHED's expression (AS-CHED) significantly reduced the ratio between CHED mRNA and actin mRNA within 1 hr of its addition to cultures, a reduction that persisted for 4 days. AS-CHED treatment selectively inhibited megakaryocyte development in murine bone marrow cultures but did not prevent other hematopoietic pathways, as evidenced by increasing numbers of mononuclear cells. An oligodeoxynucleotide blocking production of the acetylcholine-hydrolyzing enzyme, butyrylcholinesterase, displayed a similar inhibition of megakaryocytopoiesis. In contrast, an oligodeoxynucleotide blocking production of the human 2Hs cdc2 homolog interfered with production of the human 2Hs cdc2 homolog interfered with cellular proliferation without altering the cell-type composition of these cultures. Therefore, these findings strengthen the link between cholinergic signaling and cell division control in hematopoiesis and implicate both CHED and cholinesterases in this differentiation process.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

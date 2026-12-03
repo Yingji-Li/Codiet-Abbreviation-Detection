@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12513500",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12513500/",
+    "dataset": "ALICE",
+    "journal": "Physical review. E, Statistical, nonlinear, and soft matter physics",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12513500",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Antiferroelectric liquid-crystal mixture without smectic layer shrinkage at the direct Sm-A*-Sm-C(*)(a) transition.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 116,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We report results of x-ray, optic, electro-optic, and dielectric investigations on an antiferroelectric liquid-crystal mixture exhibiting a direct second-order phase transition between the Sm-A* and Sm-C(*)(a) phases with virtually no shrinkage in the smectic layer spacing. The birefringence measurements and texture observations suggest that the phase transition follows the diffuse cone model of Adrian de Vries, which explains the constant layer spacing. The antiferroelectric nature of the tilted phase is verified by the presence of twin polarization reversal peaks in the current response and by the absence of strong absorptions in the dielectric spectrum. The threshold for switching this phase to the synclinic, ferroelectric state is sharp and occurs at a very low voltage.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

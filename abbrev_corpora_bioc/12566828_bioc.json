@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12566828",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12566828/",
+    "dataset": "ALICE",
+    "journal": "Skin pharmacology and applied skin physiology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12566828",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Peripheral sensory neuropathy associated with short-term oral acitretin therapy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 81,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A 57-year-old female patient with widespread chronic plaque psoriasis and a 32-year-old male patient with severe oral lichen planus are reported, who developed sensory symptoms in the extremities 3 and 4 months after the onset of oral acitretin therapy, respectively. Both patients showed clinical and electrophysiological evidence of a sensory peripheral neuropathy, which completely resolved 2 and 2.5 years after discontinuation of oral acitretin administration, respectively.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

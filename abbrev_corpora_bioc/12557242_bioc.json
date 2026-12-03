@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12557242",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12557242/",
+    "dataset": "ALICE",
+    "journal": "Phytotherapy research : PTR",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12557242",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Hypoglycaemic effect of Opuntia lindheimeri Englem in a diabetic pig model.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 76,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The hypoglycaemic activity of Opuntia lindheimeri Englem. was investigated in non-diabetic (control pigs) and streptozotocin-induced diabetic pigs using an enteral (oral) route of administration. Following the administration of O. lindheimeri extract (0, 250 or 500 mg/kg body weight), blood glucose concentrations in control pigs fluctuated around initial baseline concentrations, but were not consistently affected by either the dose of O. lindheimeri or by the time following administration. In contrast, administration of O. lindheimeri extract to STZ-treated pigs resulted in both a dose- (p < 0.001) and time-dependent (p < 0.001) decrease in blood glucose concentrations. The hypoglycaemic effect of the extract was apparent within 1 h of administration, with maximal effects occurring at 4 h after administration. These results confirm the hypoglycaemic effect of O. lindheimeri extract in a diabetic pig model. In addition, given the physiological similarities of the pig to humans, this model will be of tremendous use in assessing the long-term effects of Opuntia administration on the secondary problems associated with diabetes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

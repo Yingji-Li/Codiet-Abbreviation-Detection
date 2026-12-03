@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "17190441",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/17190441/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "17190441",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Hyrtiazepine, an azepino-indole-type alkaloid from the Red Sea marine sponge Hyrtios erectus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 94,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Biological and chemical investigations of the methanolic crude extract of the Red Sea marine sponge Hyrtios erectus led to the isolation of a novel azepino-indole-type alkaloid named hyrtiazepine (2) and 5-hydroxy-1H-indole-3-carboxylic acid methyl ester (3), together with the known metabolites hyrtiosulawesine (1), 5-hydroxyindole-3-carbaldehyde (4), hyrtiosin A (5), and hyrtiosin B (6). Their structures were elucidated on the basis of mass spectrometry and detailed 2D NMR spectroscopic data. Hyrtiosulawesine (1) displayed a significant antiphospholipase A2 activity with an IC50 value of 14 microM in a fluorometric assay using Crotalus adamanteus venom phospholipase A2.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

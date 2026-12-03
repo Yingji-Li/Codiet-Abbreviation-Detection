@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12552565",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12552565/",
+    "dataset": "ALICE",
+    "journal": "Human mutation",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12552565",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Mutations in the CACNA1F and NYX genes in British CSNBX families.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 66,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "X-linked congenital stationary night blindness (CSNBX) is a genetically and phenotypically heterogeneous non-progressive disorder, characterised by impaired night vision but grossly normal retinal appearance. Other more variable features include reduction in visual acuity, myopia, nystagmus and strabismus. Genetic mapping studies by other groups, and our own studies of British patients, identified key recombination events indicating the presence of at least 2 disease genes on Xp11. Two causative genes (CACNA1F and NYX) for CSNBX have now been identified through positional cloning strategies. In this report, we present the results of comprehensive mutation screening in 14 CSNBX families, three with mutations in the CACNA1F gene and 10 with mutations in the NYX gene. In one family we failed to identify the mutation after testing RP2, RPGR, NYX and CACNA1F. NYX gene mutations are a more frequent cause of CSNBX, although there is evidence for founder mutations. Our report of patient population mutation screening for both CSNBX genes, and our exclusion of RP2 and RGPR, indicates that mutations in CACNA1F and NYX are likely to account for all CSNBX.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

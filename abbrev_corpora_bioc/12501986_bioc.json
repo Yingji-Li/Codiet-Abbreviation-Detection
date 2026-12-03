@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12501986",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12501986/",
+    "dataset": "ALICE",
+    "journal": "The Journal of the American Osteopathic Association",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12501986",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Physician-pharmacist collaboration: a millennial paradigm to reduce medication errors.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 87,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The Institute of Medicine has reported that medication errors cause an estimated 7000 deaths annually. Additionally, drug-related adverse events increase the risk of mortality by 1.88, with approximately 27% of reported adverse drug events attributed to negligence. As the healthcare system is faced with the challenge of reducing medication errors and adverse drug events, one viable solution may be to increase physician-pharmacist collaboration. According to the recent literature, increasing physicianpharmacist collaboration may result in a reduction in total drug morbidity and mortality.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

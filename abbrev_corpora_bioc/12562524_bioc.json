@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12562524",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12562524/",
+    "dataset": "ALICE",
+    "journal": "Journal of neurochemistry",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12562524",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Regulation of alpha-synuclein by bFGF in cultured ventral midbrain dopaminergic neurons.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 89,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Alpha-synuclein is a neuronal protein that is implicated in the control of synaptic vesicle function and in Parkinson's disease (PD). Consequently, alterations of alpha-synuclein levels may play a role in neurotransmission and in PD pathogenesis. However, the factors that regulate alpha-synuclein levels are unknown. Growth factors mediate neurotrophic and plasticity effects in CNS neurons, and may play a role in disease states. Here we examine the regulation of alpha-synuclein levels in primary CNS neurons, with particular emphasis on dopaminergic neurons. E18 rat cortical neurons and dopaminergic neurons of E14 rat ventral midbrain showed an induction of alpha-synuclein protein levels with maturation in culture. Application of basic Fibroblast growth factor (bFGF) promoted alpha-synuclein expression selectively within dopaminergic, and not GABAergic or cortical neurons. This induction was blocked by actinomycin D, but not by inhibition of bFGF-induced glial proliferation. alpha-Synuclein levels were not altered by glial-derived neurotrophic factor (GDNF), or by apoptotic stimuli. We conclude that bFGF promotes alpha-synuclein expression in cultured ventral midbrain dopaminergic neurons through a direct transcriptional effect. These results suggest that distinct growth factors may thus mediate plasticity responses or influence disease states in ventral midbrain dopaminergic neurons.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12568344",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12568344/",
+    "dataset": "ALICE",
+    "journal": "Cellular and molecular life sciences : CMLS",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12568344",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Susceptibility of recombinant porcine endogenous retrovirus reverse transcriptase to nucleoside and non-nucleoside inhibitors.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 127,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Transplantation of organs, tissues or cells from pigs to humans could be a potential solution to the shortage of human organs for transplantation. Porcine endogenous retroviruses (PERVs) remain a major safety concern for porcine xenotransplantation. Thus, finding drugs that could be used as virological prophylaxis (or therapy) against PERV replication would be desirable. One of the most effective ways to block retroviral multiplication is to inhibit the enzyme reverse transcriptase (RT) which catalyzes the reverse transcription of viral RNA to proviral double-stranded DNA. We report here the cloning and expression of PERV RT and its susceptibility to several inhibitors. Our data demonstrate PERV susceptibility in vitro to the triphosphorylated nucleoside analog of zidovudine (AZT) and to ddGTP and to a lesser extent to ddTTP but almost no susceptibility to the non-nucleoside RT inhibitors tested.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

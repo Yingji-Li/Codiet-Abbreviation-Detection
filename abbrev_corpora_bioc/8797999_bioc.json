@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8797999",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8797999/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8797999",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Ultra-high-speed MR imaging.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Conventional magnetic resonance imaging (MRI) has been shown to provide excellent morphological images of the body organs, particularly structures undergoing little physiologic motion. Nevertheless, the clinical usefulness of MRI has been hampered by long acquisition times, high cost of scanning because of limited patient throughput, and image artifacts due to patient motion. With recent technical developments, several ultrafast scanning techniques capable of acquiring images in a breath-hold now find their introduction into clinical use. The system improvements are potentially useful for a vast range of applications hitherto not accessible to MR imaging. Among these are functional brain imaging, realtime imaging of cardiac motion and perfusion, fast abdominal imaging, improved MR angiography, and potentially real-time monitoring of interventional procedures. Whereas some ultrafast techniques can be performed on conventional scanners, echo-planar imaging, the fastest currently available data acquisition strategy, requires specially designed hardware. This article provides an overview of the technical advances in ultrafast MRI and discusses potential applications and the possible future impact on body scanning.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

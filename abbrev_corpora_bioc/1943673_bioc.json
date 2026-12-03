@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1943673",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1943673/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1943673",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Cardiac tagging in the rat using a DANTE sequence.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 51,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We demonstrate the application of a DANTE tagging sequence to in vivo imaging of the rat heart. This sequence generates narrow parallel tag lines in a short space of time and is combined with cardiac gating to image the heart wall at eight points throughout the cycle.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

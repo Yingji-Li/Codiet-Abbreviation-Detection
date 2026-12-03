@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11287310",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11287310/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11287310",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Lymphocyte DNA damage in bus manufacturing workers.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 52,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "To study the effect of occupational exposure, smoking, and drinking on lymphocyte DNA damage in bus manufacturing workers, 346 employees (106 women and 240 men) from six job categories (welders, mechanics, painters, and assembling, auxiliary and managerial workers) in a bus manufacturing factory in Guangzhou were included. Significant differences of tail moment among the six job categories were found (P=0.003) with adjustment for age and gender. Smoking increased tail moment significantly (3.14 (2.89-3.40) versus 2.79 microm (2.63-2.97), P=0.023). Analysis of covariance showed that occupational exposure (P=0.001) and smoking (P=0.019) had significant effect on tail moment after adjusting for all factors, whereas age and gender had no effect on DNA damage. Stratified analysis showed that painters (P=0.002), auxiliary workers (P=0.011), and mechanics (P=0.044) had larger tail moments than managerial workers after adjusting for age, gender, smoking, and drinking.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1794077",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1794077/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1794077",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Neurogenic pain syndromes and their management.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 48,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Neurogenic pain is defined as pain due to dysfunction of the peripheral or central nervous system, in the absence of nociceptor (nerve terminal) stimulation by trauma or disease. Other terms used to describe some (but not all) forms of neurogenic pain include neuropathic pain, deafferentation pain, and central pain; all these terms are subsumed into the wider expression 'neurogenic pain'. The clinical syndromes representing this type of disorder make up at least 25% of the patients attending most pain clinics. This is undoubtedly proportionately greater than its incidence in chronic pain as a whole, and is a measure of its intractability and of the therapeutic dilemma which it presents. However, neurogenic pain syndromes are much commoner than is perhaps generally recognized: when all categories are taken into account, there are probably more than 550,000 cases in the UK population of 56 million at any one time, i.e. a prevalence of about 1%.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

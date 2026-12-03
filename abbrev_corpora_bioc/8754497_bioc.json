@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8754497",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8754497/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8754497",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Transient cerebral and bone marrow ischemia in patients with atrioseptal aneurysm]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 84,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The relationship between atrioseptal aneurysm and ischemic stroke has not been clearly demonstrated. We present three patients with transient cerebrovascular events and one patient with transient medullar ischemia related with the presence of atrioseptal aneurysm. Other causes of cerebrovascular disease have been excluded. Following anticoagulation treatment all the patients remain asymptomatic.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

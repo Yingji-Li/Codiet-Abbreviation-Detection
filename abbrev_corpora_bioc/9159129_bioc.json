@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9159129",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9159129/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "9159129",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Characterization of VPS41, a gene required for vacuolar trafficking and high-affinity iron transport in yeast. Mutations in the yeast gene VPS41 give rise to poor growth on low iron medium, severe alterations in vacuolar morphology, and cause the missorting of membranous and soluble vacuolar proteins. Our studies predict that VPS41 encodes a hydrophilic protein of 992 amino acids that contains no obvious signal sequence or hydrophobic domains. The deduced Vps41p sequence contains a domain rich in glutamic and aspartic residues, as well as a domain with resemblance to a region of clathrin heavy chain. We have also identified and sequenced putative VPS41 homologues from Caenorhabditis elegans, plants, and humans. The VPS41 homologues (but not the yeast VPS41 itself) contain a conserved cysteine-rich RING-H2 zinc finger at their COOH termini. Biochemical experiments suggest that VPS41 functions in post-Golgi protein processing: the deletion mutant exhibits defective high affinity transport due to impaired Fet3p activity and also exhibits defects in the processing and sorting of multiple vacuolar hydrolases.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

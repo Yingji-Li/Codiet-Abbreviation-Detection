@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10545952",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10545952/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10545952",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Fatal infantile cardioencephalomyopathy with COX deficiency and mutations in SCO2, a COX assembly gene. Mammalian cytochrome c oxidase (COX) catalyses the transfer of reducing equivalents from cytochrome c to molecular oxygen and pumps protons across the inner mitochondrial membrane. Mitochondrial DNA (mtDNA) encodes three COX subunits (I-III) and nuclear DNA (nDNA) encodes ten. In addition, ancillary proteins are required for the correct assembly and function of COX (refs 2, 3, 4, 5, 6). Although pathogenic mutations in mtDNA-encoded COX subunits have been described, no mutations in the nDNA-encoded subunits have been uncovered in any mendelian-inherited COX deficiency disorder. In yeast, two related COX assembly genes, SCO1 and SCO2 (for synthesis of cytochrome c oxidase), enable subunits I and II to be incorporated into the holoprotein. Here we have identified mutations in the human homologue, SCO2, in three unrelated infants with a newly recognized fatal cardioencephalomyopathy and COX deficiency. Immunohistochemical studies implied that the enzymatic deficiency, which was most severe in cardiac and skeletal muscle, was due to the loss of mtDNA-encoded COX subunits. The clinical phenotype caused by mutations in human SCO2 differs from that caused by mutations in SURF1, the only other known COX assembly gene associated with a human disease, Leigh syndrome.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

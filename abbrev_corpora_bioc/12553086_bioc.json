@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12553086",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12553086/",
+    "dataset": "ALICE",
+    "journal": "Quality assurance (San Diego, Calif.)",
+    "year": "2001"
+  },
+  "documents": [
+    {
+      "id": "12553086",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Improved quality data systems through the use of standard electronic data deliverables (EDDs) and environmental data assessment software.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 138,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "One of the challenges facing professionals in the environmental arena today is the collection and assessment of large amounts of environmental analytical data. The assessment of the quality of that data is essential as multi-million dollar decisions for environmental site cleanups and/or long term monitoring efforts are made based on the analytical results. Also critical to environmental programs is the sharing and access of data across multiple data users. The ability to share data allows for better use of the limited resources available to clean up and monitor contaminated environmental sites. Standardization of electronic deliverables allows for collection of data from multiple data collectors into a single database for use by numerous data users and stakeholders on a project. This paper discusses the benefits of using a standard EDD deliverable format and use of environmental data assessment software tools to do project planning and data assessment throughout the duration of the environmental project.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

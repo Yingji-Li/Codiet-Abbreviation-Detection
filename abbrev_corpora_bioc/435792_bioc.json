@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "435792",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/435792/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "435792",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Upper gastrointestinal endoscopy: its effects on patient management.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 69,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Out of 95 patients referred for upper gastrointestinal endoscopy after a barium-meal examination, 44 underwent a change in management. Some changes were minor but in 12 patients a decision on surgery was required. Seven of these patients were among a group of 13 for whom the referring consultant would have recommended laparotomy had endoscopy not been available, while the other five were subjected to an unplanned laparotomy. These findings support the practice of performing endoscopy on patients whose symptoms are not fully explained by barium-meal examination, especially patients aged over 45. In such cases the procedure also seems to be cost-effective.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12539067",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12539067/",
+    "dataset": "ALICE",
+    "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12539067",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Chronic hepatitis C virus infection in childhood: clinical patterns and evolution in 224 white children.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 105,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The characteristics and evolution of hepatitis C virus (HCV) infection were retrospectively investigated in a study of 224 HCV RNA-seropositive white children who were consecutively recruited at 7 European centers in 1980-1998. At presentation, all patients were positive for antibodies to hepatitis C virus, 87% were asymptomatic, and 48% had alanine aminotransferase (ALT) levels that were < or =2 times the upper limit of the range considered to be normal. Of 200 children followed for 1-17.5 years (mean follow-up +/- standard deviation [SD], 6.2+/-4.7 years), only 12 (6%) achieved sustained viremia clearance and normalization of the ALT level. In 92 revised liver biopsy specimen analyses, the mean fibrosis score (+/-SD) was 1.5+/-1.3 for children <15 years of age and 2.3+/-1.2 for children > or =15 years of age (range, 0-6 years; P<.01). Pediatric HCV infection is usually mild, but few patients, especially those who are perinatally infected, clear viremia in the medium-term follow-up. Conversely, the higher rates of fibrosis observed in older patients suggest the possibility of an insidious progression of HCV-associated liver disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

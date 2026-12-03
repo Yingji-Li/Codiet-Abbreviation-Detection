@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12525364",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12525364/",
+    "dataset": "ALICE",
+    "journal": "Bulletin du cancer",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12525364",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Conservative neurosurgery].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "\"Conservative neurosurgery\" is an evident concept. Preservation of brain is by all means the goal of neurosurgical operations because there are no possibilities of compensation in case of lesion of brain parenchyma, either complete or partial. However, there is a great variability of functionnally eloquent areas in the brain; so a lesion may induce or not visible neurological deficits as function of the location of the lesion. The goal of this review article is to scan means used in neurosurgery to spare parenchymal brain, which is often called \"minimal invasive neurosurgery\" with a special interest of recent and current progress of morphological and functional imaging of the brain.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

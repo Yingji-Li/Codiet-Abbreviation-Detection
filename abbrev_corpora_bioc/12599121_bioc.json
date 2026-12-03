@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12599121",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12599121/",
+    "dataset": "ALICE",
+    "journal": "Revista de neurologia",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12599121",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Symbiosis between paediatric neurology and neuropsychology: personal experience and the current panorama].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 108,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: To show the possibilities of child neurologist and neuropsychologist to share the work on many patients with neurological and behavioral pathologies. METHOD: Child neurologists and neuropsychologists have an important work to share in the future. Every expert must know what type of disease corresponds to the knowledge acquired during the studies in the University School as well as to the functions permitted by the authorities, always thinking to get the best results to the patients, the families and the surrounding people.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

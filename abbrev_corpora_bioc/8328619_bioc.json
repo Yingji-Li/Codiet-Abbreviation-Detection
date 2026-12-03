@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8328619",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8328619/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8328619",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Nutrition and health risks in the elderly: the nutrition screening initiative.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 79,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVES. The Nutrition Screening Initiative is a national collaborative effort committed to the identification and treatment of nutritional problems in older persons. METHODS. A 14-item checklist of characteristics associated with nutritional status was administered to a random sample of Medicare beneficiaries, aged 70 years and older, in New England. Regression analysis was used to derive item weights that would predict poor nutrient intakes and low perceived health status. Sensitivity and specificity values were reviewed to define low, moderate, and high nutritional risk scores. RESULTS. A revised checklist containing 10 yes/no items was adopted. Scores of 6 or more points defined persons at high nutritional risk. Twenty-four percent of the Medicare population was estimated to be at high nutritional risk according to the checklist. Among those in the high-risk group, 56% perceived their health to be \"fair\" or \"poor\" and 38% had dietary intakes below 75% of the recommended dietary allowances for three or more nutrients. CONCLUSIONS. The Nutrition Screening Initiative Checklist is a brief, easily scored instrument that can accurately identify noninstitutionalized older persons at risk for low nutrient intake and health problems.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

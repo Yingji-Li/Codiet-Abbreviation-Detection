@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "16192138",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/16192138/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "16192138",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The limitations of \"vulnerability\" as a protection for human research participants.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 84,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Vulnerability is one of the least examined concepts in research ethics. Vulnerability was linked in the Belmont Report to questions of justice in the selection of subjects. Regulations and policy documents regarding the ethical conduct of research have focused on vulnerability in terms of limitations of the capacity to provide informed consent. Other interpretations of vulnerability have emphasized unequal power relationships between politically and economically disadvantaged groups and investigators or sponsors. So many groups are now considered to be vulnerable in the context of research, particularly international research, that the concept has lost force. In addition, classifying groups as vulnerable not only stereotypes them, but also may not reliably protect many individuals from harm. Certain individuals require ongoing protections of the kind already established in law and regulation, but attention must also be focused on characteristics of the research protocol and environment that present ethical challenges.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

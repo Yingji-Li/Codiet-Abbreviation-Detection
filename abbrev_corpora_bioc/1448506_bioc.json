@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1448506",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1448506/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1448506",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Papillary adenoma of the nipple.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 33,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Papillary adenoma of the nipple is a benign condition of the nipple that can be confused clinically with adenocarcinoma metastatic to the skin or Paget's disease. Deep biopsy of the nipple is necessary to make a histologic diagnosis. Complete excision of the nipple and the subareolar tissue is sufficient to effect a cure.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

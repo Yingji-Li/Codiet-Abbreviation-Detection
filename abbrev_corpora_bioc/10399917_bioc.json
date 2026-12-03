@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10399917",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10399917/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10399917",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "RAGE mediates a novel proinflammatory axis: a central cell surface receptor for S100/calgranulin polypeptides. S100/calgranulin polypeptides are present at sites of inflammation, likely released by inflammatory cells targeted to such loci by a range of environmental cues. We report here that receptor for AGE (RAGE) is a central cell surface receptor for EN-RAGE (extracellular newly identified RAGE-binding protein) and related members of the S100/calgranulin superfamily. Interaction of EN-RAGEs with cellular RAGE on endothelium, mononuclear phagocytes, and lymphocytes triggers cellular activation, with generation of key proinflammatory mediators. Blockade of EN-RAGE/RAGE quenches delayed-type hypersensitivity and inflammatory colitis in murine models by arresting activation of central signaling pathways and expression of inflammatory gene mediators. These data highlight a novel paradigm in inflammation and identify roles for EN-RAGEs and RAGE in chronic cellular activation and tissue injury.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

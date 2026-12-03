@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3007669",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3007669/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3007669",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Metal binding to angiotensin converting enzyme: implications for the metal binding site.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 89,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Angiotensin converting enzyme interacts with the chelator, 1,10-phenanthroline (OP) to form an OP-Zn-ACE ternary complex, which subsequently dissociates to OP-Zn and apoenzyme. The association and dissociation rate constants for the reaction OP + Zn-ACE in equilibrium OP-Zn-ACE have been determined and compared with those of known OP-metal complexes. Such constants were also used to calculate the rate constant for formation of the OP-Zn complex from OP-Zn-ACE. The rate of dissociation of zinc from ACE has been measured in the presence of EDTA (which acts only as a metal scavenger) as a function of chelator concentration, at different pH values, and with different buffers. The stability constant for the binding of zinc to apoACE log Kc = 8.2, determined by equilibrium dialysis using atomic absorption spectroscopy to assess metal concentration, is much smaller than that for Zn-carboxypeptidase A. Zn-thermolysin, or Zn-carbonic anhydrase. This weak binding is attributable to the zinc dissociation rate constant of ACE, 7.5 X 10(-3) sec-1 at pH 7.0, which is much greater than that of the other zinc metalloenzymes. These results lead to inferences regarding the metal binding site of ACE.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

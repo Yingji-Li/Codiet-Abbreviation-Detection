@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11357148",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11357148/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11357148",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Cancer epidemiology in the last century and the next decade.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 61,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "By the early 1980s, epidemiologists had identified many important causes of cancer. They had also proposed the 'multi-stage' model of cancer, although none of the hypothesized events in human carcinogenesis had then been identified. The remarkable advances in cell and molecular biology over the past two decades have transformed the scope and methods of cancer epidemiology. There have been a few new discoveries based purely on traditional methods, and many long-suspected minor risks have been estimated more precisely. But modern epidemiological studies often depend on genetic, biochemical or viral assays that had not been developed 20 years ago.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

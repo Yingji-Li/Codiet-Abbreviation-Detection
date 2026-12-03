@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10673050",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10673050/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10673050",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning, expression and characterization of a novel human Ras-related protein that is regulated by glucocorticoid hormone. Ras proteins are a family of guanine nucleotide (GDP and GTP)-binding proteins that play central roles in essential signal transduction pathways. We have isolated in a yeast two-hybrid screen a human cDNA encoding a new protein that is highly homologous (98% identical at the protein level) to mouse DexRas1, a member of the Ras superfamily. The human DexRas1 is expressed in a variety of tissues including heart, brain, placenta, lung, liver, skeletal muscle, kidney and pancreas, with the strongest expression in the heart. Using human fibrosarcoma HT-1080 cells as a model system, we show that the expression of human DexRas1 is stimulated by dexamethasone, suggesting a role of human DexRas1 in dexamethasone-induced alterations in cell morphology, growth and cell-extracellular matrix interactions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

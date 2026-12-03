@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2008212",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2008212/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "2008212",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Expression cloning of a cocaine- and antidepressant-sensitive human noradrenaline transporter. At most synapses, chemical signalling is terminated by a rapid reaccumulation of neurotransmitter into presynaptic terminals. Uptake systems for the biogenic amines are the initial site of action for therapeutic antidepressants and drugs such as cocaine and the amphetamines. We have isolated a complementary DNA clone encoding a human noradrenaline transporter. The cDNA sequence predicts a protein of 617 amino acids, with 12-13 highly hydrophobic regions compatible with membrane-spanning domains. Expression of the cDNA clone in transfected HeLa cells indicates that noradrenaline transport activity is sodium-dependent and sensitive to selective noradrenaline transport inhibitors. Transporter RNA is localized to the brainstem and the adrenal gland. The predicted protein sequence demonstrates significant amino-acid identity with the Na+/gamma-aminobutyric acid transporter, thus identifying a new gene family for neurotransmitter transporter proteins. Analysis of its structure and function may lead to structure-based drug design for the treatment of human depression and could help determine whether transporter abnormalities underlie affective disorders.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

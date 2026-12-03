@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "17369841",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/17369841/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "17369841",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Characterization of Jumping translocation breakpoint (JTB) gene product isolated as a TGF-beta1-inducible clone involved in regulation of mitochondrial function, cell growth and cell death.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 190,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Jumping translocation breakpoint (JTB) is a gene located on human chromosome 1 at q21 that suffers an unbalanced translocation in various types of cancers, and potentially encodes a transmembrane protein of unknown function. The results of cancer profiling indicated that its expression was suppressed in many cancers from different organs, implying a role in the neoplastic transformation of cells. Recently, we isolated JTB as a TGF-beta1-inducible clone by differential screening. In this study, we characterized its product and biological functions. We found that it was processed at the N-terminus and located mostly in mitochondria. When expressed in cells, JTB-induced clustering of mitochondria around the nuclear periphery and swelling of each mitochondrion. In those mitochondria, membrane potential, as monitored with a JC-1 probe, was significantly reduced. Coinciding with these changes in mitochondria, JTB retarded the growth of the cells and conferred resistance to TGF-beta1-induced apoptosis. These activities were dependent on the N-terminal processing and induced by wild-type JTB but not by a mutant resistant to cleavage. These findings raised the possibility that aberration of JTB in structure or expression induced neoplastic changes in cells through dysfunction of mitochondria leading to deregulated cell growth and/or death.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

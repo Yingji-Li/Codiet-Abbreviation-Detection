@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10588740",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10588740/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10588740",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "AF5q31, a newly identified AF4-related gene, is fused to MLL in infant acute lymphoblastic leukemia with ins(5;11)(q31;q13q23). Infant acute lymphoblastic leukemia (ALL) with MLL gene rearrangements is characterized by early pre-B phenotype (CD10(-)/CD19(+)) and poor treatment outcome. The t(4;11), creating MLL-AF4 chimeric transcripts, is the predominant 11q23 chromosome translocation in infant ALL and is associated with extremely poor prognosis as compared with other 11q23 translocations. We analyzed an infant early preB ALL with ins(5;11)(q31;q13q23) and identified the AF5q31 gene on chromosome 5q31 as a fusion partner of the MLL gene. The AF5q31 gene, which encoded a protein of 1,163 aa, was located in the vicinity of the cytokine cluster region of chromosome 5q31 and contained at least 16 exons. The AF5q31 gene was expressed in fetal heart, lung, and brain at relatively high levels and fetal liver at a low level, but the expression in these tissues decreased in adults. The AF5q31 protein was homologous to AF4-related proteins, including AF4, LAF4, and FMR2. The AF5q31 and AF4 proteins had three homologous regions, including the transactivation domain of AF4, and the breakpoint of AF5q31 was located within the region homologous to the transactivation domain of AF4. Furthermore, the clinical features of this patient with the MLL-AF5q31 fusion transcript, characterized by the early pre-B phenotype (CD10(-)/CD19(+)) and poor outcome, were similar to those of patients having MLL-AF4 chimeric transcripts. These findings suggest that AF5q31 and AF4 might define a new family particularly involved in the pathogenesis of 11q23-associated-ALL.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

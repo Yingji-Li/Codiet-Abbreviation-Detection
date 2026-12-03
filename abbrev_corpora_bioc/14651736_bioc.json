@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "14651736",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/14651736/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "14651736",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Neonatal intraventricular haemorrhage associated with maternal use of paroxetine.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 82,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Selective serotonin reuptake inhibitors (SSRIs) have been reported to inhibit serotonin uptake into platelets, resulting in decreased platelet function. We report a case of a large intraventricular haemorrhage in a 6-h-old boy, whose mother used paroxetine during pregnancy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

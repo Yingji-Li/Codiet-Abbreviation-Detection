@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12519467",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12519467/",
+    "dataset": "ALICE",
+    "journal": "The Japanese journal of physiology",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12519467",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Effects of nitric oxide inhalation on periodic breathing in awake patients with chronic heart disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 103,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: Periodic breathing, an abnormal pattern of respiration consisting of alternating hyperpnea and hypopnea, has been recognized in patients with heart failure. Although fluctuations in pulmonary blood flow have been considered as a possible cause of this type of breathing, its patho-physiological mechanisms are not fully understood. In this study, we sought to determine whether inhaled nitric oxide (NO), a selective pulmonary vasodilator, attenuates periodic breathing. METHODS: Eight cardiac patients who exhibited clear oscillatory ventilation while awake (age: 62 +/- 16 years, left ventricular ejection fraction: 48 +/- 20%) were enrolled in the study. After breathing room air (RA) for 15 min, the subjects inhaled air containing 30 ppm of NO for 15 min. Respiratory gas variables including minute ventilation (VE) were measured on a breath-by-breath basis throughout the test. RESULTS: There were no differences in VE (10.7 +/- 1.5 vs. 11.0 +/- 1.7 l/min) or among any of the other hemodynamic or respiratory gas variables studied in the control and NO tests, with the exception of the end-tidal CO(2) partial pressure (5.0 +/- 0.4 vs. 4.8 +/- 0.5%; p = 0.018). The % magnitude of oscillation (i.e., the difference between the peak and nadir of oscillating VE, divided by the mean VE) was 40.0 +/- 22.4% in RA and not influenced by inhaled NO (43.9 +/- 20.8%, p = 0.57). CONCLUSION: Inhaled NO at a concentration of 30 ppm did not attenuate periodic breathing in awake patients with mild heart failure.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

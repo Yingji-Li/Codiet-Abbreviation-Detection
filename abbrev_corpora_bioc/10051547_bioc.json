@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10051547",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10051547/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10051547",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Patterns of A2A extracellular adenosine receptor expression in different functional subsets of human peripheral T cells. Flow cytometry studies with anti-A2A receptor monoclonal antibodies. Signaling through A2A adenosine receptors (A2AR) regulates T lymphocyte expansion and modulates T cell receptor (TCR)-mediated effector functions in vitro. To understand the role of A2ARs in the regulation of immune response, we investigated the expression levels of this receptor in different functional lymphocyte subsets. Monoclonal anti-A2AR antibody was used to develop a flow cytometric assay to quantify the expression A2ARs on lymphocytes. We report that detectable levels of expression of A2ARs are much higher among T cells than B cells. More CD4(+) than CD8(+) T cells express A2ARs, but activation of T cells increases A2AR expression, predominantly in CD8(+) T cells. No significant differences were found in the proportion of A2AR+ cells between CD8(low) and CD8(high) T cells or between TCR/CD3(low) and TCR/CD3(high) T cells. Studies of T helper cell subsets (TH1 and TH2) reveal that lymphokine-producing cells are much more likely to express A2ARs than are cells that do not produce lymphokines. These results suggest that A2ARs are variably expressed on T cell subsets and may regulate cytokine production in activated T lymphocytes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

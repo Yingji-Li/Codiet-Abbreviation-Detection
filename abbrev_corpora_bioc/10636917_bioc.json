@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10636917",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10636917/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10636917",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification in vitreous and molecular cloning of opticin, a novel member of the family of leucine-rich repeat proteins of the extracellular matrix. A prominent 45-kDa component was identified by protein staining following SDS-polyacrylamide gel electrophoresis of a 4 M guanidine hydrochloride extract from bovine vitreous collagen fibrils. Peptide sequences obtained from this component were used as a basis for the cloning (from human retinal cDNA) and sequencing of a novel member of the leucine-rich repeat extracellular matrix protein family that we have named opticin. Opticin mRNA was found by reverse transcription polymerase chain reaction in ligament and skin as well as in retina. An open reading frame containing 332 amino acids was identified, the first 19 amino acids representing a signal peptide. The deduced amino acid sequence of the mature protein encodes a 35-kDa protein with a calculated isoelectric point of 5.4. The central domain of this protein consists of six B-type leucine-rich repeats. This domain is flanked by cysteine clusters including a C-terminal two-cysteine cluster containing an additional leucine-rich repeat. The N-terminal region contains a cluster of potential O-glycosylation sites, and analysis of bovine vitreous opticin demonstrated the presence of sialylated O-linked oligosaccharides substituting the core protein. Opticin shows highest protein sequence identity to epiphycan (42%) and osteoglycin (35%) and belongs to Class III of the leucine-rich repeat extracellular matrix protein family.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

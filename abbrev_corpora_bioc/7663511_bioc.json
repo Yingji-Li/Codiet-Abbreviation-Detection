@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7663511",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7663511/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "7663511",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A novel gene, Translin, encodes a recombination hotspot binding protein associated with chromosomal translocations. We have identified a novel gene, Translin, encoding a protein which specifically binds to consensus sequences at breakpoint junctions of chromosomal translocations in many cases of lymphoid malignancies. The encoded protein, Translin, is a previously undescribed type with no significant similarity to known proteins. In the native form, Translin polypeptides form a multimeric structure which is responsible for its DNA binding activity. Nuclear localization of Translin is limited to lymphoid cell lines, raising the intriguing possibility that nuclear transport of Translin is regulated in a physiologically significant way such that active nuclear transport is associated with the lymphoid specific process known as Ig/TCR gene rearrangement.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

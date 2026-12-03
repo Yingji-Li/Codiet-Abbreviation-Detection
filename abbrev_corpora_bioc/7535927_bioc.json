@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7535927",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7535927/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7535927",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Fate of a redundant gamma-globin gene in the atelid clade of New World monkeys: implications concerning fetal globin gene expression.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 134,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Conclusive evidence was provided that gamma 1, the upstream of the two linked simian gamma-globin loci (5'-gamma 1-gamma 2-3'), is a pseudogene in a major group of New World monkeys. Sequence analysis of PCR-amplified genomic fragments of predicted sizes revealed that all extant genera of the platyrrhine family Atelidae [Lagothrix (woolly monkeys), Brachyteles (woolly spider monkeys), Ateles (spider monkeys), and Alouatta (howler monkeys)] share a large deletion that removed most of exon 2, all of intron 2 and exon 3, and much of the 3' flanking sequence of gamma 1. The fact that two functional gamma-globin genes were not present in early ancestors of the Atelidae (and that gamma 1 was the dispensible gene) suggests that for much or even all of their evolution, platyrrhines have had gamma 2 as the primary fetally expressed gamma-globin gene, in contrast to catarrhines (e.g., humans and chimpanzees) that have gamma 1 as the primary fetally expressed gamma-globin gene. Results from promoter sequences further suggest that all three platyrrhine families (Atelidae, Cebidae, and Pitheciidae) have gamma 2 rather than gamma 1 as their primary fetally expressed gamma-globin gene. The implications of this suggestion were explored in terms of how gene redundancy, regulatory mutations, and distance of each gamma-globin gene from the locus control region were possibly involved in the acquisition and maintenance of fetal, rather than embryonic, expression.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

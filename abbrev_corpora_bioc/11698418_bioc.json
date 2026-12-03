@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11698418",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11698418/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "11698418",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Activation of NK cell-mediated cytotoxicity by a SAP-independent receptor of the CD2 family. Some CD2 family receptors stimulate NK cell-mediated cytotoxicity through a signaling pathway, which is dependent on the recruitment of an adapter protein called SLAM-associated protein (SAP). In this work we identify a novel leukocyte cell surface receptor of the CD2 family called CD2-like receptor activating cytotoxic cells (CRACC). CRACC is expressed on cytotoxic lymphocytes, activated B cells, and mature dendritic cells, and activates NK cell-mediated cytotoxicity. Remarkably, although CRACC displays cytoplasmic motifs similar to those recruiting SAP, CRACC-mediated cytotoxicity occurs in the absence of SAP and requires activation of extracellular signal-regulated kinases-1/2. Thus, CRACC is a unique CD2-like receptor which mediates NK cell activation through a SAP-independent extracellular signal-regulated kinase-mediated pathway.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

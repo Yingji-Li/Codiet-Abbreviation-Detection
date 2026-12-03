@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12531883",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12531883/",
+    "dataset": "ALICE",
+    "journal": "The Journal of clinical investigation",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12531883",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A methylated oligonucleotide inhibits IGF2 expression and enhances survival in a model of hepatocellular carcinoma.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 116,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "IGF-II is a mitogenic peptide that has been implicated in hepatocellular oncogenesis. Since the silencing of gene expression is frequently associated with cytosine methylation at cytosine-guanine (CpG) dinucleotides, we designed a methylated oligonucleotide (MON1) complementary to a region encompassing IGF2 promoter P4 in an attempt to induce DNA methylation at that locus and diminish IGF2 mRNA levels. MON1 specifically inhibited IGF2 mRNA accumulation in vitro, whereas an oligonucleotide (ON1) with the same sequence but with nonmethylated cytosines had no effect on IGF2 mRNA abundance. MON1 treatment led to the specific induction of de novo DNA methylation in the region of IGF2 promoter hP4. Cells from a human hepatocellular carcinoma (HCC) cell line, Hep 3B, were implanted into the livers of nude mice, resulting in the growth of large tumors. Animals treated with MON1 had markedly prolonged survival as compared with those animals treated with saline or a truncated methylated oligonucleotide that did not alter IGF2 mRNA levels in vitro. This study demonstrates that a methylated sense oligonucleotide can be used to induce epigenetic changes in the IGF2 gene and that inhibition of IGF2 mRNA accumulation may lead to enhanced survival in a model of HCC.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

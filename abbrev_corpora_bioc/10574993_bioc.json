@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10574993",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10574993/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10574993",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Interaction of c-Jun amino-terminal kinase interacting protein-1 with p190 rhoGEF and its localization in differentiated neurons. c-Jun amino-terminal kinase (JNK) interacting protein-1 (JIP-1) was originally identified as a cytoplasmic inhibitor of JNK. More recently, JIP-1 was proposed to function as a scaffold protein by complexing specific components of the JNK signaling pathway, namely JNK, mitogen-activated protein kinase kinase 7, and mixed lineage kinase 3. We have identified the human homologue of JIP-1 that contains a phosphotyrosine binding (PTB) domain in addition to a JNK binding domain and an Src homology 3 domain. To identify binding targets for the hJIP-1 PTB domain, a mouse embryo cDNA library was screened using the yeast two-hybrid system. One clone encoded a 191-amino acid region of the neuronal protein rhoGEF, an exchange factor for rhoA. Overexpression of rhoGEF promotes cytoskeletal rearrangement and cell rounding in NIE-115 neuronal cells. The interaction of JIP-1 with rhoGEF was confirmed by coimmunoprecipitation of these proteins from lysates of transiently transfected HEK 293 cells. Using glutathione S-transferase rhoGEF fusion proteins containing deletion or point mutations, we identified a putative PTB binding site within rhoGEF. This binding site does not contain tyrosine, indicating that the JIP PTB domain, like that of Xll alpha and Numb, binds independently of phosphotyrosine. Several forms of endogenous JIP-1 protein can be detected in neuronal cell lines. Indirect immunofluorescence analysis localized endogenous JIP-1 to the tip of the neurites in differentiated NIE-115 and PC12 cells. The interaction of JIP-1 with rhoGEF and its subcellular localization suggests that JIP-1 may function to specifically localize a signaling complex in neuronal cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

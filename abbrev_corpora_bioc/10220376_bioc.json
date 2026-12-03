@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10220376",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10220376/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10220376",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification of a photoreceptor cell-specific nuclear receptor. Nuclear receptors comprise a large and expanding family of transcription factors involved in diverse aspects of animal physiology and development, the functions of which can be modulated in a spatial and temporal manner by access to small lipophilic ligands and/or the specificity of their own localized expression. Here we report the identification of a human nuclear receptor that reveals a unique proximal box (CNGCSG) in the DNA-binding domain. The conservation of this feature in its nematode counterpart suggests the requirement for this type of P box in the genetic cascades mediated by nuclear receptors in a wide variety of animal species. The expression of this receptor, PNR (photoreceptor-specific nuclear receptor), appears strongly restricted in the retina, exclusively in photoreceptor cells. In human cell lines, PNR expression was observed in Y79 retinoblastoma along with other photoreceptor marker genes such as CRX. Among vertebrate receptors, PNR shares structural kinship with an orphan receptor TLX, and despite distinct differences in the DNA binding domain, PNR is able to recognize a subset of TLX target sequences in vitro. Analyses of the human PNR gene revealed its chromosomal position as 15q24, a site that has recently been reported as a susceptible region for retinal degeneration. These data support a role for PNR in the regulation of signalling pathways intrinsic to the photoreceptor cell function.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

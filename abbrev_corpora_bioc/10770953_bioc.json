@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10770953",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10770953/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10770953",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The bile acid taurochenodeoxycholate activates a phosphatidylinositol 3-kinase-dependent survival signaling cascade. Liver injury during cholestasis reflects a balance between the effects of toxic and nontoxic bile acids. However, the critical distinction between a toxic and nontoxic bile acid remains subtle and unclear. For example, the glycine conjugate of chenodeoxycholate (GCDC) induces hepatocyte apoptosis, whereas the taurine conjugate (TCDC) does not. We hypothesized that the dissimilar cellular responses may reflect differential activation of a phosphatidylinositol 3-kinase (PI3K)-dependent signaling pathway. In the bile acid-transporting McNtcp.24 rat hepatoma cell line, TCDC, but not GCDC, stimulated PI3K activity. Consistent with this observation, inhibition of PI3K rendered TCDC cytotoxic, and constitutive activation of PI3K rendered GCDC nontoxic. Both Akt and the atypical protein kinase C isoform zeta (PKCzeta) have been implicated in PI3K-dependent survival signaling. However, TCDC activated PKCzeta, but not Akt. Moreover, inhibition of PKCzeta converted TCDC into a cytotoxic agent, whereas overexpression of wild-type PKCzeta blocked GCDC-induced apoptosis. We also demonstrate that TCDC activated nuclear factor kappaB (NF-kappaB) in a PI3K- and PKCzeta-dependent manner. Moreover, inhibition of NF-kappaB by an IkappaB super-repressor rendered TCDC cytotoxic, suggesting that NF-kappaB is also necessary to prevent the cytotoxic effects of TCDC. Collectively, these data suggest that some hydrophobic bile acids such as TCDC activate PI3K-dependent survival pathways, which prevent their otherwise inherent toxicity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

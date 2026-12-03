@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6247314",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6247314/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6247314",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The polymyxin sensitivity and the phosphatidyl ethanolamine content of the Vibrio cholerae membranes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 102,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The phospholipid composition of three different strains of Vibrio cholerae was determined by quantitative two-dimensional thin-layer chromatography. The polymyxin sensitivity of the whole organisms or of the liposomes derived from the total phospholipids of these organisms depended solely on the phosphatidyl ethanolamine content of the system concerned and could be quantitatively related by the equations Y1 = 1.074 X1 - 9.828 and Y2 = 1.22 X2 - 34.47 where Y represents the maximum lysis (%)/hr and X, the % phosphatidyl ethanolamine content of the system concerned, the suffix 1 and 2 corresponding to the liposomal and the whole organisms respectively. The analysis revealed the requirement of a threshold amount of phosphatidyl ethanolamine for the expression of polymyxin action on the system concerned.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

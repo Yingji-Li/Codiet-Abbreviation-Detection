@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6311214",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6311214/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6311214",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Phospholipase A2 modulation by calmodulin, prostaglandins and cyclic nucleotides.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 82,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Phospholipase A2 in the presence of Ca2+ was stimulated by calmodulin and by prostaglandin F2 alpha. Prostaglandin E2, cyclic-AMP and cyclic-GMP inhibited phospholipase A2 in the presence or absence of calmodulin. Dimethylsuberimidate cross-linking of phospholipase A2 with calmodulin was found to be Ca2+ dependent. These results indicate that phospholipase A2 is directly regulated by a host of key intracellular regulators and is one of the calmodulin-regulated enzymes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

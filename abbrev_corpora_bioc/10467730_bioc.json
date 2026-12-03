@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10467730",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10467730/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10467730",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Aminopeptidase B (EC 3.4.11.6). Aminopeptidase B (EC 3.4.11.6) is a Zn(2+)-dependent exopeptidase which selectively removes arginine and/or lysine residues from the NH2-terminus of several peptide substrates including Arg0-Leu-enkephalin, Arg0-Met-enkephalin and Arg-1-Lys0-somatostatin-14. Analysis of its primary structure showed that aminopeptidase-B is structurally related to leukotriene A4 hydrolase, an important enzyme of the arachidonic acid pathway. This structural relationship is further supported by the capacity of aminopeptidase-B to hydrolyse leukotriene A4. Aminopeptidase-B is widely distributed in a number of tissues, including endocrine and non-endocrine cells. Moreover, in rat PC12 pheochromocytoma cells, the enzyme is secreted and associated with the external face of the plasma membrane. Together these data strongly argue in favour of a role of this bi-functional enzyme in the final stages of precursor processing mechanisms occurring either in the secretory pathway, at the plasma membrane, or at both locations.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

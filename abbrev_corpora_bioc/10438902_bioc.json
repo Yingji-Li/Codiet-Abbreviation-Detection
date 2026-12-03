@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10438902",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10438902/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10438902",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cutting edge: immature dendritic cells generated from monocytes in the presence of TGF-beta 1 express functional C-C chemokine receptor 6. Although CD34+ progenitor-derived immature dendritic cells (DCs) express CCR6, several recent studies reported that monocyte-derived immature DCs do not do so. We observed that DCs generated from monocytes in the presence of GM-CSF, IL-4, and TGF-beta 1 consistently responded to liver and activation-regulated chemokine (LARC, also known as macrophage inflammatory protein-3 alpha). These immature DCs expressed one class of high-affinity binding sites for LARC, and expressed both CCR6 mRNA and protein. Therefore, LARC-CCR6 interaction presumably also contributes to the regulation of trafficking of monocyte-derived DCs, and utilization of TGF-beta can potentially provide a ready source of CCR6+ monocyte-derived DCs for therapeutic purposes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12561624",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12561624/",
+    "dataset": "ALICE",
+    "journal": "Wei sheng yan jiu = Journal of hygiene research",
+    "year": "2001"
+  },
+  "documents": [
+    {
+      "id": "12561624",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Synthesis of hapten 3-phenoxybenzyl-2,2-dimetheyl-cyclopropane-1,3-dicarboxylate].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 84,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In order to establish the immunoassay for insecticides of pyrethroids, hapten (3-phenoxybenzyl-2,2-dimethyleyclopropane-1,3-dicarboxylate) has been synthesized from chrysanthemumcarboxylic acid via chloridization, esterification and oxidation. The structure of the product was determined by IR, 1HNMR and MS analysis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

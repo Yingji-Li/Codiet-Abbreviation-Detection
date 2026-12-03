@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2079697",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2079697/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2079697",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Injuries to the elbow.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 23,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Presented is an outline of the anatomy, biomechanics and function of the elbow joint, as it relates to normal and sporting activities. A variety of elbow injuries, including fractures of the olecranon, radial head and distal humerus are presented with appropriate methods of treatment. The aim to return patients to early functional activity is stressed. Soft tissue and more chronic over-use problems are briefly discussed, and a treatment regimen presented. In general, elbow injuries which involve acute fractures, dislocations and ligament injuries should be treated aggressively, in order to achieve early functional mobility. The more chronic over-use elbow problems should be viewed with a certain caution, and results are not as predictable following treatment of such injuries and over-use problems.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2425599",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2425599/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2425599",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Histamine release by free radicals: paracetamol-induced histamine release from rat peritoneal mast cells after in vitro activation by monooxygenase.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 149,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The incubation of paracetamol with isolated rat serosal mast cells evokes the release of histamine only in the presence of (S10) liver microsomes obtained from PCB or phenobarbital treated rats. The release of histamine was not accompanied by a leakage of lactate dehydrogenase and was blocked by the antioxidant alpha-tocopherol and by D-mannitol, an hydroxyl free radicals scavenger. The data are consistent with the metabolic oxidation of paracetamol in the generation of reactive intermediates capable of activating the sequential exocytosis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10485225",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10485225/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10485225",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Smoking intervention among hospital staff at the H:S Bispebjerg Hospital. Toward a non-smoking hospital--short-term results]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 126,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "As part of aiming towards a non-smoking hospital environment, staff at a Copenhagen university hospital were offered participation in a differentiated smoking cessation programme. This consisted of lectures, group therapy, follow-up visits and individually tailored nicotine replacement therapy free-of-charge for six weeks. Three hundred and seventy-four employees started the programme, with 353 continuing for the full six weeks. They were moderately nicotine dependent with a Fagerstrom score of 5 (0-10). Almost all smoked daily and smoked at work, with 87% having a CO measurement above 5 at the first visit. At six weeks follow-up 209 (59%) were still not smoking and a further seven (2%) had reduced their tobacco consumption substantially. The remainder had started smoking again. Only 10% had a CO measurement > 5 at the end of the study. In conclusion, a combination of theoretical education, individual follow-up visits and nicotine replacement therapy is useful and worthwhile in the effort to support hospital staff in smoking cessation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

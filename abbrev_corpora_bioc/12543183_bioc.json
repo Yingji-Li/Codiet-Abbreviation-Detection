@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12543183",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12543183/",
+    "dataset": "ALICE",
+    "journal": "Auris, nasus, larynx",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12543183",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Rare localization of paraganglioma in head and neck.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In this paper, we describe the clinical course of a 61-year-old female patient with paraganglioma in the head and neck region. Computed tomographic scan (CT), magnetic resonance imaging (MRI), ultrasound scan (US) and arteriogram findings initially led us to suspect that this tumor originated in the vagal nerve. In particular, a color Doppler US enabled an easy diagnosis of hypervascular tumor. We removed this surgically, but the tumor was easy to peel from the vagal nerve and carotid bifurcation. The distal side of the tumor was under the digastric muscle and running into the hypoglossal nerve. The intraoperative findings were highly suggestive of localization at the hypoglossal nerve, although Xth and XIIth cranial nerve palsies have remained.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

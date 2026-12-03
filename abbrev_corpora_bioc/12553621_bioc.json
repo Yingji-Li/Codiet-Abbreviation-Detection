@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12553621",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12553621/",
+    "dataset": "ALICE",
+    "journal": "Quintessence international (Berlin, Germany : 1985)",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12553621",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Bond strength of a resin composite to a polyacid-modified resin composite under different conditions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 102,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: The aim of this in vitro study was to evaluate the tensile bond strength values between polyacid-modified resin composite (\"compomer\") and resin composite materials under different conditions. METHOD AND MATERIALS: There were five experimental groups in the study. In group A, resin composite was placed directly on polyacid-modified resin composite surfaces. In group B, bonding agent was applied to polyacid-modified resin composite surfaces and then resin composite was placed on the compomer. In group C, compomer specimens were stored for 1 week and then resin composite was placed directly on these aged compomers. In group D, compomer specimens were again stored for 1 week, and then the bonding agent and resin composite were applied to the compomer surfaces. In group E, the surfaces of aged (1 week) compomers were roughened before the bonding agent was applied and the resin composite was placed on the prepared surfaces. A statistical analysis of the results was made with the Kruskal-Wallis test method. RESULTS: The mean tensile strength values of the groups were as follows: group A = 12.84 MPa; group B = 15.03 MPa; group C = 10.60 MPa; group D = 11.56 MPa; group E = 24.87 MPa. There were statistically significant differences between groups E and A; groups E and C; groups E and D; and groups C and B. CONCLUSION: Mechanical roughening of a polyacid-modified resin composite surface was found to be the most effective factor in increasing the tensile bond strength between an aged compomer and a resin composite.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

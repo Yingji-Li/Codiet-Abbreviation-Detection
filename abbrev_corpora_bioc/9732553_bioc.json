@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9732553",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9732553/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9732553",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "H19 and Igf2 are expressed and differentially imprinted in neuroectoderm-derived cells in the mouse brain.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 107,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Igf2 and H19 are reciprocally imprinted genes that are closely linked and coexpressed in tissues of mesodermal and endodermal origin. Here we report that coexpression of these genes is also found in specific fetal tissues of neuroectodermal origin, that is in the ventral midline region of both the hindbrain and spinal cord. For cells of neuroectodermal origin, complete absence of Igf2 and H19 transcription was previously described. Analysis of allele-specific expression of both Igf2 and H19 in the ventral midline region of the hindbrain shows that H19 is expressed monoallelically, with the paternal allele being silent, whereas Igf2 is expressed biallelically. Furthermore, we observed a strong influence of the parental species background, in that the Mus musculus allele was always expressed at higher levels than the M. spretus allele. This was observed when the M. spretus allele was contributed by the mother or by the father. An analysis of Igf2 methylation by bisulphite genomic sequencing provided no clear answer as to whether Igf2 expression and methylation are linked in a tissue of neuroectodermal origin. Taken together, our results provide novel information on H19 and Igf2 expression and imprinting patterns in the fetal mouse brain. In addition, they indicate that some aspects of Igf2 regulation in cells of neuroectodermal origin do not follow the pattern that exists in mesoderm- and endoderm-derived tissues. Apart from the ventral midline region, H19 and Igf2 were found to be coexpressed in the ectodermally derived Rathke's pouch and in some circumventricular organs of the brain, such as the organum vasculosum of the lamina terminalis (OVLT) and the pineal gland.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

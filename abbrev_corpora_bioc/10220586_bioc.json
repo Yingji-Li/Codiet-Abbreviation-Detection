@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10220586",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10220586/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10220586",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Molecular cloning of adipocyte-derived leucine aminopeptidase highly related to placental leucine aminopeptidase/oxytocinase. In the current study, we report the cloning and initial characterization of a novel human cytosolic aminopeptidase named adipocyte-derived leucine aminopeptidase (A-LAP). The sequence encodes a 941-amino acid protein with significant homology (43%) to placental leucine aminopeptidase (P-LAP)/oxytocinase. The predicted A-LAP contains the HEXXH(X)18E consensus sequence, which is characteristic of the M1 family of zinc-metallopeptidases. Although the deduced sequence contains a hydrophobic region near the N-terminus, the enzyme localized mainly in cytoplasm when expressed in COS-7 cells. Northern blot analysis revealed that A-LAP was expressed in all the tissues tested, some of which expressed at least three forms of mRNA, suggesting that the regulation of the gene expression is complex. When aminopeptidase activity of A-LAP was measured with various synthetic substrates, the enzyme revealed a preference for leucine, establishing that A-LAP is a novel leucine aminopeptidase with restricted substrate specificity. The identification of A-LAP, which reveals strong homology to P-LAP, might lead to the definition of a new subfamily of zinc-containing aminopeptidases belonging to the M1 family of metallopeptidases.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

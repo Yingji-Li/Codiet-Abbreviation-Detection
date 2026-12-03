@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12595517",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12595517/",
+    "dataset": "ALICE",
+    "journal": "Journal of the American Society of Nephrology : JASN",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12595517",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Inducible gene silencing in podocytes: a new tool for studying glomerular function.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 84,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Glomerular filtration is one of the primary functions of the kidney. Podocytes, a highly specialized cell type found in glomeruli, are believed to play a critical role in that function. Null mutations of genes expressed in podocytes like WT1, nephrin, and NEPH1 result in an embryo and perinatal lethal phenotype and therefore do not allow the functional analysis of these genes in the adult kidney. Here is describes the generation of a model that will allow such studies. We have engineered transgenic mice in which the disruption of targeted genes can be induced in a temporally controlled fashion in podocytes. For this, a transgene encoding the mutated estrogen receptor-Cre recombinase fusion protein was introduced into the mouse genome. Animals were crossed with Z/AP reporter mice to test for efficient and inducible recombination. We found that, after injection of inducer drug tamoxifen, Cre fusion protein translocates to the nuclei of podocytes, where it becomes active and mediates recombination of DNA carrying loxP target sequences. These animals provide for the first time a tool for silencing genes selectively in podocytes of adult animals.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

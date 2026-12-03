@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12535965",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12535965/",
+    "dataset": "ALICE",
+    "journal": "Marine pollution bulletin",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12535965",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The EU directive on port reception facilities for ship-generated waste and cargo residues: current availability of facilities in the North Sea.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 144,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The aim of this paper is to evaluate the current availability of port reception facilities within the North Sea area. The evaluation is based primarily on original survey data from the summer of 2001, supplemented by existing information from surveys conducted by the International Maritime Organization. The EU Directive on port reception facilities for ship-generated waste etc. (Directive 2000/59/EC) requires that all ports provide facilities to meet the needs of those vessels normally calling in at them. In order for the Directive to be implemented effectively, the physical availability of such facilities is vital. This paper audits the wide range of port types within the region and also outlines the wide range of vessel types using these ports, and their requirements for a range of facilities. On the basis of this analysis, conclusions are drawn about the extent to which the provision requirement of the Directive is already being met.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

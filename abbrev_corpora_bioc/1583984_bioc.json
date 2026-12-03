@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1583984",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1583984/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1583984",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Curative en-bloc resection (lung, diaphragm, liver, adrenal gland and thoracic wall) for echinococcus multilocularis. Report of an unusual disease course]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 156,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Report concerning an en-bloc-resection of right lower lobe of the lung, diaphragm, right lobe of the liver, right adrenal gland, parts of the chestwall and a fistula for alveolar echinococcus. Combined postoperative treatment with mebendazol. More than 4 years postoperatively no evidence of a recurrency.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

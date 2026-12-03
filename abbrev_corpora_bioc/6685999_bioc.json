@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6685999",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6685999/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6685999",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Evidence for the requirement of sympathetic activity in the PGE1-induced lacrimal secretion in rabbits.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 104,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The effect of prostaglandin E1 (PGE1) administered either intraarterially or intravenously on basal fluid secretion from the lacrimal gland after various treatments was studied in anaesthetized rabbits. Intraarterial administration of either propranolol (1 mg/kg) or phentolamine (1 mg/kg) effectively prevented secretion induced by PGE1 but not by methacholine. Pretreatment with hexamethonium (1 mg/kg) markedly inhibited PGE1-mediated lacrimal flow whereas methacholine-induced secretion was not affected. The secretory response to PGE1 was completely blocked after section of postganglionic fibres of the ipsilateral superior cervical sympathetic ganglion. On the other hand, preganglionic sympathectomy had no effect on secretion evoked by PGE1. The effect of PGE1 was independent of the route of administration. The results are discussed in terms of stimulation of postganglionic sympathetic nerves by PGE1 to release noradrenaline. The latter, in turn, elicits fluid secretion by a process (or processes) involving activation of beta-receptors, most likely, on the secretory acinar cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

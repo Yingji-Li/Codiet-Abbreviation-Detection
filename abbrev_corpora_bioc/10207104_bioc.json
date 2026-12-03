@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10207104",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10207104/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10207104",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "HERF1, a novel hematopoiesis-specific RING finger protein, is required for terminal differentiation of erythroid cells. The AML1/core binding factor beta (CBFbeta) transcription factor is essential for definitive hematopoiesis; however, the downstream pathways through which it functions remain incompletely defined. Using a differential cloning approach to define components of this pathway, we have identified a novel gene designated HERF1 (for hematopoietic RING finger 1), whose expression during development is dependent on the presence of functional AML1/CBFbeta. HERF1 contains a tripartite RING finger-B box-alpha-helical coiled-coil domain and a C-terminal region homologous to the ret proto-oncogene-encoded finger protein. Expression of HERF1 during embryogenesis coincides with the appearance of definitive erythropoiesis and in adult mice is restricted to erythroid cells, increasing 30-fold during terminal differentiation. Importantly, inhibition of HERF1 expression blocked terminal erythroid differentiation of the murine erythroleukemia cell line MEL, whereas its overexpression induced erythroid maturation. These results suggest an important role for this protein in erythropoiesis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

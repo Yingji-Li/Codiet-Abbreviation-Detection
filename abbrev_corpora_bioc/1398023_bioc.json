@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1398023",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1398023/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1398023",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Progesterone metabolism in vitro in the decapod crustacean, Penaeus monodon.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 77,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Thin-layer chromatography (TLC) and reversed-phase high-performance liquid chromatography (RP-HPLC) with on-line detection of radioactive steroids were applied to identify metabolites of [4-14C]progesterone incubated in vitro with prawn ovary. There was extensive metabolism of progesterone by stage II (vitellogenic) ovary of Penaeus monodon. The most abundant metabolites were 5 alpha-pregnane derivatives together with two minor metabolites, 20 alpha-hydroxypregn-4-en-3-one and 1,4-pregnadiene-3,20-dione. In contrast, a much lower level of progesterone metabolism was observed in stage 0 (immature) ovary of this species. The hepatopancreas, gill, and abdominal muscle of P. monodon all metabolised [4-14C]progesterone to varying degrees, generating materials similar to those produced by the ovary. A comparative study of progesterone metabolism in stage II ovary of Nephrops norvegicus indicated that one metabolite, 20 alpha-hydroxypregn-4-en-3-one, was produced.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10644435",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10644435/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10644435",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The TOR1A (DYT1) gene family and its role in early onset torsion dystonia. Most cases of early onset torsion dystonia are caused by a 3-bp deletion (GAG) in the coding region of the TOR1A gene (alias DYT1, DQ2), resulting in loss of a glutamic acid in the carboxy terminal of the encoded protein, torsin A. TOR1A and its homologue TOR1B (alias DQ1) are located adjacent to each other on human chromosome 9q34. Both genes comprise five similar exons; each gene spans a 10-kb region. Mutational analysis of most of the coding region and splice junctions of TOR1A and TOR1B did not reveal additional mutations in typical early onset cases lacking the GAG deletion (N = 17), in dystonic individuals with apparent homozygosity in the 9q34 chromosomal region (N = 5), or in a representative Ashkenazic Jewish individual with late onset dystonia, who shared a common haplotype in the 9q34 region with other late onset individuals in this ethnic group. A database search revealed a family of nine related genes (50-70% similarity) and their orthologues in species including human, mouse, rat, pig, zebrafish, fruitfly, and nematode. At least four of these genes occur in the human genome. Proteins encoded by this gene family share functional domains with the AAA/HSP/Clp-ATPase superfamily of chaperone-like proteins, but appear to represent a distinct evolutionary branch.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

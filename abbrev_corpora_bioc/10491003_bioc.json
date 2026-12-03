@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10491003",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10491003/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10491003",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Involvement of phosphatidylinositol 3-kinase in stromal cell-derived factor-1 alpha-induced lymphocyte polarization and chemotaxis. The role of phosphatidylinositol 3-kinase (PI3-kinase), an important enzyme involved in signal transduction events, has been studied in the polarization and chemotaxis of lymphocytes induced by the chemokine stromal cell-derived factor-1 alpha (SDF-1 alpha). This chemokine was able to directly activate p85/p110 PI3-kinase in whole human PBL and to induce the association of PI3-kinase to the SDF-1 alpha receptor, CXCR4, in a pertussis toxin-sensitive manner. Two unrelated chemical inhibitors of PI3-kinase, wortmannin and Ly294002, prevented ICAM-3 and ERM protein moesin polarization as well as the chemotaxis of PBL in response to SDF-1 alpha. However, they did not interfere with the reorganization of either tubulin or the actin cytoskeleton. Moreover, the transient expression of a dominant negative form of the PI3-kinase 85-kDa regulatory subunit in the constitutively polarized Peer T cell line inhibited ICAM-3 polarization and markedly reduced SDF-1 alpha-induced chemotaxis. Conversely, overexpression of a constitutively activated mutant of the PI3-kinase 110-kDa catalytic subunit in the round-shaped PM-1 T cell line induced ICAM-3 polarization. These results underline the role of PI3-kinase in the regulation of lymphocyte polarization and motility and indicate that PI3-kinase plays a selective role in the regulation of adhesion and ERM proteins redistribution in the plasma membrane of lymphocytes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

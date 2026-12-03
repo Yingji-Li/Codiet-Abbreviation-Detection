@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10227816",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10227816/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10227816",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "IL-12-Independent costimulation pathways for interferon-gamma production in familial disseminated Mycobacterium avium complex infection.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 137,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We have described previously a family with an apparent genetic susceptibility to disseminated Mycobacterium avium complex infection and an underlying defect in IL-12 regulation leading to abnormally low interferon-gamma production. Their T cells appear to act normally when in the presence of normal accessory cells. Cell-to-cell contact was necessary for normal monocytes to complement the familial patient monocyte defect, suggesting the familial defect in interferon-gamma costimulation involves pathways requiring cell surface molecule interactions. In an effort to better characterize the abnormality in these patients, we examined the role of known costimulatory molecules in residual costimulation by patient PBMC compared to normals. Whereas normals utilized CD40/CD40L interactions and IL-12 production for optimal interferon-gamma costimulation in PHA-stimulated cocultures, familial patient interferon-gamma production was low and unaffected by their blockade. CD86 blockade caused a greater than 50% reduction in both normal and familial patient interferon-gamma production, implying that a majority of residual familial patient costimulation required this pathway. Furthermore, selected myelomonocytic cell lines (K562 and THP1) acted as potent accessory cells for interferon-gamma production by familial patient and normal T cells, largely independent of IL-12 production. However, CD86 blockade of K562 cell/familial cell cocultures resulted in less than a 20% reduction in interferon-gamma production, indicating that familial patient cells respond to IL-12- and CD86-independent costimulatory signals for interferon-gamma as well. Thus, we demonstrate that the familial defect also involves interferon-gamma costimulation pathways requiring both CD40/CD40L interaction and IL-12 production, while residual pathways remain that allow low-level interferon-gamma production. Familial Mycobacterium avium patient monocytes and certain myelomonocytic cell lines can be exploited to investigate IL-12-independent costimulation for interferon-gamma production.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12524232",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12524232/",
+    "dataset": "ALICE",
+    "journal": "Arteriosclerosis, thrombosis, and vascular biology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12524232",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Oral insulin supplementation attenuates atherosclerosis progression in apolipoprotein E-deficient mice.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 104,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: The role of insulin in atherosclerosis progression in diabetes is uncertain. We examined the effects of oral insulin supplementation on atherogenesis in apolipoprotein E-deficient (E(0)) mice. METHODS AND RESULTS: One-month-old male E(0) mice were orally supplemented with human insulin (0.1, 0.5, and 1 U/mL) or placebo for 3 months. At the end of the study, serum and macrophage oxidative stress and atherosclerosis progression were studied. Insulin reduced lesion size by 22% to 37% (P<0.05) in all study groups. Lipid peroxides serum levels were 18% lower (P<0.01), and serum paraoxonase activity was 30% higher (P<0.01) in mice supplemented with 1.0 U/mL insulin compared with controls. Insulin reduced mouse peritoneal macrophage (MPM) lipid peroxides content and superoxide anion release by up to 44% and 62%, respectively (P<0.01). In addition, oral insulin reduced MPM cholesterol content and cholesterol biosynthesis by up to 36% and 53%, respectively (P<0.01). In vitro incubation of E(0) mice MPM with increasing insulin concentrations (0 to 100 micro U/mL) resulted in a dose-dependent reduction of cholesterol synthesis by up to 66% (P<0.05). CONCLUSIONS: In E(0) mice, oral insulin supplementation attenuates the atherosclerotic process. This may be attributable to insulin-mediated reduction of oxidative stress in serum and macrophages as well as reduction in macrophage cholesterol content.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

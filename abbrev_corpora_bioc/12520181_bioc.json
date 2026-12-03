@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12520181",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12520181/",
+    "dataset": "ALICE",
+    "journal": "Biological & pharmaceutical bulletin",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12520181",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Peroxisome proliferative drugs do not induce an increase of rat mevalonate pyrophosphate decarboxylase.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 104,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "To determine whether or not the expression of mevalonate pyrophosphate decarboxylase (MPD) depends on the proliferation of peroxisomes, we examined change in the protein level of MPD in the crude extract, the cytosol and the peroxisome-enriched fraction of the livers of rats administered peroxisome proliferative drugs. No increase of MPD was observed in any of these fractions. These data suggest that the expression of MPD is independent of the proliferation of peroxisomes and may be maintained via a specific regulatory mechanism different from that of the expression of peroxisome proliferator-activated receptor alpha.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

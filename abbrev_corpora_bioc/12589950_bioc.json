@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12589950",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12589950/",
+    "dataset": "ALICE",
+    "journal": "The Journal of steroid biochemistry and molecular biology",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12589950",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Design, synthesis and biochemical evaluation of AC ring mimics as novel inhibitors of the enzyme estrone sulfatase (ES).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 121,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We report the results of our study into a series of 4'-O-sulfamoyl-4-biphenyl based compounds as novel inhibitors of the enzyme estrone sulfatase (ES). From the results of the molecular modeling design process, it was suggested that these compounds would be able to mimic both the A and C rings of the steroid backbone, and thus possess inhibitory activity against ES. The results of the biochemical evaluation study show that these compounds are indeed good inhibitors, possessing greater inhibitory activity than COUMATE, but weaker inhibitory activity than EMATE or the tricyclic derivative of COUMATE, namely 667-COUMATE. Furthermore, the compounds are observed to be irreversible inhibitors.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

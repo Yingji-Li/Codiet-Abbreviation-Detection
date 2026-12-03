@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12540531",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12540531/",
+    "dataset": "ALICE",
+    "journal": "British journal of pharmacology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12540531",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Pharmacological characterization of a 1,4-dihydropyridine analogue, 9-(3,4-dichlorophenyl)-3,3,6,6-tetramethyl-3,4,6,7,9,10-hexahydro-1,8(2H,5H)-acridinedione (A-184209) as a novelK(ATP) channel inhibitor.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 206,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "1. This study reports on the identification and characterization of a 1,4-dihydropyridine analogue, 9-(3,4-dichlorophenyl)-3,3,6,6-tetramethyl-3,4,6,7,9,10-hexahydro-1,8(2H,5H)-acridinedione (A-184209) as a novel inhibitor of ATP-sensitive K(+) channels. 2. A-184209 inhibited membrane potential changes evoked by the prototypical cyanoguanidine ATP-sensitive K(+) channel opener (KCO) P1075 in both vascular (A10) and urinary bladder smooth muscle cells with IC(50) values of 1.44 and 2.24 micro M respectively. 3. P1075-evoked relaxation of 25 mM K(+) stimulated aortic strips was inhibited by A-184209 in an apparently competitive fashion with a pA(2) value of 6.34. 4. The potencies of A-184209 to inhibit P1075-evoked decreases in membrane potential responses in cardiac myocytes (IC(50)=0.53 micro M) and to inhibit 2-deoxyglucose-evoked cation efflux pancreatic RINm5F cells (IC(50)=0.52 micro M) were comparable to the values for inhibition of smooth muscle K(ATP) channels. 5. On the other hand, a structural analogue of A-184209 that lacked the gem-dimethyl substituent, 9-(3,4-dichlorophenyl)-3,4,6,7,9,10-hexahydro-1,8(2H,5H)-acridinedione (A-184208), was found to be a K(ATP) channel opener, evoking membrane potential responses in A10 smooth muscle cells (EC(50)=385 nM) and relaxing aortic smooth muscle strips (IC(50)=101 nM) in a glyburide-sensitive manner. 6. Radioligand binding studies demonstrated that A-184209 displaced SUR1 binding defined by [(3)H]glyburide binding to RINm5F cell membranes with a K(i) value of 0.11 micro M whereas A-184208 was ineffective. On the other hand, both A-184209 (K(i)=1.34 micro M) and A-184208 (K(i)=1.14 micro M) displaced binding of the KCO radioligand, [(125)I]A-312110 in guinea-pig bladder membranes with similar affinities. 7. These studies demonstrate that A-184209 is a novel and structurally distinct compound that inhibits K(ATP) channels in smooth muscle with potencies comparable to glyburide. The structural overlap between DHP openers and blockers, together with their differential interaction with ligand binding sites, support the notion that both openers and blockers bind to similar or very closely coupled sites on the sulfonylurea receptor and that subtle changes in the pharmacophore itself could switch functional properties from K(ATP) channel activation to inhibition.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

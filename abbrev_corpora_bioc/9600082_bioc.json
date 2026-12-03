@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9600082",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9600082/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "9600082",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Non-histone chromosomal proteins HMG1 and 2 enhance ligation reaction of DNA double-strand breaks. DNA ligase IV in a complex with XRCC4 is responsible for DNA end-joining in repair of DNA double-strand breaks (DSB) and V(D)J recombination. We found that non-histone chromosomal high mobility group (HMG) proteins 1 and 2 enhanced the ligation of linearized pUC119 DNA with DNA ligase IV from rat liver nuclear extract. Intra-molecular and inter-molecular ligations of cohesive-ended and blunt-ended DNA were markedly stimulated by HMG1 and 2. Recombinant HMG2-domain A, B, and (A + B) polypeptides were similarly, but non-identically, effective for the stimulation of DSB ligation reaction. Ligation of single-strand breaks (nicks) was only slightly activated by the HMG proteins. The DNA end-binding Ku protein singly or in combination with the catalytic component of DNA-dependent protein kinase (DNA-PK) as the DNA-PK holoenzyme was ineffective for the ligation of linearized pUC119 DNA. Although the stimulatory effect of HMG1 and 2 on ligation of DSB in vitro was not specific to DNA ligase IV, these results suggest that HMG1 and 2 are involved in the final ligation step in DNA end-joining processes of DSB repair and V(D)J recombination.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

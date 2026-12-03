@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9869635",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9869635/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9869635",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Molecular interactions between Vestigial and Scalloped promote wing formation in Drosophila",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 92,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Scalloped (Sd) and Vestigial (Vg) are each needed for Drosophila wing development. We show that Sd is required for Vg function and that altering their relative cellular levels inhibits wing formation. In vitro, Vg binds directly to both Sd and its human homolog, Transcription Enhancer Factor-1. The interaction domains map to a small region of Vg that is essential for Vg-mediated gene activation and to the carboxy-terminal half of Sd. Our observations indicate that Vg and Sd function coordinately to control the expression of genes required for wing development, which implies that Vg is a tissue-specific transcriptional intermediary factor of Sd.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

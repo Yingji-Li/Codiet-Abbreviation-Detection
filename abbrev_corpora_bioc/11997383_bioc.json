@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11997383",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11997383/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "11997383",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "AMP-activated protein kinase suppresses protein synthesis in rat skeletal muscle through down-regulated mammalian target of rapamycin (mTOR) signaling. AMP-activated protein kinase (AMPK) is viewed as an energy sensor that acts to modulate glucose uptake and fatty acid oxidation in skeletal muscle. Given that protein synthesis is a high energy-consuming process, it may be transiently depressed during cellular energy stress. Thus, the intent of this investigation was to examine whether AMPK activation modulates the translational control of protein synthesis in skeletal muscle. Injections of 5-aminoimidazole-4-carboxamide 1-beta-d-ribonucleoside (AICAR) were used to activate AMPK in male rats. The activity of alpha1 AMPK remained unchanged in gastrocnemius muscle from AICAR-treated animals compared with controls, whereas alpha2 AMPK activity was significantly increased (51%). AICAR treatment resulted in a reduction in protein synthesis to 45% of the control value. This depression was associated with decreased activation of protein kinases in the mammalian target of rapamycin (mTOR) signal transduction pathway as evidenced by reduced phosphorylation of protein kinase B on Ser(473), mTOR on Ser(2448), ribosomal protein S6 kinase on Thr(389), and eukaryotic initiation factor eIF4E-binding protein on Thr(37). A reduction in eIF4E associated with eIF4G to 10% of the control value was also noted. In contrast, eIF2B activity remained unchanged in response to AICAR treatment and therefore would not appear to contribute to the depression in protein synthesis. This is the first investigation to demonstrate changes in translation initiation and skeletal muscle protein synthesis in response to AMPK activation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

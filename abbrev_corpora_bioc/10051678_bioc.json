@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10051678",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10051678/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10051678",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Tonicity-responsive enhancer binding protein, a rel-like protein that stimulates transcription in response to hypertonicity. Hypertonicity (most often present as high salinity) is stressful to the cells of virtually all organisms. Cells survive in a hypertonic environment by increasing the transcription of genes whose products catalyze cellular accumulation of compatible osmolytes. In mammals, the kidney medulla is normally hypertonic because of the urinary concentrating mechanism. Cellular accumulation of compatible osmolytes in the renal medulla is catalyzed by the sodium/myo-inositol cotransporter (SMIT), the sodium/chloride/betaine cotransporter, and aldose reductase (synthesis of sorbitol). The importance of compatible osmolytes is underscored by the necrotic injury of the renal medulla and subsequent renal failure that results from the inhibition of SMIT in vivo by administration of a specific inhibitor. Tonicity-responsive enhancers (TonE) play a key role in hypertonicity-induced transcriptional stimulation of SMIT, sodium/chloride/betaine cotransporter, and aldose reductase. We report the cDNA cloning of human TonE binding protein (TonEBP), a transcription factor that stimulates transcription through its binding to TonE sequences via a Rel-like DNA binding domain. Western blot and immunohistochemical analyses of cells cultured in hypertonic medium reveal that exposure to hypertonicity elicits slow activation of TonEBP, which is the result of an increase in TonEBP amount and translocation to the nucleus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

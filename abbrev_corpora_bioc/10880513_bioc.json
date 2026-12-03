@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10880513",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10880513/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10880513",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "SHP2 mediates the protective effect of interleukin-6 against dexamethasone-induced apoptosis in multiple myeloma cells. Our previous studies have shown that activation of a related adhesion focal tyrosine kinase (RAFTK) (also known as Pyk2) is required for dexamethasone (Dex)-induced apoptosis in multiple myeloma (MM) cells and that human interleukin-6 (IL-6), a known growth and survival factor for MM cells, blocks both RAFTK activation and apoptosis induced by Dex. However, the mechanism whereby IL-6 inhibits Dex-induced apoptosis is undefined. In this study, we demonstrate that protein-tyrosine phosphatase SHP2 mediates this protective effect. We show that IL-6 triggers selective activation of SHP2 and its association with RAFTK in Dex-treated MM cells. SHP2 interacts with RAFTK through a region other than its Src homology 2 domains. We demonstrate that RAFTK is a direct substrate of SHP2 both in vitro and in vivo, and that Tyr(906) in the C-terminal domain of RAFTK mediates its interaction with SHP2. Moreover, overexpression of dominant negative SHP2 blocked the protective effect of IL-6 against Dex-induced apoptosis. These findings demonstrate that SHP2 mediates the anti-apoptotic effect of IL-6 and suggest SHP2 as a novel therapeutic target in MM.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12505456",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12505456/",
+    "dataset": "ALICE",
+    "journal": "International journal of food microbiology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12505456",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Inactivation of Salmonella enteritidis during boiling of eggs.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 63,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A series of inactivation curves for Salmonella enteritidis were determined for boiling eggs using different conditions of time and temperature. No significant influence of egg weight could be found on the temperature evolution in the yolk. The inactivation curves consistently showed an initial slow decline in bacterial number at lower temperatures, after which a very rapid inactivation took place. It was not possible to reproduce this behavior using a traditional inactivation model. A pragmatic model existing in two parts was therefore constructed. When the temperature is below a certain threshold, the inactivation follows a second order temperature dependence. Above the temperature threshold, standard Bigelow inactivation kinetics are assumed. This model could describe the data reasonably well, provided that the decimal reduction time in the Bigelow model was assumed to be different for a fast or slow heating process, respectively. The results suggest that the bacteria are more resistant towards a slower heating process, which is confirmed by analyzing the raw data. A fail-safe model can be obtained by using the parameters associated with the slow heating process. The statistical properties of the calibrated model are satisfactory, and a cross-validation shows that it can be used for egg boiling conditions outside its calibration range.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

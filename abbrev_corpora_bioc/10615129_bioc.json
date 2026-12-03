@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10615129",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10615129/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10615129",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Mutations in ATP2C1, encoding a calcium pump, cause Hailey-Hailey disease. Hailey-Hailey disease (HHD, MIM 16960) is inherited in an autosomal dominant manner and characterized by persistent blisters and erosions of the skin. Impaired intercellular adhesion and epidermal blistering also occur in individuals with pemphigus (which is due to autoantibodies directed against desmosomal proteins) and in patients with Darier disease (DD, MIM 124200), which is caused by mutations in a gene encoding a sarco/endoplasmic reticulum (ER)-Golgi calcium pump. We report here the identification of mutations in ATP2C1, encoding the human homologue of an ATP-powered pump that sequesters calcium into the Golgi in yeast, in 21 HHD kindreds. Regulation of cytoplasmic calcium is impaired in cultured keratinocytes from HHD patients, and the normal epidermal calcium gradient is attenuated in vivo in HHD patients. Our findings not only provide an understanding of the molecular basis of HHD, but also underscore the importance of calcium control to the functioning of stratified squamous epithelia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

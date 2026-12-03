@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10915077",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10915077/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10915077",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "High levels of tumor necrosis factor-alpha and interleukin-1beta in bacterial vaginosis may increase susceptibility to human immunodeficiency virus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 149,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Bacterial vaginosis (BV) was identified recently as a cofactor that promotes sexual transmission of human immunodeficiency virus (HIV). This study was done to determine if interleukin (IL)-1beta and tumor necrosis factor (TNF)-alpha could be measured consistently in cervical secretions and if high levels of these cytokines were associated with BV. Secretions were obtained from 209 study subjects; most samples had detectable levels of TNF-alpha (84.2%) and IL-1beta (79.8%). BV was detected in 53 (27.0%) of 196 women. High cytokine levels were significantly associated with BV (adjusted odds ratio [AOR], 4.17; 95% confidence interval [CI], 1.69-10.30), oral contraceptive use (AOR, 2.78; 95% CI, 1.04-7.48), and high leukocyte counts on vaginal smear (AOR, 1.18; 95% CI, 1.03-1.36). Since these cytokines could up-regulate local HIV replication through activation of the long terminal repeat promoter region, the association of BV with high levels of IL-1beta or TNF-alpha may partly explain the mechanism by which this risk factor enhances HIV transmission.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

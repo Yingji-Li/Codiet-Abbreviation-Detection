@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8981782",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8981782/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8981782",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Natural occurrence of gliotoxin in turkeys infected with Aspergillus fumigatus, Fresenius.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 91,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Thirteen samples of infected turkey lung tissue from cases of 'airsacculitis' were collected either at the processing plant or from a local turkey farm and subjected to cultural and gliotoxin analysis. Aspergillus fumigatus was isolated from 6 of the 13 samples; all isolates were determined to be gliotoxin producers when grown in laboratory culture and assayed by HPLC procedures. Gliotoxin was isolated from 5 of the 13 tissue but was not isolated from all tissues that were infected with A. fumigatus. Gliotoxin was isolated from which no A. fumigatus was isolated and it was not detected in three tissues from which gliotoxin-producing isolates of A. fumigatus were obtained. The ability of this pathogenic fungs to produce this immunomodulating compound in naturally infected turkeys provides further evidence that gliotoxin may be involved in the pathogenesis of the disease, aspergillosis of turkeys.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

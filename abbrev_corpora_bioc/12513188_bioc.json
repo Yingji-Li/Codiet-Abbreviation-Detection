@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12513188",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12513188/",
+    "dataset": "ALICE",
+    "journal": "Physical review letters",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12513188",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Bose-Einstein condensation into nonequilibrium States studied by condensate focusing.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 86,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We report the formation of Bose-Einstein condensates into nonequilibrium states. Our condensates are much longer than equilibrium condensates with the same number of atoms, show strong phase fluctuations, and have a dynamical evolution similar to that of quadrupole shape oscillations of regular condensates. The condensates emerge in elongated traps as the result of local thermalization when the nucleation time is short compared to the axial oscillation time. We introduce condensate focusing as a new method to extract the phase-coherence length of Bose-Einstein condensates.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12525896",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12525896/",
+    "dataset": "ALICE",
+    "journal": "Journal of infection and chemotherapy : official journal of the Japan Society of Chemotherapy",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12525896",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Enteroaggregative Escherichia coli: incidence in Japan and usefulness of the clump-formation test.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 99,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The usefulness of the clump-formation test described by Albert et al. for identifying enteroaggregative Escherichia coli (EAggEC) and the incidence of EAggEC in Japan were studied. One hundred and seventy strains of E. coli agglutinated with enteropathogenic E. coli diagnostic antisera were collected from a variety of districts in Japan. All isolates were from diarrheal stools. EAggEC was identified on the basis of the presence of the aggR gene accompanied by aggregative adhesion to HEp-2 cells. After 24 strains carrying eaeA, elt, est, stx-1, stx-2, or ipaH genes were eliminated, the remaining 145 strains were examined for adhesion to Hep-2 cells, the presence of the aggRgene, and clump formation on the surface of Muller-Hinton broth. aggR was detected in 10 strains, and 9 of them displayed aggregative adhesion to HEp-2 cells. Seven strains produced marked clumps and 22 showed moderate clump formation. The sensitivity and specificity of the clump-formation test for detecting EAggEC were each about 90%, and they varied slightly depending on the stringency of evaluation for the degree of clump formation. From these results, we conclude that the incidence of EAggEC cannot be ignored as a possible cause of diarrheal disease in Japan, and we strongly recommend the clump-formation test for detecting EAggEC.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

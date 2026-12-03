@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12589042",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12589042/",
+    "dataset": "ALICE",
+    "journal": "Molecular biology of the cell",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12589042",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Actin filament polymerization regulates gliding motility by apicomplexan parasites.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 84,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Host cell entry by Toxoplasma gondii depends critically on actin filaments in the parasite, yet paradoxically, its actin is almost exclusively monomeric. In contrast to the absence of stable filaments in conventional samples, rapid-freeze electron microscopy revealed that actin filaments were formed beneath the plasma membrane of gliding parasites. To investigate the role of actin filaments in motility, we treated parasites with the filament-stabilizing drug jasplakinolide (JAS) and monitored the distribution of actin in live and fixed cells using yellow fluorescent protein (YFP)-actin. JAS treatment caused YFP-actin to redistribute to the apical and posterior ends, where filaments formed a spiral pattern subtending the plasma membrane. Although previous studies have suggested that JAS induces rigor, videomicroscopy demonstrated that JAS treatment increased the rate of parasite gliding by approximately threefold, indicating that filaments are rate limiting for motility. However, JAS also frequently reversed the normal direction of motility, disrupting forward migration and cell entry. Consistent with this alteration, subcortical filaments in JAS-treated parasites occurred in tangled plaques as opposed to the straight, roughly parallel orientation observed in control cells. These studies reveal that precisely controlled polymerization of actin filaments imparts the correct timing, duration, and directionality of gliding motility in the Apicomplexa.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

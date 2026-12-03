@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9562376",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9562376/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9562376",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Deoxyspergualin neither counteracts lipopolysaccharide (LPS) or Staphylococcus aureus enterotoxin-B (SEB) induced lethality in mice nor does it modulate the release of tumor necrosis factor-alpha.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 197,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "To gain further insights into the immunopharmacological mode of action of the immunosuppressant antibiotic deoxyspergualin (DSP), its effects were evaluated in murine lethal endo- and exotoxemia. These are two cytokine-mediated macrophage and T cell dependent immunoinflammatory conditions that can be induced in D-Galactosamine (D-Gal) presensitized mice by the injections with either LPS or SEB, respectively. The results show that prophylactic treatment with DSP (2.5 or 5 mg/kg bd.wt. 48, 24 and 2 h prior to challenge) neither improved the rate of survival, nor influenced the massive increase in the blood levels of tumor necrosis factor-alpha which followed the challenge with LPS or SEB. In sharp contrast, these clinical and seroimmunological events were both markedly counteracted by prophylactic treatment with sodium fusidate, another immunosuppressive agent used as control.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

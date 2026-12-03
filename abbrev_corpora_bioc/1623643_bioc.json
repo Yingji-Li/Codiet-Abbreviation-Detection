@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1623643",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1623643/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1623643",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Immune complexes and antibody levels in blisters over human leprosy skin lesions with or without erythema nodosum leprosum.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 124,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Erythema nodosum leprosum (ENL) is a serious complication of lepromatous leprosy, affecting skin and peripheral nerves in a large percentage of these patients, and is presumed to result from spontaneous immunologic changes. Its pathogenesis is poorly understood, although histopathologic features have suggested immune complex (IC)-mediated injury. Abundant circulating antibody is present but no convincing correlation has been established between circulating IC and ENL. We have examined cutaneous leprosy lesions in vivo using blisters induced by prolonged gentle suction to determine whether or not IC are demonstrable in lesions with or without ENL, using an IC assay based on monoclonal rheumatoid factor binding. We also examined whether antibodies involved in such IC are produced locally or reach the skin via the circulation. Surprisingly large quantities of IC were found in ENL lesions, and in some cases the quantities were significantly higher than in matching serum. Total IgG, IgA, and IgM in the skin were not higher than expected, however. Attempts to demonstrate increases in intracutaneous levels of specific anti-Mycobacterium leprae antibodies were unsuccessful. This is the first report of the demonstration of IC in suction blister fluid. The results indicate that large quantities of IC may be present in cutaneous leprosy lesions and are consistent with the hypothesis that they are formed in situ when circulating antibody combines with antigen in the skin. The nature of the antigen in these IC remains undefined.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

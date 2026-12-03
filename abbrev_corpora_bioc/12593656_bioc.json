@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12593656",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12593656/",
+    "dataset": "ALICE",
+    "journal": "Journal of medicinal chemistry",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12593656",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Antileishmanial ring-substituted ether phospholipids.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 54,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Three series of ring-substituted ether phospholipids were synthesized carrying N,N,N-trimethylammonium, N-methylpiperidino, or N-methylmorpholino headgroups. The first series is substituted by 2-cyclohexyloxyethyl or 2-(4-alkylidenecyclohexyloxy)ethyl groups, the second series by cyclohexylidenealkyl or adamantylidenealkyl moieties, and the third series by 2-aryloxyethyl or 6-aryloxyhexyl groups in the alkyl portion of the molecule. The antileishmanial activity of the new compounds was evaluated in vitro against the promastigote forms of L. donovani and L. infantum using an MTT (3-(4,5-dimethylthiazol-2yl)-2,5-diphenyltetrazolium bromide)-based microassay as a marker of cell viability. Analogues 12, 15, 24, 30, 32, 41, 43, and 45 were more potent than the control compound miltefosine (hexadecylphosphocholine) against both L. donovani and L. infantum while, derivatives 13 and 42 were equipotent to miltefosine. Analogues 16, 17, 19, 20 were more potent than miltefosine against L. infantumand compounds 27, 31, 44 were more active than miltefosine against L. donovani. Differential scanning calorimetry (DSC) was used to probe the role of individual ether phospholipids on the physicochemical properties of model membranes. The DSC scans showed that the active compounds have a more profound effect on the thermotropic properties of model membrane bilayers than the less active ones.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

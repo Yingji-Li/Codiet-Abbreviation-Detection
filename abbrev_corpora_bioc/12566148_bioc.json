@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12566148",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12566148/",
+    "dataset": "ALICE",
+    "journal": "Theriogenology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12566148",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "FSH priming improves oocyte maturation, but priming with FSH or hCG has no effect on subsequent embryonic development in an in vitro maturation program.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 153,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "AIM: To determine whether maturation and subsequent blastocyst development of in vitro matured oocytes can be improved by in vivo follicle stimulating hormone (FSH) or human chorionic gonadotrophin (hCG) priming, using a mouse model. EXPERIMENTAL DESIGN: Five groups of oocytes were used: in vivo control, in vitro matured (IVM) control, IVM after 24 h in vivo priming with FSH, IVM after 48 h in vivo priming with FSH and IVM after 16 h in vivo priming with hCG. In vitro fertilization (IVF) was performed on all groups. Oocyte maturation, fertilization, blastocyst development rates and blastocyst cell numbers were assessed for all groups. RESULTS: Significant improvement in oocyte maturation was observed in the two FSH priming groups compared with the IVM control group (P<0.005 and P<0.001, respectively). There were no significant differences in fertilization between all five groups. Blastocyst development was significantly higher in the in vivo control compared to the IVM groups (P<0.001). No significant differences were observed in blastocyst cell numbers among all five groups. CONCLUSIONS: While FSH priming improves the maturation rate of IVM oocytes, FSH or hCG priming does not improve development to the blastocyst stage.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

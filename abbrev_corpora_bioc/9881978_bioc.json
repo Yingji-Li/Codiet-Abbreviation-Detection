@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9881978",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9881978/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9881978",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Core 2 oligosaccharide biosynthesis distinguishes between selectin ligands essential for leukocyte homing and inflammation",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 123,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Mammalian serine/threonine-linked oligosaccharides (O-glycans) are commonly synthesized with the Golgi enzyme core 2 beta-1,6-N-acetylglucosaminyltransferase (C2 GlcNAcT). Core 2 O-glycans have been hypothesized to be essential for mucin production and selectin ligand biosynthesis. We report that mice lacking C2 GlcNAcT exhibit a restricted phenotype with neutrophilia and a partial deficiency of selectin ligands. Loss of core 2 oligosaccharides reduces neutrophil rolling on substrata bearing E-, L-, and P-selectins and neutrophil recruitment to sites of inflammation. However, the diminished presence of L-selectin ligands on lymph node high endothelial venules does not affect lymphocyte homing. These studies indicate that core 2 oligosaccharide biosynthesis segregates the physiologic roles of selectins and reveal a function for the C2 GlcNAcT in myeloid homeostasis and inflammation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

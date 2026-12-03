@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12117771",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12117771/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "12117771",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Protocadherin LKC, a new candidate for a tumor suppressor of colon and liver cancers, its association with contact inhibition of cell proliferation. Protocadherins are a major subfamily of the cadherin superfamily, but little is known about their functions and intracellular signal transduction. We cloned a novel human protocadherin gene, containing seven EC domains, and identified functional aspects of this gene. The gene was predominantly expressed in liver, kidney and colon tissues, and was thus designated Protocadherin LKC. The expression of Protocadherin LKC is markedly reduced in cancers arising from these tissues at both transcriptional and protein levels. To investigate the effects of Protocadherin LKC expression in colon cancer, we introduced the gene into colon cancer cell line HCT116, which does not express this gene. Significantly, Protocadherin LKC expression induced contact inhibition of cell proliferation although it did not affect growth rate. When grown to post-confluence in monolayer cells cultures, Protocadherin LKC-expressing HCT116 no longer formed multiple cell layers and showed the typical paving stone morphology of normal epithelial cells. Furthermore, expression of Protocadherin LKC suppressed tumor formation of HCT116 cells in a nude mouse model. In addition, we identified a protein, hMAST205 (microtubule-associated serine/threonine kinase-205 kDa), which interacted with Protocadherin LKC; the interaction occurring between the PDZ domain of hMAST205 and C-terminal tail of Protocadherin LKC. Our results suggest that Protocadherin LKC, which directly binds PDZ protein, is a molecular switch for contact inhibition of epithelial cells in the liver, kidney and colon tissues.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7093673",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7093673/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7093673",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "External ions and membrane potential of leech neuropile glial cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 69,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In ion-substitution experiments supplemented by measurements of the membrane conductance, the membrane potential of neuropile glial (NG) cells in the CNS of th medicinal leech has exhibited a dependence of the external concentration of both potassium and chloride. The membrane potential was largely dependent on the external potassium concentration, as may be inferred from the change in potential as the potassium concentration of the bathing solution was changed. The external potassium concentrations had been corrected to allow for the discrepancy between intra- and extraganglionic levels found with ion-selective electrodes. A transient membrane depolarization was recorded when the chloride in the bathing medium was replaced by sulphate or glucuronate. The restoration of the normal membrane potential following the return to chloride-based saline was preceded by a transient hyperpolarization. After transfer to low-chloride solutions, the transient depolarization of the NG cell membrane was followed by a steady-state hyperpolarization. The amplitude of the steady-state hyperpolarization depended on the concentration of chloride in the bathing medium. The membrane conductance decreased in low-chloride solutions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

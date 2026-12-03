@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10369264",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10369264/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10369264",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Mutations in the gene encoding 11-cis retinol dehydrogenase cause delayed dark adaptation and fundus albipunctatus. The metabolic pathways that produce 11-cis retinal are important for vision because this retinoid is the chromophore residing in rhodopsin and the cone opsins. The all-trans retinal that is generated after cone and rod photopigments absorb photons of light is recycled back to 11-cis retinal by the retinal pigment epithelium and Müller cells of the retina. Several of the enzymes involved have recently been purified and molecularly cloned; here we focus on 11-cis retinol dehydrogenase (encoded by the gene RDH5; chromosome 12q13-14; ref. 4), the first cloned enzyme in this pathway. This microsomal enzyme is abundant in the retinal pigment epithelium, where it has been proposed to catalyse the conversion of 11-cis retinol to 11-cis retinal. We evaluated patients with hereditary retinal diseases featuring subretinal spots (retinitis punctata albescens and fundus albipunctatus) and patients with typical dominant or recessive retinitis pigmentosa for mutations in RDH5. Mutations were found only in two unrelated patients, both with fundus albipunctatus; they segregated with disease in the respective families. Recombinant mutant 11-cis retinol dehydrogenases had reduced activity compared with recombinant enzyme with wild-type sequence. Our results suggest that mutant alleles in RDH5 are a cause of fundus albipunctatus, a rare form of stationary night blindness characterized by a delay in the regeneration of cone and rod photopigments.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12529032",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12529032/",
+    "dataset": "ALICE",
+    "journal": "Academic radiology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12529032",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Parametric visualization methods for the quantitative assessment of myocardial motion.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 87,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "RATIONALE AND OBJECTIVES: The authors performed this study to evaluate three-dimensional (3D) and four-dimensional (4D) techniques for quantifying and visualizing myocardial motion. MATERIALS AND METHODS: The 4D method was performed by using 3D reconstructions of the complete, in vivo, canine heart before and after acute myocardial infarction. Images were obtained with the Dynamic Spatial Reconstructor (1-3) at 15 time points throughout one cardiac cycle. The authors used 0.75-mm-thick sections to allow creation of deformable models at each time point. For the 3D method, electron-beam computed tomographic reconstructions were obtained in anesthetized pigs from eight adjacent short-axis sections of the left ventricle. Data were acquired before and after selective microembolization of the left anterior descending coronary artery at 11 time points throughout one complete cardiaccycle. The authors used 8-mm-thick sections, which did not enable the use of the volumetric 4D approach with deformable models. For the 3D method, images were processed by radially dividing the tomographic images into small circumferential sectors. Color encoding was used for the derived local magnitudes of wall dynamics. RESULTS: The 4D method provided endocardial peak velocities, excursions, and strains throughout systole and diastole. The 3D method provided regional thickness or regional rates of left ventricular wall thickening throughout the cardiac cycle. CONCLUSION: Functional parametric maps of disturbances in regional contractility and relaxation facilitate appreciation of the effect of altered structure-to-function relationships in the myocardium.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

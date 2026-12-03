@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12866919",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12866919/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12866919",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "HIV-1 p24 antigen testing in blood banks: results from Saudi Arabia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 69,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "HIV-1 p24 antigen testing was introduced to increase sensitivity in the early detection of HIV infection in blood donors. Since the introduction of HIV-1 p24 antigen testing in Saudi Arabia, we have failed to detect a single positive case. Over a three-year period, only four indeterminates were detected out of 24,654 blood donors. All four proved negative by confirmatory testing. Based on this experience, we believe that resources would be better directed to pooled nucleic acid testing and that p24 serological testing should be abandoned.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

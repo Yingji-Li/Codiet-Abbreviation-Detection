@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12505917",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12505917/",
+    "dataset": "ALICE",
+    "journal": "Anesthesia and analgesia",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12505917",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Echocardiographic monitoring during induction of general anesthesia with a miniaturized esophageal probe.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 106,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Standard transesophageal echocardiography (TEE) does not allow cardiac monitoring during the induction of anesthesia because standard probes would limit the oropharyngeal space and impair mask ventilation and tracheal intubation. We hypothesized that a prototype, miniaturized TEE probe could be safely introduced transnasally in awake patients and that mask ventilation and orotracheal intubation could be performed while continuously monitoring left ventricular (LV) function during the induction of anesthesia. Forty-five patients were studied prospectively. The transnasal TEE probe was introduced through one of the nares and advanced until a transverse plane image of the LV at the level of the papillary muscles was seen. Anesthesia was induced, and the patients were ventilated with a mask that had previously been threaded over the TEE probe via a central perforation. Probe insertion was successful in 12 patients under local anesthesia alone and in an additional 31 patients with a combination of local anesthesia and mild sedation. In two cases, probe placement was unsuccessful. Overall, hemodynamic variables did not change significantly during insertion. No case of significant mucosal bleeding was seen. In one patient, regurgitation of gastric contents occurred without affecting the perioperative outcome. The two-dimensional echocardiogram image quality of the LV during the induction of anesthesia was good or acceptable in 95% of patients. We conclude that transnasal TEE can effectively be used for cardiac monitoring during the induction of general anesthesia. IMPLICATIONS: This study demonstrates that it is feasible and generally safe to introduce a miniaturized transesophageal echocardiography probe transnasally in awake cardiac risk patients to monitor cardiac performance during the induction of general anesthesia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

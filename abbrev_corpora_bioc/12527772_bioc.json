@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12527772",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12527772/",
+    "dataset": "ALICE",
+    "journal": "Nucleic acids research",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12527772",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Polypyrimidine tract binding protein and poly r(C) binding protein 1 interact with the BAG-1 IRES and stimulate its activity in vitro and in vivo.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 147,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The 5'-untranslated region of Bag-1 mRNA contains an internal ribosome entry segment (IRES) and the translation of Bag-1 protein can be initiated by both cap-dependent and cap-independent mechanisms. In general, cellular IRESs require non-canonical trans-acting factors for their activity, however, very few of the proteins that act on cellular IRESs have been identified. Proteins that interact with viral IRESs have also been shown to stimulate the activity of cellular IRESs and therefore the ability of a range of known viral trans-acting factors to stimulate the Bag-1 IRES was tested. Two proteins, poly r(C) binding protein 1 (PCBP1) and polypyrimidine tract binding protein (PTB), were found to increase the activity of the Bag-1 IRES in vitro and in vivo. The regions of the Bag-1 IRES RNA to which they bind have been determined, and it was shown that PCBP1 binds to a short 66 nt section of RNA, whilst PTB interacts with a number of sites over a larger area. The minimum section of the RNA that still retained activity was determined and both PCBP1 and PTB interacted with this region suggesting that these proteins are essential for Bag-1 IRES function.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

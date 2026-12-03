@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12518630",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12518630/",
+    "dataset": "ALICE",
+    "journal": "Pneumonologia i alergologia polska",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12518630",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Organizing pneumonia--diagnostic and therapeutic problems].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 61,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Organizing pneumonia (OP) is a well histopathologically defined disease, which can be induced by many factors--infections, drugs, connective tissue diseases etc. In many cases a rapidly progressive course is observed with clinical picture of pneumonia. We report a case of organizing pneumonia with an acute onset and rapid deterioration in 58-year-old women. After unsuccessful treatment with antibiotics, prompt biopsy of the lung (videothoracoscopy) helped to establish the diagnosis. A rapid improvement after corticoid therapy was observed. Low dose corticoid treatment is continued. Patients remains well 20 months after onset of symptoms.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

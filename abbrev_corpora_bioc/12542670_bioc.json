@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12542670",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12542670/",
+    "dataset": "ALICE",
+    "journal": "The European journal of neuroscience",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12542670",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "LTP but not seizure is associated with up-regulation of AKAP-150.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 66,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We have used differential display to profile and compare the mRNAs expressed in the hippocampus of freely moving animals after the induction of long-term potentiation (LTP) at the perforant path-dentate gyrus synapse with control rats receiving low-frequency stimulation. We have combined this with in situ hybridization and have identified A-kinase anchoring protein of 150 kDa (AKAP-150) as a gene selectively up-regulated during the maintenance phase of LTP. AKAP-150 mRNA has a biphasic modulation in the dentate gyrus following the induction of LTP. The expression of AKAP-150 was 29% lower than stimulated controls 1 h after the induction of LTP. Its expression was enhanced 3 (50%), 6 (239%) and 12 h (210%) after induction, returning to control levels by 24 h postinduction. The NMDA receptor antagonist CPP blocked the tetanus-induced modulation of AKAP-150 expression. Interestingly, strong generalized stimulation produced by electroconvulsive shock did not increase the expression of AKAP-150. This implies that the AKAP-150 harbours a novel property of selective responsiveness to the stimulation patterns that trigger NMDA-dependent LTP in vivo. Its selective up-regulation during LTP and its identified functions as a scaffold for protein kinase A, protein kinase C, calmodulin, calcineurin and ionotropic glutamate receptors suggest that AKAP-150 encodes is an important effector protein in the expression of late LTP.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

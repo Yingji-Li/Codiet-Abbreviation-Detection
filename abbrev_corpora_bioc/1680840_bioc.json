@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1680840",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1680840/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1680840",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Enhanced expression of HLA-class II molecules on activated human T lymphocytes following treatment with tumor necrosis factor alpha.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 133,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Many factors induce or enhance expression of major histocompatibility complex class I and class II molecules on various cell types. Human T lymphocytes are class II negative in the resting state but show expression of class II molecules following activation. We analyzed the modulating capacity of the lymphokines recombinant interferon gamma (rIFN-gamma), interleukin-4 (IL-4), and recombinant tumor necrosis factor alpha (rTNF-alpha) on class II expression in subsets of alloactivated human T lymphocytes. The activated CD4+ T cells expressed all three class II isotypes (DR, DQ, and DP), whereas the cytotoxic CD8+ T-cell lines expressed DR and DP molecules but failed to bind DQ-specific monoclonal antibodies significantly. Treatment with rIFN-gamma and IL-4 had no effect on class II expression on any of the T-cell lines or clones, whereas rTNF-alpha enhanced class II expression in both subsets. rTNF-alpha could modulate expression of all three class II isotypes but, in principle, it appears only to affect ongoing class II synthesis as de novo synthesis of class II molecules with a resultant change in the class II phenotype from DR+ DQ- DP+ to DR+ DQ+ DP+ in the CD8+ T lymphocytes was not observed. No synergic effects of rINF-gamma and rTNF-alpha were observed; this results from the fact that activated T cells express few, if any, receptors of rIFN-gamma.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

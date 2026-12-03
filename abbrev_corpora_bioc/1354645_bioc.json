@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1354645",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1354645/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1354645",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Extension of the physical map in the region of the mouse X chromosome homologous to human Xq28 and identification of an exception to conserved linkage.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 152,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We have extended our pulsed-field gel map of the region of the mouse X chromosome homologous to human Xq28 to include the loci Gdx (DXS254Eh), P3 (DXS253Eh), G6pd, Cf-8, and F8a. Gdx, P3, and G6pd are demonstrated to be physically linked to the X-linked visual pigment locus (Rsvp) within a maximal distance of 340 kb, while G6pd and Cf-8 are approximately 900 kb apart. These studies favor a gene order of cen-Rsvp-Gdx-P3-G6pd-(Cf-8)-tel and extend the physical map of this region to 5 million bp. In conjunction with previous physical mapping studies in both mouse and human, the results suggest conserved linkage for loci in this region of the mouse X chromosome and human Xq28. However, employing pulsed-field gel electrophoresis and genetic pedigree analysis of interspecific backcross progeny, we have found close linkage of a clone encoding a mouse homolog for human factor VIII-associated gene A (F8A) to DXPas8, thus revealing the first exception to conserved gene order between murine and human loci in the region.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

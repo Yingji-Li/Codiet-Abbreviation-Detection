@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12569758",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12569758/",
+    "dataset": "ALICE",
+    "journal": "Zhonghua shi yan he lin chuang bing du xue za zhi = Zhonghua shiyan he linchuang bingduxue zazhi = Chinese journal of experimental and clinical virology",
+    "year": "1999"
+  },
+  "documents": [
+    {
+      "id": "12569758",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Virus interaction in HBV and HCV super infection].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 52,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: To investigate virus interaction in HBV and HCV superinfection. METHODS: The changes of serum markers of 30 patients with HBV and HCV superinfetion were observed. Meanwhile, mutation of HBV precore region at nt 1,896 and the amount of TNF alpha and IL-6 in sera were also investigated. RESULTS: Compared with HBV or HCV single infection, positive rates of HBeAg, HBV DNA and HCV RNA in superinfectim were lower, positive rates of anti-HBe was higher, the average titers of HBsAg, anti-HBcIgG and anti-HCV were significantly lower, too. In some patients, HBsAg were seronegatively convested. Occurrence rate of HBV precore region mutation at nt1896 and levels of TNF alpha and IL-6 in sera were higher in super infection than those in single infection. CONCLUSION: Interference existed between HBV and HCV superinfection, conversion from HBeAg to anti-HBe was not only due to the suppression by HCV but also to the mutation of HBV precore region, and HCV may be a reason causing HBV precore region mutation through increasing the pressure of the body's immunosystem.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

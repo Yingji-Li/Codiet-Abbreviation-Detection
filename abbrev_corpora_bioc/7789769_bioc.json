@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7789769",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7789769/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7789769",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Structure and regulation of a complex locus: the cut gene of Drosophila.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 73,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The cut locus encodes a homeobox protein that is localized in the nuclei of a variety of tissues and is required for proper morphogenesis of those tissues. Cut protein is required in embryonic and adult external sensory organs, where its absence results in conversion of the organs to chordotonal organs. Expression of cut also occurs in the Malpighian tubules, spiracles, central nervous system, and a number of other tissues. Gypsy transposon insertions upstream of the cut promoter block expression in subsets of these tissues. The effect of the gypsy insertions is polar, with those farthest from the promoter affecting the fewest tissues. The hypothesis that gypsy insertions block a series of tissue-specific enhancer elements that are distributed over a region of 80 kb upstream of the promoter predicts the location of the enhancers for cut expression in each of the tissues in which it is active in embryos. DNA fragments from this region drive expression of a reporter gene in each of the embryonic tissues in which endogenous cut gene is expressed. Each tissue has its own enhancer, and none of the enhancers require the activity of the endogenous cut gene to function.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

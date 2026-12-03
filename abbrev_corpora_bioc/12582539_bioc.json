@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12582539",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12582539/",
+    "dataset": "ALICE",
+    "journal": "TAG. Theoretical and applied genetics. Theoretische und angewandte Genetik",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12582539",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A resistance gene analog useful for targeting disease resistance genes against different pathogens on group 1S chromosomes of barley, wheat and rye.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 149,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Comparative sequence analysis of the resistance gene analog (RGA) marker locus aACT/CAA (originally found to be tightly linked to the multiallelic barley Mla cluster) from genomes of barley, wheat and rye revealed a high level of relatedness among one another and showed high similarity to a various number of NBS-LRR disease resistance proteins. Using the sequence-specific polymerase chain reaction (PCR), RGA marker aACT/CAA was mapped on group 1S chromosomes of the Triticeae and was associated with disease resistance loci. In barley and rye, the marker showed linkage to orthologous powdery mildew resistance genes Mla1 and Pm17, respectively, while in wheat linkage with a QTL against fusarium head blight (FHB) disease was determined. The use of RGA clones for R gene mapping and their role in the expression of qualitative and quantitative resistance is discussed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

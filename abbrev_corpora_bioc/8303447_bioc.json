@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8303447",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8303447/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8303447",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Surgical and clinical results of scoliosis surgery using Zielke instrumentation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 81,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "All patients with idiopathic thoracolumbar or lumbar scoliosis treated by a single surgeon with a single-stage fusion with Zielke instrumentation and a minimum 2-year follow-up were reviewed. Thirty-two patients were reviewed (94% follow-up), 13 adolescents and 19 adults. All patients were evaluated clinically and radiographically, as well as psychosocially. There were no major complications. The average curve correction was 73%. The instrumentation was kyphogenic, but this did not affect the overall sagittal contour or the clinical results. Back pain was significantly improved, as was cosmesis. The Zielke device was found to be an effective device for the correction of thoracolumbar and lumbar curves in selected adolescents and adults.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

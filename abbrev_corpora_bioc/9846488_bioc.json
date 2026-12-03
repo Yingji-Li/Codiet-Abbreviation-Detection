@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9846488",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9846488/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9846488",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "IL-15 receptor maintains lymphoid homeostasis by supporting lymphocyte homing and proliferation",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 96,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The IL-15 receptor alpha subunit (IL-15Ralpha) mediates high-affinity binding of IL-15, a pleiotropic cytokine implicated in the development of innate immune cells. We have generated IL-15Ralpha null (IL-15Ralpha-/-) mice to understand the role of IL-15Ralpha in immune development and function. IL-15Ralpha-/- mice are markedly lymphopenic despite grossly normal T and B lymphocyte development. This lymphopenia is due to decreased proliferation and decreased homing of IL-15Ralpha-/- lymphocytes to peripheral lymph nodes. These mice are also deficient in natural killer cells, natural killer T cells, CD8+ T lymphocytes, and TCRgammadelta intraepithelial lymphocytes. In addition, memory phenotype CD8+ T cells are selectively reduced in number. Thus, IL-15Ralpha has pleiotropic roles in immune development and function, including the positive maintenance of lymphocyte homeostasis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

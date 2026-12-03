@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10715554",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10715554/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10715554",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Human follicle stimulating hormone receptor variants lacking transmembrane domains display altered post-translational conformations. Variant splicing of gonadotropin receptor mRNA commonly occurs, however expression of receptor protein variants and their trafficking has yet to be studied in detail. To determine receptor variant trafficking and intracellular processing in mammalian cells, the intracellular fate of intentionally truncated variants of human follicle stimulating hormone receptor (hFSH-R) expressed in CHO cells was examined. Monoclonal antibodies (mAbs) were made against the hFSH-R's extracellular domain (ECD) expressed in insect cells. Four mAbs 106.156, 106.290, 106.318, and 106.263 were chosen as probes. Epitope mapping using synthetic peptides, and truncated hFSH-R variants revealed that mAb 106.156 bound to ECD residues 183-220, while mAbs 106.318, 106.290, 106.263 bound ECD residues 300-331. Immunofluorescence microscopy showed that mAbs 106.318 and 106.156 stained the surface of fixed, intact CHO cells expressing wild type hFSH-R. However, following cell permeabilization all four antibodies stained hFSH-R in Golgi and endoplasmic reticulum. Permeabilized cells expressing truncated variants ECD213 and ECD254 showed staining accumulated in the endoplasmic reticulum/nuclear envelope continuum. ECD335/His was found to accumulate in extended endoplasmic reticulum (ER). The ER location of ECD335/His was confirmed by double labeling experiments with concanavalin A and ECD mAb. Glycosidase digestion followed by Western blot analysis show ECD213 and ECD335/His to be glycosylated, but not ECD254. Both glycosylated truncated hFSH-R variants were sensitive to peptide-N-glycanase F and endoglycosidase H but insensitive to neuraminidase indicating that these variants possess high mannose type oligosaccharides. Thus truncated hFSH-R variants do not reach the medial or trans Golgi where high mannose oligosaccharides are trimmed and sialic acid is added. These data suggest that the conformation the ECD of the wild type receptor is different from the ECD alone expressed in the endoplasmic reticulum. This information suggests that the ECD serves two distinct roles; the first is to bind FSH and the other is likely to contact the endodomain of the receptor, which presumably leads to activation of the endodomain for signal transduction.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

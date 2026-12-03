@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10380929",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10380929/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10380929",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A striking organization of a large family of human neural cadherin-like cell adhesion genes. We have identified 52 novel human cadherin-like genes organized into three closely linked clusters. Comparison of the genomic DNA sequences with those of representative cDNAs reveals a striking genomic organization similar to that of immunoglobulin and T cell receptor gene clusters. The N-terminal extracellular and transmembrane domains of each cadherin protein are encoded by a distinct and unusually large exon. These exons are organized in a tandem array. By contrast, the C-terminal cytoplasmic domain of each protein is identical and is encoded by three small exons located downstream from the cluster of N-terminal exons. This unusual organization has interesting implications regarding the molecular code required to establish complex networks of neuronal connections in the brain and the mechanisms of cell-specific cadherin-like gene expression.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

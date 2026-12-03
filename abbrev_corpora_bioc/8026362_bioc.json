@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8026362",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8026362/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8026362",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Changes in mean blood pressure caused by damping of the arterial pressure waveform.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 84,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "'Damping' of an intra-arterial pressure waveform theoretically affects systolic and diastolic blood pressure whilst mean blood pressure (mbp) continues to be reliable. We assessed changes in mbp associated with 79 episodes of damping in 30 infants. The average mbp in the hour just before damping occurred was compared with that in the first hour of damping. The mean change in mbp was -0.845 mmHg. In 50% of cases this change was < 2 mmHg and in 24% of episodes > or = 4.1 mmHg. Damping may produce clinically significant changes in mbp which computer trend data may help to differentiate.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

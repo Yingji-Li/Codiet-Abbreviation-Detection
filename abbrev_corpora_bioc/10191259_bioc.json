@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10191259",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10191259/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10191259",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning and expression of a human choline/ethanolaminephosphotransferase: synthesis of phosphatidylcholine and phosphatidylethanolamine. Cholinephosphotransferase catalyses the final step in the synthesis of phosphatidylcholine (PtdCho) via the Kennedy pathway by the transfer of phosphocholine from CDP-choline to diacylglycerol. Ethanolaminephosphotransferase catalyses an analogous reaction with CDP-ethanolamine as the phosphobase donor for the synthesis of phosphatidylethanolamine (PtdEtn). Together these two enzyme activities determine both the site of synthesis and the fatty acyl composition of PtdCho and PtdEtn synthesized de novo. A human choline/ethanolaminephosphotransferase cDNA (hCEPT1) was cloned, expressed and characterized. Northern blot analysis revealed one hCEPT1 2.3 kb transcript that was ubiquitous and not enriched, with respect to actin, in any particular cell type. The open reading frame predicts a protein (hCEPT1p) of 416 amino acid residues with a molecular mass of 46550 Da containing seven membrane-spanning domains. A predicted amphipathic helix resides within the active site of the enzyme with the final two aspartic residues of the CDP-alcohol phosphotransferase motif, DG(X)2AR(X)8G(X)3D(X)3D, positioned within this helix. hCEPT1p was successfully expressed in a full-length, active form in Saccharomyces cerevisiae cells devoid of endogenous cholinephosphotransferase or ethanolaminephosphotransferase activities (HJ091, cpt1::LEU2 ept1-). In vitro, hCEPT1p displayed broad substrate specificity, utilizing both CDP-choline and CDP-ethanolamine as phosphobase donors to a broad range of diacylglycerols, resulting in the synthesis of both PtdCho and PtdEtn. In vivo, S. cerevisiae cells (HJ091, cpt1::LEU2 ept1-) expressing hCEPT1 efficiently incorporated both radiolabelled choline and ethanolamine into phospholipids, demonstrating that hCEPT1p has the ability to synthesize both choline- and ethanolamine- containing phospholipids in vitro and in vivo.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

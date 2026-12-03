@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12512970",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12512970/",
+    "dataset": "ALICE",
+    "journal": "Clinical oncology (Royal College of Radiologists (Great Britain))",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12512970",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Don't wait for a sensory level--listen to the symptoms: a prospective audit of the delays in diagnosis of malignant cord compression.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 134,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "AIM: To report details concerning symptoms (especially pain) preceding the development of malignant cord compression (MCC); delays between onset/reporting of symptoms and confirmed diagnosis of MCC; accuracy of investigations carried out. METHODS: A prospective observational study examined the diagnosis, management and outcome of 319 patients diagnosed with MCC at three Scottish cancer centres between January 1998-April 1999. The process was considered from the perspectives of the patient, the GP and the hospital doctor. RESULTS: At diagnosis, most patients (82%) were either unable to walk or only able to do so with help. Pain was reported by nearly all patients interviewed (94%) and had been present for approximately 3 months (median=90 days). It was severe in 84% of cases, with the distribution and characteristics of nerve root pain in 79%. The site of pain did not correspond to the site of compression. Where reported, weakness and/or sensory problems had been noticed by the patient for some time before diagnosis (median intervals 20 and 12 days, respectively). Most patients reported early symptoms to their General Practitioner (GP) and diagnosis was established, following referral and investigation, approximately 2 months (median=66 days) later. CONCLUSION: Patients who develop spinal metastases are at risk of irreversible spinal cord damage. Weakness and sensory abnormalities are reported late and identified even later, despite patients having reported pain for a considerable time. Patients with cancer who describe severe back or spinal nerve root pain need urgent assessment on the basis of their symptoms, as signs may occur too late. Plain films and bone scans requested for patients in this audit predicted accurately the level of compression in only 21% and 19% of cases, respectively. The only accurate investigation to establish the presence and site of a compressive lesion is magnetic resonance imaging (MRI). A referral guideline based on suspicious symptoms in addition to suspicious signs is suggested.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

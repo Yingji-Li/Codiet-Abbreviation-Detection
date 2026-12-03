@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10349621",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10349621/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10349621",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Distinct but overlapping expression patterns of two vertebrate slit homologs implies functional roles in CNS development and organogenesis. The Drosophila slit gene (sli) encodes a secreted leucine-rich repeat-containing protein (slit) expressed by the midline glial cells and required for normal neural development. A putative human sli homolog, SLIT1, has previously been identified by EST database scanning. We have isolated a second human sli homolog, SLIT2, and its murine homolog Slit2. Both SLIT1 and SLIT2 proteins show approximately 40% amino acid identity to slit and 60% identity to each other. In mice, both genes are expressed during CNS development in the floor plate, roof plate and developing motor neurons. As floor plate represents the vertebrate equivalent to the midline glial cells, we predict a conservation of function for these vertebrate homologs. Each gene shows additional but distinct sites of expression outside the CNS suggesting a variety of functions for these proteins.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

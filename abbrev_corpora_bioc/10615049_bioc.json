@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10615049",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10615049/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10615049",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A mammalian H+ channel generated through alternative splicing of the NADPH oxidase homolog NOH-1. Voltage-gated proton (H+) channels are found in many human and animal tissues and play an important role in cellular defense against acidic stress. However, a molecular identification of these unique ion conductances has so far not been achieved. A 191-amino acid protein is described that, upon heterologous expression, has properties indistinguishable from those of native H+ channels. This protein is generated through alternative splicing of messenger RNA derived from the gene NOH-1 (NADPH oxidase homolog 1, where NADPH is the reduced form of nicotinamide adenine dinucleotide phosphate).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

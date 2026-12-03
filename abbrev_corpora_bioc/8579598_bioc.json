@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8579598",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8579598/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "8579598",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The ubiquitously expressed pICln protein forms homomeric complexes in vitro. Endothelial cells contain a cell-volume sensitive chloride conductance with biophysical properties similar to those of a ubiquitously expressed chloride current that is activated by cell swelling. The latter current has been associated with the ICln protein (pICln) which may be the chloride channel itself or, alternatively, a channel regulator. We were therefore interested in whether pICln is involved in the endothelial volume-sensitive chloride current. As a first step, we have cloned human pICln and studied its expression at the protein level. Using a polyclonal antiserum raised against human pICln we found a widespread expression of pICln, both in endothelial cells and in other cell lines. A characteristic feature of pICln is its anomalous migration during denaturing polyacrylamide gel electrophoresis. We also demonstrate that bacterially expressed pICln forms homomeric complexes in vitro.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

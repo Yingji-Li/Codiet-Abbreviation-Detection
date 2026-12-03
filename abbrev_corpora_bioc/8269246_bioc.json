@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8269246",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8269246/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8269246",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Does routine cystic duct cholangiogram during laparoscopic cholecystectomy prevent common bile duct injury?",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 108,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Between November 1989 and September 1992, the author performed 1,000 laparoscopic cholecystectomies. Three common bile duct injuries occurred (0.3%). Selective cystic duct cholangiograms were performed for diagnosis and management of common bile duct stones. A total of 102 cholangiograms (10%) were done. Only eight of these cholangiograms were done for anatomical verification in the face of severe chronic or acute cholecystitis. Five were cystic duct cholangiograms, resulting in two common bile duct injuries. To avoid the problem of common bile duct injury in cases of obscure anatomy where clarification was needed, a cholecystocholangiogram was done for duct identification in three subsequent cases without event. The third common bile duct injury occurred early in the learning experience without benefit of the cholangiogram.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

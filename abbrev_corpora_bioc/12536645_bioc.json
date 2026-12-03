@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12536645",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12536645/",
+    "dataset": "ALICE",
+    "journal": "Hunan yi ke da xue xue bao = Hunan yike daxue xuebao = Bulletin of Hunan Medical University",
+    "year": "2001"
+  },
+  "documents": [
+    {
+      "id": "12536645",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Assessment of dry body-weight in hemodialysis patients by plasma cyclic 3'5'-guanosine monophosphate].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 104,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: The aim of this paper was to investigate the changes in cyclic 3'5'-guanosine monophosphate (cGMP) before and after hemodialysis to estimate the value of cGMP to the dry boby-weight. METHODS: Plasma cGMP levels (by radioimmunoassay), cardiothoracic ratio (CTR), and the body weight (BW) before and after hemodialysis were determined in chronic hemodialysis patients and clinical signs and symptoms were observed at the same time. RESULTS: 1. The predialytic cGMP value of the patients was significantly higher than that of healthy controls (P < 0.05). 2. The postdialytic cGMP level was significantly lower than the predialytic cGMP level (P < 0.01). 3. Postdialytic CTR and BW values were significantly lower than predialytic values (P < 0.01). 4. Compared to those of predialysis, postdialytic clinic signs and symptoms of the patients were significantly relieved. CONCLUSIONS: 1. The plasma cGMP level can sensitively reflect the hydration state and is a reliable marker for dry body-weight estimation. 2. The measurement of plasma cGMP combined with clinical parameters and radiological indexes permit a more accurate dry body-weight estimation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2443031",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2443031/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2443031",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Kinetics of lysosomal protease activity in human otitis media with effusion.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 77,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Hydrolytic activity of various lysosomal proteases--elastase, collagenase, and cathepsins B and H--were measured in 125 middle ear effusions from patients with chronic (serous and mucoid) and acute otitis media with effusion (OME). The levels of cathepsin B activity and alpha-2-macroglobulin during the course of clinical therapies (myringotomy and tympanostomy tubing) were analyzed in 10 chronic OME cases where follow-up evaluation was possible. It is found that the level of lysosomal protease activity (elastase, collagenase and cathepsin B) was higher in acute OME than that in chronic OME; the hydrolytic activity of cathepsin B in middle ear effusions could be used as an indicator to reflect the level of lysosomal proteases activity in the middle ear; in chronic OME, inflammatory reaction including lysosomal protease activity of the middle ear mucosa at the time of the first myringotomy appeared to be more active than that at the time of the final myringotomy, but less than that in acute OME; and the proteolytic damage of lysosomal thiol proteases to the middle ear mucosa, which may be related to the chronicity of OME, could be reduced by both therapeutic myringotomy and tympanostomy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

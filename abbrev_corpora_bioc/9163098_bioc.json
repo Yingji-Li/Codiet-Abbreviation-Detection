@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9163098",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9163098/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9163098",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[The effect of spermatozoon morphology on the fertilization rate and on disorders in early embryonic development]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 114,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The influence of teratozoospermia on the results of in vitro fertilization was analysed. Indices of normal sperm morphology, in cases of failed fertilization in vitro, significantly differ from those of successful fertilization. Fertilization rate in patients with less than 14.0% of normal sperm morphology was 41.9%. If the index of normal sperm morphology exceeded 14.0%, the rate of fertilization made up 62.2%. These data enable us to conclude that teratozoospermia may result in zygote development disorders and in the increased probability of embryo fragmentation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

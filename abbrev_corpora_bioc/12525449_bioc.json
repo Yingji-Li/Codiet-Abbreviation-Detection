@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12525449",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12525449/",
+    "dataset": "ALICE",
+    "journal": "Human reproduction (Oxford, England)",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12525449",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Induction of spermatogenesis in azoospermic men after varicocele repair.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 73,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: The purpose of this study was to assess the treatment outcome after varicocele repair in azoospermic men and to correlate this outcome with the testicular histology patterns. METHODS: Medical records of 15 azoospermic men who underwent testis biopsy and microsurgical repair of clinical varicocele between July 1999 and November 2000 were reviewed. All patients had at least two semen analyses showing azoospermia taken before the surgery and two semen analyses post-operatively. Hypospermatogenesis was identified in four, maturation arrest in six, and germ cell aplasia in five men. RESULTS: Induction of spermatogenesis was achieved in seven men (47%). Of these, four had germ cell aplasia and three had maturation arrest. The improvement in sperm concentration and motility in patients with germ cell aplasia ranged from 1.8 to 7.9 x 10(6)/ml, and from 32 to 76% respectively. Of these seven patients with improvement in semen quality, five relapsed into azoospermia 6 months after the recovery of spermatogenesis (four germ cell aplasia and one maturation arrest). One patient with maturation arrest established a pregnancy. CONCLUSIONS: Azoospermic patients may have an improvement in semen quality following varicocelectomy. Semen samples should be cryopreserved after an initial improvement following varicocelectomy, as relapse to a state of azoospermia may occur.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

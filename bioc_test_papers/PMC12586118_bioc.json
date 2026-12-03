@@ -1,0 +1,1606 @@
+{
+  "source": "Auto-CORPus (XML)",
+  "date": "20261102",
+  "key": "autocorpus_fulltext.key",
+  "infons": {
+    "pmcid": "PMC12586118",
+    "pmid": "41199954",
+    "doi": "10.3389/fmicb.2025.1683277",
+    "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12586118/",
+    "journal": "Frontiers in Microbiology",
+    "pub_type": "Original Research",
+    "year": "2025",
+    "license": "This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does not comply with these terms."
+  },
+  "documents": [
+    {
+      "id": "PMC12586118",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Brain virome dysbiosis in Parkinsonâs disease and multiple system atrophy",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 74,
+          "infons": {
+            "section_title_1": "Keywords",
+            "iao_name_1": "keywords section",
+            "iao_id_1": "IAO:0000630"
+          },
+          "text": "brain virome; Parkinsonâs disease; multiple system atrophy; brain dysbiosis; putamen",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 159,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Viral elements have been reported in human brain tissue, yet their presence in the putamenâa region critically affected in Parkinsonâs disease (PD) and multiple system atrophy (MSA)has not been characterized. We analyzed whole-genome sequencing data from 32 post-mortem putamen samples (PD: nâ¯=â¯10; MSA: nâ¯=â¯10; healthy controls: nâ¯=â¯12) available under NCBI BioProjects PRJNA756274, PRJNA563007, PRJNA321439, PRJNA555211, and PRJNA555099. Using MetaPhlAn4 for virome profiling, LEfSe for biomarker discovery, and Wilcoxon and ROC analyses for validation, we found that neurodegenerative samples exhibited significantly higher virome alpha diversity compared to healthy controls. LEfSe analysis revealed nine viral species enriched in the neurodegenerative group, including Pestivirus A, Pestivirus Giraffe-1, Woolly monkey sarcoma virus, Abelson murine leukemia virus, Murine osteosarcoma virus, Human endogenous retrovirus K, Salmonella virus SP6, Taterapox virus, and Saccharomyces cerevisiae killer virus M1 (LDA score >2; pâ¯<â¯0.05). In contrast, Alcelaphine gammaherpesvirus 1 was more abundant in controls. While the functional roles of these viruses in the brain remain to be established, several have been previously linked to immunomodulatory effects, suggesting possible relevance to neurodegenerative disease processes. This pilot study provides the first evidence of a brain virome in the human putamen and suggests a potential link between virome dysbiosis and neurodegenerative disease. Distinct viral signatures identified in PD and MSA may serve as candidate biomarkers for early detection and diagnosis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 1780,
+          "infons": {
+            "section_title_1": "Background",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Parkinsonâs disease (PD) and multiple system atrophy (MSA) are neurodegenerative illnesses defined by an abnormal accumulation of alpha-synuclein aggregates in neurons, nerve fibers, and glial cells (Srinivasan et al., 2021; Reddy and Dieriks, 2022; Woerman et al., 2018). Both conditions are characterized by movement and coordination deficiencies (Mazzoni et al., 2012; Krismer and Wenning, 2017; Wenning et al., 2022; Verschueren et al., 1997). Over years, the global prevalence of Parkinsonâs disease has more than doubled, with an estimated 8.5 million people suffering from the disease in 2019. Disability and fatality rates from Parkinsonâs disease are rising faster than for any other neurological disorder. Parkinsonâs disease, in fact, is expected to have caused 5.8 million disability-adjusted life years in 2019, an 81% rise since 2000 (World Health Organization, 2022). On the other hand, multiple system atrophy is an adult-onset, sporadic, quickly progressing, multisystem, neurodegenerative, deadly disease of unknown cause with different degrees of Parkinsonian symptoms with an incidence of between 1.9 and 4.9 cases per 100,000 persons (Vanacore et al., 2001; Jellinger, 2018).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 2977,
+          "infons": {
+            "section_title_1": "Background",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Despite the identification of numerous genetic, environmental, and microbial contributors, Parkinsonâs disease and MSA are increasingly recognized as multifactorial disorders with complex etiologies, in which no single primary cause has been established. In recent years, scientists have proven that some non-brain localized microbiomes such as the salivary microbiome, via the oral-neuro axis, and the gut microbiome, via the gut-brain axis, play a role in the etiology of MSA and PD (Romano et al., 2021; Tan et al., 2017; Jo et al., 2022). However, human and animal model research are insufficient to determine whether the brain has its own microbiome. The term âmicrobiomeâ is being used more frequently to describe the complex ecology of microorganisms present naturally within and on a healthy human body. Although the microbiome contains bacterial, viral, and fungal microorganisms, most studies focus on the bacterial component of the microbiome, while the plethora of viruses that inhabit healthy people, known as virome, is significantly less understood, leaving the viral âdark matterâ of the oral and gut cavity and their role in neurological disorders largely unexplained.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 4163,
+          "infons": {
+            "section_title_1": "Background",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Investigations revealed a relationship between the virus and alpha-synucleinopathies, including Parkinsonâs disease and MSA (Tulisiak et al., 2019). Infections such as influenza, herpes simplex virus, and hepatitis B and C have been associated with an increased risk of Parkinsonâs disease (PD), particularly in individuals with severe post-infectious complications such as pneumonia (Cocoros et al., 2021; Lai et al., 2017; Wijarnpreecha et al., 2018; Choi et al., 2020). It is important to emphasize that PD and MSA are multifactorial disorders, and infections by themselves are unlikely to represent causal factors. Robust correlations between viral infection and neurodegeneration have also been reported in other contexts, including enteroviruses in amyotrophic lateral sclerosis (ALS) (Xue et al., 2018; Arru et al., 2021) and herpesviruses such as HSV and HHV-6 in multiple sclerosis (MS) (Khalesi et al., 2023). These examples highlight that viral exposures may act as risk modifiers or immune triggers in complex neurodegenerative pathways, rather than as singular causes. Despite extensive evidence that endogenous retroviruses account for 8% of the human genome and the importance of viral infections in brain diseases (Xue et al., 2020; Li et al., 2015; Grandi and Tramontano, 2018; Phan et al., 2021), research into the presence of a brain virome and its potential role in brain disorders through virome dysbiosis remains limited. However, recent studies have identified viral presence in specific brain regions and suggested an increased risk of neurodegenerative diseases (Ghorbani, 2023; Balakrishnan et al., 2023).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 5795,
+          "infons": {
+            "section_title_1": "Background",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "This pilot study hypothesizes the existence of a resident virome in the brain, which refers to the brain virome that has coevolved with humans and persists even when it is not actively replicating, and whose diversity and balanced composition are essential for a healthy brain. This hypothesis presents a distinct contrast to brain abscesses or encephalopathies, as those conditions are unequivocally characterized by the proliferation of well-defined pathogenic microbes. To explore whether latent or endogenous viral elements within the brain may interact with the human genome and whether their balance or dysbiosis could influence brain health and disease, an area that remains largely hypothetical and requires further investigation. This study compares putamen tissue, a brain-specific structure, from healthy controls (HCs) and from patients of neurodegenerative diseases (NDs) such as Parkinsonâs disease (PD) and multiple system atrophy (MSA). The choice to use putamen tissue as a sample in this study is based on previous evidence demonstrating significant differences in individuals with Parkinsonâs disease (PD) and multiple system atrophy (MSA). For example, individuals with PD exhibited a reduction in the amplitude of low-frequency fluctuations of blood oxygenation-level-dependent signals in the putamen, when compared to healthy controls (Wang et al., 2020).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 7173,
+          "infons": {
+            "section_title_1": "Background",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Moreover, PD was associated with alterations in the putamenâs functional connectivity, including decreased connectivity with the orbitofrontal gyrus and cerebellum and increased connectivity with the supplementary motor area (Shen et al., 2020). D has been associated with alterations in the size of putamen dopamine transporter/synuclein complexes (Longhena et al., 2018). Lastly, evidences demonstrated the existence of early cellular pathways and network alterations in oligodendrocytes in Parkinsonâs disease and multiple system atrophy (Azevedo et al., 2022). By comparing the metaviromes of individuals from different groups, this study aims to identify viral members of the microbiome that may contribute to dysbiosis and the development of neurodegenerative diseases. The investigation of virome dysbiosis in PD and MSA could provide insights into the potential involvement of viral factors in these disorders and shed light on the interplay between the virome, host genetics, and metabolic pathways in further studies.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 8201,
+          "infons": {
+            "section_title_1": "Materials and methods",
+            "section_title_2": "Data collection",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "In this study, raw data of putamen tissue samples were obtained from the NCBI SRA database1 from BioProject: PRJNA756274, PRJNA563007, PRJNA321439, PRJNA555211, PRJNA555099. Supplementary Table 1 contains information about the selected samples, such as NCBI accession number, age, gender, read length (bp), and base pairs and sample quality criteria. For the present analysis, we assembled a total of thirty-two postmortem striatal samples from publicly available BioProjects in the NCBI Sequence Read Archive. The cohort consisted of twelve healthy controls and twenty neurodegenerative disease cases, including ten Parkinsonâs disease (PD) and ten multiple system atrophy (MSA) donors. Control material was derived primarily from the bipolar disorder dataset (PRJNA321439) (MacMullen et al., 2017), which provided caudate nucleus and putamen samples from four healthy individuals without major psychiatric or substance-use disorders. Additional control putamen tissue was included from PRJNA563007 (Xicoy et al., 2020), representing pooled samples from non-neurological donors, and from PRJNA756274 (Lim et al., 2021), representing four donors free from alcohol use disorder or psychiatric illness. Together, these resources provided twelve striatal control samples.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 9470,
+          "infons": {
+            "section_title_1": "Materials and methods",
+            "section_title_2": "Data collection",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "The PD dataset was obtained from PRJNA555099, generated at the Harvard Brain Tissue Resource Center, which contains putamen RNA-seq from ten donors (ages 70â87â¯years) with documented disease duration and neuropathological confirmation of PD. The RNA quality of these samples was high, with RNA integrity numbers (RIN) ranging from 7.3 to 8.7 and postmortem intervals (PMI) between 5 and 27â¯h. The MSA dataset was drawn from PRJNA555211, contributed by the Bispebjerg Brain Bank, which profiled putamen tissue from ten donors with clinically and pathologically confirmed MSA (ages 56â74â¯years). These samples also demonstrated good RNA quality, with RIN values ranging from 5.8 to 9.6 (average â 8.1) and PMI between 22 and 72â¯h.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 10199,
+          "infons": {
+            "section_title_1": "Materials and methods",
+            "section_title_2": "Data collection",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "An additional independent PD dataset was included as a validation cohort from PRJNA845531, (Irmady et al., 2023) which was generated from postmortem striatal tissue provided by the NIH NeuroBioBank. This dataset comprised ten donors with pathologically confirmed PD, including both caudate nucleus and putamen specimens. Donors had an average age of 69â¯years and an average disease duration of 9â¯years. RNA integrity was variable, with a mean RIN of approximately 6.0, and PMI ranged from 4.8 to 25.5â¯h. Clinical metadata indicated that several donors exhibited dementia or dyskinesia, and medication histories were available for both dopaminergic and dementia-related treatments. These samples, having been successfully used for bulk RNA-seq and proteomic profiling in the original study, provide a valuable resource for independent validation of striatal molecular signatures.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 11078,
+          "infons": {
+            "section_title_1": "Materials and methods",
+            "section_title_2": "Data collection",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "By drawing on several independent BioProjects, we established a balanced cohort comprising twelve controls and twenty disease cases spanning PD and MSA. This approach allowed us to evaluate the presence of virome signatures across independent cohorts of neurodegenerative disease. All selected datasets were generated under standardized protocols, had undergone prior peer-reviewed transcriptomic analyses, and consistently reported acceptable RNA integrity and sequencing depth, supporting their suitability for virome-specific RNA analysis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 11621,
+          "infons": {
+            "section_title_1": "Materials and methods",
+            "section_title_2": "Bioinformatics and statistical analysis",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "FastQC v0.11.8 was used to verify the quality of raw RNA-Seq data. Cutadapt v2.8 was used to eliminate adaptor sequences and low-quality bases from raw data. The preprocessed sequencing data were processed using MetaPhlAn4 (Beghini et al., 2021), which relies on unique clade-specific marker genes discovered from 17,000 reference genomes (13,500 bacterial and archaeal, 3,500 viral, and 110 eukaryotic taxa). To exclude bacterial, eukaryotic (human), and archaeal taxa, the functions ââignore bacteria,â ââignore eukaryotes,â and ââignore archaeaâ were employed. Taxonomic assignments were made using the internal MetaPhlAn4 database. The feature count table was filtered to eliminate counts >2 with sample prevalence >10%. The final feature count table for downstream analysis was prepared by total-sum scaling (TSS) normalization followed by rarefication for sample depth normalization. Alpha diversity metrics such as Observed, Shannon, Simpson, as well as differential viral communities (beta diversity) between HCs and NDs groups using the Bray-Curtis and Jaccard index distances based on non-metric multidimensional scaling (NMDS) and the PERMANOVA significance test, were calculated in R using the vegan package v2.5.6 (Oksanen et al., 2025). Linear discriminant analysis effect size (LEfSe v1.1.01) (Segata et al., 2011) (LDA score >2, and p < 0.05) was used to detect differentially abundant viral species between NDs and HCs groups. The (unpaired)Wilcoxon rank-sum test was used to validate the viral signatures. The receiver operating characteristic analysis (ROC) was used to estimate the predictive value of each discovered viral species. Spearman correlation was used for correlation analysis. Heatmaps of the core virome were created in Microbiome Analyst server (Dhariwal et al., 2017). Finally, to improve the accuracy of biomarker detection, the study used CombiROC, a tool for combining multiple markers, to identify the best combination of viral species for distinguishing between neurodegenerative disease patients and healthy controls. CombiROC uses a machine learning approach to identify the optimal combination of biomarkers that provides the highest sensitivity and specificity (Mazzara et al., 2017).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 13850,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Taxonomic distribution and core virome profiles of NDs and HCs samples",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "In general, 1,076,756,359 sequence reads were collected from 32 samples, with a range of 5,495,047 to 83,300,086 and an average of 33,648,636 reads. The total number of viruses from all samples was 4,078,840, with an average of 127,463 viruses per sample. Following a 10% prevalence and reads count 2â¯>â¯filtration, 106 virus types were recovered and assigned to nine phyla, eleven class, eleven order, fourteen families, twenty-seven genera, and thirty four known species. All samples had achieved a plateau, as indicated by the rarefaction curves. All samples have greater than 99.97% Goodâs coverage Peploviricota and incertae sedis were the most common phyla in both groups, (HCs: 49 and 47%, NDs: 39 and 31%, respectively). NDs profiled with 9.33% Duplornaviricota, while HCs had only 0.03% of this phylum in their profile. Similarly, NDs profiled with 8% of Pisuviricota and 7.29% of Artverviricota, while these two phyla were 2 and 2.63% in HCs profile, respectively (Figure 1A). At family level, the interactive pie chart reveals that Polydnaviridae, Alloherpesviridae and Herpesviridae are the most abundant families in both groups (HCs: 48, 27, 21%; NDs: 31, 29,10%, respectively). Further, NDs profiled with 9.33% of Totiviridae and 8% Poxviridae, which were only 0.03 and 2% present in the HCs, respectively (Figure 1B). The threshold of the prevalence of genus and species in core virome was set at 20% of samples in each group, with a minimum abundance of 0.01%. NDsâ core virome had eight genera and nine species of taxa, while the HCs âs core virome included six genera and six species of taxa. Ichnovirus, Cyprinivirus, and Cytomegalovirus are the most prevalent in both groups, with 100% prevalence in both groups. NDs had a 100% prevalence of Totivirus, which is completely absent in HCs (Figure 1C). According to heatmaps of the dominant core virome at the species level, the most prevalent species are Glypta fumiferanae ichnovirus, Cyprinid herpesvirus 3, Cyprinid herpesvirus 1, Aotine betaherpesvirus 1, and Human endogenous retrovirus K in both groups. NDs showed 100% prevalence of Saccharomyces cerevisiae killer virus, 75% of Salmonella virus SP6 and 45% of murine osteosarcoma virus while, based on 20% prevalence cut off, these species are absent in HCs (Figure 1D).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 16146,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Virome richness and diversity in participantsâ putamen region",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "The richness of the brain virome varied considerably between HCs and NDs. The NDs demonstrated greater viral diversity than the HCs, (Shannon index pâ¯<â¯0.001, and Simpsonâs index pâ¯<â¯0.001) (Figure 2A). Bray-Curtis and the Jaccard index distances based on non-metric multidimensional scaling (NMDS) revealed interpersonal differences between HCs and NDs (Bray Curtis and PERMANOVA: pâ¯=â¯0.001; Jaccard index and PERMANOVA: pâ¯=â¯0.001), (Figure 2B).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 16593,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Taxonomic differences of brain virome between HCs and NDS",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "The Cladogram of Linear discriminant analysis Effect Size (LEfSe) found several taxa differing significantly between HCs and NDs (Figure 3A). LEfSe analysis showed that compared to HCs, NDs had a greater abundance of nine species such as Pestivirus A, Pestivirus Giraffe-1, Woolly monkey sarcoma virus, Abelson murine leukemia virus, Murine osteosarcoma virus, Human endogenous retrovirus K, Salmonella virus SP6, Taterapox virus and Saccharomyces cerevisiae killer virus M1 (pâ¯<â¯0.05; LDA score 2) while HCs showed a higher abundance of Alcelaphine gammaherpesvirus1 compared to NDs. (Figure 3B). The MannâWhitney test for each of the identified viral signature is displayed in Figure 3C (pâ¯<â¯0.05).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 17294,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Taxonomic differences of brain virome between HCs and NDS",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "The results obtained from the receiver operating characteristic (ROC) analysis (Figure 3D), indicated that the area under curve (AUC) scores of all viral signature were above 0.70 and ranked from lowest to highest as follow: Alcelaphine gammaherpesvirus 1 (0.7292), Woolly monkey sarcoma virus (0.7688), Pestivirus A (0.7708), Taterapox virus, (0.8292), Pestivirus Giraffe-1 (0.8479), Human endogenous retrovirus K (0.8667), Murine osteosarcoma virus (0.8854), Abelson murine leukemia virus (0.8896), Salmonella virus SP6 (0.925), Saccharomyces cerevisiae killer virus M1 (1.00) (AUC; 95% CI, pâ¯<â¯0.05).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 17898,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Taxonomic differences of brain virome between HCs and NDS",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "To investigate potential collaborative interactions among the significantly enriched viral species in the pathogenesis of neurodegenerative disorders, Spearman correlation analysis was conducted. The results showed that the viral signatures that were found to be enriched in NDs demonstrated a positive correlation with each other (rhoâ¯=â¯0.41 to 0.92, pâ¯<â¯0.05). However, these viral signatures displayed a negative correlation with the Alcelaphine gammaherpesvirus 1 (rhoâ¯=â¯â0.41 to â0.43, pâ¯<â¯0.05), which was enriched in HCs. These findings are presented in Figure 4A.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 18470,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Taxonomic differences of brain virome between HCs and NDS",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "The CombiROC curve in the study demonstrated an overall value of 1 for the whole cohort and a value of 0.921 for the 10-fold cross-validation, indicating high accuracy in the identification of viral signatures that distinguish HCs from NDs (Figure 4B). The pie chart of CombiROC analysis displayed the absence of false negatives and false positives in the study cohort, which further supports the robustness of the results (Figure 4C). Additionally, the violin plot of CombiROC analysis illustrated the clear separation of HCs and NDs based on the virome data, providing strong evidence for the presence of virome dysbiosis in neurodegenerative disorders (Figure 4D).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 19138,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Taxonomic differences of brain virome between HCs and NDS",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "In the discovery cohort (32 striatal samples), we observed 4,078,840 viral reads (mean 127,463 per sample). In the validation cohort (10 striatal RNA-seq samples), we detected 2,788,750 viral reads (mean 278,875 per sample) and identified 32 viral species. Of these, 16 species were consistently shared across both cohorts (Figures 5AâD). Abelson murine leukemia virus, Murine osteosarcoma virus, Woolly monkey sarcoma virus, Human endogenous retrovirus K (HERV-K), Bovine gammaherpesvirus 4, Ateline gammaherpesvirus 3, Saimiriine gammaherpesvirus 2, Alcelaphine gammaherpesvirus 1, Cyprinid herpesvirus 1, Cyprinid herpesvirus 3, Aotine betaherpesvirus 1, Taterapox virus, Pestivirus A, Saccharomyces cerevisiae killer virus M1, Pestivirus Giraffe-1, and Glypta fumiferanae ichnovirus which together accounted for the majority of the viral signal. The recurrence of these taxa across independent striatal cohorts supports the existence of a reproducible core brain virome rather than project-specific contamination.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 20156,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "This pilot study characterized the brain virome in the putamen region of patients with Parkinsonâs disease (PD), multiple system atrophy (MSA), and healthy controls (HCs) revealing notable differences in viral composition and diversity. Neurodegenerative disease (ND) samples exhibited significantly greater virome diversity than healthy brains. LEfSe analysis identified nine viral species enriched in NDs, including Pestivirus A, Pestivirus Giraffe-1, Woolly monkey sarcoma virus, Abelson murine leukemia virus, Murine osteosarcoma virus, Human endogenous retrovirus K (HERV-K), Salmonella virus SP6, Taterapox virus, and Saccharomyces cerevisiae killer virus M1, whereas Alcelaphine gammaherpesvirus 1 was significantly more abundant in HCs. While prior research has linked viruses such as herpes simplex, hepatitis B and C, and influenza to PD and Alzheimerâs disease Alzheimerâs disease (Cocoros et al., 2021; Wijarnpreecha et al., 2018; Choi et al., 2020; Harris and Harris, 2015), few studies have directly profiled the brain virome in health and disease (Ghorbani, 2023; Balakrishnan et al., 2023). Most microbiome studies have focused on the bacterial components of the oral and gut microbiota. This study is among the first to provide evidence of a potential âbrain virome dark matterâ and to compare its composition in PD, MSA, and HCs. In this pilot study, the Herpesviridae family was more prevalent in healthy controls (HCs) at 21%, compared to 10% in neurodegenerative disease (ND) samples. This observation may align with previous research suggesting an inverse relationship between herpesvirus infections and Parkinsonâs disease (PD) risk. Notably, a large U. S.-based population caseâcontrol study conducted in 2009 among Medicare recipients aged 66 to 90 (comprising 89,790 PD cases and 118,095 matched controls) found that PD risk was inversely associated with herpes simplex virus infection (OR 0.79; 95% CI 0.74â0.84), herpes zoster (OR 0.88; 95% CI 0.85â0.91), and use of anti-herpetic medications (OR 0.87; 95% CI 0.80â0.96). However, the studyâs authors emphasized the need for further research to clarify whether this relationship is causal (Camacho-Soto et al., 2020). This study suggests higher abundance of Herpesviridae in healthy controls may reflect stable latent infections that help modulate immune activity and potentially reduce neuroinflammatory processes involved in neurodegeneration. This study found a higher prevalence of Pestivirus species, particularly Pestivirus A and Pestivirus Giraffe-1, in neurodegenerative disease (ND) samples. Pestivirus, a genus within the Flaviviridae family, primarily infects mammals such as cattle, sheep, goats (Bovidae), and swine (Suidae). These viruses are best known for causing hemorrhagic syndromes, reproductive disorders, and fatal mucosal disease in livestock (Oksanen et al., 2025; Segata et al., 2011; Dhariwal et al., 2017; Mazzara et al., 2017; Harris and Harris, 2015; Camacho-Soto et al., 2020; ThÃ¼r et al., 1998; Beghini et al., 2021; Golender et al., 2021). However, their potential involvement in human neurodegenerative disease remains unexplored. Notably, studies in neonatal animals have shown that Pestivirus infection can lead to cerebellar hypoplasia, a condition marked by impaired motor coordination (ThÃ¼r et al., 1998; Simmonds et al., 2017; Luzzago and Decaro, 2021) suggesting a possible neurotropic or neurodevelopmental impact worthy of further investigation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 23622,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "In this pilot study, neurodegenerative disease (ND) samples showed a high abundance of retroviral species, including Woolly monkey sarcoma virus, Abelson murine leukemia virus, and Human endogenous retrovirus K (HERV-K). While direct links between retroviruses and PD or MSA have been limited, accumulating evidence supports a potential role for HERV-K in neurodegenerative diseases (Adler et al., 2024; GrÃ¶ger et al., 2021). While it is unlikely that viruses adapted to non-human hosts (e.g., pestiviruses in ruminants, yeast viruses, or bacteriophages) directly infect human neurons, their detection in putamen tissue may still be biologically relevant. First, endogenous retroviral elements of non-human ancestry (e.g., HERV-K) remain transcriptionally active in neurodegeneration and modulate immune responses (Xue et al., 2020). Second, non-replicating viral proteins, such as those from yeast or phages, can act as molecular mimics, shaping host immunity or triggering inflammatory cascades (MihaliÄ et al., 2023). Third, zoonotic viruses illustrate how non-human pathogens can occasionally cross species boundaries and leave molecular traces in human tissue (Jiang et al., 2023). Taken together, these considerations suggest that such viral sequence signatures may represent latent genomic fragments, immune-modulatory bystanders, or cross-species viral ancestry rather than active infection. Nevertheless, their consistent detection across multiple BioProjects supports that they are unlikely to be random artifacts. Future orthogonal validation (in situ hybridization, immunohistochemistry, qPCR, electron microscopy) will be required to establish whether these viral signals are truly present in brain tissue and whether they influence disease-associated immune tone.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 25400,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "HERV-K RNAs and proteins have been shown to be neurotoxic, and its involvement has been implicated in other movement-related disorders, including multiple sclerosis (MS) and amyotrophic lateral sclerosis (ALS). ALS patients, who often present with Parkinsonian features such as tremor, rigidity, and bradykinesia, exhibit elevated levels of HERV-K DNA and RNA. Furthermore, studies have detected increased antibodies against HERV-K in the serum and cerebrospinal fluid (CSF) of ALS patients (Steiner et al., 2022), HERV-K is also capable of modulating the immune system by inducing mediators involved in proinflammatory responses, suggesting a possible immunopathological mechanism in neurodegeneration. Given the role of HERV-K in the pathogenesis of currently incurable diseases, it may be possible to develop novel therapies based on its suppression. In both the discovery and validation cohorts, we consistently detected sequences corresponding to the Saccharomyces cerevisiae killer virus M1. While this virus is adapted to yeast hosts and is unlikely to replicate in human neurons, its reproducible detection across independent striatal datasets suggests that it is not a random artifact. Instead, we interpret this finding as a putative viral sequence signature that may represent latent fragments, environmental carry-over, or indirect immune-modulatory elements rather than active infection. Yeast-derived nucleic acids and proteins are known to interact with innate immune pathways (Claudepierre et al., 2014), and it is therefore plausible that such elements could influence host immunity even without replication in brain tissue. Nevertheless, we emphasize that this result should be regarded as hypothesis-generating, and orthogonal validation will be required to determine whether the yeast virus signal reflects a true biological presence or a technical.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 27270,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "An evolutionary perspective may also help contextualize the role of endogenous retroviruses in both autoimmunity and neurodegeneration. For example, HERVs have been proposed as immune modulators in chronic inflammatory diseases such as rheumatoid arthritis (De Francesco, 2024) and recent work suggests that these same retroviral elements may contribute to immune dysregulation and neural dysfunction in neurodegenerative disorders (Censi et al., 2024)This dual role underscores the possibility that HERV activity links systemic autoimmunity and neurodegeneration through shared pathways of inflammation and immune escape.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 27893,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "In our study, Gammaretroviruses, including Murine leukemia virus, Woolly monkey sarcoma virus, and Murine osteosarcoma virus, have been detected in the brains of NDs It has been demonstrated that Gammaretrovirus has leukemia-inducing properties and can cause immune system dysfunction, which contributes to Parkinsonâs disease (Hunter et al., 2017). Another study showed the increased risks of leukemia among Parkinson individuals with leucine-rich repeat kinase 2 gene (Agalliu et al., 2019). The function of Gammaretrovirus in immunosuppression, which may play a role in neurodegenerative disease, however, warrants further study. Taterapox virus from the Orthopoxvirus genus was found in abundance within the NDs. Neuropsychiatric and neurodegenerative diseases may be influenced by interactions between microbiota and antipsychotic-brain disorder medications, according to research on the gastrointestinal and oral microbiomes (Seeman, 2021; Chen et al., 2020), and it has been demonstrated, in fact, that diazepam exacerbates orthopoxviruses infections and suppresses the immune system (Huemer et al., 2010). The interaction between neurodegenerative treatment medications and brain virome merits additional study.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29113,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Beyond the putamen region, other studies have demonstrated correlations between viral signatures and neurodegenerative disease in distinct brain regions. For instance, HHV-6 and HHV-7 were enriched in cortical and hippocampal regions of Alzheimerâs disease brains (Piotrowski et al., 2023; Skuja et al., 2021). Herpes Simplex Virus Type 1 On temporal cortices, frontal cortices, and hippocampus in Sporadic Alzheimerâs Disease (Harris and Harris, 2015),individuals with multiple sclerosis (MS) test positive for EBV, and its presence is particularly noted in MS brain lesions (Orr and Steinman, 2025), Our recent study also investigated the human brain virome in Brodmann Area 46, and showed distinct virome differences between individuals with schizophrenia and healthy controls (Ghorbani, 2023).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29911,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "These studies provide converging evidence that viral activity across multiple brain regions may contribute to diverse neurodegenerative processes, supporting the concept that virome dysbiosis is not restricted to one anatomical site.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 30145,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Most viral taxa detected in our dataset were annotated as non-human. While contamination during post-mortem handling or sequencing cannot be excluded, it is important to note that non-human viruses are not necessarily irrelevant to human health. Non-human primates (NHPs) share 75â98.5% genetic homology with humans and exhibit highly similar physiology, tissue structure, immunity, and metabolism, enabling them to serve as natural hosts for many of the same pathogens. This close relationship makes NHP viruses valuable models for studying cross-species transmission, immune modulation, and for developing vaccine (Jiang et al., 2023; Estes et al., 2018). Non-human viruses can significantly impact human health, often through zoonotic spillover or latent persistence (Jiang et al., 2023). For instance, monkey pox virus causes rash illness in humans and is diagnosed by RT-PCR or NGS, yet no curative therapy exists (Khattak et al., 2022). Monkey B virus can induce fatal encephalitis in humans following NHP exposure, with diagnosis relying on PCR and serology; while antivirals can suppress infection, they are not curative (Jiang et al., 2023; Gong et al., 2022). Similarly, Ebola and Marburg viruses cause severe hemorrhagic fevers diagnosed by clinical and serological assays, and although monoclonal antibody therapies such as Inmazeb and Ebanga provide partial protection, no definitive cure exists (Jiang et al., 2023; Cross et al., 2023).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 31596,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Additional NHP viruses provide valuable insights into human disease. Simian cytomegalovirus (SCMV), a beta-herpesvirus restricted to rhesus macaques, shares close homology with human cytomegalovirus (HCMV). Because SCMV infection produces pathological outcomes resembling HCMV, it has been used as a reliable model for studying viral pathogenesis, immune suppression, and congenital infection. Importantly, efficient natural transmission within macaque colonies has also been leveraged to test vaccine efficacy, underscoring its value in translational research (Jiang et al., 2023; Estes et al., 2018; Yee et al., 2023; Marshall et al., 2019). Other NHP virusesâincluding simian immunodeficiency virus (SIV), simian hemorrhagic fever virus (SHFV), adenoviruses, and parvovirusesâshare close homology with human pathogens and serve as critical models for infection, immunity, and vaccine development (Rollier et al., 2011; Chavda et al., 2023). SIV, for example, closely parallels HIV; adenoviruses are widely used as vaccine vectors; and SHFV models hemorrhagic fever. As highlighted by Jiang et al. (2023), such viruses demonstrate that non-human elements of the virome are not incidental but can inform mechanisms of human disease and therapeutic strategies (Jiang et al., 2023; Gallinaro et al., 2025).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 32902,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Endogenous retroviruses such as HERV-K further illustrate how viral elements of non-human ancestry can be transcriptionally active in neurodegeneration, directly modulating immune responses and neuropathology (Xue et al., 2020; Li et al., 2015). At the same time, not all viral elements are overtly pathogenic. Human pegivirus (HPgV), for example, is generally regarded as harmless; however, its capacity to modulate immune pathwaysâand to interact with host genetics such as LRRK2âsuggests it could still influence neuroinflammation, mitophagy, and disease progression in Parkinsonâs disease (Hanson et al., 2025). Taken together, these findings indicate that non-human, endogenous, and seemingly benign viral elements should not be dismissed as incidental; rather, they may constitute a latent or hidden virome layer capable of shaping immune tone and modulating disease vulnerability. Taken together, these findings indicate that non-human, endogenous, and seemingly benign viral elements should not be dismissed as incidental; rather, they may constitute a latent or hidden virome layer capable of shaping immune tone and modulating disease vulnerability. Nevertheless, we emphasize that contamination during sample handling or sequencing cannot be completely excluded, and therefore these results must be regarded as hypothesis-generating. Future studies employing orthogonal validation approaches such as in situ hybridization, immunohistochemistry, qPCR, or electron microscopy will be essential to confirm whether the viral sequences identified here represent true presence in brain tissue and to clarify their potential mechanistic role in neurodegeneration.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 34570,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "It is important to note that not all viral elements detected in the brain necessarily promote pathology. For example, human endogenous retroviruses (HERVs) have been detected at appreciable levels in healthy control brains. HERV-K expression is predominantly localized to astrocytes, where it colocalizes with glial fibrillary acidic protein (GFAP), an intermediate filament protein widely used as a marker of astrocyte activation and injury. Compared to healthy controls, brain samples from PD patients show reduced expression of both HERV-K and GFAP, with similar decreases also observed in peripheral blood. Lower HERV-K expression correlates with greater disease severity, suggesting that loss of astrocytic activity linked to HERV-K may contribute to PD progression (Simula et al., 2025).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 35364,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Endogenous retroviruses (HERVs) are relics of ancient retroviral infections now fixed in the human genome, beyond being passive remnants, HERVs can act as regulatory elements, contribute to embryogenesis, and in some cases have been co-opted for physiological functions such as placental development (Balestrieri et al., 2019)However, their abnormal reactivation in response to environmental or immune stimuli has been implicated in cancer, autoimmune disorders, and neuropsychiatric and neurodevelopmental conditions, including autism, ADHD, and schizophrenia (Bo et al., 2024; Balestrieri et al., 2014; Soleimani et al., 2024; Yang et al., 2024). These findings underscore that HERV activity can serve both beneficial and detrimental roles, providing a molecular link between genetic susceptibility, environmental triggers, and altered brain development.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 36221,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "some gammaherpesviruses are well-established pathogens in non-human primate, other members of this family have been reported in the brains of healthy individuals without overt disease (Ghorbani, 2023).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 36423,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "This raises the possibility that certain herpesviruses may play non-pathogenic or even protective roles, for example by modulating immune tone. Acknowledging these dual aspects underscores that the brain virome may represent a dynamic ecosystem with both harmful and beneficial viral influences.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 36719,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "The absence of classical neurotropic viruses such as HSV or JC virus in our dataset does not necessarily indicate their absence from the brain. These viruses are well known for their latent or silent infections, often persisting below the detection threshold of untargeted sequencing (Kennedy et al., 2015; Marzocchetti et al., 2005), In addition, neurotropic viruses may show regional specificity, being enriched in other brain areas not analysed here for example Progressive multifocal leukoencephalopathy (PML) is a demyelinating disease caused by JC virus, which preferentially infects oligodendrocytes in the cerebral white matter, especially the parietal, occipital, and frontal lobes, leading to multifocal lesions (Cortese et al., 2021). Our observation that most detected viral sequences are non-human or endogenous is consistent with prior metagenomic surveys, which also report a predominance of latent or âhiddenâ virome elements rather than overt infections (Ghorbani, 2023; Balakrishnan et al., 2023).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 37735,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Contrasting results have been reported, including enrichment of HHV-6 and HIV in Alzheimerâs brains and detection of HSV-1 and HHV in multiple sclerosis (Piotrowski et al., 2023; Carneiro et al., 2022; Feng et al., 2025). HSV-1 DNA has also been found in both diseased and non-diseased brains, with studies suggesting impaired HSV-1âspecific immunity in Alzheimerâs patients (Rizzo, 2020). Such discrepancies likely reflect differences in brain region, disease stage, or methodological sensitivity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 38234,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "This pilot study offers novel insights into the human brain virome in the context of neurodegenerative diseases, but several important areas remain to be addressed in future research. While the use of SRA metagenomic data enabled access to brain samples otherwise difficult to obtain, the lack of accompanying clinical metadata (e.g., age, sex, disease stage, treatment history) and the modest sample size limit the ability to control for individual variability. Expanding future analyses to include larger, clinically annotated datasets will strengthen the validity and interpretability of virome associations.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 38846,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Investigating the brain virome remains inherently challenging, given the restricted access to human brain tissue, which is primarily available post-mortem. Nonetheless, this limitation can be addressed by leveraging well-established animal models of neurodegeneration to explore region-specific virome dynamics under controlled conditions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 39186,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "It is also important to consider potential technical factors affecting virome detection, including the need for optimized nucleic acid stabilization protocols and the selection of comprehensive viral reference databases. Cross-validating findings using multiple bioinformatics pipelines will enhance the robustness of viral identification.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 39526,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "A key limitation of this study is the relatively small sample size (10 PD, 10 MSA, and 12 controls), which increases the risk of type I error and overfitting. This limitation is especially relevant to the classification analysis (Figure 4), where the apparent perfect separation of groups almost certainly reflects model optimism in a small dataset rather than a generalizable predictive effect. Accordingly, we interpret these results as exploratory in-sample separability only and emphasize that validation in larger, independent cohorts will be required to determine whether any viral signatures have true predictive value.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 40153,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "A further limitation relates to possible microbial contamination during surgery or autopsy, which cannot be fully excluded in publicly available datasets. However, several steps mitigate this concern. First, sequencing was performed under standardized protocols across multiple NCBI BioProjects. Second, our pipeline excluded bacterial, archaeal, and eukaryotic reads and applied strict prevalence and abundance thresholds to reduce low-level contaminants. Third, key viral taxa were reproducibly enriched across independent datasets, making random contamination less likely. Nonetheless, the possibility of contamination highlights the need for future validation studies using prospectively collected, contamination-controlled brain tissue.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 40895,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Overall, this study sets the stage for a new line of inquiry into the brain virome and its role in neurodegenerative disease. Continued efforts to overcome current challenges will help clarify whether virome composition contributes to disease mechanisms, and may ultimately support the development of new diagnostic tools or targeted antiviral strategies.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 41251,
+          "infons": {
+            "section_title_1": "Conclusion",
+            "iao_name_1": "conclusion section",
+            "iao_id_1": "IAO:0000615"
+          },
+          "text": "This pilot study supports the hypothesis that a resident brain virome exists and may contribute to the pathogenesis of neurodegenerative diseases. Observed virome dysbiosis in Parkinsonâs disease and multiple system atrophy suggests a potential role for viral imbalance in disease onset or progression. These findings highlight a previously underexplored aspect of brain biology and open new avenues for investigating viralâhost interactions in neurodegeneration. Further research is essential to confirm these associations, clarify underlying mechanisms, and evaluate the diagnostic or therapeutic potential of brain virome signatures.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 41888,
+          "infons": {
+            "section_title_1": "Acknowledgments",
+            "iao_name_1": "acknowledgements section",
+            "iao_id_1": "IAO:0000324"
+          },
+          "text": "The authors acknowledges the KIB Centre of the Karolinska Institute for contributing to the publicationâs financing.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 42005,
+          "infons": {
+            "section_title_1": "Funding Statement",
+            "iao_name_1": "funding source declaration section",
+            "iao_id_1": "IAO:0000623"
+          },
+          "text": "The author(s) declare that financial support was received for the research and/or publication of this article. This work was supported by the Karolinska institute for publication funding.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 42193,
+          "infons": {
+            "section_title_1": "Footnotes",
+            "iao_name_1": "footnote section",
+            "iao_id_1": "IAO:0000325"
+          },
+          "text": "Edited by: Mohammed Rohaim, Cairo University, EgyptReviewed by: Ivanildo Sousa, Oswaldo Cruz Foundation (Fiocruz), BrazilStefano Censi, University of Studies G. d'Annunzio Chieti and Pescara, Italy 1 https://www.ncbi.nlm.nih.gov/sra ",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 42427,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Adler G. L. Le K. Fu Y. Kim W. S. ( 2024 ). Human endogenous retroviruses in neurodegenerative diseases. Genes (Basel) 15 : 745. doi: 10.3390/genes15060745, PMID: 38927681 PMC11202925",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 42614,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Agalliu I. Ortega R. A. Luciano M. S. Mirelman A. Pont-Sunyer C. Brockmann K. ( 2019 ). Cancer outcomes among Parkinsonâs disease patients with leucine rich repeat kinase 2 mutations, idiopathic Parkinsonâs disease patients, and nonaffected controls. Mov. Disord. 34, 1392 â 1398. doi: 10.1002/mds.27807, PMID: 31348549 PMC6754269",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 42951,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Arru G. Galleri G. Deiana G. A. Zarbo I. R. Sechi E. Bo M. ( 2021 ). HERV-K modulates the immune response in ALS patients. Microorganisms. 9 : 1784. doi: 10.3390/microorganisms9081784, PMID: 34442863 PMC8399181",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 43167,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Azevedo C. Teku G. Pomeshchik Y. Reyes J. F. Chumarina M. Russ K. ( 2022 ). Parkinsonâs disease and multiple system atrophy patient iPSC-derived oligodendrocytes exhibit alpha-synucleinâinduced changes in maturation and immune reactive properties. Proc. Natl. Acad. Sci. USA 119 : e2111405119. doi: 10.1073/pnas.2111405119, PMID: 35294277 PMC8944747",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 43522,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Balakrishnan B. Arul S. S. Ravindran A. Venkataraman S. ( 2023 ). Brain virome in neurodegenerative disorders: insights from transcriptomic data analysis. ACS Chem. Neurosci. 14, 3979 â 3985. doi: 10.1021/acschemneuro.3c00432, PMID: 37812144",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 43768,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Balestrieri E. Matteucci C. Cipriani C. Grelli S. Ricceri L. Calamandrei G. ( 2019 ). Endogenous retroviruses activity as a molecular signature of neurodevelopmental disorders. Int. J. Mol. Sci. 20 : 6050. doi: 10.3390/ijms20236050, PMID: 31801288 PMC6928979",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 44032,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Balestrieri E. Pitzianti M. Matteucci C. D'Agati E. Sorrentino R. Baratta A. ( 2014 ). Human endogenous retroviruses and ADHD. World J. Biol. Psychiatry 15, 499 â 504. doi: 10.3109/15622975.2013.862345, PMID: 24286278",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 44256,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Beghini F. McIver L. J. Blanco-MÃ­guez A. Dubois L. Asnicar F. Maharjan S. ( 2021 ). Integrating taxonomic, functional, and strain-level profiling of diverse microbial communities with bioBakery 3. eLife 10 : e65088. doi: 10.7554/eLife.65088, PMID: 33944776 PMC8096432",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 44529,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Bo M. Carta A. Cipriani C. Cavassa V. Simula E. R. Huyen N. T. ( 2024 ). HERVs endophenotype in autism spectrum disorder: human endogenous retroviruses, specific immunoreactivity, and disease association in different family members. Microorganisms 13 : 9. doi: 10.3390/microorganisms13010009, PMID: 39858776 PMC11767913",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 44854,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Camacho-Soto A. Faust I. Racette B. A. Clifford D. B. Checkoway H. Searles Nielsen S. ( 2020 ). Herpesvirus infections and risk of Parkinsonâs disease. Neurodegener Dis 20, 97 â 103. doi: 10.1159/000512874 33461199 PMC8552529",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 45083,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Carneiro V. C. d. S. Pereira J. G. de Paula V. S. ( 2022 ). Family Herpesviridae and neuroinfections: current status and research in progress. Mem. Inst. Oswaldo Cruz 117 : e220200. doi: 10.1590/0074-02760220200 36417627 PMC9677594",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 45317,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Censi S. T. Mariani-Costantini R. Granzotto A. Tomassini V. Sensi S. L. ( 2024 ). Endogenous retroviruses in multiple sclerosis: a network-based etiopathogenic model. Ageing Res. Rev. 99 : 102392. doi: 10.1016/j.arr.2024.102392, PMID: 38925481",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 45564,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Chavda V. P. Bezbaruah R. Valu D. Patel B. Kumar A. Prasad S. ( 2023 ). Adenoviral vector-based vaccine platform for COVID-19: current status. Vaccines (Basel). 11 : 432. doi: 10.3390/vaccines11020432, PMID: 36851309 PMC9965371",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 45797,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Chen A. Park T. Y. Li K. J. DeLisi L. E. ( 2020 ). Antipsychotics and the microbiota: current opinion in psychiatry. Curr. Opin. Psychiatry 33, 225 â 230. doi: 10.1097/YCO.0000000000000594 32068569",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 45998,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Choi H. Mai T. H. Kim K. Cho H. Ki M. ( 2020 ). Association between viral hepatitis infection and Parkinsonâs disease: a population-based prospective study. J. Viral Hepat. 27, 1171 â 1178. doi: 10.1111/jvh.13346, PMID: 32558154",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 46231,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Claudepierre M. C. Hortelano J. Schaedler E. Kleinpeter P. Geist M. Remy-Ziller C. ( 2014 ). Yeast virus-derived stimulator of the innate immune system augments the efficacy of virus vector-based immunotherapy. J. Virol. 88, 5242 â 5255. doi: 10.1128/JVI.03819-13, PMID: 24574403 PMC4019141",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 46528,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Cocoros N. M. Svensson E. SzÃ©pligeti S. K. Vestergaard S. V. SzentkÃºti P. Thomsen R. W. ( 2021 ). Long-term risk of Parkinson disease following influenza and other infections. JAMA Neurol. 78, 1461 â 1470. doi: 10.1001/jamaneurol.2021.3895, PMID: 34694344 PMC8546623",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 46801,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Cortese I. Reich D. S. Nath A. ( 2021 ). Progressive multifocal leukoencephalopathy and the spectrum of JC virus-related disease. Nat. Rev. Neurol. 17, 37 â 51. doi: 10.1038/s41582-020-00427-y, PMID: 33219338 PMC7678594",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 47025,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Cross R. W. Prasad A. N. Woolsey C. B. Agans K. N. Borisevich V. Dobias N. S. ( 2023 ). Natural history of nonhuman primates after conjunctival exposure to Ebola virus. Sci. Rep. 13 : 4175. doi: 10.1038/s41598-023-31027-7, PMID: 36914721 PMC10011569",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 47280,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "De Francesco M. A. ( 2024 ). Herpesviridae, neurodegenerative disorders and autoimmune diseases: what is the relationship between them? Viruses 16 : 133. doi: 10.3390/v16010133, PMID: 38257833 PMC10818483",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 47487,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Dhariwal A. Chong J. Habib S. King I. L. Agellon L. B. Xia J. ( 2017 ). Microbiome analyst: a web-based tool for comprehensive statistical, visual and meta-analysis of microbiome data. Nucleic Acids Res. 45, W180 â W188. doi: 10.1093/nar/gkx295, PMID: 28449106 PMC5570177",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 47763,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Estes J. D. Wong S. W. Brenchley J. M. ( 2018 ). Nonhuman primate models of human viral infections. Nat. Rev. Immunol. 18, 390 â 404. doi: 10.1038/s41577-018-0005-7, PMID: 29556017 PMC5970954",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 47959,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Feng Y. Cao S. Q. Shi Y. Sun A. Flanagan M. E. Leverenz J. B. ( 2025 ). Human herpesvirus-associated transposable element activation in human aging brains with Alzheimerâs disease. Alzheimers Dement. 21 : e14595. doi: 10.1002/alz.14595, PMID: 39985481 PMC11846481",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 48228,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Gallinaro A. Falce C. Pirillo M. F. Borghi M. Grasso F. Canitano A. ( 2025 ). Simian immunodeficiency virus-based virus-like particles are an efficient tool to induce persistent anti-SARS-CoV-2 spike neutralizing antibodies and specific T cells in mice. Vaccines (Basel). 13 : 216. doi: 10.3390/vaccines13030216, PMID: 40266067 PMC11945333",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 48573,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Ghorbani M. ( 2023 ). Unveiling the human brain virome in Brodmann area 46: novel insights into dysbiosis and its association with schizophrenia. Schizophrenia Bull. Open. 4 : sgad 029. doi: 10.1093/schizbullopen/sgad029, PMID: 39145331 PMC11207748",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 48825,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Golender N. Bumbarov V. Kovtunenko A. David D. Guini-Rubinstein M. Sol A. ( 2021 ). Identification and genetic characterization of viral pathogens in ruminant gestation abnormalities, Israel, 2015â2019. Viruses 13 : 2136. doi: 10.3390/v13112136, PMID: 34834943 PMC8619439",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 49102,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Gong Q. Wang C. Chuai X. Chiu S. ( 2022 ). Monkeypox virus: a re-emergent threat to humans. Virol. Sin. 37, 477 â 482. doi: 10.1016/j.virs.2022.07.006, PMID: 35820590 PMC9437600",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 49284,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Grandi N. Tramontano E. ( 2018 ). Human endogenous retroviruses are ancient acquired elements still shaping innate immune responses. Front. Immunol. 9 : 2039. doi: 10.3389/fimmu.2018.02039, PMID: 30250470 PMC6139349",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 49503,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "GrÃ¶ger V. Emmer A. Staege M. Cynis H. ( 2021 ). Endogenous Retroviruses in Nervous System Disorders. Pharmaceuticals. 14 : 70. doi: 10.3390/ph14010070, PMID: 33467098 PMC7829834",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 49684,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Hanson B. A. Dang X. Jamshidi P. Steffens A. Copenhaver K. Orban Z. S. ( 2025 ). Human pegivirus alters brain and blood immune and transcriptomic profiles of patients with Parkinsonâs disease. JCI Insight 10 : e189988. doi: 10.1172/jci.insight.189988, PMID: 40626361 PMC12244338",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 49968,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Harris S. A. Harris E. A. ( 2015 ). Herpes simplex virus type 1 and other pathogens are key causative factors in sporadic Alzheimerâs disease. J Alzheimer's Dis 48, 319 â 353. doi: 10.3233/JAD-142853, PMID: 26401998 PMC4923765",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 50199,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Huemer H. P. Lassnig C. Nowotny N. Irschick E. U. Kitchen M. Pavlic M. ( 2010 ). Diazepam leads to enhanced severity of orthopoxvirus infection and immune suppression. Vaccine 28, 6152 â 6158. doi: 10.1016/j.vaccine.2010.07.032, PMID: 20659521 PMC9533835",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 50458,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Hunter J. E. Ramos L. Wolfe J. H. ( 2017 ). â Viral vectors in the CNS â â in Reference module in neuroscience and Biobehavioral psychology ( Oxford, United Kingdom: Elsevier ). doi: 10.1016/B978-0-12-809324-5.02446-9",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 50676,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Irmady K. Hale C. R. Qadri R. Fak J. Simelane S. Carroll T. ( 2023 ). Blood transcriptomic signatures associated with molecular changes in the brain and clinical outcomes in Parkinsonâs disease. Nat. Commun. 14 : 3956. doi: 10.1038/s41467-023-39652-6, PMID: 37407548 PMC10322907",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 50960,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Jellinger K. A. ( 2018 ). Multiple system atrophy: an oligodendroglioneural synucleinopathy1. J Alzheimers Dis 62, 1141 â 1179. doi: 10.3233/JAD-170397 28984582 PMC5870010",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 51135,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Jiang X. Fan Z. Li S. Yin H. ( 2023 ). A review on zoonotic pathogens associated with non-human Primates: understanding the potential threats to humans. Microorganisms. 11 : 246. doi: 10.3390/microorganisms11020246, PMID: 36838210 PMC9964884",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 51380,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Jo S. Kang W. Hwang Y. S. Lee S. H. Park K. W. Kim M. S. ( 2022 ). Oral and gut dysbiosis leads to functional alterations in Parkinsonâs disease. NPJ Parkinsons Dis. 8 : 87. doi: 10.1038/s41531-022-00351-6, PMID: 35798742 PMC9262988",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 51618,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Kennedy P. G. E. Rovnak J. Badani H. ( 2015 ). A comparison of herpes simplex virus type 1 and varicella-zoster virus latency and reactivation. J. Gen. Virol. 96, 1581 â 1602. doi: 10.1099/vir.0.000128, PMID: Cohrs RJ 25794504 PMC4635449",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 51860,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Khalesi Z. Tamrchi V. Razizadeh M. H. Letafati A. Moradi P. Habibi A. ( 2023 ). Association between human herpesviruses and multiple sclerosis: a systematic review and meta-analysis. Microb. Pathog. 177 : 106031. doi: 10.1016/j.micpath.2023.106031, PMID: 36775211",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 52129,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Khattak S. Rauf M. A. Ali Y. Yousaf M. T. Liu Z. Wu D. D. ( 2022 ). The monkeypox diagnosis, treatments and prevention: a review. Front. Cell. Infect. Microbiol. 12 : 1088471. doi: 10.3389/fcimb.2022.1088471, PMID: 36814644 PMC9939471",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 52369,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Krismer F. Wenning G. K. ( 2017 ). Multiple system atrophy: insights into a rare and debilitating movement disorder. Nat. Rev. Neurol. 13, 232 â 243. doi: 10.1038/nrneurol.2017.26, PMID: 28303913",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 52569,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Lai S. W. Lin C. H. Lin H. F. Lin C. L. Lin C. C. Liao K. F. ( 2017 ). Herpes zoster correlates with increased risk of Parkinsonâs disease in older people: a population-based cohort study in Taiwan. Medicine 96 : e6075. doi: 10.1097/MD.0000000000006075, PMID: 28207515 PMC5319504",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 52852,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Li W. Lee M. H. Henderson L. Tyagi R. Bachani M. Steiner J. ( 2015 ). Human endogenous retrovirus-K contributes to motor neuron disease. Sci. Transl. Med. 7 : 307ra153. doi: 10.1126/scitranslmed.aac8201, PMID: 26424568 PMC6344353",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53087,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Lim Y. Beane-Ebel J. E. Tanaka Y. Ning B. Husted C. R. Henderson D. C. ( 2021 ). Exploration of alcohol use disorder-associated brain miRNA-mRNA regulatory networks. Transl. Psychiatry 11 : 504. doi: 10.1038/s41398-021-01635-w, PMID: 34601489 PMC8487426",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53346,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Longhena F. Faustini G. Missale C. Pizzi M. Bellucci A. ( 2018 ). Dopamine transporter/Î±-synuclein complexes are altered in the post mortem caudate putamen of Parkinsonâs disease: an in situ proximity ligation assay study. IJMS. 19 : 1611. doi: 10.3390/ijms19061611, PMID: 29848975 PMC6032099",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53642,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Luzzago C. Decaro N. ( 2021 ). Epidemiology of bovine Pestiviruses circulating in Italy. Front Vet Sci. 8 : 669942. doi: 10.3389/fvets.2021.669942, PMID: 34150891 PMC8206264",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53819,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "MacMullen C. M. Fallahi M. Davis R. L. ( 2017 ). Novel PDE10A transcript diversity in the human striatum: insights into gene complexity, conservation and regulation. Gene 606, 17 â 24. doi: 10.1016/j.gene.2016.12.033, PMID: 28042091",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 54056,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Marshall E. E. Malouli D. Hansen S. G. Gilbride R. M. Hughes C. M. Ventura A. B. ( 2019 ). Enhancing safety of cytomegalovirus-based vaccine vectors by engaging host intrinsic immunity. Sci. Transl. Med. 11 : eaaw2603. doi: 10.1126/scitranslmed.aaw2603, PMID: 31316006 PMC6830438",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 54341,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Marzocchetti A. Di Giambenedetto S. Cingolani A. Ammassari A. Cauda R. De Luca A. ( 2005 ). Reduced rate of diagnostic positive detection of JC virus DNA in cerebrospinal fluid in cases of suspected progressive multifocal leukoencephalopathy in the era of potent antiretroviral therapy. J. Clin. Microbiol. 43, 4175 â 4177. doi: 10.1128/JCM.43.8.4175-4177.2005, PMID: 16081969 PMC1233964",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 54733,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Mazzara S. Rossi R. L. Grifantini R. Donizetti S. Abrignani S. Bombaci M. ( 2017 ). CombiROC: an interactive web tool for selecting accurate marker combinations of omics data. Sci. Rep. 7 : 45477. doi: 10.1038/srep45477, PMID: 28358118 PMC5371980",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 54983,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Mazzoni P. Shabbott B. Cortes J. C. ( 2012 ). Motor control abnormalities in Parkinsonâs disease. Cold Spring Harb. Perspect. Med. 2 : a009282. doi: 10.1101/cshperspect.a009282, PMID: 22675667 PMC3367543",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 55190,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "MihaliÄ F. Simonetti L. Giudice G. Sander M. R. Lindqvist R. Peters M. B. A. ( 2023 ). Large-scale phage-based screening reveals extensive pan-viral mimicry of host short linear motifs. Nat. Commun. 14 : 2409. doi: 10.1038/s41467-023-38015-5, PMID: 37100772 PMC10132805",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 55465,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Oksanen J. Simpson G. Blanchet F. Kindt R. Legendre P. Minchin P. ( 2025 ). vegan: Community Ecology Package. R package version 2.8-0. Available online at: https://github.com/vegandevs/vegan (Accessed August 26, 2025).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 55687,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Orr N. Steinman L. ( 2025 ). Epstein-Barr virus and the immune microenvironment in multiple sclerosis: insights from high-dimensional brain tissue imaging. Proc. Natl. Acad. Sci. USA 122 : e2425670122. doi: 10.1073/pnas.2425670122, PMID: 40063794 PMC11929469",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 55949,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Phan K. He Y. Fu Y. Dzamko N. Bhatia S. Gold J. ( 2021 ). Pathological manifestation of human endogenous retrovirus K in frontotemporal dementia. Commun. Med. 1 : 60. doi: 10.1038/s43856-021-00060-w, PMID: 35083468 PMC8788987",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 56180,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Piotrowski S. L. Tucker A. Jacobson S. ( 2023 ). The elusive role of herpesviruses in Alzheimerâs disease: current evidence and future directions. NeuroImmune Pharm Ther. 2, 253 â 266. doi: 10.1515/nipt-2023-0011, PMID: 38013835 PMC10474380",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 56425,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Reddy K. Dieriks B. V. ( 2022 ). Multiple system atrophy: Î±-synuclein strains at the neuron-oligodendrocyte crossroad. Mol. Neurodegener. 17 : 77. doi: 10.1186/s13024-022-00579-z, PMID: 36435784 PMC9701437",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 56634,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Rizzo R. ( 2020 ). Controversial role of herpesviruses in Alzheimerâs disease. PLoS Pathog. 16 : e1008575. doi: 10.1371/journal.ppat.1008575, PMID: 32555685 PMC7302436",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 56805,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Rollier C. S. Reyes-Sandoval A. Cottingham M. G. Ewer K. Hill A. V. S. ( 2011 ). Viral vectors as vaccine platforms: deployment in sight. Curr. Opin. Immunol. 23, 377 â 382. doi: 10.1016/j.coi.2011.03.006, PMID: 21514130",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 57030,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Romano S. Savva G. M. Bedarf J. R. Charles I. G. Hildebrand F. Narbad A. ( 2021 ). Meta-analysis of the Parkinsonâs disease gut microbiome suggests alterations linked to intestinal inflammation. NPJ Parkinsons Dis. 7 : 27. doi: 10.1038/s41531-021-00156-z, PMID: 33692356 PMC7946946",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 57315,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Seeman M. V. ( 2021 ). The gut microbiome and antipsychotic treatment response. Behav. Brain Res. 396 : 112886. doi: 10.1016/j.bbr.2020.112886, PMID: 32890599",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 57477,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Segata N. Izard J. Waldron L. Gevers D. Miropolsky L. Garrett W. S. ( 2011 ). Metagenomic biomarker discovery and explanation. Genome Biol. 12 : R60. doi: 10.1186/gb-2011-12-6-r60, PMID: 21702898 PMC3218848",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 57689,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Shen B. Pan Y. Jiang X. Wu Z. Zhu J. Dong J. ( 2020 ). Altered putamen and cerebellum connectivity among different subtypes of Parkinsonâs disease. CNS Neurosci. Ther. 26, 207 â 214. doi: 10.1111/cns.13259, PMID: 31730272 PMC6978269",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 57928,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Simmonds P. Becher P. Bukh J. Gould E. A. Meyers G. Monath T. ( 2017 ). ICTV virus taxonomy profile: Flaviviridae. J. Gen. Virol. 98, 2 â 3. doi: 10.1099/jgv.0.000672, PMID: 28218572 PMC5370391",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 58128,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Simula E. R. Jasemi S. Cossu D. Fais M. Cossu I. Chessa V. ( 2025 ). Human endogenous retroviruses as novel therapeutic targets in neurodegenerative disorders. Vaccines (Basel). 13 : 415. doi: 10.3390/vaccines13040415, PMID: 40333317 PMC12031449",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 58379,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Skuja S. Svirskis S. Murovska M. ( 2021 ). Human Herpesvirus-6 and -7 in the brain microenvironment of persons with neurological pathology and healthy people. Int. J. Mol. Sci. 22 : 2364. doi: 10.3390/ijms22052364, PMID: 33673426 PMC7956495",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 58623,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Soleimani M. F. Ayubi E. Khosronezhad S. Hasler G. Amiri M. R. Beikpour F. ( 2024 ). Human endogenous retroviruses type W (HERV-) activation and schizophrenia: a meta-analysis. Schizophr. Res. 271, 220 â 227. doi: 10.1016/j.schres.2024.07.014, PMID: 39053037",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 58888,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Srinivasan E. Chandrasekhar G. Chandrasekar P. Anbarasu K. Vickram A. S. Karunakaran R. ( 2021 ). Alpha-synuclein aggregation in Parkinsonâs disease. Front. Med. 8 : 736978. doi: 10.3389/fmed.2021.736978, PMID: 34733860 PMC8558257",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 59124,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Steiner J. P. Bachani M. Malik N. DeMarino C. Li W. Sampson K. ( 2022 ). Human endogenous retrovirus K envelope in spinal fluid of amyotrophic lateral sclerosis is toxic. Ann. Neurol. 92, 545 â 561. doi: 10.1002/ana.26452, PMID: 35801347 PMC9489628",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 59379,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Tan A. H. Chong C. W. Song S. L. Teh C. S. J. Yap I. K. S. Loke M. F. ( 2017 ). Altered gut microbiome and metabolome in patients with multiple system atrophy. J. Neurol. Sci. 381, 96 â 97. doi: 10.1016/j.jns.2017.08.314, PMID: 29083071",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 59622,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "ThÃ¼r B. Caplazi P. Hilbe M. Zlinszky K. Strasser M. Corboz L. ( 1998 ). Pestivirus as causative agent of abortion and perinatal mortality in cattle and sheep in Switzerland. Dtsch. Tierarztl. Wochenschr. 105, 145 â 148. 9618985",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 59855,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Tulisiak C. T. Mercado G. Peelaerts W. Brundin L. Brundin P. ( 2019 ). Can infections trigger alpha-synucleinopathies? Prog. Mol. Biol. Transl. Sci. 168, 299 â 322. doi: 10.1016/bs.pmbts.2019.06.002 31699323 PMC6857718",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 60076,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Vanacore N. Bonifati V. Fabbrini G. Colosimo C. de Michele G. Marconi R. ( 2001 ). Epidemiology of multiple system atrophy. Neurol. Sci. 22, 97 â 99. doi: 10.1007/s100720170064, PMID: 11487219",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 60275,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Verschueren S. M. P. Swinnen S. P. Dom R. De Weerdt W. ( 1997 ). Interlimb coordination in patients with Parkinsonâs disease: motor learning deficits and the importance of augmented information feedback. Exp. Brain Res. 113, 497 â 508. doi: 10.1007/PL00005602, PMID: 9108216",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 60554,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Wang Z. Liu Y. Ruan X. Li Y. Li E. Zhang G. ( 2020 ). Aberrant amplitude of Low-frequency fluctuations in different frequency bands in patients with Parkinsonâs disease. Front. Aging Neurosci. 12 : 576682. doi: 10.3389/fnagi.2020.576682, PMID: 33343329 PMC7744880",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 60823,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Wenning G. K. Stankovic I. Vignatelli L. Fanciulli A. Calandra-Buonaura G. Seppi K. ( 2022 ). The Movement Disorder Society criteria for the diagnosis of multiple system atrophy. Mov. Disord. 37, 1131 â 1148. doi: 10.1002/mds.29005, PMID: 35445419 PMC9321158",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 61088,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Wijarnpreecha K. Chesdachai S. Jaruvongvanich V. Ungprasert P. ( 2018 ). Hepatitis C virus infection and risk of Parkinsonâs disease: a systematic review and meta-analysis. Eur. J. Gastroenterol. Hepatol. 30, 9 â 13. doi: 10.1097/MEG.0000000000000991, PMID: 29049127",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 61359,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Woerman A. L. Watts J. C. Aoyagi A. Giles K. Middleton L. T. Prusiner S. B. ( 2018 ). Î±-Synuclein: multiple system atrophy prions. Cold Spring Harb. Perspect. Med. 8 : a024588. doi: 10.1101/cshperspect.a024588, PMID: 28213437 PMC5561534",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 61599,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "World Health Organization ( 2022 ). Parkinson disease (Fact sheet). Geneva: World Health Organization. Available online at: https://www.who.int/news-room/fact-sheets/detail/parkinson-disease",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 61790,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Xicoy H. Brouwers J. F. Wieringa B. Martens G. J. M. ( 2020 ). Explorative combined lipid and transcriptomic profiling of substantia nigra and putamen in Parkinsonâs disease. Cells 9 : 1966. doi: 10.3390/cells9091966, PMID: 32858884 PMC7564986",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 62037,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Xue Y. C. Feuer R. Cashman N. Luo H. ( 2018 ). Enteroviral infection: the forgotten link to amyotrophic lateral sclerosis? Front. Mol. Neurosci. 11 : 63. doi: 10.3389/fnmol.2018.00063, PMID: 29593492 PMC5857577",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 62250,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Xue B. Sechi L. A. Kelvin D. J. ( 2020 ). Human endogenous retrovirus K (HML-2) in health and disease. Front. Microbiol. 11 : 1690. doi: 10.3389/fmicb.2020.01690, PMID: 32765477 PMC7380069",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 62442,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Yang Y. Dong S. You B. Zhou C. ( 2024 ). Dual roles of human endogenous retroviruses in cancer progression and antitumor immune response. Biochim. Biophys. Acta 1879 : 189201. doi: 10.1016/j.bbcan.2024.189201, PMID: 39427821",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 62670,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "Yee J. L. Strelow L. I. White J. A. Rosenthal A. N. Barry P. A. ( 2023 ). Horizontal transmission of endemic viruses among rhesus macaques ( Macaca mulatta ): implications for human cytomegalovirus vaccine/challenge design. J. Med. Primatol. 52, 53 â 63. doi: 10.1111/jmp.12621, PMID: 36151734 PMC9825633",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

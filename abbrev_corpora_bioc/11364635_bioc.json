@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11364635",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11364635/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11364635",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Clinical trials.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 17,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The National Institutes of Health (NIH) is seeking participants for a variety of trials. All patients will be tested in the Washington, DC area, and some will be compensated. Trials currently enrolling are testing treatments for MAC, CMV retinitis, immune system function, and the effectiveness of several experimental medications. Enrollment information is provided for each trial.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

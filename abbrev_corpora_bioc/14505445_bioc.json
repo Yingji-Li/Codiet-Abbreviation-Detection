@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "14505445",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/14505445/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "14505445",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Colworth memorial lecture. Pathways for remodelling chromatin.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 63,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The alteration of chromatin structure plays an integral role in gene regulation. One means by which eukaryotes manipulate chromatin structure involves the use of ATP-dependent chromatin-remodelling enzymes. It appears likely that these enzymes play a widespread role in the regulation of many nuclear processes. Recently, significant progress has been made in defining the alterations to chromatin structure that these enzymes generate. The ability to alter nucleosome positioning may be a common feature of all ATP-dependent remodelling enzymes, but the spectrum of positions to which nucleosomes are relocated varies. Mounting evidence supports the ability of remodelling enzymes to translocate along DNA. This provides a means by which they could alter both the twist and writhe of DNA on the surface of nucleosomes, and so accelerate nucleosome repositioning.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

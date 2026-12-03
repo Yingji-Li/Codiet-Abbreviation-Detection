@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12571638",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12571638/",
+    "dataset": "ALICE",
+    "journal": "Gene therapy",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12571638",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Recombinant adenovirus-mediated cytotoxic gene therapy of lymphoproliferative disorders: is CAR important for the vector to ride?",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 130,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The literature has seen an incredible booming of publications related to the use of recombinant adenoviruses as therapeutic tools for lymphoproliferative disorders over the last decade. Several approaches of adenovirus-mediated gene expression have been used to transfect cell lines that are derived from lymphoid tumors and would have otherwise been refractory to other transfection methods. The identification of high-affinity receptor for human adenoviruses serotype 2 and 5, the coxsackie-adenovirus receptor (CAR), has raised the question about its relevance for the efficacy of recombinant adenovirus-mediated gene therapy. We review published studies that have analyzed the use of recombinant adenovirus vectors expressing cytotoxic genes for gene therapy in lymphomas, chronic lymphocytic leukemia and multiple myeloma. For simplicity, we group all these diseases under the term lymphoproliferative disorders. We analyze the use of recombinant adenovirus-mediated cytotoxicity by assessing the importance of the biochemical and intrinsic signaling pathways interacting with the products of the exogenous viral-mediated expression. Ultimately, we discuss studies that have been finalized to by-pass the limitations of the biodistribution of CAR by modifying or targeting adenovirus to other membrane proteins in cells derived from lymphoproliferative disorders.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

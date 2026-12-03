@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12587051",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12587051/",
+    "dataset": "ALICE",
+    "journal": "Ulusal travma ve acil cerrahi dergisi = Turkish journal of trauma & emergency surgery : TJTES",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12587051",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Cardiac penetration wounds: three years Adana Numune Hospital experience].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 76,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: Cardiac penetration wounds have high mortality which need a rapid diagnosis and surgical intervention. METHODS: Between May 1999 to May 2002, 196 thoracic penetration cases who were admitted to emergency department were examined and in 12 (6.1%) of them cardiac penetration was diagnosed. In this retrospective study, the cardiac penetration cases were evaluated. RESULTS: All the cases were male, 11 of them were injured by stab wounds, and one case by a gunshot wound. We performed left anterolateral thoracotomy in nine of the cases, right anterolateral thoracotomy in two cases and a median sternotomy in one case. Two of the cases died. CONCLUSION: The survival chance of the cases can be increased with rapid diagnosis and surgical intervention.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

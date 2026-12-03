@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10496277",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10496277/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10496277",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Dysferlin is a surface membrane-associated protein that is absent in Miyoshi myopathy. Recently we reported that mutations in a muscle protein \" dysferlin \" are present in limb girdle muscular dystrophy-2B and a related, adult-onset, distal dystrophy known as Miyoshi myopathy (MM). We report that antibodies to dysferlin identify a protein of approximately 230 kDa and show that dysferlin is located in the muscle membrane. This protein is absent in MM and LGMD-2B muscle. By contrast, dystrophin and other dystrophin-associated proteins are normal in these patients. Thus, dysferlin is a membrane-associated protein that is not likely to be an integral component of the dystrophin complex. Although it is not essential for initial myogenesis, it appears to be critical for sustained normal function in mature muscle.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

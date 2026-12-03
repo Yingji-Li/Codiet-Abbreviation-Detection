@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12501906",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12501906/",
+    "dataset": "ALICE",
+    "journal": "Journal of the Medical Association of Thailand = Chotmaihet thangphaet",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12501906",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Ileal atresia and total colonic aganglionosis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 47,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Herein, the authors report a case of ileal atresia who failed to have good bowel function after primary anastomosis. After the leakage of the revised anastomosis, a thorough pathological review found distal aganglionosis. An ileostomy followed by an ileocolic patch operation were performed for temporary decompression, awaiting intestinal adaptation. A definitive pull-through was performed, eight months later. The child also had bilateral cleft lip together with complete cleft palate, and hemivertebrae of the thoracic spines. A cluster of malformations is unusual in a single patient.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

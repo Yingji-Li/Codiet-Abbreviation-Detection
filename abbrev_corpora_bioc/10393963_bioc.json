@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10393963",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10393963/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10393963",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A potential mechanism underlying the increased susceptibility of individuals with a polymorphism in NAD(P)H:quinone oxidoreductase 1 (NQO1) to benzene toxicity. NAD(P)H:quinone oxidoreductase 1 (NQO1) is a two-electron reductase that detoxifies quinones derived from the oxidation of phenolic metabolites of benzene. A polymorphism in NQO1, a C609T substitution, has been identified, and individuals homozygous for this change (T/T) have no detectable NQO1. Exposed workers with a T/T genotype have an increased risk of benzene hematotoxicity. This finding suggests NQO1 is protective against benzene toxicity, which is difficult to reconcile with the lack of detectable NQO1 in human bone marrow. The human promyeloblastic cell line, KG-1a, was used to investigate the ability of the benzene metabolite hydroquinone (HQ) to induce NQO1. A concentration-dependent induction of NQO1 protein and activity was observed in KG-1a cells cultured with HQ. Multiple detoxification systems, including NQO1 and glutathione protect against benzene metabolite-induced toxicity. Indeed, exposure to a noncytotoxic concentration of HQ induced both NQO1 and soluble thiols and protected against HQ-induced apoptosis. NQO1 protein and activity increased in wild-type human bone marrow cells (C/C) exposed to HQ, whereas no NQO1 was induced by HQ in bone marrow cells with the T/T genotype. Intermediate induction of NQO1 by HQ was observed in heterozygous bone marrow cells (C/T). NQO1 also was induced by HQ in wild-type (C/C) human bone marrow CD34(+) progenitor cells. Our data suggest that failure to induce functional NQO1 may contribute to the increased risk of benzene poisoning in individuals homozygous for the NQO1 C609T substitution (T/T).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

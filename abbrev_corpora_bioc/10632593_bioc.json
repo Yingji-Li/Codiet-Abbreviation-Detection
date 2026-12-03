@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10632593",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10632593/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10632593",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification and characterization of proSAAS, a granin-like neuroendocrine peptide precursor that inhibits prohormone processing. Five novel peptides were identified in the brains of mice lacking active carboxypeptidase E, a neuropeptide-processing enzyme. These peptides are produced from a single precursor, termed proSAAS, which is present in human, mouse, and rat. ProSAAS mRNA is expressed primarily in brain and other neuroendocrine tissues (pituitary, adrenal, pancreas); within brain, the mRNA is broadly distributed among neurons. When expressed in AtT-20 cells, proSAAS is secreted via the regulated pathway and is also processed at paired-basic cleavage sites into smaller peptides. Overexpression of proSAAS in the AtT-20 cells substantially reduces the rate of processing of the endogenous prohormone proopiomelanocortin. Purified proSAAS inhibits prohormone convertase 1 activity with an IC(50) of 590 nM but does not inhibit prohormone convertase 2. Taken together, proSAAS may represent an endogenous inhibitor of prohormone convertase 1.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

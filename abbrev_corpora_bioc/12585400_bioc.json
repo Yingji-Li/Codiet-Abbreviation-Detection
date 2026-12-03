@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12585400",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12585400/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12585400",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Effects of a nonplanar porphyrin rings on the spin-spin interactions in low-spin ferric porphyrin radical cationst.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 116,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Low-spin ferric porphyrin radical cations formed by the oxidation of chloro(meso-tetraalkylporphyrinato)iron(III) followed by the addition of bulky 2-methylimidazole show antiferromagnetic coupling, which is interpreted in terms of the interaction between porphyrin a2u and iron d(xy), orbitals caused by the S4 ruffling of the porphyrin core.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

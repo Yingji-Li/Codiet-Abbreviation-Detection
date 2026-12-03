@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "17129743",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/17129743/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "17129743",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Partial hypoxanthine-guanine phosphoribosyl transferase deficiency without elevated urinary hypoxanthine excretion.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 116,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Partial hypoxanthine-guanine phosphoribosyl transferase (HGPRT) deficiency, also known as the Kelley-Seegmiller syndrome, can give rise to a wide range of neurological symptoms, and renal insufficiency. Biochemically, it is characterized by high uric acid concentrations in blood, high uric acid and hypoxanthine excretion in urine, and decreased activity of hypoxanthine-guanine phosphoribosyl transferase activity (HGPRT). However, normal uric acid concentrations in blood and uric acid excretions in urine have been reported. Here, a boy is presented with normal development and suffering from recurrent attacks of acute renal failure with slightly to clearly increased urinary uric acid excretion. Between these attacks, episodes of elevated urinary excretion of uric acid were observed with normal blood concentrations of uric acid and normal urinary excretion of hypoxanthine. HGPRT activity in erythrocytes, leukocytes, and fibroblasts was found to be strongly decreased. This case shows that not only normal blood uric acid but also normal urinary hypoxanthine concentrations do not exclude the diagnosis of partial HGPRT deficiency.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

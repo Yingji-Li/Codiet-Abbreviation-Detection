@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12582234",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12582234/",
+    "dataset": "ALICE",
+    "journal": "Nucleic acids research",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12582234",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Structural transition from antiparallel to parallel G-quadruplex of d(G4T4G4) induced by Ca2+.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 95,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Guanine quadruplex (G-quadruplex) structures are formed by guanine-rich oligonucleotides. Because of their in vivo and in vitro importance, numerous studies have been demonstrated that the structure and stability of the G-quadruplex are dependent on the sequence of oligonucleotide and environmental conditions such as existing cations. Previously, we quantitatively investigated the divalent cation effects on the antiparallel G-quadruplex of d(G4T4G4), and found that Ca2+ induces a structural transition from the antiparallel to parallel G-quadruplex, and finally G-wire formation. In the present study, we report in detail the kinetic and thermodynamic analyses of the structural transition induced by Ca2+ using stopped-flow apparatus, circular dichroism, size-exclusion chromatography (SEC) and atomic force microscopy. The quantitative parameters showed that at least two Ca2+ ions were required for the transition. The kinetic parameters also indicated that d(G4T4G4) underwent the transition through multiple steps involving the Ca2+ binding, isomerization and oligomerization of d(G4T4G4). The parallel-stranded G-wire structure of d(G4T4G4), which is a well controlled alignment of numerous DNA strands with G-quartets, as the final product induced by Ca2+, was observed using SEC and atomic force microscopy. These results provide insight into the mechanism of the structural transition and G-wire formation and are useful for constructing a nanomaterial regulated by Ca2+.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

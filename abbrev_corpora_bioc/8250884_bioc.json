@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8250884",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8250884/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8250884",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Selective effects of mastoparan analogs: separation of G-protein-directed and membrane-perturbing activities.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 110,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Mastoparan (MP), a wasp venom peptide, is known both to interact with G-proteins and to alter membrane structure and function. To determine the structural requirements for these two aspects of MP action, we constructed several analogs of the peptide and characterized them using Swiss 3T3 cell membranes. The effects of these peptides were measured on: i) G-protein-mediated stimulation of phospholipase-C activity by GTP gamma S and bombesin and ii) the membrane enzyme activities, calcium-activated phospholipase-C and Na,K-ATPase. MP strongly inhibited all the above activities and caused membrane permeabilization. Substitution of one Lys residue by Gly at either the N- or C-terminal of the MP molecule resulted in peptides which selectively inhibited G-protein stimulated phospholipase-C with no or very slight membrane-perturbing effects. Introduction of additional Lys residues to MP led to the opposite effect. Thus, G-protein modulating and membrane disrupting actions of MP appear to be not necessarily linked, and may be separated.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

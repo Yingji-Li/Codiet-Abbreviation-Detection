@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10419486",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10419486/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10419486",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The diadenosine hexaphosphate hydrolases from Schizosaccharomyces pombe and Saccharomyces cerevisiae are homologues of the human diphosphoinositol polyphosphate phosphohydrolase. Overlapping substrate specificities in a MutT-type protein. Aps1 from Schizosaccharomyces pombe (Ingram, S. W., Stratemann, S. A. , and Barnes, L. D. (1999) Biochemistry 38, 3649-3655) and YOR163w from Saccharomyces cerevisiae (Cartwright, J. L., and McLennan, A. G. (1999) J. Biol. Chem. 274, 8604-8610) have both previously been characterized as MutT family hydrolases with high specificity for diadenosine hexa- and pentaphosphates (Ap(6)A and Ap(5)A). Using purified recombinant preparations of these enzymes, we have now discovered that they have an important additional function, namely, the efficient hydrolysis of diphosphorylated inositol polyphosphates. This overlapping specificity of an enzyme for two completely different classes of substrate is not only of enzymological significance, but in addition, this finding provides important new information pertinent to the structure, function, and evolution of the MutT motif. Moreover, we report that the human protein previously characterized as a diphosphorylated inositol phosphate phosphohydrolase represents the first example, in any animal, of an enzyme that degrades Ap(6)A and Ap(5)A, in preference to other diadenosine polyphosphates. The emergence of Ap(6)A and Ap(5)A as extracellular effectors and intracellular ion-channel ligands points not only to diphosphorylated inositol phosphate phosphohydrolase as a candidate for regulating signaling by diadenosine polyphosphates, but also suggests that diphosphorylated inositol phosphates may competitively inhibit this process.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10438519",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10438519/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10438519",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Involvement of protein kinase Cepsilon (PKCepsilon) in thyroid cell death. A truncated chimeric PKCepsilon cloned from a thyroid cancer cell line protects thyroid cells from apoptosis. The protein kinase C (PKC) family has been implicated in the regulation of apoptosis. However, the contribution of individual PKC isozymes to this process is not well understood. We reported amplification of the chromosome 2p21 locus in 28% of thyroid neoplasms, and in the WRO thyroid carcinoma cell line. By positional cloning we identified a rearrangement and amplification of the PKCepsilon gene, that maps to 2p21, in WRO cells. This resulted in the overexpression of a chimeric/truncated PKCepsilon (Tr-PKCepsilon) mRNA, coding for N-terminal amino acids 1-116 of the isozyme fused to an unrelated sequence. Expression of the Tr-PKCepsilon protein in PCCL3 cells inhibited activation-induced translocation of endogenous PKCepsilon, but its kinase activity was unaffected, consistent with a dominant negative effect of the mutant protein on activation-induced translocation of wild-type PKCepsilon and/or displacement of the isozyme to an aberrant subcellular location. Cell lines expressing Tr-PKCepsilon grew to a higher saturation density than controls. Moreover, cells expressing Tr-PKCepsilon were resistant to apoptosis, which was associated with higher Bcl-2 levels, a marked impairment in p53 stabilization, and dampened expression of Bax. These findings point to a role for PKCepsilon in apoptosis-signaling pathways in thyroid cells, and indicate that a naturally occurring PKCepsilon mutant that functions as a dominant negative can block cell death triggered by a variety of stimuli.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

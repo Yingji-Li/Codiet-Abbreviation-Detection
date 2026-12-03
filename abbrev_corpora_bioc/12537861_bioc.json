@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12537861",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12537861/",
+    "dataset": "ALICE",
+    "journal": "Twin research : the official journal of the International Society for Twin Studies",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12537861",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "German Observational Study of Adult Twins (GOSAT): a multimodal investigation of personality, temperament and cognitive ability.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 129,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The German Observational Study of Adult Twins (GOSAT) is the largest population-based observational twin study in Germany to date. Embedded in the Bielefeld Longitudinal Study of Adult Twins (BiLSAT), it addresses the etiology of personality, temperament and cognitive ability in a sample of 300 monozygotic (MZ) and dizygotic (DZ) adult twin pairs between 18 and 70 years of age. A major aim of the GOSAT lies in the utilization of different modes of measurement, (i.e., peer reports and observational data), in addition to self-reports which have been used predominantly in past behavioral genetic research on personality and temperament in adults. Participants completed a full day assessment at the University of Bielefeld including videotaped social interactions and presentations, psychometric intelligence tests and computerized elementary cognitive tasks as well as objective measures and unobtrusive behavior counts. The research design of the GOSAT was devised to reduce the potential impact of systematic rater bias on estimates of genetic and environmental influences to a minimum. In combination with extensive self- and peer report data on key personality and personality related dimensions available from the BiLSAT, the GOSAT provides a rich dataset, which currently includes DNA samples from 80% of its participants.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

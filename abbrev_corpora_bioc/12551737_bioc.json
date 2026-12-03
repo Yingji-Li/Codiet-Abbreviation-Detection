@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12551737",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12551737/",
+    "dataset": "ALICE",
+    "journal": "Progress in neuro-psychopharmacology & biological psychiatry",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12551737",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Alpha2-adrenoceptor antagonist SL 84.0418 reduces the expression of neocortical spike-and-wave spindling episodes in DBA/2J mice.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 130,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The present work was undertaken to study the effects of alpha(2)-adrenoceptor antagonist 2-(4,5-dihydro-1H-imidazol-2-yl)-1,2,4,5-tetrahydro-2-propyl-pyrrolo[3,2,1-hi]-indole hydrochloride (SL 84.0418) on the neocortical spike-and-wave spindling episodes (S and W) in the cortical electroencephalogram (ECoG) of DBA/2J mice. Our data indicate that SL 84.0418 (0.1-1.0-10 mg/kg ip) dose-dependently reduces the S and W of DBA/2J mice. This effect appears 30 min after drug administration and lasts for the duration of the recording period (240 min). The reducing effect of the SL 84.0418 on the S and W of mice was comparable to that induced by tolazoline (10-20-40 mg/kg ip), a well-known alpha(2)-adrenoceptor antagonist, whereas the alpha(2)-adrenoceptor agonist clonidine (0.02-0.1-0.5 mg/kg ip) significantly increased it. The present results indicate that SL 84.0418 administration induces significant reduction on S and W of DBA/2J mice suggesting a possible involvement of noradrenergic system in the development of S and W of DBA/2J mice.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

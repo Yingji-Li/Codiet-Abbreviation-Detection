@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8248256",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8248256/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "8248256",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning of Nrf1, an NF-E2-related transcription factor, by genetic selection in yeast. We have devised a complementation assay in yeast to clone mammalian transcriptional activators and have used it to identify a human basic leucine-zipper transcription factor that we have designated Nrf1 for NF-E2-related factor 1. Nrf1 potentially encodes a 742-aa protein and displays marked homology to the mouse and human NF-E2 transcription factors. Nrf1 activates transcription via NF-E2 binding sites in yeast cells. The ubiquitous expression pattern of Nrf1 and the range of promoters containing the NF-E2 binding motif suggest that this gene may play a role in the regulation of heme synthesis and ferritin genes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

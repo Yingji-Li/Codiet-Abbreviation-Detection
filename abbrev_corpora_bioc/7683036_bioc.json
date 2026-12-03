@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7683036",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7683036/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "7683036",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Structure and functional expression of the human macrophage inflammatory protein 1 alpha/RANTES receptor. The chemokine beta family is comprised of at least six distinct cytokines that regulate trafficking of phagocytes and lymphocytes in mammalian species; at least one of these, macrophage inflammatory protein 1 alpha (MIP-1 alpha), also regulates the growth of hematopoietic stem cells. We now show that MIP-1 alpha and the related beta chemokine, RANTES, induce transient alterations in intracellular Ca2+ concentration in polymorphonuclear leukocytes that can be reciprocally and specifically desensitized, suggesting a common receptor. Moreover, we have now cloned both the cDNA and the gene for this receptor, functionally expressed the receptor in Xenopus oocytes, and mapped the gene to human chromosome 3p21. Transcripts for the receptor were found in mature and immature myeloid cells as well as B cells. The receptor is a member of the G protein-coupled receptor superfamily. It has approximately 33% amino acid identity with receptors for the alpha chemokine, interleukin 8, and may be the human homologue of the product of US28, an open reading frame of human cytomegalovirus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

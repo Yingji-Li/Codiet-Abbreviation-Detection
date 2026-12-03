@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12577166",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12577166/",
+    "dataset": "ALICE",
+    "journal": "Der Anaesthesist",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12577166",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Suicide attempt with high-dose ecstasy].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 42,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The case of a 16-year-old female patient is reported, who has taken in 30 tablets of Ecstasy in a suicide attempt. Initially were seen a tachycardia,hyperdynamic circulation, dehydration, leg-myocloni in the awake excited female patient. For prophylaxis of aspiration general anaesthesia and intubation with following gastric lavage were performed. During the intensive care treatment the high blood pressure persisted, although general anaesthesia and anti-hypertensive therapy was continued. After extubation the neurologic status of the patient was normal. Emergency physicians see more and more often Ecstasy-intoxications. Signs of an acute intoxication with Ecstasy are a sympathomimetic reaction with tachycardia,hypertonic blood pressure and cardiac arrhythmia as well as fever, respiratory and renal insufficiency, rhabdomyolysis, cerebral edema and convulsion. A specific antidote does not exist; the symptomatic therapy consists of airway management, hemodynamic stabilisation, primary drug-elimination and, in case of need, application of betablockers and relaxants.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

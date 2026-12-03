@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12527049",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12527049/",
+    "dataset": "ALICE",
+    "journal": "International journal of radiation oncology, biology, physics",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12527049",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Intensity modulated radiotherapy (IMRT) for recurrent, residual, or untreated skull-base meningiomas: preliminary clinical experience.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 135,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: To investigate the feasibility of using intensity modulated radiotherapy (IMRT) for complex-shaped benign meningiomas of the skull base and report clinical experience. METHODS: Twenty patients with benign skull-base meningiomas WHO degrees I (histopathologically proven in 16/20) were treated with IMRT between June 1998 and August 1999. Each tumor was complex in shape and adherent to, or encompassed, organs at risk (cranial nerves, optic apparatus, and brainstem). All patients, immobilized in a customized head mask integrated into a stereotactic system, were planned on an inverse treatment planning system using 5 or 7 coplanar, equidistant beams and 5 intensity steps. Each treatment plan was verified extensively before treatment. Follow-up with MRI and clinical examination was performed at 6 and 18 weeks and every 6 months thereafter. RESULTS: Target volumes ranged from 27 to 278 cc (median: 108 cc). Mean dose in 32 fractions ranged between 55.8 and 58.2 Gy. At median follow-up of 36 months (range: 31-43 months), pre-existing neurologic symptoms improved in 12/20 (60%), remained stable in 7/20 (35%), and worsened in 1 (5%) patient. Radiographic follow-up revealed significant tumor shrinkage 6 weeks post-IMRT in 2 patients and partial remission in 3 more patients at 9-17 months; other tumor volumes remained stable. There was no radiation-induced peritumoral edema, increase in tumor size, or new onset of neurologic deficits. Transient acute treatment side effects included nausea and vomiting and single occurrences of conjunctivitis/increased tearing and serous tympanitis. CONCLUSION: IMRT in the treatment of central nervous system meningiomas is feasible and safe, offering highly conformal irradiation for complex-shaped skull-base tumors while sparing adjacent critical structures. If the tumor remissions seen here are found in the ongoing treatments, IMRT may be considered the treatment of choice for inoperable or subtotally resected meningiomas and for otherwise difficult-to-treat, complex-shaped tumors of the central nervous system adjacent to critical structures, with the potential of dose escalation for malignant tumors.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

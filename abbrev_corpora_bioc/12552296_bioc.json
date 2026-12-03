@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12552296",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12552296/",
+    "dataset": "ALICE",
+    "journal": "The New Zealand medical journal",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12552296",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Prevalence and correlates of irritable bowel symptoms in a New Zealand birth cohort.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 85,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "AIM: To determine the prevalence and correlates of bowel symptoms and the irritable bowel syndrome (IBS) in a birth cohort of young New Zealanders. METHODS: Participants in the Dunedin Multidisciplinary Health and Development Study at age 26 completed a validated Bowel Disease Questionnaire expressing their experience of clearly defined symptoms over the previous 12 months. RESULTS: 980 participants (499 male, 481 female, comprising 96% of the birth cohort) completed the questionnaire. Sixty four per cent had at least one of the measured symptoms; abdominal pain was reported in 46.5%, chronic constipation in 9.1%, and chronic diarrhoea in 17.1%. A diagnosis of IBS could be made by using two or more of Manning's diagnostic criteria in 18.8%, three or more criteria in 10.3%, and more than three in 3.3%. Symptoms were more than twice as frequent and severe in females than males. CONCLUSIONS: Bowel-related abdominal symptoms, including those required for a diagnosis of IBS, are very common in 26-year-old New Zealanders; the prevalence of these symptoms is very similar to that recorded previously in Europe and the USA.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12592238",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12592238/",
+    "dataset": "ALICE",
+    "journal": "American journal of obstetrics and gynecology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12592238",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Visceral fat is more important than peripheral fat for endometrial thickness and bone mass in healthy postmenopausal women.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 124,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: The purpose of this study was to investigate the influence of body mass index and body composition on endometrial thickness and bone mass. STUDY DESIGN: This was a cross-sectional study that included 531 healthy postmenopausal women aged 48 to 65 years. Endometrial thickness was measured as double-layer thickness. Body composition was measured by dual energy x-ray absorptiometry, which divides the body into fat mass, lean mass, and bone mass, both for the total body and regional body compartments. An abdominal region was inserted manually. Statistics were Pearson correlations and analysis of variance. RESULTS: Endometrial thickness and total body bone mass were correlated, respectively, to body mass index (r = 0.14, P <.01; r = 0.35, P <.001), total body fat mass (r = 0.14, P <.01; r = 0.38, P <.001), abdominal fat mass (r = 0.16, P <.001; r = 0.33, P <.001), peripheral fat mass (r = 0.10, P <.05; r = 0.41, P <.001), and abdominal/peripheral fat mass (r = 0.12, P <.01; r = 0.11, P <.01). CONCLUSION: High body mass index and abdominal fat distribution correlate with increased endometrial thickness and bone mass.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

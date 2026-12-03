@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12538013",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12538013/",
+    "dataset": "ALICE",
+    "journal": "Bioorganic & medicinal chemistry",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12538013",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Synthesis and insecticidal activity of novel dihydropyrrole derivatives with N-sulfanyl, sulfinyl, and sulfonyl moieties.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 122,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This paper reports the synthesis and insecticidal activity of a new type of dihydropyrrole derivatives with sulfur moieties such as sulfanyl, sulfinyl, and sulfonyl groups at the 1-position. These derivatives exhibited high insecticidal potency against Nilaparvata lugens and Nephotettix cincticeps. Investigation of the structure-activity relationships revealed that the alkoxycarbonyloxy groups at the 4-position tended to increase the systemic insecticidal activity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

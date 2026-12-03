@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15573496",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15573496/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15573496",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "N-phosphoryl amino acids and biomolecular origins.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 51,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The possible role of phosphoryl amino acids for biomolecular origins is briefly reviewed. Peptide formation, ester formation, ester exchange on phosphorus and N to O migration occurred when the N-phosphoryl amino acid was incubated at room temperature. Short nucleotides and peptides were formed when nucleoside was reacted with N-phosphoryl amino acid at room temperature. Serine and threonine residues in their conjugate with different nucleosides (mediated with phosphorus) showed different self-cleavage activities. N-phosphoryl Histine and Ser-His dipeptide could cleave nucleic acids, proteins and esters in neutral medium. Based on a simple model, a pathway of 'co-evolution of protein and nucleic acid' was proposed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

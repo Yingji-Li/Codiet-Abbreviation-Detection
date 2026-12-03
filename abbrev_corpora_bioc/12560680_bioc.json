@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12560680",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12560680/",
+    "dataset": "ALICE",
+    "journal": "Plastic and reconstructive surgery",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12560680",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Simple maxillary reconstruction using free tissue transfer and prostheses.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 75,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Prosthetic rehabilitation is essential for maintaining postoperative oral function after maxillary reconstruction. However, the maxillary prosthesis becomes unstable in some patients because of extensive palatomaxillary resection and drooping of the transferred flap. In such patients, maintaining sufficient oral function is difficult, especially if the patient is edentulous. To achieve prosthetic retention, the authors performed microvascular maxillary reconstruction with a slit-shaped fenestration in the midline of the hard palate. Maxillary defects after subtotal or total maxillectomy were reconstructed with rectus abdominis musculocutaneous flaps in five patients. Defects of the nasal lining and palate were reconstructed with the single cutaneous portion of the flap, and a slit-shaped fenestration was left between the cutaneous portion of the flap and the edge of the remaining hard palate. Postoperatively, patients were fitted with maxillary prostheses that had a flat projection for the palatal fenestration. In all patients, the prosthesis was stable enough for mastication and prevented nasal regurgitation. Speech function was rated as excellent on Hirose's scoring system for Japanese speech ability. The authors believe that their method of palatomaxillary reconstruction is both simple and reliable.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9853753",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9853753/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9853753",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A role of Ultrabithorax in morphological differences between Drosophila species",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 80,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The mechanisms underlying the evolution of morphology are poorly understood. Distantly related taxa sometimes exhibit correlations between morphological differences and patterns of gene expression, but such comparisons cannot establish how mechanisms evolve to generate diverse morphologies. Answers to these questions require resolution of the nature of developmental evolution within and between closely related species. Here I show how the detailed regulation of the Hox gene Ultrabithorax patterns trichomes on the posterior femur of the second leg in Drosophila melanogaster, and that evolution of Ultrabithorax has contributed to divergence of this feature among closely related species. The cis-regulatory regions of Ultrabithorax, and not the protein itself, appear to have evolved. This study provides experimental evidence that cis-regulatory evolution is one way in which conserved proteins have promoted morphological diversity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

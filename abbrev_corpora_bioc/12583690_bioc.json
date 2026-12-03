@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12583690",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12583690/",
+    "dataset": "ALICE",
+    "journal": "Veterinary and human toxicology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12583690",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Structure-activity relationships among zearalenone and its derivatives based on bovine neutrophil chemiluminescence.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 117,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We compared the effects of zearalenone (ZEN), an estrogenic mycotoxin produced by Fusarium fungi, and its derivatives--a- and b-zearalenols (Zel), zearalanone (ZAN), and a- and b-zearalanols (Zal)--on bovine neutrophils in vitro by using chemiluminescence, a bactericidal parameter. ZEN, a-Zel, and b-Zel suppressed luminol-dependent, phorbol 12-myristate 13-acetate-elicited chemiluminescence at a concentration of 10(-5) M, whereas ZAN, a-Zal and b-Zal did not. The suppressive zearalenols are derived from ZEN through reduction of the C6'-ketone into hydroxide, whereas the non-suppressive ZAN and Zal group possesses a hydrogenated C1'-2' bond in place of the double bond adopted in the macrolide ring or ZEN and the zearalenols. In consideration of these structure-activity relationships among ZEN and its derivatives, we conclude that possession of the C1'-2' double bond is essential for zearalenones to induce neutrophil suppression.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

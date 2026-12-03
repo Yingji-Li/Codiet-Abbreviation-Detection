@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12541979",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12541979/",
+    "dataset": "ALICE",
+    "journal": "Se pu = Chinese journal of chromatography",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12541979",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Determination of volatile hydrocarbon in atmosphere by two-dimensional capillary column gas chromatography].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 110,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Fifty-seven volatile hydrocarbons (VHCs) (C3-C10) in the atmosphere have been determined by two-dimensional capillary column gas chromatography. The samples were preconcentrated using adsorption/two stages of thermal desorption. The samples were analysed by dual columns (PLOT, 50 m x 0.32 mm i.d. x 8 microns, Al2O3/Na2SO4; HP-1, 50 m x 0.22 mm i.d. x 0.5 micron, methyl silicone)/dual flame ionization detectors(FID). The qualitative stability of the method is good. The relative standard deviation of the peak area response is smaller than 20%. The correlation coefficients(r2) for linear regression equations for PLOT and HP-1 columns were 0.9990 and 0.9997 respectively. Analytical period was 48 min. The 182 atmospheric samples from the Ecological Station of Changshu, Jiangsu were measured. The results show that the method is accurate, rapid and practically useful for the determination of the VHCs in atmosphere.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

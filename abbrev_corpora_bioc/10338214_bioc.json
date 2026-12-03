@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10338214",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10338214/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10338214",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Mammalian telomeres end in a large duplex loop. Mammalian telomeres contain a duplex array of telomeric repeats bound to the telomeric repeat-binding factors TRF1 and TRF2. Inhibition of TRF2 results in immediate deprotection of chromosome ends, manifested by loss of the telomeric 3' overhang, activation of p53, and end-to-end chromosome fusions. Electron microscopy reported here demonstrated that TRF2 can remodel linear telomeric DNA into large duplex loops (t loops) in vitro. Electron microscopy analysis of psoralen cross-linked telomeric DNA purified from human and mouse cells revealed abundant large t loops with a size distribution consistent with their telomeric origin. Binding of TRF1 and single strand binding protein suggested that t loops are formed by invasion of the 3' telomeric overhang into the duplex telomeric repeat array. T loops may provide a general mechanism for the protection and replication of telomeres.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

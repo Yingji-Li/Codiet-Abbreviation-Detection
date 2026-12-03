@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12792516",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12792516/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12792516",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Serine proteinase inhibitor-9, an endogenous blocker of granzyme B/perforin lytic pathway, is hyperexpressed during acute rejection of renal allografts.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 153,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: Serine proteinase inhibitor (PI)-9 with a reactive center P1 (Glu)-P1' is a natural antagonist of granzyme B and is expressed in high levels in cytotoxic T lymphocytes (CTL). In view of the role of CTL in acute rejection, we explored the hypothesis that PI-9 would be hyperexpressed during acute rejection. Because PI-9 can protect CTL from its own fatal arsenal and potentially enhance the vitality of CTL, we examined whether PI-9 levels correlate with the severity of rejection as well as predict subsequent graft function. METHODS: We obtained 95 urine specimens from 87 renal allograft recipients. RNA was isolated from the urinary cells and mRNA encoding PI-9, granzyme B, or perforin and a constitutively expressed 18S rRNA was measured with the use of real-time quantitative polymerase chain reaction assay, and the level of expression was correlated with allograft status. RESULTS: The levels of PI-9 (P=0.001), granzyme B (P<0.0001), and perforin mRNAs (P<0.0001), but not the levels of 18S rRNA (P=0.54), were higher in the urinary cells from the 29 patients with a biopsy-confirmed acute rejection than in the 58 recipients without acute rejection. PI-9 levels were significantly higher in patients with type II or higher acute rejection changes compared with those with less than type II changes (P=0.01). Furthermore, PI-9 levels predicted subsequent graft function (r=0.43, P=0.01). CONCLUSIONS: PI-9 mRNA levels in urinary cells are diagnostic of acute rejection, predict renal allograft histology grade, and predict functional outcome following an acute rejection episode.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

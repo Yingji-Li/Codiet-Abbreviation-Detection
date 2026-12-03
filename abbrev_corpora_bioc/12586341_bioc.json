@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12586341",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12586341/",
+    "dataset": "ALICE",
+    "journal": "FEBS letters",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12586341",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Requirement of autophosphorylated tyrosine 992 of EGF receptor and its docking protein phospholipase C gamma 1 for membrane ruffle formation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 142,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Stimulation of the epidermal growth factor receptor (EGFR) produces membrane ruffles through the small G protein Rac1; however, the signaling pathway from EGFR to Rac1 has not yet been clarified. Here, we show that autophosphorylation of EGFR at tyrosine 992 is required for EGF-induced membrane ruffle formation in CHO cells. Signaling from the autophosphorylated tyrosine 992 appears to be mediated by phospholipase C (PLC) gamma 1. Furthermore, activation of Rac1 by EGF is inhibited by a PLC inhibitor. These results, taken together, suggest that autophosphorylation of EGFR at tyrosine 992 and the subsequent PLC gamma 1 activation transduce the signal to Rac1 to induce membrane ruffle formation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

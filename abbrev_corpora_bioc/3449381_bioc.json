@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3449381",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3449381/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3449381",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Biological N-oxidation of adenine and 9-alkyl derivatives.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 59,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In vitro metabolism of adenine, 9-methyladenine, and 9-benzyladenine using hepatic microsomes of hamster, mouse and rat was investigated. The results indicated that adenine was apparently not susceptible to microsomal N-oxidation. N-oxidation of 9-methyladenine was also not detected, whereas N-demethylation was observed with hepatic microsomes derived from hamster and rat but not from mouse. With 9-benzyladenine, both 1-N-oxide formation and N-debenzylation occurred with microsomes of all species in various amounts. N-Hydroxylation of the 6-amino group was not observed with any substrate in any species. Metabolic results are discussed in relation to chemical structure, electronic, lipophilic and steric factors.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

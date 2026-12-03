@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10017",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10017/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10017",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Acid-base changes of mature and premature neonates following exchange transfusion.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 83,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The changes of acid-base values of 60 mature and premature neonates treated by exchange transfusion were followed. It could be shown that the blood conserves having acidic pH values caused no acidosis if the acid-base balance of the patients had been normal before transfusion. An existing acidosis frequently increased significantly in the first day of life of the mature but also in the later days in premature neonates. Thus, the determination of acid-base state prior and after transfusion of such patients seems to be important. In the case of pronounced acidosis its correction and also the control of the acid-base values after the exchange transfusion are necessary.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

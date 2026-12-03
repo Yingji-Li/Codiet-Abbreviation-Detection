@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3237910",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3237910/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3237910",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A family history method for DSM-III anxiety and personality disorders.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 71,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A family history method for DSM-III anxiety and personality disorders (FHPD) was validated by direct interview of 182 relatives. The categories of \"any anxiety disorder,\" \"panic disorder,\" and \"any personality disorder\" achieved sensitivities and specificities equivalent to currently accepted psychiatric family history methods. The family history results for the DSM-III dramatic and anxious personality disorder clusters showed good specificities, but only fair sensitivities. It is possible these cluster sensitivities could be improved in the future by using less stringent criteria. The FHPD is designed so that it can easily be integrated into the Family History-Research Diagnostic Criteria format and scoring.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

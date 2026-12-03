@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6425615",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6425615/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6425615",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Pepsin-immunoregulation hypothesis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 36,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Pepsin exists in macrophages. Phagocytosis of foreign materials increases pepsin activity in macrophages and also causes extracellular release of pepsin from macrophages. Pepsin enhances antibody production by spleen cells against heterologous materials and suppresses that against homologous materials. Pepsin selectively decomposes immune complexes at neutral pH, and intravenous pepsin ameliorates symptoms in autoimmune disease models, such as immune complex glomerulonephritis in MRL/l mice and SLE-like syndromes of NZB/W F1 mice. These results prompted us to propose a \"pepsin-immunoregulation hypothesis\", according to which pepsin acts as a regulating factor in the immune system.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

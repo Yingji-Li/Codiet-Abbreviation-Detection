@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9324062",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9324062/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9324062",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Homocysteine and vascular dysfunction.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 39,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Elevated plasma levels of homocysteine and disulfide adducts of homocysteine (collectively termed \"homocyst(e)ine\") are associated with increased risk of thrombotic and atherosclerotic vascular disease. It is still not evident, however, whether moderately elevated plasma homocyst(e)ine concentration per se is a cause, or rather just a marker for an associated condition that may predispose to development of vascular disease or its complications. This distinction has important clinical consequences, since dietary intervention to lower plasma homocyst(e)ine has been proposed as a global strategy to decrease the prevalence of vascular disease. Studies of cultured cells in vitro have led to the hypothesis that homocysteine may predispose to vascular disease by altering the normally antithrombotic and vasoprotective phenotype of vascular endothelium, perhaps through a mechanism that involves generation of peroxides and other reactive oxygen species. Recent findings in animal and human models of moderate hyperhomocyst(e)inemia provide support for some aspects of this hypothesis. Endothelial dysfunction in hyperhomocyst(e)inemia may contribute to development of atherosclerosis and predispose to complications such as thrombosis and vasospasm. Important questions to be addressed in future investigations include the relative importance of homocysteine versus associated conditions (such as folate deficiency) in the etiology of vascular dysfunction, the role of homocysteine-induced oxidant stress, and the potential benefits of lowering plasma homocyst(e)ine levels through dietary supplementation with B vitamins.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

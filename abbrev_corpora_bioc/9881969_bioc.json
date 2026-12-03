@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9881969",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9881969/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9881969",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Engagement of GPI-linked CD48 contributes to TCR signals and cytoskeletal reorganization: a role for lipid rafts in T cell activation",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 134,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "GPI-linked proteins coassociate with intracellular tyrosine kinases in \"lipid rafts\" proposed to function as platforms for signal transduction and cytoskeletal reorganization. TCR activation requires both tyrosine kinase signals and cytoskeletal reorganization. How receptor engagement initiates cytoskeletal changes remains poorly understood. We investigated the consequences of recruiting GPI-linked CD48 and associated rafts to the site of T cell:APC contact by stimulating T cells with APCs that express the CD48 ligand CD2. We demonstrate that CD2:CD48 interactions enhance TCR-mediated functions. CD48/TCR coengagement qualitatively and quantitatively enhances lipid raft-dependent zeta association with the actin cytoskeleton and zeta tyrosine phosphorylation. This implicates lipid rafts as sites where receptor-induced signals and cytoskeletal reorganization are integrated and reveals a novel component of accessory molecule function.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

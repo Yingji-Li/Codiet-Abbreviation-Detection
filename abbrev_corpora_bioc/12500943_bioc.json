@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12500943",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12500943/",
+    "dataset": "ALICE",
+    "journal": "Biology of the cell",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12500943",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Dolichos biflorus agglutinin-binding site expression in basal keratinocytes is associated with cell differentiation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 117,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A basal layer of squamous epithelia such as epidermis contains stem cells, transit amplifying cells as well as postmitotic differentiating cells. A detailed knowledge of the transition among these cell types in the course of epidermal renewal is important. It would help in better understanding of many pathological processes, including cancer, and in employment of epidermal cells for therapeutic purposes. In this study we analyzed the possible role of Dolichos biflorus agglutinin (DBA)-reactive alpha-N-acetylgalactosamine glycosylation in behavior of the human epidermal basal cells under in vivo and in vitro conditions. The data received from porcine epidermis were also included. Part of basal cells was positive for DBA-binding sites and these cells exhibited a lower presence of beta1 integrin in their basal surface connected to the basement membrane. The perinuclear Golgi-like accumulation of beta1 integrin was observed in some cultured keratinocytes. The co-localization of integrin with DBA-binding sites and 58 kDa protein suggests that alpha-N-acetylgalactosamine glycosylation could be related to beta1 integrin retention in the endoplasmatic reticulum Golgi intermediate compartment (ERGIC) at the beginning of the secretory pathway. The lack of anchorage in culture elevated the number of DBA-binding site positive cells without significant influence on cell growth when cells isolated directly from epidermis were employed in study. Some role of DBA-reactive glycoligand expressions in a suprabasal movement of differentiated basal cells can be hypothesized.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

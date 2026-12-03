@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7365784",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7365784/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7365784",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The complete rate equation, including the explicit dependence on Na+ ions, for the influx of alpha-aminoisobutyric acid into mouse brain slices.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 145,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The rate equation, including dependence on Na+-ion concentration for the influx of alpha-aminoisobutyric acid into mouse brain slices incubated in isotonic glucose medium at 37 degrees C, is v = 0.402 S/(1.02(1 + 788/[Na+]2)+S)+0.0477S, where v = influx in mu mol/min, g final wet wt of slices; [Na+] = concentbutyric acid in medium, in mM. This equation shows two kinetically independent, parallel pathways of concentrative uptake: one, saturable and dependent on Na+; the other, unsaturable and independent of Na+. Influx is independent of ionic strength, Cl- ion per se, and a moderate increase in tonicity. The binding of substrate to the saturable carrier depends on the Na+ concentration; the maximum capacity of this carrier does not. For transport, 2 Na+ ions must interact with each saturable transport site. This does not imply coupling between the flux of Na+ and the flux of alpha-aminoisobutyric acid.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12592554",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12592554/",
+    "dataset": "ALICE",
+    "journal": "European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12592554",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Chronic spontaneous spinal epidural hematoma -- a rare cause of cervical myelopathy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 85,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Spontaneous spinal epidural hematoma (SSEH) is a rare entity. SSEH occurring anterior to the spinal cord in the cervical region with spontaneous improvement is even more rare. One such rare case is reported. A 19-year-old male presented with a 2-month history of neck pain and weakness of the upper and lower limbs without sensory deficit. Magnetic resonance imaging (MRI) showed features of anteriorly located cervical epidural hematoma. As the patient had started improving by the time he sought neurosurgical consultation, he was treated conservatively, and he improved over a period of 2 months. This case illustrates that, though rare, chronic spontaneous spinal epidural hematoma should be entertained in the differential diagnosis of cervical cord compression. Spontaneous resolution of spinal epidural hematomas is known to occur, and in properly selected cases, surgical intervention may not always be necessary.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

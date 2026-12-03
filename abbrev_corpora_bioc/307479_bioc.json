@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "307479",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/307479/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "307479",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Hemorrhagic gastritis: current concepts.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 41,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Hemorrhagic gastritis is a common cause of upper GI hemorrhage, in which the clinical course may vary from a mild, self-limited illness when associated with gastric irritants, to lifethreatening massive hemorrhage when associated with stress in critically ill patients. Treatment is based upon early endoscopic diagnosis, withdrawal of offending gastric irritants, intensive organ system support, and reduction of gastric acidity. Angiographic techniques and surgery are restricted to patients who fail these supportive measures, often after blood replacement beyond the usual criteria for operative intervention, usually in patients with stress. Newer pharmacologic and endoscopic therapeutic modalities are under evaluation and may help improve survival among patients with massive hemorrhage from stress ulcer.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

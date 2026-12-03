@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "16208708",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/16208708/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "16208708",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Pericarditis associated with nickel hypersensitivity to the Amplatzer occluder device: a case report.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 102,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A 38-year-old man with a history of migraine headaches with aura and one episode of ischemic stroke was found to have a patent foramen ovale (PFO). After percutaneous closure with the nickel-containing Amplatzer PFO occluder, the patient developed pericarditis, atrial fibrillation, and increased migraine headaches with aura that abated with oral prednisone. He tested positive for nickel hypersensitivity, which we conclude is the likely etiology of his pericarditis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

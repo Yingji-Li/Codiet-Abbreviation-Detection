@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12576792",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12576792/",
+    "dataset": "ALICE",
+    "journal": "Journal for nurses in staff development : JNSD : official journal of the National Nursing Staff Development Organization",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12576792",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Sharpen customer service skills with PCRAFT Pursuit.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Traditional approaches to teaching customer service skills do not involve participant interaction, nor do they provide a fun and relaxed atmosphere for learning. This article describes the development of PCRAFT Pursuit, an innovative game used to teach customer service skills. The development process began with concerns identified through patient satisfaction surveys. The implementation of this game became an integral component of education to improve customer service skills of staff throughout the hospital network.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

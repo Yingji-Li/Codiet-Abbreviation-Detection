@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10719215",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10719215/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10719215",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Isolation, characterization and expression of a human brain mitochondrial glutaminase cDNA. Various cDNAs that encode overlapping portions of the full-length human brain glutaminase (GA) cDNA were cloned and sequenced. The overall nucleotide sequence of hGA has a very high degree of identity with that of the rat kidney-type GA cDNA (77.4%) and the known portion of the cDNA that encodes the 5.0-kb porcine GA mRNA (81.1%). The identity is even more remarkable at the amino acid level, particularly in the C-terminal half where the three proteins share a 99.7% sequence identity. The hGA cDNA encodes a 73,427-Da protein that contains an N-terminal mitochondrial targeting signal and retains the primary proteolytic cleavage site characterized for the cytosolic precursor of the rat renal mitochondrial glutaminase. The entire coding region was assembled through the use of unique restriction sites and cloned into a baculovirus. Sf9 cells infected with the recombinant virus express high levels of properly processed and active glutaminase. Thus, expression of the isolated hGA cDNA should provide a means to purify large amounts of the mitochondrial glutaminase, a protein that catalyzes a key reaction in the metabolism of glutamine and the synthesis of important excitatory and inhibitory neurotransmitters.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10081969",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10081969/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10081969",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Molecular cloning of human Fe65L2 and its interaction with the Alzheimer's beta-amyloid precursor protein. We report the cDNA sequence of human Fe65L2. The human Fe65L2 encoded 486 amino acids; the deduced amino acid sequence was shorter by 18 amino acids than the rat protein and had 86% identity to the rat protein Three protein-protein interaction domains, a WW and two PID/PTB elements, were conserved among the Fe65 protein family. Human Fe65L2 mRNA was expressed in various tissues; a transcript of about 2.2 kb was mainly expressed in the brain. A splicing variant lacking two amino acids in the first PID/PTB element was detected. We also confirmed that the carboxyl-terminal region of PID/PTB of the Fe65L2 interacted with the intracellular domain of the Alzheimer's beta-amyloid precursor protein (APP) and APP-like proteins.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

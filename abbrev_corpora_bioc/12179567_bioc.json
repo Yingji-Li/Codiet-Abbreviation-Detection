@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12179567",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12179567/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12179567",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Sexual Offences Act 1993 [20 July 1993].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 41,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This Act provides as follows: \"1) The presumption of criminal law is that a boy under the age of 14 is incapable of sexual intercourse (whether natural or unnatural) is hereby abolished.\" The Act comes into force on 20 September 1993. It applies to England and Wales, but not the rest of the United Kingdom, and does not cover acts carried out before the Act comes into force.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

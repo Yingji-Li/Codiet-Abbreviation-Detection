@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3629829",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3629829/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3629829",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Chemical synovectomy in hemophilia patients]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 46,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Results of chemical synovectomy of knee joints with 70 per cent ethyl alcohol were analyzed in patients with hemophilia. The chemical synovectomy proved to be effective at early stages of hemophilic arthropathy and may be used in order to prevent progress of hemophilic arthropathy in patients with recurrent hemarthroses.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

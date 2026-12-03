@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3787979",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3787979/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3787979",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Transport function of lymphovenous anastomosis]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 49,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The work is devoted to functional methods of examination of the lymphatic system in operations for the formation of lymphovenous anastomoses. The method of \"moving bubble\" was used for the investigation of the transport function of 50 lymphovenous anastomoses. This method was found to allow determination of the transport function of different variants of lympho-venous and lymphonodular-venous anastomoses, their patency and hermetic capacity and detection of the functionally more advantageous variant of the operation for the introduction into practice.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

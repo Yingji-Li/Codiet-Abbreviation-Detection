@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12778562",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12778562/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12778562",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Rapid laboratory evolution of adult wing area in Drosophila melanogaster in response to humidity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 98,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We examined the evolutionary response of wing area (a trait highly correlated with other measures of body size) to relative humidity (RH), temperature, and their interaction in Drosophila melanogaster, using replicated lines that had been allowed to evolve at low or high humidity at 18 degrees C or at 25 degrees C. We found that after 20 weeks of selection (5-10 generations), low RH lines had significantly greater wing areas than high RH lines in both sexes. This evolutionary response may have resulted from selection of larger flies with a smaller surface area for water loss relative to their weight, or as a correlated response to selection on some other unidentified trait. There were no evolutionary effects of temperature on wing area or cell density. This may have been due to the short duration of the selection experiment, and/or counteracting selection pressures on body size at warm temperature.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

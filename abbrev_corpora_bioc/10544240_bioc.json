@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10544240",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10544240/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10544240",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A novel human UDP-N-acetyl-D-galactosamine:polypeptide N-acetylgalactosaminyltransferase, GalNAc-T7, with specificity for partial GalNAc-glycosylated acceptor substrates. A novel member of the human UDP-N-acetyl-D-galactosamine:polypeptide N-acetylgalactosaminyltransferase gene family, designated GalNAc-T7, was cloned and expressed. GalNAc-T7 exhibited different properties compared to other characterized members of this gene family, in showing apparent exclusive specificity for partially GalNAc-glycosylated acceptor substrates. GalNAc-T7 showed no activity with a large panel of non-glycosylated peptides, but was selectively activated by partial GalNAc glycosylation of peptide substrates derived from the tandem repeats of human MUC2 and rat submaxillary gland mucin. The function of GalNAc-T7 is suggested to be as a follow-up enzyme in the initiation step of O-glycosylation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

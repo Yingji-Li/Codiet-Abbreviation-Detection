@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7536611",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7536611/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "7536611",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Functional expression and pharmacological characterization of the human EAA4 (GluR6) glutamate receptor: a kainate selective channel subunit. A cDNA encoding an ionotropic glutamate receptor subunit protein humEAA4 (GluR6), has been cloned from a human fetal brain library. This cDNA when expressed in COS or HEK-293 cells is associated with high-affinity kainate receptor binding and ion channel formation. We have successfully established cell lines stably expressing humEAA4 in HEK-293 cells This is the first report of the establishment of stable cell lines expressing a glutamate receptor channel. The relative potency of compounds for displacing [3H]-kainate binding to humEAA4 receptors expressed in COS or HEK-293 cells is domoate > kainate > quisqualate > 6-cyano-7-nitroquinoxaline-2,3-dione > L-glutamate = 6,7- dinitroquinoxaline-2,3-dione > dihydrokainate. Applications of kainate, glutamate, and domoate but not AMPA evoked rapidly desensitizing currents in cells expressing homo-oligomeric humEAA4 in a concentration dependent manner. The order of potency was: domoate > kainate > L-glutamate. Although AMPA did not itself activate humEAA4 receptors it did reduce, to a limited extent, kainate-evoked responses. AMPA may therefore be a weak partial agonist for this receptor. To date this effect has not been demonstrated with rat GluR6. It is possible that subtle species differences may exist in the nature of agonist receptor interaction. Kainate evoked currents were attenuated by the quinoxalinediones CNQX and DNQX but not by DAP5. The receptor desensitization was attenuated on application of concanavalin A. Ion-permeability studies indicated that the receptor-linked ion channel is permeable to both Na+ and Ca2+ ions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

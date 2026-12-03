@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "17131416",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/17131416/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "17131416",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Developmental abnormalities in the nerves of peripheral myelin protein 22-deficient mice.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 90,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Peripheral myelin protein 22 (PMP22) is a tetraspan glycoprotein whose misexpression is associated with a family of hereditary peripheral neuropathies. In a recent report, we have characterized a novel PMP22-deficient mouse model in which the first two coding exons were replaced by the lacZ reporter. To investigate further the myelin abnormalities in the absence of PMP22, sciatic nerves and dorsal root ganglion (DRG) neuron explant cultures from PMP22-deficient mice were studied at various stages of myelination. Throughout the first 3 months of postnatal development, myelin protein and beta4 integrin levels are dramatically reduced, whereas p75 and beta1 integrin remain elevated. By immunostaining, the distributions of several glial proteins, including beta4 integrin, the voltage-gated potassium channel Kv1.1, and E-cadherin, are altered. Schwann cells from PMP22-deficient mice are able to produce limited amounts of myelin in DRG explant cultures, yet the internodal segments are dramatically fewer and shorter. The comparison of PMP22-deficient mice with other PMP22 mutant models reveals that the decrease in beta4 integrin is specific to an absence of PMP22. Furthermore, whereas lysosome-associated membrane protein 1 and ubiquitin are notably up-regulated in nerves of PMP22-deficient mice, heat shock protein 70 levels remain constant or decrease compared with wild-type or PMP22 mutant samples. Together these results support a role for PMP22 in the early events of peripheral nerve myelination. Additionally, although myelin abnormalities are a commonality among PMP22 neuropathic models, the underlying subcellular mechanisms are distinct and depend on the specific genetic abnormality.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12589955",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12589955/",
+    "dataset": "ALICE",
+    "journal": "FEMS immunology and medical microbiology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12589955",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Anti-TNF antibody treatment reduces mortality in experimental dengue virus infection.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 86,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Here we describe a lethal mouse model infected with dengue virus type 2 with several similarities to human DEN-2 infection. Clinically animals demonstrated anemia, thrombocytopenia, pre-terminal paralysis and shock. The most impressive changes were seen with tumor necrosis factor (TNF)-alpha, which abruptly and steeply increased 24 h before the exitus (mean at day 6). Serum levels of IL-1beta, IL-6, IL-10, IL-1 receptor antagonist and soluble TNF receptor I continuously increased during the time of infection. A 100% mortality rate was noted in that group of animals. Treating animals with anti-TNF-alpha serum reduced mortality rate down to 40% (P<0.05). Our model supports the view that activation of innate immune response is at least partially responsible for mortality in DEN-2 infection, and in line with this concept, anti-TNF treatment significantly reduces mortality rates.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

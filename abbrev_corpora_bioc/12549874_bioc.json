@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12549874",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12549874/",
+    "dataset": "ALICE",
+    "journal": "Bioseparation",
+    "year": "2001"
+  },
+  "documents": [
+    {
+      "id": "12549874",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Investigation of disaccharide recognition by molecularly imprinted polymers.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 77,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The selectivity of carbohydrate-imprinted polymers for several disaccharides, namely cellobiose, maltose, lactose and gentiobiose, is investigated. An ternary ligand-Cu(II)-carbohydrate complex was formed in alkaline solution and captured afterwards in the polymer. The accessibility of the polymer matrix for disaccharides was investigated by HPLC analysis, refractometry and 1H NMR spectroscopy applying excess of the original template during rebinding experiments under saturation conditions in unbuffered, aqueous solution at neutral pH and 20 degrees C. The selective discrimination of the alpha- and beta-glycosidic linkage of cellobiose and maltose is demonstrated. It is further shown, that the disaccharide-imprinted polymers slightly distinguish between the 1,4-beta- and the 1,6-beta-glycosidic linkage of cellobiose and gentiobiose, while cellobiose and lactose are not selectively recognized. Due to the weak apparent binding constant of the functional Cu(II) monomers with the targeted disaccharides at physiological pH, the recognition process is dominated by the shape of the created imprinted cavity under the applied conditions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

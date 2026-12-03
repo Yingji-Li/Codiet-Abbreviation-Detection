@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12518935",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12518935/",
+    "dataset": "ALICE",
+    "journal": "African journal of medicine and medical sciences",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12518935",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Dentofacial findings in Down's syndrome: report of case.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 57,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Provision of dental services to the mentally subnormal in our society is relatively neglected. A patient with Down's syndrome who sought dental treatment is reported. Following the assessment of the patient, he needed orthodontic-surgical treatment and scaling and polishing. The former was not given due to the cost, complications and stress of such an involving procedure vis-a-vis the benefit to such a patient. However, patient received thorough scaling and polishing with emphasis on routine 6-monthly dental check-ups given. Handicapped individuals are beginning to seek dental services and the percentage of them doing so is likely to increase as more of such individuals are now staying in the normal home setting. Early preventive treatments for such patients are encouraged. Therefore, the dentists and the rest of the therapy team should be sensitized to face the challenge of providing services to them.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

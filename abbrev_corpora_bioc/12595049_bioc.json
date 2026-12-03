@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12595049",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12595049/",
+    "dataset": "ALICE",
+    "journal": "Journal of the American College of Surgeons",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12595049",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Current practice patterns in the treatment of perforated appendicitis in children.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 83,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: The treatment of perforated appendicitis in children often involves a combination of surgical and medical therapy. The aim of this study was to document the degree of consensus in the current management of perforated appendicitis in children. STUDY DESIGN: A survey was sent to all practicing pediatric surgeons in North America in April 2000 who were members of the American Pediatric Surgical Association for 1999-2000. Survey questions pertained to preoperative, perioperative, and postoperative practice patterns, particularly those issues related to use of antibiotic therapy. RESULTS: Among eligible surgeons, 80.2% completed the survey. Although more than 80% of respondents practiced in an academic setting, only 17% of surgeons used a formal clinical practice guideline to direct care. Responses varied substantially in the duration of postoperative antibiotic therapy, the use of intravenous or oral agents or both, and the duration of hospitalization. A considerable number of patients are receiving a portion of their intravenous antibiotic therapy as outpatients. CONCLUSIONS: There is little apparent consensus in the many aspects of perioperative and postoperative care of perforated appendicitis in children across North America. Only a fraction of surgeons currently uses a formal clinical practice guideline for treatment of perforated appendicitis, although increased pressures to develop more cost-effective therapeutic strategies can encourage development of additional guidelines. Definitive evidence to inform development of such guidelines and enhance consensus is lacking. Further studies are needed across institutions to better inform clinical decisions in light of a changing practice environment and treatment alternatives.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

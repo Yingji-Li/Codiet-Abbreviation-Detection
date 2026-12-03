@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9662395",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9662395/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "9662395",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification of the gene responsible for Best macular dystrophy. Best macular dystrophy (BMD), also known as vitelliform macular dystrophy (VMD2; OMIM 153700), is an autosomal dominant form of macular degeneration characterized by an abnormal accumulation of lipofuscin within and beneath the retinal pigment epithelium cells. In pursuit of the disease gene, we limited the minimum genetic region by recombination breakpoint analysis and mapped to this region a novel retina-specific gene (VMD2). Genetic mapping data, identification of five independent disease-specific mutations and expression studies provide evidence that mutations within the candidate gene are a cause of BMD. The 3' UTR of the candidate gene contains a region of antisense complementarity to the 3' UTR of the ferritin heavy-chain gene (FTH1), indicating the possibility of antisense interaction between VMD2 and FTH1 transcripts.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

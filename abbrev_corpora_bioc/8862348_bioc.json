@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8862348",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8862348/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8862348",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Endocrine implications of human immunodeficiency virus infection.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 66,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Endocrine abnormalities occur frequently in HIV-infected patients. Although the majority of endocrine disorders reflect chronic infection, stress, and malnutrition, some disorders are characteristic of HIV infection or AIDS and deserve particular clinical attention. Identification of HIV patients at risk of frank endocrine disorders, rapid and correct diagnosis, and appropriate management are essential steps to minimize morbidity and mortality. Finally, increasing evidence from in vitro studies suggests that various hormones may influence HIV replication as well as the course of HIV disease and associated disorders. Future studies on the molecular mechanisms of hormones on HIV action and clinical studies on the effects of hormones as adjunctives to established forms of therapy may stimulate development of novel therapeutic strategies that will benefit HIV-infected patients.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

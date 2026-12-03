@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1417932",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1417932/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1417932",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Effects of snake venom phospholipase A2 toxins (beta-bungarotoxin, notexin) and enzymes (Naja naja atra, Naja nigricollis) on aminophospholipid asymmetry in rat cerebrocortical synaptosomes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 191,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The effects of snake venom phospholipase A2 (PLA2) toxins (beta-bungarotoxin, notexin) and PLA2 enzymes (Naja nigricollis, Naja naja atra) on aminophospholipid asymmetry in rat cerebrocortical synaptic plasma membranes (SPM) were examined. Incubation of intact synaptosomes with 2 mM 2,4,6-trinitrobenzene sulfonic acid (TNBS) for 40 min, under non-penetrating conditions, followed by SPM isolation, allowed us to calculate the percentage of phosphatidylethanolamine (PE) and phosphatidylserine (PS) in the outer leaflet of the SPM, while incubation with disrupted synaptosomes provided total labeling values with the difference representing labeling of the inner leaflet. We found that 30% of the PE and 2% of the PS were in the outer leaflet, with 54% of the PE and 80% of the PS in the inner leaflet; 16% of the PE and 18% of the PS was inaccessible to TNBS. PLA2 toxins and enzymes increased in a concentration-dependent manner the percentage of PS and, to a lesser extent, the percentage of PE in the outer leaflet of the SPM, due to a redistribution from the inner to the outer leaflet. There was no correlation between the PLA2 enzymatic activities and the increased percentage of PS in the outer leaflet of the SPM induced by the PLA2 toxins and enzymes. Alteration of aminophospholipid asymmetry does not explain the greater presynaptic specificity and potencies of the PLA2 toxins as compared to the PLA2 enzymes, but may be associated with the increased acetylcholine release from synaptosomes induced by both the toxins and enzymes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

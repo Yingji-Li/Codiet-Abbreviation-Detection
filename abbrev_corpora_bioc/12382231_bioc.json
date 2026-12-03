@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12382231",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12382231/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12382231",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The Acute Dialysis Quality Initiative--part VI: access and anticoagulation in CRRT.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 84,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Both the choice of vascular access and anticoagulant regimen for continuous renal replacement therapy (CRRT) are a major determinant of not only circuit life span but also affect solute clearance. This evidence-based review critically examines the published rature on different vascular access sites, access types, and anticoagulation regimens, to provide clinical guidelines for good working practices and to direct future studies.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

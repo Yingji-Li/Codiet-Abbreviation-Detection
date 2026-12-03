@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15080700",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15080700/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15080700",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Catalysis with TiO2/gold nanocomposites. Effect of metal particle size on the Fermi level equilibration.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 105,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Photoexcited semiconductor nanoparticles undergo charge equilibration when they are in contact with metal nanoparticles. Such a charge distribution has direct influence in dictating the energetics of the composite by shifting the Fermi level to more negative potentials. The transfer of electrons to Au nanoparticles has now been probed by exciting TiO(2) nanoparticles under steady-state and laser pulse excitation. Equilibration with the C(60)/C(60)(-) redox couple provides a means to determine the apparent Fermi level of the TiO(2)-Au composite system. The size-dependent shift in the apparent Fermi level of the TiO(2)-Au composite (20 mV for 8-nm diameter and 40 mV for 5-nm and 60 mV for 3-nm gold nanoparticles) shows the ability of Au nanoparticles to influence the energetics by improving the photoinduced charge separation. Isolation of individual charge-transfer steps from UV-excited TiO(2) --> Au --> C(60) has provided mechanistic and kinetic information on the role of metal in semiconductor-assisted photocatalysis and size-dependent catalytic activity of metal-semiconductor nanocomposites.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

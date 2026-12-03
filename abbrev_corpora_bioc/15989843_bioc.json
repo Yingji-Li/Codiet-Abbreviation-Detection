@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15989843",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15989843/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15989843",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[\"Seronegative\" myasthenia gravis and antiMuSK positive antibodies: description of Spanish series]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 99,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND AND OBJECTIVE: Recently, the presence of antibodies to a muscle-specific tyrosine kinase (MuSK) has been reported in some patients with seronegative generalized myasthenia gravis. Our objective was to describe a group of patients who were positive for anti-MuSK antibodies. PATIENTS AND METHOD: Detection of antibodies using a radioimmunoassay was performed in the serum of 26 patients with generalized myasthenia gravis. We identified 9 patients with anti-MuSK antibodies (MuSK+). Clinical and therapeutic data from these patients were reviewed. RESULTS: Eight of nine patients were women aged between 20 and 40 years. Clinically, all of them showed prevalent bulbar signs, initially or during the progression of the disease. 77% of patients showed ocular involvement and 44% had symptoms of fatigability involving limbs. None of them improved upon thymectomy. Response to acetylcholinesterase inhibitors was variable. All of them responded to immunotherapy, although 30% required polytherapy. CONCLUSIONS: The study of anti-MuSK antibodies defines a subgroup of patients, 34,61% in our series, with seronegative generalized myasthenia. This group is characterized by an homogenous clinical presentation with prevalent bulbar symptoms. The knowledge of the immunopathogenic mechanisms of anti-MuSK antibodies will allow a better understanding of both the variable response to acetylcholinesterase inhibitors and the absence of response to thymectomy in these patients.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

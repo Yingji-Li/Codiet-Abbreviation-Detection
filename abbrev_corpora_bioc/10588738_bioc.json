@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10588738",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10588738/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10588738",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "STEAP: a prostate-specific cell-surface antigen highly expressed in human prostate tumors. In search of novel genes expressed in metastatic prostate cancer, we subtracted cDNA isolated from benign prostatic hypertrophic tissue from cDNA isolated from a prostate cancer xenograft model that mimics advanced disease. One novel gene that is highly expressed in advanced prostate cancer encodes a 339-amino acid protein with six potential membrane-spanning regions flanked by hydrophilic amino- and carboxyl-terminal domains. This structure suggests a potential function as a channel or transporter protein. This gene, named STEAP for six-transmembrane epithelial antigen of the prostate, is expressed predominantly in human prostate tissue and is up-regulated in multiple cancer cell lines, including prostate, bladder, colon, ovarian, and Ewing sarcoma. Immunohistochemical analysis of clinical specimens demonstrates significant STEAP expression at the cell-cell junctions of the secretory epithelium of prostate and prostate cancer cells. Little to no staining was detected at the plasma membranes of normal, nonprostate human tissues, except for bladder tissue, which expressed low levels of STEAP at the cell membrane. Protein analysis located STEAP at the cell surface of prostate-cancer cell lines. Our results support STEAP as a cell-surface tumor-antigen target for prostate cancer therapy and diagnostic imaging.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

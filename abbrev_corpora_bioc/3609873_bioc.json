@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3609873",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3609873/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3609873",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Impairment of memory and consciousness in migraine: clinical and EEG study.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 76,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We report the clinical and EEG study of three migraine patients who presented with peculiar clinical phenomena related to migraine attack. The first case is a transient global amnesia that followed a classic migraine status. The second is a confusional state that complicated a classic migraine attack. The third is a complex attack with combined features of migraine and epilepsy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

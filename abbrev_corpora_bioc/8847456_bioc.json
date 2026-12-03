@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8847456",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8847456/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8847456",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Differentiation of extravillous trophoblast during normal pregnancy]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 70,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The implantation site in 25 pregnant uteri was studied morphologically and immunohistochemically to clarify the developmental process of extravillous trophoblasts (EVTs). 1. Dense trophoblastic invasion of the decidua was observed. Multinuclear trophoblasts appeared in the deciduo-muscular junction from the 10th week. Trophoblasts infiltrated decidual vessel walls, where extensive perivascular degeneration existed. EVTs may be indispensable for construction of the placenta. 2. In villous trophoblasts (VTs) the location of hCG and hPL was limited to multinuclear cells, whereas in EVTs hCG was present in a few mononuclear cells and hPL was observed in most mononuclear and multinuclear cells. The immunoreactivity of trophoblast-related monoclonal antibodies also differed: neither anti-Tropl (reactive with cytotrophoblasts (CTs)) nor NDOG1 (reactive with syncytiotrophoblasts (STs)) was reactive with EVTs. 3. The absence of hCG and hPL in mononuclear trophoblasts of the cell column indicates that EVTs differentiate after invading the decidua. Kurman et al. proposed the term intermediate trophoblast, indicating cells in transition from CTs to STs and EVTs, and this is based on the concept that the developmental processes of EVTs and VTs are identical. But the results of this study suggested an independent developmental process for EVTs and therefore it seemed that the term intermediate trophoblast should not be employed for EVTs.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

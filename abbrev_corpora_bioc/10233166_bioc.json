@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10233166",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10233166/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10233166",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Human munc13 is a diacylglycerol receptor that induces apoptosis and may contribute to renal cell injury in hyperglycemia. We have previously shown that human munc13 (hmunc13) is up-regulated by hyperglycemia under in vitro conditions in human mesangial cell cultures. The purpose of the present study was to determine the cellular function of hmunc13. To do this, we have investigated the subcellular localization of hmunc13 in a transiently transfected renal cell line, opossum kidney cells. We have found that hmunc13 is a cytoplasmic protein and is translocated to the Golgi apparatus after phorbol ester stimulation. In addition, cells transfected with hmunc13 demonstrate apoptosis after treatment with phorbol ester, but cells transfected with an hmunc13 deletion mutant in which the diacylglycerol (C1) binding domain is absent exhibit no change in intracellular distribution and no induction of apoptosis in the presence of phorbol ester stimulation. We conclude that both the diacylglycerol-induced translocation and the apoptosis represent functional activity of hmunc13. We have also demonstrated that munc13-1 and munc13-2 are localized mainly to cortical epithelial cells in rat kidney and both are overexpressed under conditions of hyperglycemia in a streptozotocin-treated diabetic rat model. Taken together, our data suggest that hmunc13 serves as a diacylglycerol-activated, PKC-independent signaling pathway capable of inducing apoptosis and that this pathway may contribute to the renal cell complications of hyperglycemia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

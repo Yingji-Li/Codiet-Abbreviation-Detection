@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12572434",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12572434/",
+    "dataset": "ALICE",
+    "journal": "Zhong yao cai = Zhongyaocai = Journal of Chinese medicinal materials",
+    "year": "1997"
+  },
+  "documents": [
+    {
+      "id": "12572434",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Study on polysaccharide of Lobaria kurokauae].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 48,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "LOK polysaccharide is isolated from Lobaria kurokauae. By chromatography, LOK is shown to be sing substance. By gas chromatography analysis, LOK composes of rhamnose, arabinose, xylose, mannose, glucose and galactose. Their molecule ratio is about 1.00:1.34:1.12:10.13:6.99:6.47. Its mean molecule weight is estimated to be 1.5 x 10(4), its main chain is joined by a (1-->4) and a (1-->6) glucosidic linkages.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

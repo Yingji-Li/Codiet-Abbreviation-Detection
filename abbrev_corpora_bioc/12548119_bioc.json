@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12548119",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12548119/",
+    "dataset": "ALICE",
+    "journal": "Transplantation",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12548119",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Tissue-engineered neomucosa: morphology, enterocyte dynamics, and SGLT1 expression topography.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 95,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: The standard therapy for short bowel syndrome is total parenteral nutrition, which is expensive and associated with significant morbidity and mortality. New therapeutic approaches for this disorder are needed. We have applied the techniques of tissue engineering to develop a prototype neointestine. We hypothesized that anastomosis of this neointestine to the native bowel would result in regeneration of mucosal morphology and enterocyte dynamics. METHODS: Biodegradable polymers seeded with neonatal rat intestinal organoid units were implanted into the omenta of adult rats to form neointestinal cysts. Five weeks after implantation, side-to-side cyst-jejunal anastomoses were fashioned in one cohort of rats. Tissues were harvested from all rats at 5 months after implantation. Native jejunal (J) and non-anastomosed (N-N) and anastomosed (A-N) neointestinal tissues were assessed for morphology, epithelial cell proliferation (5-bromo-2-deoxyuridine immunohistochemistry), apoptotic rates (terminal deoxynucleotide transferase-mediated dUTP nick-end labeling assay), and SGLT1 in situ hybridization. RESULTS: Mucosal morphology, rates and topography of enterocyte proliferation, and transporter expression in A-N neointestine recapitulated those of native jejunum. Each of these features was rudimentary in N-N neointestine. CONCLUSIONS: These results suggest that the tissue-engineered neomucosa can develop structural and dynamic features of the normal jejunum. Anastomosis to the native intestine is an essential step for neomucosal development. Tissue engineering offers promise as a novel approach to the treatment of patients suffering from short bowel syndrome.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12594375",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12594375/",
+    "dataset": "ALICE",
+    "journal": "Gastroenterologie clinique et biologique",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12594375",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Urogenital expression of a tumor of the terminal ileum].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 58,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Malignant tumors of the small bowel are usually associated with digestive and general symptoms. We report the case of a 26-year-old patient who presented with right lumbar pain and right testicular pain. Final diagnosis was lymphoma of the terminal ileum involving the right pelvic ureter and the right vas deferens. We discuss frequency and mechanisms of this very unusual extension of malignant small bowel tumors.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

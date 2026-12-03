@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7490082",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7490082/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "7490082",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning of the cDNA for the human ATP synthase OSCP subunit (ATP5O) by exon trapping and mapping to chromosome 21q22.1-q22.2. Exon trapping was used to clone portions of potential genes from human chromosome 21. One trapped sequence showed striking homology with the bovine and rat ATP synthase OSCP (oligomycin sensitivity conferring protein) subunit. We subsequently cloned the full-length human ATP synthase OSCP cDNA (GDB/HGMW approved name ATP50) from infant brain and muscle libraries and determined its nucleotide and deduced amino acid sequence (EMBL/GenBank Accession No. X83218). The encoded polypeptide contains 213 amino acids, with more than 80% identity to bovine and murine ATPase OSCP subunits and over 35% identity to Saccharomyces cerevisiae and sweet potato sequences. The human ATP5O gene is located at 21q22.1-q22.2, just proximal to D21S17, in YACs 860G11 and 838C7 of the Chumakov et al. (Nature 359:380, 1992) YAC contig. The gene is expressed in all human tissues examined, most strongly in muscle and heart. This ATP5O subunit is a key structural component of the stalk of the mitochondrial respiratory chain F1F0-ATP synthase and as such may contribute in a gene dosage-dependent manner to the phenotype of Down syndrome (trisomy 21).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

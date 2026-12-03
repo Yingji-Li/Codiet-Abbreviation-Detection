@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8798744",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8798744/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "8798744",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cell-cell adhesion mediated by binding of membrane-anchored ligand LERK-2 to the EPH-related receptor human embryonal kinase 2 promotes tyrosine kinase activity. Human embryonal kinase 2 (HEK2) is a protein-tyrosine kinase that is a member of the EPH family of receptors. Transcripts for HEK2 have a wide tissue distribution. Recently, a still growing family of ligands, which we have named LERKs, for ligands of the eph-related kinases, has been isolated. In order to analyze functional effects between the LERKs and the HEK2 receptor, we expressed HEK2 cDNA in an interleukin-3-dependent progenitor cell line 32D that grows as single cells in culture. Within the group of LERKs, LERK-2 and -5 were shown to bind to HEK2. Membrane-bound and soluble forms of LERK-2 were demonstrated to signal through HEK2 as judged by receptor phosphorylation. Coincubation of HEK2 and LERK-2 expressing cells induced cell-cell adhesion and formation of cell aggregates. This interaction could be inhibited by preincubation of HEK2 expressing cells with soluble LERK-2. Coexpression of HEK2 and LERK-2 in 32D cells showed reduced kinase activity and autophosphorylation of HEK2 compared with the juxtacrine stimulation, which seems to be due to a reduced sensitivity of the receptor.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

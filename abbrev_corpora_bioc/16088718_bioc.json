@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "16088718",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/16088718/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "16088718",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Antibiotic side effects.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 25,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "There is recent enhanced interest in the potential of medication to produce serious toxicity, and the television media have focused on the serious side effects and drug-drug interactions caused by antibiotics. In fact, a recent hospital study noted that drug-related toxicity was one of the most common causes of death for hospitalized patients. Antibiotic-induced adverse events contribute to host injury diagnostic confusion and excessive medical costs. In addition, however, a \"spin-off'' of antibiotic-induced adverse events is the emergence and dissemination of drug-resistant organisms. This chapter will describe the adverse events and drug-drug interactions produced by those antibiotics that are most commonly prescribed to patients to prevent or treat respiratory tract infections. An effort will also be made to focus on those unique settings (the patient with renal insufficiency, the patient receiving immunosuppressive medication, the pregnant patient, the elderly patient, and the HIV-infected patient who is a candidate for primary or secondary prophylaxis for Pneumocystis carinii) that require a knowledge of antibiotic-induced adverse events.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

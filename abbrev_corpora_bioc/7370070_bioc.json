@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7370070",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7370070/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7370070",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Autoradiographic distribution of 14C after administering tracer-marked nitroprusside, cyanide and thiocyanate to pregnant mice and rats (author's transl)]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 156,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Doses of ca. 2--3 mg/kg of nitroprusside, cyanide and thiocyanate, tracer-marked with 14C, were applied i.v. to pregnant mice and rats. Autoradiograms of the whole animal were taken 1 min, 10 min and 60 min after administration. After administering nitroprusside two phases of the tracer pattern could be distinguished: the phase of removal of the cyanide poisoning with tracer-markings predominant in the liver and the lungs, followed by the phase of thiocyanate excretion, with tracer-markings predominantly in the stomach and urinary system. Tracer-markings in the foetuses were observed during the thiocyanate phase, but not during the cyanide phase. The therapeutic consequences are discussed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12539228",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12539228/",
+    "dataset": "ALICE",
+    "journal": "The Prostate",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12539228",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Molecular cloning and expression of a variant form of hippostasin/KLK11 in prostate.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 85,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: Hippostasin is a kallikrein-like serine protease, which has two alternatively spliced isoforms, brain-type and prostate-type. We previously reported alternative expression of hippostasin in prostate cancer cell lines. METHODS: We studied the expression of a variant-form hippostasin (isoform 3) mRNA by RT-PCR. Localization of the isoform 3 protein was examined by immunohistochemistry. The enzymatic activity of the recombinant protein was measured with synthetic substrates. RESULTS: A novel isoform of hippostasin contains 25 additional amino acids in the catalytic triad of brain-type hippostasin. Its mRNA was expressed in normal prostate tissue, BPH, and prostate cancer cell lines. The protein was localized in the prostate secretory epithelium. The enzyme activity was similar to that of brain-type hippostasin, which has kallikrein-like activity. CONCLUSIONS: In this study, we have identified a third isoform of hippostasin, which was designated variant-form (isoform 3). Hippostasin isoform 3 may play a role in the prostate, including reproductive and/or tumorigenic functions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "190317",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/190317/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "190317",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The direct antiviral cytotoxicity by bovine lymphocytes is not restricted by genetic incompatibility of lymphocytes and target cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 134,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Experiments were designed to determine if in the ox a requirement for genetic compatibility between antiviral cytotoxic cells and target cells was needed for cytotoxicity to occur. Unrelated bovine animals were immunized with vaccinia or IBR virus (a herpesvirus), and PBL were collected at various times for measurement of their cytotoxicity against autologous or heterologous uninfected or virus-infected fibroblasts. In all instances, cytotoxicity was expressed against heterologous as well as autologous targets and in most cases there was no evidence of enhanced killing of autologous cells. The cytotoxicity was shown to be direct, presumably T cell mediated, and was not attributable to ADCC. The likelihood of the animals under investigation sharing histocompatibility antigens was considered extremely remote but was not formally excluded.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

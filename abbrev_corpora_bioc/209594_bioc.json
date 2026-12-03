@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "209594",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/209594/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "209594",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Analysis of frog neuromuscular function at hyperbaric pressures.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 65,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Nerve and muscle compound action potentials were measured in the frog sciatic nerve-gastrocnemius muscle preparation in a hyperbaric helium-air environment. Helium pressure to 69 ATA induced a reversible depression in muscle compound action potential amplitude without significantly affecting other parameters. Blockade other parameters. Blockade induced by tetraethylammonium while at pressure could be partially reversed by decompression. A desensitization-type of neuromuscular block produced at pressure after neostigmine infusion could also be partially reversed by decompression. These results suggest a possible involvement of the acetylcholine receptor complex in pressure-induced depression of synaptic transmission.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

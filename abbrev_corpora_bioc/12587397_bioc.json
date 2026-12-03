@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12587397",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12587397/",
+    "dataset": "ALICE",
+    "journal": "Cancer radiotherapie : journal de la Societe francaise de radiotherapie oncologique",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12587397",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Safety in radiotherapy: Control of software and informatics systems].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 71,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The development of computerized systems in radiotherapy opens new challenging possibilities. There is however a major risk of specific errors if the use of such systems is not properly controlled. On the other hand, the software sophistication, such as encountered in modern treatment planning systems (TPS), makes it very difficult to set up efficient quality assurance programs compatible with the workload of users in charge of daily routine. From the analysis of previous accidents involving TPS, we can conclude that the major risks are erroneous calculations of monitor units resulting from a poor understanding of the software capabilities combined to a lack of vigilance with respect to the data obtained from a computer. To reduce the risks, it is necessary to setup a comprehensive quality assurance program covering all steps of the process, including commissioning of a new system and systematic checks of individual treatment plans. Such a program offers the users the opportunity to acquire a deeper understanding of the system and avoid potential pitfalls. There is presently a lack of consensus for an international protocol related to quality assurance of computerized systems in radiotherapy. It is therefore important to define protocols at the national level, with special consideration of the aspects which are more likely to generate significant errors.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

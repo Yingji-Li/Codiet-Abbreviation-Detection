@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12509170",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12509170/",
+    "dataset": "ALICE",
+    "journal": "Perceptual and motor skills",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12509170",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Practice effects on reaction time for peripheral and central visual fields.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 76,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The present study examined whether EMG-RT (RT) for a key press to stimulus in peripheral and central visual fields decreases with practice. 16 male students were divided into two groups, one practicing using peripheral vision, the other practicing using central vision. Before and after practice, RT was measured for peripheral and central visual fields. Each group practiced three blocks of 25 trials five days a week for three weeks. RT for peripheral and central visual fields decreased with practice. Practice effects on RT for the peripheral visual field extended to RT for the central visual field, and vice versa. It is suggested that the transfer may reflect the decrease in the central nervous system's processing time in common between two RT tasks.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

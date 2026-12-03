@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12564613",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12564613/",
+    "dataset": "ALICE",
+    "journal": "Respiratory medicine",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12564613",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Conclusion. Lessons from the novel D2 dopamine receptor, beta2-adrenoceptor agonist, Viozan: chronic obstructive pulmonary disease and drug development implications.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 166,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The development of novel drugs for the treatment of chronic obstructive pulmonary disease (COPD) poses significant challenges. The mechanisms through which the chronic symptoms of COPD arise are poorly understood, making identification of potential therapeutic targets and in vivo evaluation of potential therapies extremely difficult. Despite these challenges, a unique approach of combined D2 dopamine, beta2-adrenoceptor agonism was identified as a valid potential target for the treatment of key COPD symptoms, the therapeutic potential of which was investigated in a series of preclinical evaluations. Subsequent clinical assessment has amassed a wealth of data from over 4000 patients, providing valuable insights into COPD, clinical trial design and the value of patient self-assessment tools.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

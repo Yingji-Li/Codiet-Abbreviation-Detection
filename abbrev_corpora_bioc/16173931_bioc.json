@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "16173931",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/16173931/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "16173931",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Sheng mai san, a Chinese herbal medicine, protects against renal ischaemic injury during heat stroke in the rat.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 113,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "1. There is evidence that the induction of inducible nitric oxide synthase (iNOS) and peroxynitrite by ischaemia/reperfusion may lead to renal cell injury. Herein, we investigated whether Sheng mai san (SMS), a Chinese herbal medicine, protects against renal ischaemic injury during heat stroke by reducing iNOS-dependent nitric oxide (NO) and peroxynitrite formation. 2. Urethane-anaesthetized rats were exposed to heat stress (ambient temperature 43 degrees C) to induce heat stroke. Control rats were exposed to 24 degrees C. Mean arterial pressure and renal blood flow after the onset of heat stroke were significantly lower in heat stroke rats than in control rats. However, both colonic temperature and renal damage score were greater in heat stroke rats compared with control rats. Similarly, plasma NO, creatinine and blood urea nitrogen (BUN), as well as the renal immunoreactivity of iNOS and peroxynitrite, were significantly higher in heat stroke rats compared with their normothermic controls. 3. Pretreatment with SMS (1.2 g/day per rat for 7 consecutive days before the initiation of heat stress) significantly attenuated the heat stroke-induced arterial hypotension, hyperthermia, renal ischaemia and damage, the increased renal immunoreactivity of iNOS and peroxynitrite and the increased plasma levels of NO, creatinine and BUN. Pretreatment with SMS resulted in a prolongation of survival time in heat stroke. 4. The results of the present study suggest that SMS protects against renal ischaemic damage by reducing iNOS-dependent NO and peroxynitrite production during heat stroke.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

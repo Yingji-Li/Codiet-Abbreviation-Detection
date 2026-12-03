@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7116939",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7116939/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7116939",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Sister chromatid exchange in human populations: the effect of smoking, drug treatment, and occupational exposure.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 114,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Increased rate of sister chromatid exchangec (SCE) in peripheral lymphocytes has been observed in smokers as compared to nonsmokers and in patients receiving certain cytostatic drugs. The increased SCE frequency in smokers was shown to depend on the number of cigarettes smoked per day, as well as on the duration of smoking. DNA cross-links caused by photochemotherapy against psoriasis, 8-methoxypsoralen plus UVA irradiation (PUVA), as well as by the anti-cancer chemotherapeutic agent CCNU, were shown to be more effective at inducing SCE's than other types of DNA damage caused by these treatments. These observations suggest that SCE analysis may be used as an indicator of genotoxic exposure in vivo, provided that the various types of DNA damage caused by genotoxic agents and the dose, as well as the time of exposure in relation to the time of sampling, are considered.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

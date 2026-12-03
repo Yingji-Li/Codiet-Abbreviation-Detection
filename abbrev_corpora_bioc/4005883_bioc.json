@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "4005883",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/4005883/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "4005883",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Meningioma in the interpeduncular cistern in a child.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 54,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The authors describe an 8-year-old boy who presented with progressive oculomotor palsy on the left side. The diagnostic evaluation with computerized transmission tomography (CTT), metrizamide CTT cisternography, and angiography indicated an extra-axial tumor in the left interpeduncular cistern, extending into the suprasellar and prepontine cisterns. A meningioma was demonstrated with attachment only to the interpeduncular portion of the left oculomotor nerve. The patient was treated successfully by complete removal through a pterional approach.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

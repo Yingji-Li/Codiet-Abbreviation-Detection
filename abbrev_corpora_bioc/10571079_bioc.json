@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10571079",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10571079/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10571079",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "DelGEF, an RCC1-related protein encoded by a gene on chromosome 11p14 critical for two forms of hereditary deafness. We have cloned a human cDNA, DELGEF (deafness locus associated putative guanine nucleotide exchange factor), derived from a 225 kb genomic sequence of chromosome 11p14, critical for the Usher 1C syndrome and for DFNB18, a locus for non-syndromic sensorineural deafness. The amino acid sequence of the protein hDelGEF1 is homologous to the nucleotide exchange factor RCCI for the small GTPase Ran. hDelGEF2 is derived from the same DELGEF gene by alternative splicing. In addition, we have identified a murine homologue, mDelGEF. The ubiquitously expressed soluble protein hDelGEF1 is found both in the cyytoplasm and in the nucleus. Overexpressed hDelGEF2 colocalizes with mitochondria.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2597337",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2597337/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2597337",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Inhibitory effect of extract of Ipomoea pes-caprae on guinea-pig ileal smooth muscle.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 86,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "An extract of the plant Ipomoea pes-caprae, used in Thailand as a folk remedy for treating dermatitis caused by jellyfish and Portuguese man-of-war, has been tested for antagonistic activity against histamine, acetylcholine, bradykinin and barium chloride on the isolated guinea-pig ileum. The extract reversibly inhibited the contraction induced by all the spasmogens in a concentration-dependent manner and decreased both the slope and the maximal response of the concentration response curves. It is not likely that the extract specifically interferes at the receptor level. It may be due to the direct action of the extract on the ileal smooth muscle.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "14518293",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/14518293/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "14518293",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Selective bradykinin B1 receptor block in ischemia/reperfusion of the rat pancreas]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 85,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The selective bradykinin B1-receptor-antagonist CP-0298 reduces ischemia/reperfusion induced enhanced leukocyte adherence in postcapillary venules of the pancreas, but has no influence on the microvascular perfusion failure. The postischemic enzyme release will effectively attenuated by the antagonist. Wether the activation of the B1-receptor under pathophysiological conditions exerts protective effects to maintain the integrity of the pancreas, has to be evaluated in further experiments.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

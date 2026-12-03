@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1659610",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1659610/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1659610",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Phosphatidyltransferase activity in Bacillus megaterium.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 57,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Phosphatidyl transfer between phosphatidylethanolamine, phosphatidylglycerol or phosphatidylserine as donors and primary hydroxyl acceptors including ethanolamine, glycerol, serine and Triton X-100 has been shown to be catalysed by membrane particles derived from Bacillus megaterium strains ATCC 13632 and ATCC 14581. The rate of cardiolipin synthesis from phosphatidylglycerol in the presence of ethanolamine was an order of magnitude greater than that of phosphatidylethanolamine formation. Cardiolipin synthesis from phosphatidylethanolamine in the presence of glycerol was also observed, and was 1.5-fold greater than the formation of phosphatidylglycerol. Similar heat lability, effects of pH and of Triton X-100 for phosphatidyl transfer and cardiolipin synthesis indicate that both reactions were catalysed by cardiolipin synthase.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10521354",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10521354/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10521354",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Yeast gene for a Tyr-DNA phosphodiesterase that repairs topoisomerase I complexes. Covalent intermediates between topoisomerase I and DNA can become dead-end complexes that lead to cell death. Here, the isolation of the gene for an enzyme that can hydrolyze the bond between this protein and DNA is described. Enzyme-defective mutants of yeast are hypersensitive to treatments that increase the amount of covalent complexes, indicative of enzyme involvement in repair. The gene is conserved in eukaryotes and identifies a family of enzymes that has not been previously recognized. The presence of this gene in humans may have implications for the effectiveness of topoisomerase I poisons, such as the camptothecins, in chemotherapy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

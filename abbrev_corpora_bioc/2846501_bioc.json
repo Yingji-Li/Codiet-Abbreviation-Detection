@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2846501",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2846501/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2846501",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Chemotherapy with curative potential in small cell carcinoma of the lung.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 74,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Despite response rates to combination chemotherapy regimens approaching 90 per cent, long-term survival is experienced by less than 10 per cent of patients with small cell carcinoma of the lung. Recent efforts to improve the efficacy of therapy have focused on the combined use of radiation and chemotherapy, alternating non-cross resistant chemotherapeutic regimens, dose intensification, and performance of surgery for selected patients with limited-stage disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

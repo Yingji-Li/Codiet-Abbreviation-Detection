@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2115248",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2115248/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2115248",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Evaluation of surgical procedures for cyanotic congenital heart disease by using MR imaging.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 93,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "ECG-gated MR imaging has been shown to be effective for the diagnosis of congenital heart disease. In this study, we assessed its role in the postoperative evaluation of surgical procedures in patients with complex congenital heart disease. MR images of 26 patients with Rastelli (five), Fontan (three), Senning (three), Damus (one), Jatene (eight), Waterston (four), and Potts (two) procedures were evaluated retrospectively. The accuracy of MR imaging was compared with that of angiography in 20 patients. The surgical anastomoses were identified in all patients. Patency, atresia, or hypoplasia of central pulmonary arteries and postoperative complications (focal stenoses of pulmonary arteries, thrombosed conduit, peri-conduit abscess) were shown. Narrowing of the right ventricular outflow tract and focal compression of the proximal pulmonary arteries were recognized as specific complications of the Jatene procedure. MR imaging appears to be effective in the postoperative evaluation of surgical procedures used for congenital heart disease. It should be considered as an alternative to repeated catheterization and angiography for the postoperative examination of children with complex congenital heart disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

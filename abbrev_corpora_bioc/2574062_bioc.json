@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2574062",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2574062/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2574062",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Effects of benzodiazepines and non-benzodiazepine compounds on the GABA-induced response in frog isolated sensory neurones.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 124,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "1. The effects of benzodiazepines and non-benzodiazepine compounds on the gamma-aminobutyric acid (GABA)-induced chloride current (ICl) were studied in frog isolated sensory neurones by use of a concentration-jump (termed 'concentration-clamp') technique, under single-electrode voltage-clamp conditions. The drugs used were classified into four categories as follows: full benzodiazepine receptor agonists (diazepam, clonazepam, nitrazepam, midazolam, clotiazepam and etizolam), partial agonists (CL 218,872, Ro 16-6028, Ro 17-1812 and Ro 23-0364), inverse agonists (Ro 15-3505, FG 7142 and beta-CCE) and a benzodiazepine receptor antagonist, Ro 15-1788 (flumazenil). 2. All full agonists at concentrations of 3 x 10(-6) M or less increased dose-dependently the peak amplitude of ICl elicited by 3 x 10(-6) M GABA to twice to three times larger than the control. However, no further augmentation of the GABA response was observed at concentrations of 1 x 10(-5) M or higher. Partial agonists also showed a dose-dependent augmentation of the GABA response at concentrations ranging from 3 x 10(-8) M to 3 x 10(-5) M, but their efficacies of augmentation of the GABA response were only about half or less of those of full agonists. Of the inverse agonists, beta-CCE had a unique dose-dependent effect on the GABA response. Beta-CCE reduced dose-dependently the GABA response at concentrations of less than 3 x 10(-6) M, but augmented it at concentrations of 3 x 10(-5) M and 6 x 10(-5) M. The inverse agonists reduced dose-dependently the GABA response. (ABSTRACT TRUNCATED AT 250 WORDS)",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12525807",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12525807/",
+    "dataset": "ALICE",
+    "journal": "European journal of vascular and endovascular surgery : the official journal of the European Society for Vascular Surgery",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12525807",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Ultrasound contrast-agent improves imaging of lower limb occlusive disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 76,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVES: to evaluate if ultrasound contrast-agent infusion could improve duplex-ultrasound imaging of peripheral arterial disease (PAD) and increase the agreement with digital subtraction arteriography (DSA). DESIGN: prospective and consecutive study. MATERIAL: of 60 consecutive PAD patients, 15 were found to have an inconclusive duplex-ultrasound scan of the trifurcation and were included in the study. All 15 patients (53% male) were scheduled for DSA, all being candidates for vascular surgery due to claudication (n = 3, 20%), rest pain (n = 5, 33%) and tissue loss (n = 7, 47%). METHODS: on the day before DSA, a duplex-ultrasound scan of the trifurcation was performed. If the duplex-ultrasound scan was found inconclusive, it was repeated during continuous ultrasound contrast-agent infusion. DSA was performed unaware of the duplex-ultrasound results and served as the gold standard. RESULTS: after contrast-agent administration, the number of inconclusively diagnosed segments was significantly reduced by 26 (70%), from 37 to 11(p < 0.001). In 19 segments (73%) contrast-agent infusion changed the diagnosis in accordance with the DSA (p < 0.05). Values of sensitivity and positive predictive value were improved from 0.20 (0.04-0.62) to 0.47 (0.26-0.69) and 0.50 (0.10-0.91) to 0.80 (0.49-0.93), respectively. Specificity and negative predictive value were unchanged. Agreement between duplex-ultrasound and DSA were improved from poor (kappa = 0.18 (95% CI: 0-0.82)) to moderate (kappa = 0.45 (0.17-0.74)) (p = 0.44). CONCLUSION: ultrasound contrast-agents improve the diagnostic ability of duplex-ultrasound when scanning difficult arterial segments in patients suffering from PAD.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

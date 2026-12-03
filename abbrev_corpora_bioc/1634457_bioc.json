@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1634457",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1634457/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1634457",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Extrathoracic Castleman's disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 35,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Castleman's disease is an uncommon clinical entity. We report two cases of this disease with a brief review of literature. Both of them had extrathoracic disease which is relatively infrequent. One of them presented with localized hyaline vascular type of the disease and the other with the multicentric plasmacytic variety. The patient with the latter form of Castleman's disease had sclerodactyly, which has not been reported earlier in association with this disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

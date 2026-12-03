@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12558605",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12558605/",
+    "dataset": "ALICE",
+    "journal": "Differentiation; research in biological diversity",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12558605",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "cDNA sequences of the authentic keratins 8 and 18 in zebrafish.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 64,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "From the zebrafish Danio rerio, we have cDNA cloned and sequenced a novel type II and a novel type I keratin, termed DreK8 and DreK18, respectively. We identified DreK8/18 as the true orthologs of the human keratin pair K8/18 as follows: (i) MALDI-MS assignment to the biochemically identified K8 and K18 candidates that are co-expressed in simple epithelia and absent in epidermal keratinocytes; (ii) multiple sequence alignments and phylogenetic tree analysis, showing that DreK8, within the phylogenetic tree of type II keratins, forms a highly bootstrap-supported branch together with K8 from goldfish and rainbow trout, whereas DreK18, within the phylogenetic tree of type I keratins, groups with the K18 sequences from all other vertebrates studied; (iii) presence of a conserved motif in the tail domain of DreK8 (VxKxxETxDGxxVSESSxV) that is typical for all hitherto sequenced K8 orthologs. Moreover, several zebrafish type II keratin sequences published by other authors have now been assigned to epidermal keratins, previously identified biochemically.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

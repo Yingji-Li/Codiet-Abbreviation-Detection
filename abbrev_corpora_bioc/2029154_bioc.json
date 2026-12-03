@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2029154",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2029154/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2029154",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Drug treatment of Parkinson's disease: current concepts.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 57,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The cause of Parkinson's Disease remains unknown although environmental toxin/s and ageing are likely to play a significant role. Experimental 1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine induced parkinsonism can be prevented by monoamine oxidase B inhibitors. Monoamine oxidase B inhibitors have been shown to delay disease progression in early Parkinson's Disease and improve mortality. Symptomatic therapy remains the cornerstone of drug treatment, and should include levodopa replacement with concomitant dopamine agonist therapy in order to achieve maximum efficacy, and reduce side effects. Complicated Parkinson's Disease could be managed by better delivery systems like slow release preparations and parenteral infusions. Brain tissue transplants may offer hope of restoring the damaged nigrostriatal system.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

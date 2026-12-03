@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10534120",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10534120/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10534120",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Characterization of the biosynthesis, processing, and sorting of human HBP/CAP37/azurocidin. Azurocidin is a multifunctional endotoxin-binding serine protease homolog synthesized during the promyelocytic stage of neutrophil development. To characterize the biosynthesis and processing of azurocidin, cDNA encoding human preproazurocidin was stably transfected to the rat basophilic leukemia cell line RBL-1 and the murine myeloblast-like cell line 32D cl3; cell lines previously utilized to study the related proteins cathepsin G and proteinase 3. After 30 min of pulse radiolabeling, two forms of newly synthesized proazurocidin (34.5 and 37 kDa), differing in carbohydrate content but with protein cores of identical sizes, were recognized. With time, the 34.5-kDa form disappeared, while the 37-kDa form was further processed proteolytically, as judged by digestion with N-glycosidase F. Conversion of high-mannose oligosaccharides into complex forms was shown by acquisition of complete resistance to endoglycosidase H. Radiosequence analysis demonstrated that the amino-terminal seven amino acid propeptide of proazurocidin was removed in a stepwise manner during processing; initial removal of five amino acids was followed by cleavage of a dipeptide. Presence of the protease inhibitors Gly-Phe-diazomethyl ketone, bestatin, or leupeptin inhibited only the cleavage of the dipeptide, thus indicating the involvement of at least two amino-terminal processing enzymes. Translocation of azurocidin to granules was shown by subcellular fractionation. Similar results, with efficient biosynthesis, processing, and targeting to granules in both cell lines, were obtained with a mutant form of human preproazurocidin lacking the amino-terminal heptapropeptide. In conclusion, this investigation is an important addition to our previous studies on related azurophil granule proteins, and provides novel information concerning the biosynthesis and distinctive amino-terminal processing of human azurocidin.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

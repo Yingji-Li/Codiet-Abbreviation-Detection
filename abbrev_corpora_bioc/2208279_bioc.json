@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2208279",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2208279/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "2208279",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Primary structure and functional expression of rat and human stem cell factor DNAs. Partial cDNA and genomic clones of rat stem cell factor (SCF) have been isolated. Using probes based on the rat sequence, partial and full-length cDNA and genomic clones of human SCF have been isolated. Based on the primary structure of the 164 amino acid protein purified from BRL-3A cells, truncated forms of the rat and human proteins have been expressed in E. coli and mammalian cells and have been shown to possess biological activity. SCF is able to augment the proliferation of both myeloid and lymphoid hematopoietic progenitors in bone marrow cultures. SCF exhibits potent synergistic activities in conjunction with colony-stimulating factors, resulting in increased colony numbers and colony size.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

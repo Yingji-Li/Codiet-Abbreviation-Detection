@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9846490",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9846490/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9846490",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Positional cloning and molecular characterization of an immunodominant cytotoxic determinant of the mouse H3 minor histocompatibility complex",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 142,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Immune responses to minor histocompatibility antigens are poorly understood and present substantial barriers to successful solid tissue and bone marrow transplantation among MHC-matched individuals. We exploited a unique positional cloning approach relying on the potent negative selection capability of cytotoxic T cells to identify the H3a gene responsible for immunodominant H2-Db-restricted determinants of the classically defined mouse autosomal H3 complex. The allelic basis for reciprocal H3a antigens is two amino acid changes within a single nonamer H2-Db-binding peptide. The H3a gene, now called Zfp106, encodes a 1888-amino acid protein with three zinc fingers and a beta-transducin domain consistent with DNA/protein binding. A region of ZFP106 is identical to a 600-amino acid sequence implicated in the insulin receptor signaling pathway.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

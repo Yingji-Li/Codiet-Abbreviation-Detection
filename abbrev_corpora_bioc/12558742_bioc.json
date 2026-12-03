@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12558742",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12558742/",
+    "dataset": "ALICE",
+    "journal": "Histopathology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12558742",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The development and evaluation of the UK national telepathology network.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 73,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "AIMS: As technology advances and costs fall, it may be anticipated that soon every histopathologist will expect to be able to exchange electronic images with colleagues. Arguing that the value of a network increases as more people are connected, we sought to install a simple, low-cost telepathology system into any histopathology laboratory which requested it within the UK. METHODS AND RESULTS: We assumed that laboratories had microscopes, computers and internet access. We offered low-cost video cameras, video input cards, software and training to any histopathology department requesting installation, limited only by resources supplied by the UK government. We also established central servers and a website with 'help' files. After 1 year we studied system use and pathologists' opinions by circulating a questionnaire. Installations were completed in 35 laboratories; there are currently 66 registered users of the system, with 16 identified 'experts' covering most organ systems. Serious difficulties were caused by institutional firewalls and reluctance of local information technology (IT) staff to make changes to facilitate the installation or to help resolve subsequent network problems. After installation, many of the telepathology systems remain unused. Concerns were expressed about image quality, though mainly by pathologists who had not used the system for diagnostic work. The system remains available, but the level of use is low. CONCLUSIONS: This project has not achieved its aims. The reasons are complex, but mainly relate to human attitudes. Pathologists with excessive workloads were reluctant to use time to learn new skills which were not directed to reducing workload. IT staff did not perceive the project as part of their routine work. There were also numerous technological problems, but although image quality was cited by many, it was not a complaint of those who actively used the system. These problems have not been encountered by previous projects which involved small groups of committed enthusiasts.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

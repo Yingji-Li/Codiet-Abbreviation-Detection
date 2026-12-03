@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12595006",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12595006/",
+    "dataset": "ALICE",
+    "journal": "Applied radiation and isotopes : including data, instrumentation and methods for use in agriculture, industry and medicine",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12595006",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Inhibition of nitrobenzene-induced DNA and hemoglobin adductions by dietary constituents.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 90,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Nitrobenzene (NB), a widely used industrial chemical, is a likely human carcinogen. Many dietary constituents can suppress the DNA-adduction, acting as the inhibitors of cancer. In this study, we investigated the inhibitory effects of vitamin C (VC), vitamin E (VE), tea polyphenols (TP), garlic squeeze, curcumin, and grapestone extract on NB-DNA and NB-hemoglobin (Hb) adductions in mice using an ultrasensitive method of accelerator mass spectrometry (AMS) with 14C-labelled nitrobenzene. All of these dietary constituents showed their inhibitory effects on DNA or Hb adduction. VC, VE, TP and grapestone extract could efficaciously inhibit the adductions by 33-50%, and all of these six agents could inhibit Hb adduction by 30-64%. We also investigated resveratrol, curcumin, VC and VE as inhibitors of NB-DNA adduction in vitro using liquid scintillation counting technique. These agents in the presence of NADPH and S9 components also pronouncedly blocked DNA adduction in a dose-dependent profile. Our study suggests that these seven constituents may interrupt the process of NB-induced chemical carcinogenesis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

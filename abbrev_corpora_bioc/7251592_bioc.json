@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7251592",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7251592/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7251592",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The stabilization of proteins by sucrose.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 42,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The interactions between proteins and solvent components have been investigated for the sucrose/water system. Thermodynamic and kinetic measurements of the thermal unfolding of alpha-chymotrypsin, chymotrypsinogen, and ribonuclease were performed as a function of sucrose concentration. The alteration in protein-solvent interactions in the presence of sucrose was also studied by density measurements and analyzed by multicomponent thermodynamic theory. Sucrose does not induce a conformational change in three proteins studied, although it does induce a small change in the circular dichroism spectrum of ribonuclease. The enthalpy of thermal unfolding shows little dependence on the concentration of sucrose, while the apparent activation energy of the unfolding process is increased by the addition of sucrose. The results from the protein-solvent interaction study indicate that sucrose is preferentially excluded from the protein domain, increasing the free energy of the system. Thermodynamically this leads to protein stabilization since the unfolded state of the protein becomes thermodynamically even less favorable in the presence of sucrose. The exclusion of sucrose from the protein domain seems to be related to the higher cohesive force of the sucrose water solvent system since all the experimental observations can be correlated with the effect of sucrose on the surface tension of water.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

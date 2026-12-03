@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10692104",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10692104/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10692104",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Characterization of a 300 kbp region of human DNA containing the type II hair keratin gene domain. Screening of an arrayed human genomic P1 artificial chromosome DNA library by means of the polymerase chain reaction with a specific primer pair from the human type II hair keratin hHb5 yielded two P1 artificial chromosome clones covering approximately 300 kb of genomic DNA. The contig contained six type II hair keratin genes, hHb1-hHb6, and four keratin pseudogenes psihHbA-psihHbD. This hair keratin gene domain was flanked by type II epithelial keratins K6b/K6hf and K7, respectively. The keratin genes/pseudogene are 5-14 kbp in size with intergenic distances of 5-19 kbp of DNA and do not exhibit a single direction of transcription. With one exception, type II hair keratin genes are organized into nine exons and eight introns, with strictly conserved exon-intron boundaries. The functional hair keratin genes are grouped into two distinct subclusters near the extremities of the hair keratin gene domain. One subcluster encodes the highly related hair keratins hHb1, hHb3, and hHb6; The second cluster encodes the structurally less related hair keratins hHb2, hHb4, and hHb5. Reverse transcription-polymerase chain reaction shows that all hair keratin genes are expressed in the hair follicle. Pseudogene psihHbD is also transcriptionally expressed, albeit with alterations in splicing and frameshift mutations, leading to premature stop codons in the splice forms analyzed. Evolutionary tree analysis revealed a divergence of the type II hair keratin genes from the epithelial keratins, followed by their segregation into the members of the two subclusters over time. We assume that the approximately 200 kbp DNA domain contains the entire complement of human type II hair keratin genes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

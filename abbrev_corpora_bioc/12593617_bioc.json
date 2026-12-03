@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12593617",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12593617/",
+    "dataset": "ALICE",
+    "journal": "Journal of neurosurgery",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12593617",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Nerve transfers to the biceps and brachialis branches to improve elbow flexion strength after brachial plexus injuries.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 120,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECT: In this study the authors evaluated the outcome in patients with brachial plexus injuries who underwent nerve transfers to the biceps and the brachialis branches of the musculocutaneous nerve. METHODS: The charts of eight patients who underwent an ulnar nerve fascicle transfer to the biceps branch of the musculocutaneous nerve and a separate transfer to the brachialis branch were retrospectively reviewed. Outcome was assessed using the Medical Research Council (MRC) grade to classify elbow flexion strength in conjunction with electromyography (EMG). The mean patient age was 26.4 years (range 16-45 years) and the mean time from injury to surgery was 3.8 months (range 2.5-7.5 months). Recovery of elbow flexion was MRC Grade 4 in five patients, and Grade 4+ in three. Reinnervation of both the biceps and brachialis muscles was confirmed on EMG studies. Ulnar nerve function was not downgraded in any patient. CONCLUSIONS: The use of nerve transfers to reinnervate the biceps and brachialis muscle provides excellent elbow flexion strength in patients with brachial plexus nerve injuries.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

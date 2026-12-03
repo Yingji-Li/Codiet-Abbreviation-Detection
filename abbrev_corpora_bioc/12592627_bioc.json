@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12592627",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12592627/",
+    "dataset": "ALICE",
+    "journal": "Journal of pediatric surgery",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12592627",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Keratinocyte growth factor decreases total parenteral nutrition-induced apoptosis in mouse intestinal epithelium via Bcl-2.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 124,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND/PURPOSE: Total parenteral nutrition (TPN) induces epithelial cell (EC) apoptosis. Keratinocyte Growth Factor (KGF) increases EC-growth; however, little is known of its effect on apoptosis. This study aims to determine if mRNA expression of Bcl-2 proteins (major mediators of epithelial cell apoptosis) is altered with TPN, and if KGF-administration influences Bcl-2 family expression. METHODS: C57BL/6J mice (n = 6 per group) received oral feeding (control), TPN (TPN), or TPN plus intravenous KGF daily (TPN + KGF). After 7 days, intestine was harvested and EC isolated. Apoptosis was identified using flow cytometry. EC mRNA expression of Bcl-2 family members was measured by reverse transcriptase polymerase chain reaction; Bcl-2 protein level was measured by immunoblot analysis. RESULTS: EC apoptotic rates were: control, 14.4% +/- 5.1%; TPN, 29.4% +/- 11.3%; KGF, 17.2% +/- 5.6%. Pro-apoptotic Bcl-2 proteins changed minimally with TPN or KGF; however, the antiapoptotic protein Bcl-2 changed significantly: control, 0.78 +/- 0.24; TPN, 0.10 +/- 0.13; KGF, 0.76 +/- 0.36. EC Bcl-2 protein levels were: control, 0.16 +/- 0.13; TPN 0.18 +/- 0.16; and TPN + KGF 0.47 +/- 0.19. CONCLUSIONS: TPN-induced apoptosis decreased Bcl-2 mRNA expression. KGF decreased EC apoptosis and increased Bcl-2 expression. Modalities to increase endogenous KGF, or KGF-administration may have benefit in patients on TPN.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

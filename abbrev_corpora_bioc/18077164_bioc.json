@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "18077164",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/18077164/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "18077164",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Rapid novel divergent synthesis and muscarinic agonist profile of all four optical isomers of N,N,N-trimethyl(6-methyl-1,4-dioxan-2-yl)methanaminium iodide.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 157,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Two stereoselective parallel divergent four-step procedures to obtain all four enantiomeric forms of N,N,N-trimethyl(6-methyl-1,4-dioxan-2-yl)methanaminium iodide were developed. Enantiomeric purity was determined by quantitative (1)H NMR spectroscopy in the presence of the chiral shift reagent (+)-MTPA. The biological profile of the obtained compounds was evaluated at all muscarinic receptor subtypes by binding and functional assays.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

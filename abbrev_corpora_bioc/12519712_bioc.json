@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12519712",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12519712/",
+    "dataset": "ALICE",
+    "journal": "International journal of hyperthermia : the official journal of European Society for Hyperthermic Oncology, North American Hyperthermia Group",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12519712",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Treatment planning for capacitive regional hyperthermia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 57,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Capacitively coupled hyperthermia devices are widely in use, mainly in Asian countries. In this paper, a comprehensive treatment planning system, including a Specific Absorption Rate (SAR) and thermal model for capacitively coupled hyperthermia, is described and demonstrated using a heterogeneous patient model. In order to accurately model a hyperthermia treatment, simulation at high resolution is mandatory. Using the quasi-static approximation, the electromagnetic problem can be solved at high resolution with acceptable computational effort. The validity of the quasi-static approximation is demonstrated by comparing the Maxwell solution of a phantom problem to the quasi-static approximation. Modelling of capacitive hyperthermia of the prostate reveals the difficulty of heating deep-seated tumours in the pelvic area. Comparison of the SAR distribution in the heterogeneous patient model and a patient shaped agar phantom shows a shielding effect of the pelvic bone and the influence of the fat-muscle distribution. It is shown that evaluation of capacitive hyperthermia with agar phantoms leads to overly optimistic conclusions. Therapeutic relevant tumour temperatures can only be obtained by permitting temperature extrema in normal tissue. This concurs with clinical practice, where treatment-limiting hot spots restrict the tumour temperature. It is demonstrated that the use of very cold overlay bolus bags has only a very superficial effect. The presented model can be used for individual treatment planning and optimization, for the evaluation of capacitive applicator modifications and comparison with other devices.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

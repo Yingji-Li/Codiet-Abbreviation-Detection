@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12522633",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12522633/",
+    "dataset": "ALICE",
+    "journal": "European radiology",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12522633",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Exogenous lipoid pneumonia with unusual CT pattern and FDG positron emission tomography scan findings.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 103,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We report a case of an exogenous lipoid pneumonia that appeared as a spiculated calcified mass on CT scan in which a positron emission tomography (PET) scan was performed before histological analysis. The F-18 fluoro-deoxy-D-glucose (FDG) PET showed a pattern highly suggestive of malignancy which, to our knowledge, has not yet been described. Similar to inflammatory and infectious lung diseases, lipoid pneumonia may be a false-positive case of F-18 FDG uptake.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

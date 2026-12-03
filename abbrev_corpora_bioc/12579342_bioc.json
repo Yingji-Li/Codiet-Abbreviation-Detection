@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12579342",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12579342/",
+    "dataset": "ALICE",
+    "journal": "International journal of molecular medicine",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12579342",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Bax cleavage implicates caspase-dependent H2O2-induced apoptosis of hepatocytes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 81,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Oxidative stress plays an important role in the development of ischemia/reperfusion (I/R)-induced apoptosis of hepatocytes. We aimed to examine the involvement of caspases and calpains in H2O2-induced hepatic cell apoptosis. TUNEL-positive apoptotic cells appeared in parallel with poly(ADP-ribose) polymerase (PARP) cleavage and procaspase-3 proteolysis by H2O2 treatment in a dose-dependent manner (250-1,000 micro M). Bcl-xL and intact Bax expression levels decreased when H2O2 was >250 micro M. The cleaved form of Bax appeared prior to caspase-3 activation, increasing in a dose-dependent manner. A pan-caspase inhibitor, Z-VAD-fmk, completely blocked H2O2-induced procaspase-3 proteolysis and PARP cleavage without changing Bax cleavage, but partially attenuated H2O2-induced apoptosis. Calpeptin, a calpain inhibitor, did not inhibit caspase-3 activation, Bax cleavage or apoptosis. Our results indicate that Bax cleavage is upstream signal of caspase-dependent apoptosis in hepatocytes exposed to H2O2, but not independent upon calpain. Molecular targeting of Bax cleavage may allow the development of strategies to prevent hepatic I/R injury.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

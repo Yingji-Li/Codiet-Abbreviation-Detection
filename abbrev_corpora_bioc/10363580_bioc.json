@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10363580",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10363580/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10363580",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Increased choline kinase activity and elevated phosphocholine levels in human colon cancer. Nuclear magnetic resonance spectroscopy has detected elevated phosphocholine levels in human tumor tissues and cells, and in cells that were transformed with the activated Ha-ras gene and stimulated in vitro with growth-promoting factors such as platelet-derived growth factor, epidermal growth factor, and phorbol ester. However, the mechanism of the elevation and the function of the increased phosphocholine levels have not been clearly demonstrated. We studied phosphocholine levels enzymatically and analyzed the activity of choline kinase, which catalyzes the phosphorylation of choline to produce phosphocholine, in human colon cancer and adenoma. Both choline kinase activity and phosphocholine levels were increased in colon cancer and adenoma tissue. The activation of choline kinase and the increased levels of choline kinase alpha were partly responsible for the elevated phosphocholine levels. This study suggests that choline kinase might play a role in growth promotion or signal transduction in carcinogenesis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

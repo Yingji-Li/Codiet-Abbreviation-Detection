@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8722310",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8722310/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8722310",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Rapid diagnosis of influenza type A infection: comparison of shell-vial culture, directigen flu-A and enzyme-linked immunosorbent assay.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 137,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Two direct antigen detection methods (Directigen FLU A, Becton-Dickinson, Cokeysville, Md. and Influenza A virus ELISA Antigen detection kit, Alpha Biotech, Milano) were compared with isolation by shell-vial cultures for rapid diagnosis of influenza type A virus infection. The three methods were performed using a reference viral suspension consisting of a clinical isolate of influenza type A virus as well as 41 nasopharyngeal aspirates collected from patients with influenza symptoms. Influenza type A virus was recovered from 14 specimens by shell-vials. Ten specimens were positive by Directigen FLU A and 7 by ELISA antigen detection kit. When performed on clinical samples the sensitivity of Directigen FLU A and ELISA was 64.2% and 42.8%, respectively. The limit of sensitivity of the shell-vials, performed on a virus stock suspension titrated by haemagglutinin activity, was 0.06-0.03 HA units/ml at 24 hours or 72 hours after inoculation. Directigen FLU A and ELISA detected as positive a virus stock suspension containing 0.25 HA units/ml and 1 HA units/ml, respectively.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

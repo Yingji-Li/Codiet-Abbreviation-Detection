@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9477331",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9477331/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9477331",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Coordinated expression of Hoxa-11 and Hoxa-13 during limb muscle patterning.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 77,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The limb muscle precursor cells migrate from the somites and congregate into the dorsal and ventral muscle masses in the limb bud. Complex muscle patterns are formed by successive splitting of the muscle masses and subsequent growth and differentiation in a region-specific manner. Hox genes, known as key regulator genes of cartilage pattern formation in the limb bud, were found to be expressed in the limb muscle precursor cells. We found that HOXA-11 protein was expressed in the premyoblasts in the limb bud, but not in the somitic cells or migrating premyogenic cells in the trunk at stage 18. By stage 24, HOXA-11 expression began to decrease from the posterior halves of the muscle masses. HOXA-13 was expressed strongly in the myoblasts of the posterior part in the dorsal/ventral muscle masses and weakly in a few myoblasts of the anterior part of the dorsal muscle mass. Transplantation of the lateral plate of the presumptive wing bud to the flank induced migration of premyoblasts from somites to the graft. Under these conditions, HOXA-11 expression was induced in the migrating premyoblasts in the ectopic limb buds. Application of retinoic acid at the anterior margin of the limb bud causes duplication of the autopodal cartilage and transformation of the radius to the ulna, and at the same time induces duplication of the muscle pattern along the anteroposterior axis. Under these conditions, HOXA-13 was also induced in the anterior region of the ventral muscles in the zeugopod. These results suggest that Hoxa-11 and Hoxa-13 expression in the migrating premyoblasts is under the control of the limb mesenchyme and the polarizing signal(s). In addition, these results indicate that these Hox genes are involved in muscle patterning in the limb buds.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

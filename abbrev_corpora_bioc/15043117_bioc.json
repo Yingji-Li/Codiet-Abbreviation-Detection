@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15043117",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15043117/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15043117",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Aspirin therapy and bleeding during proximal femoral fracture surgery.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 71,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "To assess the effect of daily low-dose aspirin therapy on perioperative bleeding of patients operated on for proximal femoral fracture, we did a prospective case-control study. During 14 months, we followed up 104 patients, 39 of whom were taking aspirin before the injury. The bleeding was estimated by the number of blood units needed perioperatively, the change in hemoglobin values, and followup on complications and drain volume. The aspirin-treated group received an average of 0.5 units of blood more than the control group, postoperatively. This finding was statistically significant. The groups did not differ significantly in any other bleeding parameter. No major bleeding occurred in the patients. It is safe to do surgery for a proximal femoral fracture in patients who are taking aspirin.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

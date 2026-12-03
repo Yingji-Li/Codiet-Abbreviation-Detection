@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12566296",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12566296/",
+    "dataset": "ALICE",
+    "journal": "Cancer research",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12566296",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Loss of BRG1/BRM in human lung cancer cell lines and primary lung cancers: correlation with poor prognosis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 108,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A role for the SWI/SNF complex in tumorigenesis based on its requirement for retinoblastoma induced growth arrest and p53-mediated transcription and the appearance of tumors in SWI/SNF-deficient mice. In addition, Western blot data have shown that the SWI/SNF ATPase subunits cell, BRG1 and BRM (BRG1/BRM), are lost in approximately 30% of human non-small lung cancer cell lines. To determine whether loss of expression of these proteins occurs in primary tumors, we examined their expression in 41 primary lung adenocarcinomas and 19 primary lung squamous carcinomas by immunohistochemistry. These analyses showed that 10% of tumors show a concomitant loss of BRG1 and BRM expression. Moreover, patients with BRG1/BRM-negative carcinomas, independent of stage, have a statistically significant decrease in survival compared with patients with BRG1/BRM. This report provides supportive evidence that BRG1 and BRM act as tumor suppressor proteins and implicates a role for their loss in the development of non-small cell lung cancers.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

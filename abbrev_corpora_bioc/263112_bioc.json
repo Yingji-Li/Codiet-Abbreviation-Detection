@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "263112",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/263112/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "263112",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Interstitial-implant radiotherapy in upper-aerodigestive-tract malignancy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 75,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In the treatment of upper-aerodigestive-tract malignancy, interstitial-implant radiotherapy differs in several physical and biologic respects from conventional external-beam therapy: unlike external-beam therapy, it can deliver a high central dose with a rapid fall-off, which overcomes the central hypoxic resistance effect and yet greatly improves normal tissue tolerance. External-beam and interstitial-implant therapy can also be combined to the patient's benefit; in many cases, this combination offers advantages over external-beam therapy alone, preoperative external-beam therapy, or aggressive surgery. The recent upsurge of interest in this modality has come about because of three developments: more suitable radioactive sources, after-loading, and computerized dosimetry. The early results in upper-aerodigestive-tract malignancy, both as primary and as salvage therapy, are promising; but the precise role of this treatment in our therapeutic armamentarium remains to be established.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

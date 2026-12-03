@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12501532",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12501532/",
+    "dataset": "ALICE",
+    "journal": "Nursing times",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12501532",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Intermittent self-catheterisation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 35,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Intermittent self-catheterisation (ISC) or carer/nurse-assisted clinically clean intermittent catheterisation (CCIC) has developed over the past 20 years as a means of treating patients with bladder-emptying problems. It is now recognised as one of the safest methods of managing patients, especially those with neurogenic bladder disorders. ISC has been demonstrated to reduce infection hazards and greatly improve the lives of many patients with micturition disorders (Lapides et al, 1972).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

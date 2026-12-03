@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10187864",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10187864/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10187864",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning, characterization, and chromosomal location of a novel human K+-Cl- cotransporter. Differential display polymerase chain reaction has been used to isolate genes regulated in vascular endothelial cells by the angiogenic factor vascular endothelial cell growth factor (VEGF). Analysis of one of the bands consistently up-regulated by VEGF led us to the identification of a cDNA from a human umbilical vein endothelial cell library that is 77% identical to the human K+-Cl- cotransporter1 (KCC1). We have referred to the predicted protein as K+-Cl- cotransporter 3 (KCC3). Hydrophobicity analysis of the KCC3 amino acid sequence showed an almost identical pattern to KCC1, suggesting 12 membrane-spanning segments, a large extracellular loop with potential N-glycosylation sites, and cytoplasmic N- and C-terminal regions. The KCC3 mRNA was highly expressed in brain, heart, skeletal muscle, and kidney, showing a distinct pattern and size from KCC1 and KCC2. The KCC3 mRNA level in endothelial cells increased on treatment with VEGF and decreased with the proinflammatory cytokine tumor necrosis factor alpha, whereas KCC1 mRNA levels remained unchanged. Stable overexpression of KCC3 cDNA in HEK293 cells produced a glycoprotein of approximately 150 kDa, which was reduced to 120 kDa by glycosidase digestion. An increased initial uptake rate of 86Rb was seen in clones with high KCC3 expression, which was dependent on extracellular Cl- but not Na+ and was inhibitable by the loop diuretic agent furosemide. The KCC3 genomic localization was shown to be 15q13 by fluorescence in situ hybridization. Radiation hybrid analysis placed KCC3 within an area associated with juvenile myoclonic epilepsy. These results suggest KCC3 is a new member of the KCC family that is under distinct regulation from KCC1.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

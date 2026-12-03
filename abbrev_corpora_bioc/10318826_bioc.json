@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10318826",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10318826/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10318826",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Contribution of melanocortin receptor exoloops to Agouti-related protein binding. Agouti-related protein (AGRP) is an endogenous antagonist of melanocortin action that functions in the hypothalamic control of feeding behavior. Although previous studies have shown that AGRP binds three of the five known subtypes of melanocortin receptor, the receptor domains participating in binding and the molecular interactions involved are presently unknown. The present studies were designed to examine the contribution of extracytoplasmic domains of the melanocortin-4 receptor (MC4R) to AGRP binding by making chimerical receptor constructs of the human melanocortin-1 receptor (MC1R; a receptor that is not inhibited by AGRP) and the human MC4R (a receptor that is potently inhibited by AGRP). Substitutions of the extracytoplasmic NH2 terminus and the first extracytoplasmic loop (exoloop) of the MC4R with homologous domains of the MC1R had no effect on AGRP (87-132) binding affinity or inhibitory activity (the ability to inhibit melanocortin-stimulated cAMP generation). In contrast, cassette substitutions of exoloops 2 and 3 of the MC4R with the homologous exoloops of the MC1R resulted in a substantial loss of AGRP binding affinity and inhibitory activity. Conversely, the exchange of exoloops 2 and 3 of the MC1R with the homologous exoloops of the MC4R was found to confer AGRP binding and inhibitory activity to the basic structure of the MC1R. Importantly, these substitutions did not affect the ability of the alpha-melanocyte stimulating hormone analogue [Nle4,D-Phe7] melanocyte stimulating hormone to bind or activate the chimeric receptors. These data indicate that exoloops 2 and 3 of the melanocortin receptors are important for AGRP binding.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

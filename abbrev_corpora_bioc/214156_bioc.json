@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "214156",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/214156/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "214156",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Effect of urethan on the induction of ornithine decarboxylase in regenerating rat liver.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 89,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The effect of urethan on the induction of ornithine decarboxylase in the early stage of the regeneration of rat liver was studied. The induced activity of ornithine decarboxylase was suppressed by administration of urethan immediately after partial hepatectomy. Although ornithine decarboxylase was induced biphasically by partial hepatectomy, a single intraperitoneal injection of urethan resulted in the reduction of both phases. However, the ornithine decarboxylase activity induced by glucocorticoids and growth hormone was not suppressed by urethan. The increased level of 3',5'-cyclic adenosine monophosphate induced by partial hepatectomy was also reduced by urethan and this suppression was proportional to the suppression of ornithine decarboxylase activity. Reversal of the urethan-induced suppression of ornithine decarboxylase by administration of dibutyryl 3',5'-cyclic adenosine monophosphate was also observed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9054661",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9054661/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9054661",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The significance of human monocyte thrombomodulin during membrane vesiculation and after stimulation by lipopolysaccharide.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 124,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Thrombomodulin acts as an essential membrane cofactor of thrombin in the triggering of the natural anticoagulant protein C pathway responsible for the inactivation of procoagulant cofactors VIIIa and Va. Because monocytes play a critical role in the coupling between infection/inflammation and thrombosis, the fate of monocyte thrombomodulin was assessed at the cell plasma membrane and on derived microparticles. A significant basal level of thrombomodulin activity was measured on unstimulated monocytes and microparticles. Lipopolysaccharide treatment resulted in increased thrombomodulin activity on monocytes (approximately 40%) and microparticles (approximately 80%), whereas tissue factor and prothrombinase activities were strongly expressed on both. Flow cytometry detection of thrombomodulin antigen confirmed its presence on unstimulated monocytes and microparticles. A decrease (approximately 30%) in thrombomodulin labelling was noticed on stimulated monocytes. Labelling of microparticles shed from stimulated and unstimulated monocytes remained unchanged, only an increased proportion of microparticles (approximately 20%) was observed. The absence of early down-regulation of thrombomodulin following monocyte stimulation suggests that it fulfils an important regulatory function of membrane-associated procoagulant activities. This would be of particular significance at the surface of microparticles having the ability to diffuse and concentrate by adherence at inflammatory sites.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3146346",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3146346/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "3146346",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Involvement of DNA polymerase delta in DNA repair synthesis in human fibroblasts at late times after ultraviolet irradiation. DNA repair synthesis following UV irradiation of confluent human fibroblasts has a biphasic time course with an early phase of rapid nucleotide incorporation and a late phase of much slower nucleotide incorporation. The biphasic nature of this curve suggests that two distinct DNA repair systems may be operative. Previous studies have specifically implicated DNA polymerase delta as the enzyme involved in DNA repair synthesis occurring immediately after UV damage. In this paper, we describe studies of DNA polymerase involvement in DNA repair synthesis in confluent human fibroblasts at late times after UV irradiation. Late UV-induced DNA repair synthesis in both intact and permeable cells was found to be inhibited by aphidicolin, indicating the involvement of one of the aphidicolin-sensitive DNA polymerases, alpha or delta. In permeable cells, the process was further analyzed by using the nucleotide analogue (butylphenyl)-2'-deoxyguanosine 5'-triphosphate, which inhibits DNA polymerase alpha several hundred times more strongly than it inhibits DNA polymerase delta. The (butylphenyl)-2'-deoxyguanosine 5'-triphosphate inhibition curve for late UV-induced repair synthesis was very similar to that for polymerase delta. It appears that repair synthesis at late times after UV irradiation, like repair synthesis at early times, is mediated by DNA polymerase delta.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

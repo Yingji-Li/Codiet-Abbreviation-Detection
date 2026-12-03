@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7168263",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7168263/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7168263",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Treatment of habitual shoulder dislocation with the Bruckner binding method]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 78,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "101 patients with recurrent dislocation of the shoulder joint, who had undergone the Bruckner-plasty between 1974 and 1981 were followed up. Good and very good results were obtained in 33.7%, moderate ones in 13.8% and poor ones in 52.8%. When following-up 135 operations, 49.0% of redislocations could be observed. Despite of its many advantages this method should in future only be practised in old people and children or in cases without the Hill-Sachs- and the Bankart-lesion.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

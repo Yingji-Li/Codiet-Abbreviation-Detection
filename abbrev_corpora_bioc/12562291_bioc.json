@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12562291",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12562291/",
+    "dataset": "ALICE",
+    "journal": "Archives of pathology & laboratory medicine",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12562291",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Primary plasmacytoma arising in an endocervical polyp with detection of neoplastic cells on papanicolaou test. A case report and review of the literature.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 155,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Primary plasmacytomas of the female genital tract are extremely rare and present a substantial diagnostic challenge. Five cases morphologically representing plasmacytomas and localized to the uterine cervix have been reported previously; however, only 1 was shown to be monotypic for immunoglobulin light-chain expression. We report the case of a 37-year-old woman who had highly atypical plasma cells on her Papanicolaou test. A clinically detected endocervical polyp was removed and revealed a plasmacytoma, the diagnosis of which was substantiated by demonstrating monotypic lambda-light-chain restriction and a clonal immunoglobulin heavy-chain gene rearrangement. The cytologic and histopathologic findings of plasmacytomas of the uterine cervix are discussed, including the utility of immunophenotypic and molecular techniques to confirm the neoplastic diagnosis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

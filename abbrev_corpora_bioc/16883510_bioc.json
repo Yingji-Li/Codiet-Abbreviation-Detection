@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "16883510",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/16883510/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "16883510",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[The medulloblastoma]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 22,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "INTRODUCTION AND DEVELOPMENT: Medulloblastoma is a cerebellar small cell tumor, whose ancestor cell has not been yet identified in the human normal embriology: its exact origin is, in fact, still unknown. Nevertheless, one of the most acceptable possibilities facing the origin of the tumor is the remaining rests of cerebellar outer granular sheet. It is a predominantly infantile tumor, less frequent in young adults, and World Health Organization (WHO) classification has assignated grade IV of malignancy. In this publication of the WHO, medulloblastomas have been subclassified into: classic, desmoplastic, medulloblastomas with extensive nodularity and advanced neuronal differentiation and large cell medulloblastomas. Real differences dealing with survival and prognosis amidst these subvarieties have been noted in extensive series. CONCLUSION: The most frequently genetic alteration is the presence of isochromosome 17q in most of 50% of the cases.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

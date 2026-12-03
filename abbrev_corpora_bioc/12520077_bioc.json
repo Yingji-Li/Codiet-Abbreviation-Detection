@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12520077",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12520077/",
+    "dataset": "ALICE",
+    "journal": "Toxicological sciences : an official journal of the Society of Toxicology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12520077",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The effects of the phytoestrogen genistein on the postnatal development of the rat.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 84,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The present studies report the effects on neonatal rats of oral exposure to genistein during the period from birth to postnatal day (PND) 21 to generate data for use in assessing human risk following oral ingestion of genistein. Failure to demonstrate significant exposure of the newborn pups via the mothers milk led us to subcutaneously inject genistein into the pups over the period PND 1-7, followed by daily gavage dosing to PND 21. The targeted doses throughout were 4 mg/kg/day genistein (equivalent to the average exposure of infants to total isoflavones in soy milk) and a dose 10 times higher than this (40 mg/kg genistein). The dose used during the injection phase of the experiment was based on plasma determinations of genistein and its major metabolites. Diethylstilbestrol (DES) at 10 micro g/kg was used as a positive control agent for assessment of changes in the sexually dimorphic nucleus of the preoptic area (SDN-POA). Administration of 40 mg/kg genistein increased uterus weights at day 22, advanced the mean day of vaginal opening, and induced permanent estrus in the developing female pups. Progesterone concentrations were also decreased in the mature females. There were no effects in females dosed with 4 mg/kg genistein, the predicted exposure level for infants drinking soy-based infant formulas. There were no consistent effects on male offspring at either dose level of genistein. Although genistein is estrogenic at 40 mg/kg/day, as illustrated by the effects described above, this dose does not have the same repercussions as DES in terms of the organizational effects on the SDN-POA.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

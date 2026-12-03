@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2222521",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2222521/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2222521",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Metabolism of ethyl 2-carbamoyloxybenzoate (4003/2), a prodrug of salicylic acid, carsalam and salicylamide.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 109,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The metabolites of 4003/2 observed in vivo have been produced by incubation in vitro of 4003/2 with liver post-mitochondrial supernatants from rat, rabbit and dog. The metabolites were characterized by UV, i.r., NMR, MS and HPLC. All the metabolites detected have been or are in use as drugs for the relief of pain and inflammation. Hence, the new drug 4003/2 is a pro-drug of salicylic acid, carsalam and salicylamide.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

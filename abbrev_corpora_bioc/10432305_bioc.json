@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10432305",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10432305/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10432305",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning and characterization of hIF2, a human homologue of bacterial translation initiation factor 2, and its interaction with HIV-1 matrix. The cDNA for a human homologue (hIF2) of bacterial (bIF2) and yeast (yIF2) translation initiation factor two (IF2) has been identified during a screen for proteins which interact with HIV-1 matrix. The hIF2 cDNA encodes a 1220-amino-acid protein with a predicted relative molecular mass of 139 kDa, though endogeneous hIF2 migrates anomalously on SDS/PAGE at 180 kDa. hIF2 has an extended N-terminus compared with its homologues, although its central GTP-binding domain and C-terminus are highly conserved, with 58% sequence identity with yIF2. We have confirmed that hIF2 is required for general translation in human cells by generation of a point mutation in the P-loop of the GTP-binding domain. This mutant protein behaves in a transdominant manner in transient transfections and leads to a significant decrease in the translation of a reporter gene. hIF2 interacts directly with HIV-1 matrix and Gag in vitro, and the protein complex can be immunoprecipitated from human cells. This interaction appears to block hIF2 function, since purified matrix protein inhibits translation in a reticulocyte lysate. hIF2 does not correspond to any of the previously characterized translation initiation factors identified in mammals, but its essential role in translation appears to have been conserved from bacteria to humans.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

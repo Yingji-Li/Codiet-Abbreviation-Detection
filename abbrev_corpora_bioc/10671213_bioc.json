@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10671213",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10671213/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10671213",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Human KLRF1, a novel member of the killer cell lectin-like receptor gene family: molecular characterization, genomic structure, physical mapping to the NK gene complex and expression analysis. The human NK gene complex localized on chromosome 12p12.3 - p13.2 codes for several lectin-like receptor genes expressed by NK cells as well as by other hematopoietic cells. In this study, by using the expressed sequence tag database we identified a novel receptor gene, designated as killer cell lectin-like receptor, subfamily F, member 1 (KLRF1), encoding a putative type II transmembrane glycoprotein. The KLRF1 gene has been localized on the high-resolution physical map of chromosome 12p. The genomic structure of the KLRF1 gene and the existence of one spliced variant are also described. KLRF1 was expressed at the mRNA level in peripheral blood leukocytes, activated NK cells, monocytes and NK and myeloid cell lines. The presence of two immunoreceptor tyrosine-based inhibitory-like motifs within the cytoplasmic tail of KLRF1 suggests an inhibitory role in NK cell and monocyte activity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12547465",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12547465/",
+    "dataset": "ALICE",
+    "journal": "Biological psychiatry",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12547465",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Abnormal prefrontal cortex function during response inhibition in Turner syndrome: functional magnetic resonance imaging evidence.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 131,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: Turner syndrome (TuS) arises from the partial or complete absence of one X chromosome. Although neuropsychological studies report impaired attentional function and response inhibition in TuS, the neural correlates of these cognitive problems are unknown. METHODS: Eleven female subjects with TuS and 11 individually matched normal control subjects were imaged using functional magnetic resonance imaging while performing a Go/NoGo task. RESULTS: Groups did not differ on accuracy or reaction time; however, the TuS group activated more in the bilateral superior and middle frontal gyri than control subjects. Control subjects did not activate more than the TuS group in any region. CONCLUSION: These findings suggest that female subjects with TuS compensate for executive dysfunction via recruitment of additional prefrontal cortex regions involved in inhibition, attention, and working memory, functions necessary for successful performance of Go/NoGo tasks. Elucidating brain function in TuS will advance our understanding of the influence of X-chromosome genes on neurodevelopment and brain function and contribute to planning future intervention strategies.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

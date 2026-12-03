@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9299731",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9299731/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9299731",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Evaluation of multiwavelength chromatograms for the quantification of mixtures of pesticides by high-performance liquid chromatography-diode array detection with multivariate calibration.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 188,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Three multivariate calibration methods, partial least squares (PLS-1 and PLS-2) and principal component regression, were applied to the simultaneous determination of the five pesticides iprodione, procymidone, chlorothalonil, folpet and triazophos by high-performance liquid chromatography with diode array detection. Such detection gives multiwavelength chromatograms from a single analysis of one sample. In this paper, calibration models at two different wavelengths were developed to resolve mixtures of five pesticides with overlapping chromatographic peaks. The first model, carried out at 220 nm as detector compromise wavelength, yielded satisfactory sensitivity for accurate estimation of the concentration of iprodione, procymidone, chlorothalonil and folpet and the second model, at 200 nm, was used for accurate estimation of triazophos. Both calibration models were evaluated using the chromatograms and first-derivative (1D) chromatograms by predicting the concentrations of independent test set samples. Finally, the proposed 1D calibration models were successfully applied to the determination of these pesticides in groundwater and soil samples. In all cases, the PLS-1 calibration method showed superior quantitative prediction ability than the PLS-2 or principal component regression methods.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

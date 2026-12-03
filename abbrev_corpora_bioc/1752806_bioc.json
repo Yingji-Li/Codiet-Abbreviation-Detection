@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1752806",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1752806/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1752806",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Effect of selection for litter size and body weight on hormone-induced ovulation rate in mice.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 95,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Genetic differences in natural vs hormone-induced ovulation rates were compared in immature female mice from five lines that had undergone long-term single-trait and antagonistic index selection for litter size and(or) 6-wk BW. Lines used were control (K); high litter size (L+); high BW (W+); low litter size and high BW (L-W+); and high litter size and low BW (L+W-). Natural ovulation rate at a mean age of 34.3 d and hormone-induced (5 IU of pregnant mare's serum gonadotropin followed 2 d later by 5 IU of human chorionic gonadotropin) superovulation rate at a fixed age of 31 d were obtained. Total number of eggs ovulated was affected by line (P less than .001), treatment (P less than .001), and line x treatment interaction (P less than .001). Line differences were subsequently tested within treatment because of the significant line x treatment interaction. Line differences were important (P less than .001) for natural ovulation, hormone-induced ovulation, and response to hormones. Mean natural ovulation rates for K, L+, W+, L-W+, and L+W- were 14.1, 19.8, 15.1, 13.6, and 16.4, respectively. Selection changed ovulation rate by 40, 16, 7, and -4% in the L+, L+W-, W+ and L-W+ lines, respectively (P less than .01). Hormone-induced ovulation rates in K, L+, W+, L-W+, and L+W- were 32.3, 24.6, 19.6, 20.9, and 22.1, respectively. Exogenous hormones increased ovulation by 18.2, 4.8, 4.6, 7.3, and 5.7 ova for K, L+, W+, L-W+, and L+W-, respectively (P less than .001). Lines with lower natural ovulation rates had higher responses to superovulation. Increased ovulation rate due to treatment ranged from 24.3% in L+ to 129% in K. These results indicate significant differences among lines in ovarian response to exogenous hormones.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

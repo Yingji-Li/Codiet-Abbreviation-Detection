@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10753868",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10753868/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10753868",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A G protein-coupled receptor for UDP-glucose. Uridine 5'-diphosphoglucose (UDP-glucose) has a well established biochemical role as a glycosyl donor in the enzymatic biosynthesis of carbohydrates. It is less well known that UDP-glucose may possess pharmacological activity, suggesting that a receptor for this molecule may exist. Here, we show that UDP-glucose, and some closely related molecules, potently activate the orphan G protein-coupled receptor KIAA0001 heterologously expressed in yeast or mammalian cells. Nucleotides known to activate P2Y receptors were inactive, indicating the distinctly novel pharmacology of this receptor. The receptor is expressed in a wide variety of human tissues, including many regions of the brain. These data suggest that some sugar-nucleotides may serve important physiological roles as extracellular signaling molecules in addition to their familiar role in intermediary metabolism.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

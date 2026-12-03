@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12544779",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12544779/",
+    "dataset": "ALICE",
+    "journal": "Journal of pediatric hematology/oncology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12544779",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "High-dose chemotherapy and autologous peripheral blood stem cell rescue in a patient with pleuropulmonary blastoma.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 116,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Pleuropulmonary blastoma (PPB) is a rare and aggressive malignant tumor of the lung. Approximately 80 cases of PPB have been published, and in only three cases high-dose chemotherapy with autologous hematopoietic stem cell transplantation (HSCT) was applied. A 5-year-old girl presenting with cough, fever, and shortness of breath was referred to the authors in March 1999. A computed tomography scan of the chest showed a tumor mass in the left hemithorax. The lesion was biopsied and the histopathologic report suggested the diagnosis of PPB. The patient received chemotherapy comprising vincristine, actinomycin D, and cyclophosphamide with only a minor response, and treatment was switched to ifosfamide, carboplatin, and etoposide, which produced a partial response. Tumor resection was performed, but margins were positive for PPB. Due to the high risk of recurrence, the authors elected to administrate high-dose chemotherapy using melphalan, etoposide, and carboplatin, followed by autologous HSCT. The patient achieved complete hematologic recovery, and reimaging after HSCT showed no evidence of disease. She relapsed 4 months later and died about 9 months after the completion of high-dose therapy. The role of high-dose chemotherapy and autologous HSCT is likely to be limited in PPB.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12595619",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12595619/",
+    "dataset": "ALICE",
+    "journal": "Rheumatology (Oxford, England)",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12595619",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Factors affecting knee cartilage volume in healthy men.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 56,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVES: To understand the factors that influence joint cartilage in health and disease as they are important for the prevention and management of osteoarthritis. METHODS: We conducted a cross-sectional study to determine factors influencing knee cartilage volume in 45 males aged (mean+/-S.D.) 52.5+/-13.2 yr. RESULTS: Total and medial tibial volumes were inversely associated with age, body mass index (BMI) and amount of physical activity and positively associated with total bone content. BMI explained the largest amount of the variation in tibial cartilage volume (18.7%). There were similar findings at the lateral tibial cartilage, but for age and total bone content this did not reach statistical significance. There was a positive association with serum testosterone at all tibial cartilage sites, but this only reached statistical significance for medial tibial cartilage, where serum testosterone explained up to 8% of the variation in cartilage volume. CONCLUSIONS: Modifiable risk factors of osteoarthritis also appear to be significant determinants of tibial cartilage volume. Serum testosterone may provide one possible explanation for gender differences in tibial cartilage volume and prevalence of tibiofemoral osteoarthritis. The proposed link between osteoarthritis and knee cartilage volume and the effect of testosterone will need to be confirmed in longitudinal studies.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

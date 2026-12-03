@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10930064",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10930064/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10930064",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A depressed myocardium.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 24,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: Venlafaxine is a potent neuronal serotonin and noradrenaline re-uptake inhibitor, and to a lesser extent an inhibitor of dopamine reuptake. Paroxetine is a potent selective inhibitor of serotonin reuptake. CASE REPORT: A 27-year-old man ingested 1987.5 mg of venlafaxine and 360 mg of paroxetine. He subsequently developed systolic and diastolic hypertension, transient electrocardiographic abnormalities, and an area of persistent myocardial damage. He recovered from his overdose with his blood pressure and electrocardiogram returning to normal. The area of myocardial damage was documented on echocardiogram as an area of marked hypokinesia at the basal anterior septum. Despite the absence of confirming blood levels or the absolute exclusion of cocaine, this case indicates that venlafaxine and paroxetine have the potential for serious cardiotoxicity when taken in overdose.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

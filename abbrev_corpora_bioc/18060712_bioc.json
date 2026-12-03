@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "18060712",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/18060712/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "18060712",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Enhanced resting-state brain activities in ADHD patients: A fMRI study.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 72,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Resting-state functional MRI (fMRI) could be an advantageous choice for clinical applications by virtue of its clinical convenience and non-invasiveness. Without explicit stimulus, resting-state brain activity patterns cannot be obtained using any model-driven method. In this study, we advanced a measure named resting-state activity index (RSAI) to evaluate the resting-state brain activities. Using RSAI, we first investigated the resting-state brain activity patterns in normal adolescents to test the validity of this RSAI measure. Then we compared the resting-state brain activity patterns of Attention deficit hyperactivity disorder (ADHD) patients to those of their matched controls. According to the resultant brain activity patterns, we suggest that RSAI could be an applicable measure to evaluate resting-state brain activities. As compared to the controls, the ADHD patients exhibited more significant resting-state activities in basic sensory and sensory-related cortices. This finding was in accordance with ADHD symptoms of inattention.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12558052",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12558052/",
+    "dataset": "ALICE",
+    "journal": "Lipids",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12558052",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Total synthesis of 2-methoxy-14-methylpentadecanoic acid and the novel 2-methoxy-14-methylhexadecanoic acid identified in the sponge Agelas dispar.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 148,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The phospholipid FA composition of the Caribbean sponge Agelas dispar was revisited and 40 different FA were identified. Among these a novel 2-methoxylated FA, namely, the anteiso methyl-branched 2-methoxy-14-methylhexadecanoic acid, was identified together with the recently discovered iso methyl-branched 2-methoxy-14-methylpentadecanoic acid and the normal-chain 2-methoxytetradecanoic acid. The structures of the iso and anteiso methyl-branched 2-methoxylated FA were confirmed by total syntheses, which were accomplished in seven steps and in 45-48% overall yields. Other phospholipid FA identified in A. dispar include the unusual methyl-branched 10,13-dimethyltetradecanoic acid, 3,7,11,15-tetramethylhexadecanoic (phytanic) acid, and the 11-methyloctadecanoic acid. In addition, the delta5,9 FA (5Z,9Z)-15-methyl-5,9-hexadecadienoic acid and (5Z,9Z)-5,9-octadecadienoic acid were characterized. These findings establish alternative FA biosynthetic possibilities for these marine organisms.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

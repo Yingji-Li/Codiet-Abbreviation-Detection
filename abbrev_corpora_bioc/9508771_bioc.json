@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9508771",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9508771/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "9508771",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Actinin-4, a novel actin-bundling protein associated with cell motility and cancer invasion. Regulation of the actin cytoskeleton may play a crucial role in cell motility and cancer invasion. We have produced a monoclonal antibody (NCC- Lu-632, IgM, k) reactive with an antigenic protein that is upregulated upon enhanced cell movement. The cDNA for the antigen molecule was found to encode a novel isoform of nonmuscle alpha-actinin. This isoform (designated actinin-4) was concentrated in the cytoplasm where cells were sharply extended and in cells migrating and located at the edge of cell clusters, but was absent from focal adhesion plaques or adherens junctions, where the classic isoform (actinin-1) was concentrated. Actinin-4 shifted steadily from the cytoplasm to the nucleus upon inhibition of phosphatidylinositol 3 kinase or actin depolymerization. The cytoplasmic localization of actinin-4 was closely associated with an infiltrative histological phenotype and correlated significantly with a poorer prognosis in 61 cases of breast cancer. These findings suggest that cytoplasmic actinin-4 regulates the actin cytoskeleton and increases cellular motility and that its inactivation by transfer to the nucleus abolishes the metastatic potential of human cancers.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

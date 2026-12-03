@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12529276",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12529276/",
+    "dataset": "ALICE",
+    "journal": "American journal of physiology. Renal physiology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12529276",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Reversibility of chronic cyclosporine nephropathy in rats after withdrawal of cyclosporine.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 92,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Renal interstitial inflammation is an important factor in the pathogenesis of chronic cyclosporin A (CsA) nephropathy. We studied the expression of the chemoattractant osteopontin (OPN) and the relationship between OPN expression and tubulointerstitial injury in a rat model of chronic CsA nephropathy. Chronic CsA nephropathy was induced in Sprague-Dawley rats by administering CsA (15 mg/kg sc) for 5 wk and then withdrawing it for 5 or 10 wk. Renal function, histopathology (arteriolopathy, ED-1-positive cells, and tubulointerstitial fibrosis), renin-angiotensin system (RAS) activity, and OPN expression were observed during the follow-up period. Renal function deteriorated in CsA-treated rats, with the development of typical histopathology and activation of RAS. After CsA withdrawal, these parameters were significantly reversed (all P < 0.05). The upregulation of OPN mRNA and protein expression seen in CsA-treated rat kidneys was decreased 5 wk after CsA withdrawal and was further decreased after 10 wk. Of note, OPN mRNA expression correlated with the number of infiltrating macrophage (r = 0.651, P < 0.01) and tubulointerstitial fibrosis (r = 0.729, P < 0.01). These findings suggest that OPN expression and macrophage infiltration decrease after long-term CsA withdrawal in rats with established chronic CsA nephropathy, and this is closely associated with recovery from renal injury.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

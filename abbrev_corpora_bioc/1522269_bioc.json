@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1522269",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1522269/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1522269",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Demonstration of subclavian steal by MR angiography.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We present three cases of subclavian steal syndrome demonstrated by MR angiography. By using a presaturation pulse located at the bottom or at the top of the acquisition volume we demonstrated the flow direction of vertebral arteries. We used a new investigational two-dimensional time-of-flight sequence.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10783391",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10783391/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10783391",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification, characterization, and crystal structure of the Omega class glutathione transferases. A new class of glutathione transferases has been discovered by analysis of the expressed sequence tag data base and sequence alignment. Glutathione S-transferases (GSTs) of the new class, named Omega, exist in several mammalian species and Caenorhabditis elegans. In humans, GSTO 1-1 is expressed in most tissues and exhibits glutathione-dependent thiol transferase and dehydroascorbate reductase activities characteristic of the glutaredoxins. The structure of GSTO 1-1 has been determined at 2.0-A resolution and has a characteristic GST fold (Protein Data Bank entry code ). The Omega class GSTs exhibit an unusual N-terminal extension that abuts the C terminus to form a novel structural unit. Unlike other mammalian GSTs, GSTO 1-1 appears to have an active site cysteine that can form a disulfide bond with glutathione.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

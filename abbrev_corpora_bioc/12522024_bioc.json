@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12522024",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12522024/",
+    "dataset": "ALICE",
+    "journal": "American journal of epidemiology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12522024",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Effects of acute diarrhea on linear growth in Peruvian children.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 65,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Linear growth retardation during childhood is a determinant of short stature and impaired capacities in adults of developing countries. To study the effect of diarrhea on height during childhood, the authors followed a birth cohort of 224 Peruvian children for 35 months with records of daily diarrhea and monthly anthropometry. This study was conducted from April 1995 to December 1998. At 24 months of age, study children were 2.5 cm shorter than the US National Center for Health Statistics/World Health Organization growth reference. A diarrheal prevalence of 2.3% in the first 24 months of life explained 2-27% of this growth deficit. There was a 2-month delay before the effects of diarrhea on height became manifest. Height deficits were proportional to diarrheal prevalence. For example, children ill with diarrhea 10% of the time during the first 24 months were 1.5 cm shorter than children who never had diarrhea. In addition, the adverse effects of diarrhea on height varied by age. Diarrhea during the first 6 months of life resulted in long-term height deficits that were likely to be permanent. In contrast, diarrhea after 6 months of age showed transient effects. Study results indicate that diarrhea control, especially during the first 6 months of life, is likely to improve linear growth in Peruvian children.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

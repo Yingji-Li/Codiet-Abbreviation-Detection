@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2260980",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2260980/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "2260980",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Molecular cloning and sequence analysis of cDNA encoding human ferrochelatase. The cDNA encoding human ferrochelatase [EC 4.99.1.1] was isolated from a human placenta cDNA library in bacteriophage lambda gt11 by screening with a radiolabeled fragment of mouse ferrochelatase cDNA. The cDNA had an open reading frame of 1269 base pairs (bp) encoding a protein of 423 amino acid residues (Mr. 47,833) with alternative putative polyadenylation signals in the 3' non-coding regions and poly (A) tails. Amino acid sequencing showed that the mature protein consists of 369 amino acid residues (Mr. 42,158) with a putative leader sequence of 54 amino acid residues. The human enzyme showed an 88% identity to mouse enzyme and 46% to yeast enzyme. Northern blot analysis showed two mRNAs of about 2500 and 1600 bp for ferrochelatase in K562 and HepG2 cells. As full-length cDNA for human ferrochelatase is now available, molecular lesions related to erythropoietic protoporphyria can be characterized.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

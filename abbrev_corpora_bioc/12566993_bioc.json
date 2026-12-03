@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12566993",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12566993/",
+    "dataset": "ALICE",
+    "journal": "Journal of biomedical science",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12566993",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Activation of Th1 immunity is a common immune mechanism for the successful treatment of hepatitis B and C: tetramer assay and therapeutic implications.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 152,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Both chronic hepatitis B and C virus (HBV and HCV) infections respond ineffectively to current antiviral therapies. Recent studies have suggested that treatment outcomes may depend on the development of type 1 T helper (Th1) and Th2 cell responses. Specifically, activation of Th1 immunity may play a major role in successfully treating hepatitis B and C. This model was revisited herein by evaluating immune responses in 36 HBV and 40 HCV patients with or without treatment, in an attempt to find a common immune mechanism for successful treatment. The immune responses in all examined cases were studied by peripheral blood mononuclear cell (PBMC) proliferation and cytokine responses to viral antigens, cytotoxic T lymphocyte (CTL) responses, enzyme-linked immunospot (ELISPOT) assay, and tetramer staining of virus-specific CD8+ T cells. The overall results revealed that all responders among both HBV- and HCV-infected cases displayed significantly higher PBMC proliferation to viral antigens with a predominant Th1 cytokine profile. Furthermore, the Th1-dominant responses were associated with significant enhancement of CTL activities and were correlated with ELISPOT data, while non-responders responded more weakly. During therapy, the numbers of tetramer-staining, virus-specific CD8+ T cells showed greater increases in responders than in non-responders (p = 0.001). The frequencies determined by the tetramer assay were approximately 200-fold higher than data estimated by limiting-dilution analysis. In conclusion, activation of Th1 immunity accompanied by enhancement of CTL activity during therapy is a common immune mechanism for successfully treating hepatitis B and C, and therefore may have important therapeutic implications.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

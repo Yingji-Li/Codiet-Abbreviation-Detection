@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3120205",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3120205/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3120205",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Growth hormone releasing factor in human cerebrospinal fluid.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 62,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Growth hormone releasing factor (GHRF) was determined by radioimmunoassay in cerebrospinal fluid (CSF) from 37 unmedicated healthy volunteers (mean +/- SD = 23.4 +/- 7.2 pg/ml). A second lumbar puncture in 11 of these subjects suggested that the CSF GHRF levels were stable over time. High performance liquid chromatography revealed that the CSF immunoreactivity co-eluted with the 1-44NH2 and 1-4ONH2 forms of GHRF. Measurements of GHRF in sequential CSF aliquots revealed no evidence of a rostro-caudal gradient, an observation that is compatible with the hypothesis that GHRF has a long half-life in CSF. A significant negative correlation with body weight was found in the 37 subjects. Levels of CSF GHRF were determined in 24 lithium-treated euthymic bipolar patients, 13 of whom provided a second CSF sample during the unmedicated state. No group differences or effects of lithium were noted.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

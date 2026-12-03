@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12529700",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12529700/",
+    "dataset": "ALICE",
+    "journal": "European journal of human genetics : EJHG",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12529700",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Haplotype structure and association to Crohn's disease of CARD15 mutations in two ethnically divergent populations.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 116,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Current debate focuses on the relevance of linkage disequilibrium (LD), ethnicity and underlying haplotype structure to the search for genes involved in complex disorders. The recently described association between single nucleotide polymorphisms (SNPs) of the CARD15 (NOD2) gene and Crohn's disease (CD) in populations of north-European descent provides a test case that we have subjected to detailed SNP haplotype based analyses. We examined 23 SNPs spanning 290 kb, including CARD15, in large North-European and Korean samples of patients with Crohn's disease and normal controls. In Europeans we confirmed that the three disease-associated SNPs occur independently but share a common background haplotype. This suggests a common origin and the possibility of an undiscovered more strongly predisposing mutation. Korean CD patients present a phenotype identical to the European patients and have not previously been screened for CARD15. The three disease-associated SNPs were absent and there was no evidence of association between CARD15 and CD. Consequently, the disease-associated mutations in the Europeans, which are rare, have arisen recently (after the Asian-European split). Our results highlight important issues relevant to mapping the genes that predispose to complex disorders. First, although ethnically divergent populations may present identical phenotypes they do not necessarily share the same set of predisposing genes. Second, although single-locus tests of association showed consistent association with markers throughout the gene, pair-wise LD between markers (r(2) and D') yielded very little information about actual disease-association. Third, a population comparative approach allowed refining of the marker set through the examination of shared polymorphisms and common LD-groups. This approach, in conjunction with the examination of the mutational steps in a haplotype network, allows unambiguous identification of the potentially causative mutations.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

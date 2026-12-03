@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12586785",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12586785/",
+    "dataset": "ALICE",
+    "journal": "Endocrinology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12586785",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Growth hormone action on proliferation and differentiation of cerebral cortical cells from fetal rat.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 102,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "To define the role of GH during central nervous system development, we performed studies in cultured rat cerebral cortical cells from 14- (E14) and 17-d-old embryos (E17). The expression of GH receptor, IGF-I receptor, and IGF-I mRNAs was confirmed. In E17, GH increased total cell number (3.9-fold), [(3)H]-thymidine incorporation (3.5-fold), proliferating cell nuclear antigen levels (2.5-fold), and bromodeoxyuridine (BrdU)-positive cells (2.5-fold). GH action on nestin/BrdU-positive cells was increased in E14 cells at 3 d in vitro (80-fold) but not at 7 d in vitro. In E14 cells, GH increased (9.5-fold) beta-tubulin/BrdU cells. In E17 cells, GH induced neuronal differentiation, as indicated by the absence of beta-tubulin/BrdU-positive cells and the 5.9-fold increment of beta-tubulin protein, and increased glial fibrillary acidic protein/BrdU-positive cells (2.5-fold) and glial fibrillary acidic protein expression (4.5-fold). GH-induced proliferation and differentiation was blocked by IGF-I antiserum. GH increased IGF-binding protein-3 (IGFBP-3), IGF-I receptor protein and its phosphorylation. This study shows that GH promotes proliferation of neural precursors, neurogenesis, and gliogenesis during brain development. These responses are mediated by locally produced IGF-I. GH-induced IGFBP-3 may also have a role in these responses. Therefore, GH is able to activate the IGF-I/IGFBP-3 system in these cerebral cells and induce a physiological action of IGF-I.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7358815",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7358815/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7358815",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Hydrophobic chromatography and bioanalysis of some polar pyridine derivatives used as antilipolytic agents.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 108,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The antilipolytic compound 5-fluoro-3-pyridinecarboxylic acid and 5-fluoro-3-hydroxymethylpyridine have been determined quantitatively in plasma (Srel = 5-7% in the concentration range 1-20 microgram/ml) by liquid chromatography on LiChrosorb RP-8 (5 micrometer) with phosphate buffer pH 3-4 as mobile phase, after precipitation of proteins and direct injection of the supernatant. Detection limits were 0.1-0.2 microgram/ml. The chromatographic retention is explained by adsorption of the uncharged compounds on to the support complemented by ion-pair adsorption with buffer components at extreme pH values.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "698819",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/698819/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "698819",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Specific glycine uptake by identified neurons of Aplysia californica. I. Autoradiography.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 90,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The identified giant neurons R3-R14 in the Aplysia parietovisceral ganglion (PVG) have a rapid, Na+-dependent and Hg2+-sensitive uptake system for glycine not found in neighboring neurons. In autoradiographs of PVG incubated in [3H]glycine (glutaraldehyde fix), the cytoplasms of R3-R14 have 3--4 times more silver grains (No./100 sq.micrometer) than other neurons. The glycine uptake system in R3-R14 is selective (alanine, serine, leucine, and proline are taken up equally by all neurons) and is unaffected by reserpine and anisomycin. Neurons R3-R14 contain 2 times less label when ganglia are fixed in formaldehyde than when glutaraldehyde is used as a fixative. Because formaldehyde fixes free amino acids poorly, much of the glycine taken up by R3-R14 is, therefore, not incorporated into protein. In autoradiographs of PVG incubated in [3H]glycine, silver grains are distributed randomly throughout the cytoplasm and nucleus of R3-R14; no association of the grains with the dense core granules characteristic of these neurons7 or other cellular components was found. In contrast, grains in the neurosecretory \"bag cells\" of the PVG were clustered in numerous discrete areas of the cytoplasm (Golgi complex areas) and the nucleus was only sparsely labeled. The existence of a rapid and selective glycine uptake system in R3-R14, together with their high endogenous glycine concentrations17, suggests that glycine may be a neurotransmitter in these neurons.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

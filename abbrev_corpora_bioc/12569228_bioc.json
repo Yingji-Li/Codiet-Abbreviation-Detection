@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12569228",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12569228/",
+    "dataset": "ALICE",
+    "journal": "Medicine and science in sports and exercise",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12569228",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Effect of water polo practice on cytokines, growth mediators, and leukocytes in girls.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 87,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "PURPOSE: The effects of exercise on growth and development are mediated through a complex interaction between the endocrine, immune, and nervous systems. Very little is known about how these systems respond to exercise in children or adolescents. Moreover, there are few studies that have examined growth factors, inflammatory cytokines, and leukocyte responses to \"real-life\" or field exercise solely in girls. Thus, the goal of the present study was to determine the acute exercise-induced alterations in the growth hormone --> insulin-like growth factor-I axis, inflammatory cytokines, and certain aspects of immune function in a group of adolescent girls after a typical water polo practice. METHODS: Ten, healthy, high-school female subjects, 14-16 yr old, performed a single, typical, 1.5-h water polo practice session. Blood was sampled before and after the session. RESULTS: The exercise resulted in an increase in HR (from 82 +/- 2 to 161 +/- 5 beats.min(-1) at 30 min, P < 1.4.10(-6) ), as well as in circulating lactate levels (375 +/- 66%, P < 0.0005). Significant increases where noted in circulating IL-6 (396 +/- 162%, P < 0.005) and IL-1ra (71 +/- 20%, P < 0.015). A substantial increase in the level of IGFBP-1 (1344 +/- 344%, P < 0.001) was also observed. Interestingly, TNF-alpha levels decreased after the exercise (-10.4 +/- 3.8%, P < 0.04) as did insulin (55 +/- 12%, P < 0.005). The exercise led to significant increases in granulocytes, monocytes, and lymphocytes. The exercise significantly influenced adhesion molecules (such as CD62L and CD54), which has not been previously studied in adolescent girls. CONCLUSIONS: These data demonstrate that an intense \"real-life\" exercise bout in adolescent females leads to profound increases in inflammatory cytokines and reductions in anabolic mediators with substantial alterations in white blood cell subpopulations and adhesion molecules. The role of these frequent, almost daily immune and cytokine changes on growth and development have yet to be determined.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8971156",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8971156/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8971156",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Mutations in the arginine-rich protein gene, in lung, breast, and prostate cancers, and in squamous cell carcinoma of the head and neck.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 137,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Arginine-rich protein (ARP) is a highly conserved gene that maps to human chromosomal band 3p21.1. This gene contains an imperfect trinucleotide repeat which encodes a string of arginines. We previously detected a specific mutation (ATG50-->AGG) within this region of the gene in 10 of 21 sporadic renal cell carcinomas. Here, we report the detection of the same mutation in 5 of 21 squamous cell carcinomas of the head and neck, 1 of 2 small cell lung cancer cell lines, 6 of 18 non-small cell lung carcinomas, 9 of 22 breast tumors, and 5 of 13 prostate tumors. This mutation was seen in several early stage tumors and may thus be an early event in tumorigenesis. We also detected a mutation at codon 53 of this gene in both primary and metastatic tumors from one patient. Other nucleotide changes were observed in a few PCR subclones, but their frequency was the same in both tumor and control samples, suggesting that many of these changes were PCR or subcloning artifacts rather than mutations in the tumor cells themselves.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

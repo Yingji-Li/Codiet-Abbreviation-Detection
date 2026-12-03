@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2421949",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2421949/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2421949",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Determination in human cerebrospinal fluid of glial fibrillary acidic protein, S-100 and myelin basic protein as indices of non-specific or specific central nervous tissue pathology.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 183,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The nervous system specific proteins glial fibrillary acidic protein (GFAp), S-100 and myelin basic protein (MBP) were determined in 535 human cerebrospinal fluid (CSF) samples. The level of all three proteins was increased in CSF of patients with nonselective destructive central nervous tissue disease such as encephalitis, cerebrovascular disease or tumoural compression. The increases in GFAp were more constant, making it a better marker of CNS pathology. Increases in MBP in CSF of patients with acute demyelinating disease were confirmed. S-100 did not seem to give more information as GFAp. Isolated increases of GFAp could be demonstrated in patients with dementia (Alzheimer type or multi-infarct dementia) or syringomyelia. Since CNS of these patients is very rich in fibrillary astrocytes, containing large amounts of GFAp, it is suggested that GFAp is to be considered as a specific marker of fibrillary gliosis in CSF and can be used as a diagnostic tool in dementia and syringomyelia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

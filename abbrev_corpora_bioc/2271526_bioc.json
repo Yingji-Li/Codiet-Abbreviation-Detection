@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2271526",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2271526/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2271526",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Inhibition of recA protein promoted ATP hydrolysis. 2. Longitudinal assembly and disassembly of recA protein filaments mediated by ATP and ADP.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 144,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "There are at least two major conformations of recA nucleoprotein filaments formed on poly-(deoxythymidylic acid) [poly(dT)], one stabilized by ATP [or adenosine 5'-O-(3-thiotriphosphate) (ATP gamma S)] and one stabilized by ADP. Assembly of filaments in the ATP conformation is much faster than assembly in the ADP conformation. A third conformation may be present in the absence of nucleotides. The ATP and ADP conformations are mutually exclusive. When a mixture of ATP and ADP is present, recA protein binding is a function of the ADP/ATP ratio. Complete dissociation is observed when the ratio becomes 1.0-1.5. When a mixture of ATP and ADP is present at the beginning of a reaction, a transient phase lasting several minutes is observed in which the system approaches the state characteristic of the new ADP/ATP ratio. This phase is manifested by a lag in ATP hydrolysis when ATP is added to preformed ADP filaments, and by a burst in ATP hydrolysis in all other cases. More than 15 ATPs are hydrolyzed per bound recA monomer during the burst phase. The transient phase reflects an end-dependent disassembly process propagated longitudinally through the filament, rather than a slow conformation change in individual recA monomers or a slow exchange of one nucleotide for the other. The hysteresis exhibited by the system provides a number of insights relevant to the mechanism of recA-mediated DNA strand exchange.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

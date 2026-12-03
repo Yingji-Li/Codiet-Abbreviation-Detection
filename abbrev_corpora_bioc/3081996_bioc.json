@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3081996",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3081996/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3081996",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Aspirin does not inhibit human megakaryocyte thromboxane synthesis in vivo.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 76,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cyclooxygenase activity in human platelets reappears after ingestion of aspirin as a function of the platelet production rate. In different studies the activity reappeared without delay or with an interval of at least 48 h after stopping the drug. Because inhibition of megakaryocyte cyclooxygenase is the sole likely explanation for a delay we determined thromboxane B2 in human megakaryocytes obtained under local anaesthesia. We found that aspirin does not inhibit human megakaryocytes in vivo but does so in vitro. Therefore, it does not seem likely that there is actually a delay in platelet cyclooxygenase resurgence after aspirin intake. In order to suppress platelet cyclooxygenase constantly, aspirin should be given once or twice a day and not once or twice a week.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

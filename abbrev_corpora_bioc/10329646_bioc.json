@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10329646",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10329646/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10329646",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Nod1, an Apaf-1-like activator of caspase-9 and nuclear factor-kappaB. Ced-4 and Apaf-1 belong to a major class of apoptosis regulators that contain caspase-recruitment (CARD) and nucleotide-binding oligomerization domains. Nod1, a protein with an NH2-terminal CARD-linked to a nucleotide-binding domain and a COOH-terminal segment with multiple leucine-rich repeats, was identified. Nod-1 was found to bind to multiple caspases with long prodomains, but specifically activated caspase-9 and promoted caspase-9-induced apoptosis. As reported for Apaf-1, Nod1 required both the CARD and P-loop for function. Unlike Apaf-1, Nod1 induced activation of nuclear factor-kappa-B (NF-kappaB) and bound RICK, a CARD-containing kinase that also induces NF-kappaB activation. Nod1 mutants inhibited NF-kappaB activity induced by RICK, but not that resulting from tumor necrosis factor-alpha stimulation. Thus, Nod1 is a leucine-rich repeat-containing Apaf-1-like molecule that can regulate both apoptosis and NF-kappaB activation pathways.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

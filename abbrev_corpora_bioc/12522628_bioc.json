@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12522628",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12522628/",
+    "dataset": "ALICE",
+    "journal": "European radiology",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12522628",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Acute appendicitis in a premature baby.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 40,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A case of acute appendicitis in a premature baby in whom diagnosis was suggested on plain films of the abdomen is presented. In this baby air in a hollow viscus suspected of being an enlarged appendix was the clue to diagnosis. The diagnostic dilemma of this rare and life-threatening condition in premature babies and newborns is underlined. The relevance of different imaging modalities and of different findings in this age group is discussed. Awareness of this rare condition and possible differential diagnosis in newborns and premature babies is stressed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

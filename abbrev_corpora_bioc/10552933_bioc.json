@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10552933",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10552933/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10552933",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning, characterization, and chromosome mapping of RPS6KC1, a novel putative member of the ribosome protein S6 kinase family, to chromosome 12q12-q13.1. A novel cDNA encoding a putative Ser/Thr protein kinase was isolated from a human skeletal muscle cDNA library. It contains an open reading frame that extends from nt 104 to 1510 and codes for a protein of 469 amino acids. A catalytic domain containing the conserved residues of the Ser/Thr protein kinase, especially human ribosome protein S6 kinase (RSK), was found to be located in the C-terminal end of the deduced protein. The gene was mapped to human chromosome 12q12-q13.1 by fluorescence in situ hybridization, and this result was confirmed with the Radiation Hybrid GB4 panel. Northern hybridization showed that the novel gene is expressed in all 16 human tissues tested with especially strong expression in testis, skeletal muscle, and brain, whereas weak expression was detected in kidney, thymus, small intestine, liver, lung, heart, and colon.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10413680",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10413680/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10413680",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "mAKAP: an A-kinase anchoring protein targeted to the nuclear membrane of differentiated myocytes. The compartmentalization of second messenger-activated protein kinases contributes to the fidelity of hormone-mediated signal transduction events. For example, the cAMP-dependent protein kinase is tethered at specific intracellular locations through association with A-kinase anchoring proteins (AKAPs). We now report the cloning of mAKAP, an anchoring protein found predominantly in heart, skeletal muscle and brain, and whose expression is induced in neonatal ventriculocytes by treatment with hypertrophic stimuli. mAKAP is targeted to the nuclear membrane of differentiated myocytes. Analysis of mAKAP-green fluorescent protein (GFP) fusion constructs revealed that nuclear membrane targeting is conferred by two regions of the protein, between residues 772-915 and 915-1065, which contain spectrin-like repeat sequences. Heterologous expression of the mAKAP targeting sequences displaced the endogenous anchoring protein from the nuclear membrane, demonstrating that mAKAP targeting is saturable. Collectively, these data suggest that a domain containing spectrin-like repeats mediates targeting of the anchoring protein mAKAP and the cAMP-dependent protein kinase holoenzyme to the nuclear membrane in response to differentiation signals.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

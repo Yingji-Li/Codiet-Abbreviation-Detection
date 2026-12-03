@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10075919",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10075919/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10075919",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Crystal structure of a heparin- and integrin-binding segment of human fibronectin. The crystal structure of human fibronectin (FN) type III repeats 12-14 reveals the primary heparin-binding site, a clump of positively charged residues in FN13, and a putative minor site approximately 60 A away in FN14. The IDAPS motif implicated in integrin alpha4beta1 binding is at the FN13-14 junction, rendering the critical Asp184 inaccessible to integrin. Asp184 clamps the BC loop of FN14, whose sequence (PRARI) is reminiscent of the synergy sequence (PHSRN) of FN9. Mutagenesis studies prompted by this observation reveal that both arginines of the PRARI sequence are important for alpha4beta1 binding to FN12-14. The PRARI motif may represent a new class of integrin-binding sites. The spatial organization of the binding sites suggests that heparin and integrin may bind in concert.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

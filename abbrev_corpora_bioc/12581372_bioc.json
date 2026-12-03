@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12581372",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12581372/",
+    "dataset": "ALICE",
+    "journal": "Letters in applied microbiology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12581372",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Digoxigenin-labelled peptide nucleic acid to detect lactobacilli PCR amplicons immobilized on membranes from denaturing gradient gel electrophoresis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 150,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "AIMS: To develop a digoxigenin (DIG)-labeled peptide nucleic acid (PNA) probe for the detection of Lactobacillus-related genera amongst eubacterial amplicons obtained from vaginal samples using denaturing gradient gel electrophoresis (DGGE) blots. METHODS AND RESULTS: Part of the 16S rRNA gene sequence was used as a target for the PNA probe. After confirming probe specificity using chromosomal DNA from species and isolates that have been detected in the urogenital tract, it was successfully used to detect lactobacilli amplicons generated using eubacterial-specific 16S rRNA gene-targeted primers from vaginal tract samples immobilized on membranes from DGGE. CONCLUSIONS: The Lactobacillus-specific PNA probe could distinguish between DNA fragments from lactobacilli in a DGGE gel from other bacterial species, including those that migrated to a similar position. SIGNIFICANCE AND IMPACT OF THE STUDY: The use of the DIG-labelled PNA probe on blots of eubacterial PCR products from DGGE gels can be used to specifically detect lactobacilli in complex vaginal samples.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

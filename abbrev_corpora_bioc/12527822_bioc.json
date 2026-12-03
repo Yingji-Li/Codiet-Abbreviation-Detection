@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12527822",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12527822/",
+    "dataset": "ALICE",
+    "journal": "Journal francais d'ophtalmologie",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12527822",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Episcleral Miragel buckling elements removal. A clinical case-series].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 72,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "INTRODUCTION: Due to a long-term alteration in their chemical composition, resulting in excessive swelling, Miragel scleral buckles are now commonly removed. The aim of this study was to determine the characteristics and the outcome of patients needing Miragel buckling removal. METHODS: Retrospective analysis between 1997 and 1999 of the charts of patients successfully treated for retinal detachment and in whom a Miragelepiscleral buckle was removed after surgery with a minimal follow-up of 6 months after removal. RESULTS: The study group consisted of 24 eyes of 13 women and 11 men. Their mean age at removal was 47.1+/-18.4 years. The removed buckle was encircling in nine cases (37.5%), circumferential (<180 degrees ) in 11 cases (45.8%) and radial in four cases (16.7%). An exposed buckle was observed in two cases (8.3%). Reasons for removal were excessive swelling of the buckle inducing ocular motility disturbance in 23 cases and infection of an extruded buckle in only one case. The mean time between implantation and removal was 91.9+/-28.7 months (range 20-120). One case of scleral perforation during removal and one case of retinal redetachment were observed. Three cases of persistent ocular motility disturbance after removal were also noted. CONCLUSION: Late swelling of the buckle was the main reason for removal. Patients undergoing Miragel buckling removal should be informed of scleral perforation during removal, retinal redetachment and persistence of ocular motility disturbance as possible complications.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12530626",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12530626/",
+    "dataset": "ALICE",
+    "journal": "Endocrine research",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12530626",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The human MC2-R gene expression: different aspects of its control.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 67,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Expression of the adrenocorticotropin receptor (MC2-R) is restricted to adrenocortical cells and is up-regulated by both adrenocorticotropin and angiotensin II through the activation of protein kinase A and protein kinase C pathways, respectively. After cloning of the promoter region of the human MC2-R gene (hMC2-R), we have shown that cyclic AMP-induced regulation of transcriptional activity of the gene is achieved through two SF1 binding elements located in the proximal promoter. On the other hand, regulation by angiotensin II partly involved two AP1 binding sites. Using different primary cell cultures, we have also been able to delineate a region inside the promoter which is responsible for part of the tissue-specific expression of the gene.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

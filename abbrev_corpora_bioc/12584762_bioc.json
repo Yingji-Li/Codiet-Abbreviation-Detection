@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12584762",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12584762/",
+    "dataset": "ALICE",
+    "journal": "Biotechnology and bioengineering",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12584762",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Compression of biocompatible liquid-filled HSA-alginate capsules: determination of the membrane mechanical properties.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 119,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Compression experiments between two parallel plates are performed on a series of biocompatible HSA-alginate capsules with two different membrane thicknesses. The capsule geometry and size as well as the average membrane thickness are first measured. The compression set-up is fitted with a sensitive force transducer that allows measurement of the compression force as a function of plate separation. The response of the capsule is analyzed by assuming different constitutive models for the membrane, where the shear and surface dilatation effects are accounted. An apparent area dilatation modulus is then computed for different values of the plate separation and required to remain constant as the capsule deformation increases. This allows identification of plausible constitutive laws for the membrane material.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

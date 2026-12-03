@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3259715",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3259715/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3259715",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "An analysis of morphological, cytochemical, immunological and clinical features of adult T cell acute lymphoblastic leukemia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 126,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Morphological, cytochemical, immunological and clinical features of 19 adult patients with T cell acute lymphoblastic leukemia (T-ALL) were investigated at the time of diagnosis and were compared with those of 34 adult patients affected by B cell acute lymphoblastic leukemia (B-ALL). Immunophenotypic studies employing a wide panel of monoclonal antibodies (mAbs) revealed a heterogeneous pattern of antigen expression in the five T-ALL groups that were identified on the basis of blast T cell differentiation levels. PAS (periodic acid Schiff) negativity and focal AP (acid phosphatase) positivity, as well as white blood cell count and serum lactic dehydrogenase levels, were significantly related to T-ALL when compared with B-ALL. On the contrary, no statistically significant difference was demonstrated in the clinical outcome.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

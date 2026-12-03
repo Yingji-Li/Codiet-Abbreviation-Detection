@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12558779",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12558779/",
+    "dataset": "ALICE",
+    "journal": "Haemophilia : the official journal of the World Federation of Hemophilia",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12558779",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "An evaluation of the stability of factor VIII inhibitors in plasma and plasma dried on filter paper discs stored at room temperature.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 134,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The transportation of plasma specimens to specialized haemophilia centre laboratories for anti-factor VIII inhibitor titre determination is often necessary. The routine method of transporting frozen specimens on dry ice is limited by its cost and need for special handling. The present study was undertaken to evaluate the effect of storing specimens at room temperature on the FVIII inhibitor titre determinations using the Bethesda assay. Specimens stored both in liquid phase as well as adsorbed onto filter paper discs were studied. The results of the present study demonstrate that plasma specimens stored for up to 2 weeks at room temperature, either in liquid phase or adsorbed onto filter paper, yield equivalent measures of FVIII inhibitor titres using the Bethesda assay to plasma specimens stored frozen at -70 degrees C. Plasma specimens dried on filter paper discs and stored at room temperature offers a reliable, more practical and less expensive alternative to frozen plasma as a means of transport to specialized referral laboratories for analysis of anti-FVIII titres.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

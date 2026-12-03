@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9010888",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9010888/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9010888",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Pharmaceutical care in The Netherlands. History, definition and projects.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 74,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The evolving concept of Pharmaceutical Care knows different interpretations in different countries. In the Netherlands community pharmacists already perform several functions which may be part of the Pharmaceutical Care concept. The Dutch concept of Pharmaceutical Care is tested in the TOM and OMA-projects. Patients recognise the educational, aspects of Pharmaceutical Care and in general are content about the provision thereof.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9740743",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9740743/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9740743",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Distributed parallel processing for multidimensional maximum entropy reconstruction.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 85,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We have developed a two-dimensional maximum entropy spectrum reconstruction program designed to run in parallel on workstation clusters. Test reconstructions of planes extracted from a three-dimensional NMR data set indicate that the parallel speedup is nearly equal to the number of processors provided that the individual processors have comparable performance and that there are at least as many planes as processors. The program also works well in a typical laboratory setting consisting of heterogeneous workstations.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

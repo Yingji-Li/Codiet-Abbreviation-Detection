@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7540594",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7540594/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7540594",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Bone marrow stroma-dependent modulation of CD45R isoform expression on Abelson virus transformed pre-B cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 110,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The CD45 glycoprotein family exhibits cell-lineage-associated structural heterogeneity which is due, in part, to alternative pre-mRNA splicing. The Abelson murine leukemia (A-MuLV) preferentially transforms immature B cells that express a B-cell-specific high molecular weight CD45 isoform, called B220. However, we observed that A-MuLV-transformed cell lines are often B220- while maintaining high levels of \"pan\" CD45 expression. In vitro transformation of murine bone marrow revealed that the stromal microenvironment over which A-MuLV-transformed lymphoblasts are grown affected the B220 phenotype of the pre-B cells. Over a period of a few weeks, B220+ populations grown over a clonal stromal cell line gradually became B220-. However, the transition from a B220+ to B220- phenotype was dependent on the lot of fetal calf serum used. In contrast, cells grown over a heterogeneous bone marrow stroma maintained B220+ expression for long periods of time. The appearance of B220- cells in clonal B220+ populations indicated that the change in phenotype resulted in part from modulation of B220 expression. B220- B-cell lines did not express the high molecular weight CD45 RNA species indicating that the B220- phenotype was due to alternative pre-mRNA splicing. Finally, the shift from B220+ to B220- was not accompanied by changes in the stage of development of the cultures. These observations demonstrate that expression of B220 is not required for the continued proliferation of Abelson-transformed pre-B cells and is regulated by unknown environmental factors.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

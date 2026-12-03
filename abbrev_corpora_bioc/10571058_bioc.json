@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10571058",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10571058/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10571058",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification of proteins that interact with NF-YA. We used the yeast two-hybrid system to show that the serum response factor (SRF) and zinc-fingers and homeobox 1 (ZHXI) proteins interact with the A subunit of nuclear factor-Y (NF-YA). GST pulldown assays revealed that both proteins interact specifically with NF-YA in vitro. Amino acids located between 272 and 564, a region that contains two homeodomains, are required for the interaction of ZHX1 with NF-YA. Two different domains of NF-YA, a glutamine-rich region and a serine/threonine-rich region, are necessary for the interactions with ZHX1 and SRF, respectively.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

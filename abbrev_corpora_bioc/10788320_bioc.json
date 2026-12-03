@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10788320",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10788320/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10788320",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The human homologue of the yeast splicing factor prp6p contains multiple TPR elements and is stably associated with the U5 snRNP via protein-protein interactions. An essential step of pre-mRNA spliceosome assembly is the interaction between the snRNPs U4/U6 and U5, to form the [U4/U6.U5] tri-snRNP. While the tri-snRNP protein Prp6p appears to play an important role for tri-snRNP formation in yeast, little is known about the interactions that connect the two snRNP particles in human tri-snRNPs. Here, we describe the molecular characterisation of a 102kD protein form HeLa tri-snRNPs. The 102kD protein exhibits a significant degree of overall homology with the yeast Prp6p, including the conservation of multiple tetratrico peptide repeats (TPR), making this the likely functional homologue of Prp6p. However, while the yeast Prp6p is considered to be a U4/U6-specific protein, the human 102kD protein was found to be tightly associated with purified 20 S U5 snRNPs. This association appears to be primarily due to protein-protein interactions. Interestingly, antibodies directed against the C-terminal TPR elements of the 102kD protein specifically and exclusively immunoprecipitate free U5 snRNPs, but not [U4/U6.U5] tri-snRNPs, from HeLa nuclear extract, suggesting that the C-terminal region of the 102kD protein is covered by U4/U6 or tri-snRNP-specific proteins. Since proteins containing TPR elements are typically involved in multiple protein-protein interactions, we suggest that the 102kD protein interacts within the tri-snRNP with both the U5 and U4/U6 snRNPs, thus bridging the two particles. Consistent with this idea, we show that in vitro translated U5-102kD protein binds to purified 13S U4/U6 snRNPs, which contain, in addition to the Sm proteins, all known U4/U6-specific proteins.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

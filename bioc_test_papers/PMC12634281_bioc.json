@@ -1,0 +1,1903 @@
+{
+  "source": "Auto-CORPus (XML)",
+  "date": "20261102",
+  "key": "autocorpus_fulltext.key",
+  "infons": {
+    "pmcid": "PMC12634281",
+    "pmid": "41197401",
+    "doi": "10.1016/j.ebiom.2025.106005",
+    "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12634281/",
+    "journal": "eBioMedicine",
+    "pub_type": "Articles",
+    "year": "2025",
+    "license": "This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/)."
+  },
+  "documents": [
+    {
+      "id": "PMC12634281",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Accelerated biological aging and its hallmarks in DNA methylation drive the association between unhealthy lifestyles and the onset of colorectal cancer",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 152,
+          "infons": {
+            "section_title_1": "Keywords",
+            "iao_name_1": "keywords section",
+            "iao_id_1": "IAO:0000630"
+          },
+          "text": "Biological aging; Unhealthy lifestyles; Colorectal cancer; DNA methylation; Mediation effect",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 245,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Background",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Biological aging is thought to be associated with colorectal cancer (CRC), however, the mechanisms underlying are not fully understood. This study aimed to elucidate how biological aging contributes to the onset of CRC.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 465,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Methods",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We first performed a longitudinal cohort study (5448 incident CRC and 317,192 controls) to evaluate the relationships between biological aging (i.e., leukocyte telomere length, PhenoAge, Klemera-Doubal, homeostatic dysregulation [HD] score, frailty) and CRC, and assessed how it contributes to the association of modifiable risk factors with CRC using Cox regression models. Then, we performed Mendelian randomization (MR) studies to evaluate the relationship of biological aging with CRC risk from the epigenetic perspective (epigenetic aging clocks). Finally, a three-step MR analysis between aging-related DNA methylation (DNAm), gene expression, and CRC followed by colocalization analysis was performed to elucidate the CpGs/genes and possible pathways underlying aging and CRC.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 1249,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Findings",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In the longitudinal cohort study, we found PhenoAge acceleration and HD score associated with increased CRC risk, and these associations were stronger for early-onset CRC (HR [95% CI]: 1.29 [1.07â1.55] for PhenoAge acceleration and 1.35 [1.08â1.69] for HD score) than late-onset CRC (HR [95% CI]: 1.06 [1.03â1.09] for PhenoAge acceleration and 1.05 [1.02â1.08] for HD score) (Pheterogeneity<0.05). Accelerated biological aging partly mediated the adverse effect of unhealthy lifestyle and its components on CRC, with proportions of mediation ranging from 0.18% to 27.00%. In the epigenetic MR, genetically determined DNAm GrimAge was positively associated with CRC risk. Altered methylation at 15 aging-related CpGs was associated with CRC and was prioritized with high colocalization evidence. Four mapped genes (TNF, BICC1, NCF2, DIP2B) were significantly associated with CRC. The lower expression of TNF, NCF2, and DIP2B mediated the adverse effect of the methylation at cg04425624 and cg03037030 (TNF), cg09076123 (NCF2), and cg05512157 (DIP2B) on CRC, respectively, and higher expression of BICC1 mediated the adverse effect of the methylation at 4 CpGs (cg08353444, cg23963517, cg06424110, cg09578524) on CRC.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 2465,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Interpretation",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This study found that accelerated biological aging was associated with a higher risk of CRC and implied potential intervention opportunities by adherence to healthy lifestyles. Aging-related DNAm and altered gene expression might contribute to this biological association, which yielded insights into the etiology and potential therapeutic targets of CRC.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 2821,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Funding",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The National Nature Science Foundation of China, Zhejiang Provincial Clinical Research Center for CANCER, and the National Institutes of Health.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 2966,
+          "infons": {
+            "section_title_1": "Research in context",
+            "section_title_2": "Evidence before this study",
+            "iao_name_1": "highlights section",
+            "iao_id_1": "IAO:CUIless"
+          },
+          "text": "We searched PubMed to find studies examining the relationship of biological aging with colorectal cancer (CRC) by using terms â(colorectal cancer) AND ((biological aging) OR (leukocyte telomere length) OR (frailty) OR (PhenoAge) OR (homeostatic dysregulation) OR (Klemera-Doubal method biological age) OR (epigenetic clock))â. Emerging evidence has shown that biological aging is linked to CRC risk. However, the mechanisms underlying the association between biological aging and CRC and potential intervention measures are not fully understood.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 3512,
+          "infons": {
+            "section_title_1": "Research in context",
+            "section_title_2": "Added value of this study",
+            "iao_name_1": "highlights section",
+            "iao_id_1": "IAO:CUIless"
+          },
+          "text": "Using a comprehensive analysis strategy, we provided multidimensional evidence for the positive association of biological aging with the risk of CRC and its subgroups, especially extending the association evidence for early-onset CRC. This study uncovered that accelerated biological aging mediated the adverse effect of unhealthy lifestyle and its components (smoking, alcohol drinking, unhealthy diet, inadequate physical activity) on CRC. Furthermore, our findings highlighted that modified DNA methylation at aging-related CpGs and altered gene (i.e., TNF , BICC1 , DIP2B , NCF2 ) expression patterns contributed to this biological association.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 4161,
+          "infons": {
+            "section_title_1": "Research in context",
+            "section_title_2": "Implications of all the available evidence",
+            "iao_name_1": "highlights section",
+            "iao_id_1": "IAO:CUIless"
+          },
+          "text": "Adherence to a healthy lifestyle could be a promising interventional measure to delay biological aging and subsequently mitigate the risk of CRC. The adverse association between biological aging and CRC might be underpinned by modified DNA methylation at aging-related CpGs and altered gene expression patterns, which provided insights into the etiological pathways of biological aging in the development of CRC and potential targets for CRC treatment.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 4614,
+          "infons": {
+            "section_title_1": "Added value of this study",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "Using a comprehensive analysis strategy, we provided multidimensional evidence for the positive association of biological aging with the risk of CRC and its subgroups, especially extending the association evidence for early-onset CRC. This study uncovered that accelerated biological aging mediated the adverse effect of unhealthy lifestyle and its components (smoking, alcohol drinking, unhealthy diet, inadequate physical activity) on CRC. Furthermore, our findings highlighted that modified DNA methylation at aging-related CpGs and altered gene (i.e., TNF, BICC1, DIP2B, NCF2) expression patterns contributed to this biological association.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 5259,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Colorectal cancer (CRC) was the third most common malignancy and the second leading cause of cancer mortality worldwide in 2022, with more than 1.9 million incidence cases and 0.9 million deaths.1 The risk of developing CRC increases dramatically with age, and aging is thought to be one of the primary risk factors for CRC.2 Yet, CRC risk varies substantially between individuals, even within the same chronological age group, and the incidence of early-onset CRC (EOCRC) (diagnosed before 50 years of age) has gradually increased in recent years,3 which may reflect heterogeneity in underlying chronological aging.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 5876,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Recently, biological aging, defined as an increased state of cellular vulnerability and measured from biological and physiological factors, has been proposed and used as a better tool to understand and predict disease than chronological aging.4,5 Several common measurements of biological aging include individual biomarkers, such as telomere length,6 algorithms that integrate information across epigenetic, other omics, or clinical biomarkers, such as PhenoAge algorithms, Klemera-Doubal method biological age (KDM-BA), and homeostatic dysregulation (HD) score,7, 8, 9, 10 as well as clinical assessments, such as frailty.11 Emerging evidence has shown that biological aging is associated with increased CRC risk.12, 13, 14, 15, 16 However, the underlying mechanisms of biological aging on CRC development are not fully understood.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 6710,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Epigenetic modifications such as DNA methylation (DNAm) are thought to be the most accurate molecular readouts of biological aging,17,18 and previous research has revealed alterations in DNAm to be closely related to the development of CRC.19,20 A deep investigation of the relationship between biological aging, its fingerprints in blood DNAm and CRC may increase our understanding of the potential molecular pathways that underpin these associations. Additionally, biological aging and the development of CRC have been found to be strongly influenced by modifiable risk factors, such as diet, physical activity, alcohol drinking, and smoking.17,18,21 Elucidating how biological aging contributes to the association between these modifiable risk factors and CRC risk may represent intervention opportunities, especially since current knowledge regarding the relationship between modifiable risk factors, biological aging and CRC is still limited.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 7658,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Here, we first utilized a longitudinal study design to evaluate the association between biological aging, modifiable risk factors (i.e., diet, physical activity, smoking, and alcohol drinking, as well as a lifestyle index of these factors combined), and the incidence of CRC and its diagnosis age-based or anatomical subgroups (i.e., EOCRC, late-onset CRC [LOCRC, diagnosed â¥50 years of age], colon cancer [proximal, distal], rectum cancer). We then assessed how biological aging contributes to the association between modifiable risk factors and CRC. In addition, we evaluated the relationship of biological aging with CRC risk from an epigenetic perspective (i.e., epigenetic aging clocks) by employing Mendelian randomization (MR) analysis. Finally, a three-step MR analysis and colocalization analysis were performed between aging-related DNAm (i.e., CpG sites), gene expression, and CRC to identify the key CpGs sites, genes and possible molecular pathways underlying aging and CRC, which may represent potential therapeutic targets.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 8697,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Ethics",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "In this study, the individual-level data were from the UK Biobank (UKBB), which has received approval from the North West Multicenter Research Ethical Committee (11/NW/0382). Written informed consent was obtained from all participants.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 8933,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Statistics",
+            "section_title_3": "Population-based longitudinal cohort study",
+            "section_title_4": "Study population",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "The UKBB is a prospective research cohort that recruited more than 500,000 participants from 22 centers in the United Kingdom from 2006 to 2010. Detailed information on the UKBB study has been described elsewhere.22 After excluding participants with incomplete information for evaluating biological aging, non-white participants, and with cancer at recruitment, a total of 322,640 individuals (5448 incident CRC cases and 317,192 controls) aged 38â73 years remained, including 78 EOCRC, 5370 LOCRC, 3678 colon cancer (2158 proximal colon cancer, 1843 distal colon cancer), and 1770 rectal cancer incident cases, respectively (Supplementary Figure 1). An overview of the study design is shown in Fig. 1.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 9636,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Statistics",
+            "section_title_3": "Population-based longitudinal cohort study",
+            "section_title_4": "Assessment of biological aging based on clinical indicators or biomarkers",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "To quantify biological aging, we employed a number of multidimensional indicators including: individual biomarker-based leukocyte telomere length (LTL),23 clinical indicators and biomarkers-based PhenoAge acceleration,9 KDM-BA acceleration8 and HD score,10 and clinical assessment-based frailty phenotype (FP).11 We calculated these biological aging indicators using well-established methods and formulas based on individual-level data of clinical assessments and biomarkers measured by UKBB.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 10129,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Statistics",
+            "section_title_3": "Population-based longitudinal cohort study",
+            "section_title_4": "Assessment of biological aging based on clinical indicators or biomarkers",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "Specifically, in UKBB, LTL was assessed by quantitative polymerase chain reaction technique and was quantified as a ratio of telomere repeats copy number to single gene copy number, and it was then loge-transformed and z-standardized. The specific details have been reported elsewhere.23 We calculated PhenoAge using chronological age and 9 blood chemistries, including alkaline phosphatase, albumin, C-reactive protein, creatinine, glucose, mean cell volume, red cell distribution width, white blood cell count, and lymphocyte proportion, with aging-related mortality as the output variable in training.9 KDM-BA was calculated from systolic blood pressure, forced expiratory volume in 1 s, and 7 blood chemistry parameters (i.e., alkaline phosphatase, albumin, blood urea nitrogen, C-reactive protein, creatinine, glycated hemoglobin, and total cholesterol), using chronological age as the output variable in training.8 HD score utilizes the Mahalanobis distance10 to assess how unusual an overall profile of biomarkers (i.e., albumin, alkaline phosphatase, C-reactive protein, total cholesterol, creatinine, glycated hemoglobin, systolic blood pressure, blood urea nitrogen, uric acid, lymphocyte percent, mean cell volume, white blood cell count) (Supplementary Methods) is for a given participant compared to a reference population, using the NHANES III nonpregnant participants aged 20â30 years as reference samples. It reflects the deviation of the person's physiology from the relatively young and healthy reference sample, implying the degree of multi-system physiological dysregulation that is a key biological mechanism of aging.7 The natural logarithm transformation was utilized to approximate normality. To quantify the deviation between biological age and chronological age, PhenoAge acceleration and KDM-BA acceleration were defined as the residual values calculated by regressing PhenoAge and KDM-BA values on chronological ages at the time of biomarker measurement, respectively.24 Residuals were not estimated for HD score because it was not an age measure.15 The R package âBioAgeâ25 was employed to calculate these indices of biological aging. Details of the measurements for biological aging are shown in Supplementary Methods and Supplementary Table 1. Frailty was measured using FP,11 which was evaluated using 5 criteria (i.e., grip strength, exhaustion, weight loss, physical activity, walking speed) (Supplementary Table 2).26 The FP score ranged from 0 to 5, with a higher score indicating more severe frailty. Participants were categorized into three groups (non-frail: FP score = 0, pre-frail: FP scoreâ¥1 to â¤2, and frail: FP scoreâ¥3), based on previously conducted studies.11,26",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 12838,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Statistics",
+            "section_title_3": "Population-based longitudinal cohort study",
+            "section_title_4": "Assessment of modifiable risk factors",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "Diet (healthy; unhealthy), smoking status (current smoker; non-current smoker: never/former smoker), alcohol consumption status (heavy drinker: â¥14 g/d for female and â¥28 g/d for male; non-drinker/moderate drinker: <14 g/d for female and <28 g/d for male) based on the American Cancer Society guidelines for Cancer Prevention,27 and physical activity (adequate physical activity; inadequate physical activity) were collected in the UKBB. These factors were determined by participants answering a questionnaire at baseline. We further constructed a behavior-based lifestyle index by summing the number of healthy lifestyle factors (i.e., non-current smoker, non-drinker/moderate drinker, healthy diet, and adequate physical activity) to capture overall lifestyle habits/behaviors.28 The lifestyle index ranged from 0 to 4, with higher values indicating more adherence to healthy lifestyle practices. We subsequently categorized the lifestyle index into current healthy lifestyle (3â4 scores) and unhealthy lifestyle (0â2 scores). A detailed description of the construction criteria of these factors is shown in Supplementary Table 3.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 13971,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Statistics",
+            "section_title_3": "Population-based longitudinal cohort study",
+            "section_title_4": "Definition of outcome",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "The primary outcome was CRC diagnosis, which was defined as malignant neoplasms of the colon and rectum and coded using the International Classification of Diseases (ICD, ICD-9: 154.0, 154.1, 153; or ICD-10: C18âC20) in the UKBB by linkage to hospital data and cancer registry. We further defined individuals who were diagnosed with CRC before 50 years of age as EOCRC, and individuals who were diagnosed with CRC at 50 years old and more as late-onset CRC (LOCRC). The date of enrolment in the UKBB was considered as the start of the follow-up period, and follow-up was censored at the date of incident CRC, death, or date of final registry update (October 31, 2022), whichever came first.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 14662,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Statistics",
+            "section_title_3": "Population-based longitudinal cohort study",
+            "section_title_4": "Evaluation of the association between biological aging and onset of CRC",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "The baseline characteristics of participants were described as median (Q1-Q3) for continuous variables and number (percentage) for categorical variables, and the Wilcoxon rank sum test or Pearson's Chi-squared test was used to compare the difference between incident CRC cases and individuals without CRC.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 14968,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Statistics",
+            "section_title_3": "Population-based longitudinal cohort study",
+            "section_title_4": "Evaluation of the association between biological aging and onset of CRC",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "Correlation between biological aging and chronological age was evaluated by Pearson correlation analysis. Spearman correlation analysis was also performed to check the robustness of the results. In the longitudinal analyses of the association between biological aging and CRC risk, Cox proportional hazards (CPH) models were used to estimate hazard ratios (HRs) and 95% confidence intervals (95% CIs), with follow-up time as the time scale. Sample size for CPH model was calculated by using âpowerSurvEpiâ package.29 Refer to the previous publications (e.g., HR of PhenoAge on CRC = 1.09),15 the minimum sample size required was 75,325 (1272 CRC cases) to obtain a statistical power of 0.8 (alpha = 0.05, two-sided test). PH assumption was assessed by examining Schoenfeld residuals. The model was adjusted for age at recruitment, sex, education, smoking status, alcohol consumption, diet, physical activity, Townsend deprivation index (TDI), household income, body mass index (BMI), diabetes, hypertension and coronary artery disease (CVD). The definitions of these covariates are presented in Supplementary Table 4. For missing covariates, categorical variables were replaced with missing indicators, while continuous variables were replaced via multiple imputation with fully conditional specification methods.30 The associations of biological aging with EOCRC, LOCRC, colon cancer, proximal colon cancer, distal colon cancer, and rectal cancer were also evaluated. Stratified analysis by sex was then performed. Heterogeneity across diagnosis age-based CRC subgroups (EOCRC and LOCRC) or sex was tested to evaluate whether the biological aging-CRC association differed between EOCRC and LOCRC or between males and females. To assess the robustness of results, we further performed sensitivity analyses: 1) using CPH models with age as the time scale to better control for the effect of chronological age; 2) using a CPH competing risk model to control competing risks (non-CRC-related deaths) by employing the R package âtidycmprskâ31; 3) re-evaluating the association between biological aging and CRC after imputation of categorical missing covariates via multiple imputation with fully conditional specification methods30; 4) For associations of biological aging with CRC that failed in the PH assumption (Schoenfeld residuals test P < 0.05), we performed sensitivity CPH analysis across increasing yearly case follow-up times, in which cases diagnosed after the case follow-up interval were assigned as controls.32",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 17490,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Statistics",
+            "section_title_3": "Population-based longitudinal cohort study",
+            "section_title_4": "Estimation of mediation effect of biological aging on lifestyle factors and CRC",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "To assess how biological aging contributes to the associations between modifiable risk factors and CRC, we calculated the mediation proportion of biological aging for the association of unhealthy lifestyle factors and lifestyle index with CRC. First, CRC incidence was regressed by unhealthy lifestyle factors, biological aging indicators, and confounders by fitting a parametric (Weibull) survival regression model. Then, biological aging indicators (the mediator) were regressed by unhealthy lifestyle factors respectively in multivariable linear models adjusting for confounders. Subsequently, the models were combined to measure the natural direct and indirect effects. The mediation proportion was estimated by the R package âmediationâ.33 Given that measurement error in any of the exposure, mediator, or outcome variables could bias estimates of mediation effects, we further performed sensitivity analyses by implementing inverse probability weighting (IPW) in mediation models to assess robustness.34 In addition, an interaction analysis between unhealthy lifestyles and biological aging was performed to assess their combined effect on CRC risk. R version 4.2.2 was used to conduct data cleaning and statistical analyses. For correction of multiple testing, the statistical significance was defined as two-sided P-values <0.05/number of factors.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 18846,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Statistics",
+            "section_title_3": "Summary data-based Mendelian randomization study",
+            "section_title_4": "Data sources",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "We further employed DNAm-based biological aging phenotypes. Genetic instruments for four epigenetic clocks were obtained from a genome-wide association study (GWAS) conducted among participants of European ancestries, including DNAm PhenoAge acceleration (DNAm PhenoAge, n = 34,463), DNAm GrimAge acceleration (DNAm GrimAge, n = 34,467), DNAm Hannum age acceleration (DNAm Hannum, n = 34,449), and intrinsic epigenetic age acceleration (DNAm IEAA, n = 34,461)35 (Supplementary Table 5). Aging-related CpG sites were derived from the aging epigenome-wide association studies (EWAS).36 Methylation quantitative trait loci (mQTLs) associated with aging-related CpGs were extracted from the Genetics of DNA Methylation Consortium (GoDMC) (n = 32,851).37 Expression quantitative trait loci (eQTLs) data for CpGs located genes were obtained from Expression Quantitative Trait Loci Genetics Portal (eQTLGen) (n = 31,684).38",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 19763,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Statistics",
+            "section_title_3": "Summary data-based Mendelian randomization study",
+            "section_title_4": "Data sources",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "Summary statistics of genetic associations for CRC, colon cancer, and rectal cancer were extracted from large-scale GWAS studies of CRC (78,473 cases, 107,143 controls),39 colon cancer (3793 cases, 410,350 controls),40 and rectal cancer (2091 cases, 410,350 controls),40 respectively. Supplementary Table 6 describes the specific sources of CRC data.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 20114,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Statistics",
+            "section_title_3": "Summary data-based Mendelian randomization study",
+            "section_title_4": "Evaluation of the association between epigenetic clocks and CRC",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "MR analyses were performed to evaluate the potential causal relationship of four epigenetic clocks (i.e., DNAm GrimAge, DNAm Hannum, DNAm PhenoAge, DNAm IEAA) with the risk of CRC and its anatomical subgroups (i.e., colon cancer, rectal cancer), using the \"TwoSampleMR\" package.41 MR requires three assumptions: instrumental variables (IVs) 1) are associated with the exposure, 2) share no unmeasured cause with the outcome, and 3) are associated with the outcome only through exposure.42 Single nucleotide polymorphisms (SNPs) meeting the following criteria were used as IVs for the epigenetic aging clocks: 1) SNPs associated with an epigenetic aging clock at the genome-wide significant threshold (P < 5 Ã 10â8); 2) linkage disequilibrium (LD) clumping (r2 < 0.001 for SNPs within 10000 kb) was then performed to select independent IVs. The R2 and F-statistics were calculated to evaluate the strength of genetic instruments. Details of all IVs after matching and harmonization with CRC outcome data are presented in Supplementary Table 7. The proportion of the variability of the DNAm GrimAge explained by all independent genetic instruments (4 IVs) was 6%, 20% for DNAm Hannum (8 IVs), 41% for DNAm PhenoAge (11 IVs), and 61% for DNAm IEAA (22 IVs).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 21369,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Statistics",
+            "section_title_3": "Summary data-based Mendelian randomization study",
+            "section_title_4": "Evaluation of the association between epigenetic clocks and CRC",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "The inverse variance weighted (IVW) MR method with random-effects was adopted as the main analysis. Four additional methods (i.e., MR-Egger, simple mode, weighted mode, and weighted median) were performed as sensitivity analyses. For correction of multiple testing, the statistical significance was defined as the two-sided P-values <0.0125 (0.05/number of epigenetic clocks).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 21746,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Statistics",
+            "section_title_3": "Summary data-based Mendelian randomization study",
+            "section_title_4": "Estimation of the association between aging-related DNAm and CRC",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "A total of 8540 aging-related CpG sites were reported by a previous aging EWAS.36 Of them, 3853 aging-related CpG sites had available cis-methylation quantitative trait loci (mQTLs) and these cis-mQTLs were extracted from the GoDMC37 (Supplementary Table 8). The selection criteria of IVs for CpGs are the same as described above. After matching and harmonization with the outcome data, 3453 CpGs for CRC, 3483 CpGs for colon cancer, and 3488 CpGs for rectal cancer were included in the epigenetic MR analysis, respectively.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 22271,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Statistics",
+            "section_title_3": "Summary data-based Mendelian randomization study",
+            "section_title_4": "Estimation of the association between aging-related DNAm and CRC",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "When CpGs had only one instrument, the Wald ratio method was employed to evaluate the log odds change in CRC risk for per standard deviation (SD) increment of DNA methylation level as proxied by the IV. When CpGs had two or more genetic instruments, the IVW method was used. Additional models, including MR-Egger, simple mode, weighted median, and weighted mode, were used to account for potential horizontal pleiotropy. The Bonferroni correction method was utilized for correction of multiple testing, with a PBonferroni (the original p-value multiplied by the number of comparisons) < 0.05 (equivalent to the original p-value <1.3 Ã 10â5) as the statistically significant level.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 22952,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Statistics",
+            "section_title_3": "Summary data-based Mendelian randomization study",
+            "section_title_4": "Prioritization of differentially methylated CpGs underlying the effect of biological aging on CRC",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "For statistically significant CpGs in the epigenetic MR, we further performed colocalization analyses using the \"coloc\" package43 to assess whether the two associated signals (CpGs and CRC risk) were driven by common causal genetic variables to distinguish the confounding of LD.44,45 The colocalization analysis was conducted under five hypotheses: 1) H0, there was no causal genetic variant for both phenotypes (CpG and CRC) in the genomic locus; 2) and 3) there was one causal variant for CpG only (H1) or CRC only (H2), respectively; 4) H3, there were two distinct causal variants for CpG and CRC; 5) H4, there was a shared causal genetic variant for CpG and CRC. Each hypothesis was quantified by the posterior probability, and a posteriori probability (PPH4) â¥0.8 was considered high evidence of colocalization. We used default parameters and prior definitions. For each CpG, SNPs within Â±500 kb of the mQTL were included. For CpGs with more than one mQTL, colocalization analysis was performed based on each mQTL, respectively, and the mQTL with the largest PPH4 was reported.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 24036,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Statistics",
+            "section_title_3": "Summary data-based Mendelian randomization study",
+            "section_title_4": "Estimating the association between aging-related CpGs on CRC by regulating gene expression",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "DNA methylation is thought to regulate gene expression. To explore how aging-related CpGs affected the CRC risk, we further performed a three-step MR analysis to assess the comprehensive relationships between identified aging-related CpGs, gene expression, and CRC risk. First, we evaluated the association between aging-related CpGs and CRC risk, which had been described above (step 1). For identified statistically significant CpGs, we further assessed the association between these CpGs and the expression of their mapped genes in the blood (step 2). Last, we estimated the association between gene expression and CRC risk (step 3). In step 2, the mQTLs of identified aging-related CpGs were used as exposure data, and the GWAS summary data of gene expression for CpG-mapped genes from the eQTLGen38 were used as outcome data. In step 3, eQTLs data for CpG mapped gene were used as exposure data and CRC GWAS summary data as outcome data based on summary-data-based MR.46",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 25012,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Role of funders",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 25138,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Baseline characteristics",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "In this longitudinal cohort of 322,640 participants, during a median follow-up time of 13.80 (Q1-Q3, 13.10â14.46) years, 5448 participants were diagnosed with incident CRC (78 EOCRC, 5370 LOCRC) (Supplementary Table 9). The median age at baseline of all participants included was 58 (Q1-Q3, 50â63) years (43 [Q1-Q3, 42â45] years for EOCRC, 62 [Q1-Q3, 57â66] years for LOCRC), and 151,277 (47%) were female. In all participants, 10% were current smokers, 29% were heavy drinkers, 34% consumed an unhealthy diet, and 26% had inadequate physical activity at baseline, and 4.5% had diabetes, 27% hypertension, or 9.5% CAD at baseline. Compared to individuals without CRC, incident CRC cases were more biologically older at baseline.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 25867,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Longitudinal association between biological aging and CRC incidence",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "Statistically significant correlation between biological aging measures and chronological age was observed (P < 0.001), except for PhenoAge acceleration, which was defined as the residual value calculated by regressing PhenoAge on chronological age (Supplementary Figure 2). In the multivariate adjustment model (Table 1), PhenoAge acceleration was associated with a higher risk of CRC (HR [95% CI]: 1.07 [1.04â1.10] per SD increment, P = 5.00Eâ06) and its anatomical subgroups (colon cancer, proximal colon cancer, and distal colon cancer). HD score was observed to be associated with increased risk of CRC (HR [95% CI]: 1.05 [1.03â1.09] per SD increment, P = 1.89Eâ04) and its anatomical subgroups (colon cancer and proximal colon cancer). None of these scores was associated with rectal cancer. In stratified analysis by age at diagnosis, PhenoAge acceleration and HD score were associated with an increased risk of both EOCRC (HR [95% CI] per SD increment: 1.29 [1.07â1.55], P = 8.35Eâ03 for PhenoAge acceleration; 1.35 [1.08â1.69], P = 8.77Eâ03 for HD score) and LOCRC (HR [95% CI] per SD increment: 1.06 [1.03â1.09], P = 2.78Eâ05 for PhenoAge acceleration; 1.05 [1.02â1.08], P = 5.70Eâ04 for HD score), and showed a stronger association effect on EOCRC than LOCRC (Pheterogeneity<0.05) (Supplementary Table 10). In stratified analysis by sex, the association between PhenoAge acceleration and CRC was stronger in males than in females (Supplementary Table 11). Similar results were observed in CPH model with age as the time scale (Supplementary Table 12) and competing risk model (Supplementary Table 13) and after imputation of categorical missing covariates (Supplementary Table 14). For the associations (i.e., HD score or PhenoAge acceleration and CRC) failed the Cox PH assumption (Schoenfeld residual test P < 0.05) (Supplementary Table 15), we further performed sensitivity analysis and found a statistically significant but diminishing association across increasing yearly case follow-up times (Supplementary Table 16). The strongest association was observed in the first year of case follow-up (HR [95% CI] per SD increment: 1.47 [1.31â1.64] for HD score and 1.53 [1.40â1.67] for PhenoAge acceleration).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 28087,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "The role of biological aging on the association of lifestyle factors with CRC",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "After multivariate adjustment (Supplementary Table 17), current smoking (HR [95% CI]: 1.13 [1.04â1.24], comparing with non-current smoker), alcohol drinking (HR [95% CI]: 1.24 [1.17â1.32] for heavy drinker vs. non-drinker/moderate drinker; 1.11 [1.09â1.14] for per SD increment), inadequate physical activity (HR [95% CI]: 1.10 [1.03â1.16], comparing with adequate physical activity), unhealthy diet (HR [95% CI]: 1.12 [1.06â1.19], comparing with healthy diet), and unhealthy lifestyle (HR [95% CI]: 1.27 [1.19â1.35], comparing with healthy lifestyle) were associated with increased risk of CRC. Similar results were observed for LOCRC, colon cancer, and proximal colon cancer, but not for EOCRC, and only alcohol drinking, unhealthy diet, and unhealthy lifestyle were associated with increased risk of distal colon cancer and rectal cancer. Furthermore, we found that these unhealthy lifestyle risk factors for CRC were also associated with higher PhenoAge acceleration and HD score (beta>0, P < 0.01), except for alcohol consumption and HD score (Table 2, Supplementary Table 18). The associations between unhealthy lifestyle factors (smoking, alcohol drinking, unhealthy diet, inadequate physical activity, unhealthy lifestyle) and CRC were partly mediated by increased PhenoAge acceleration or HD score, with proportions of mediation ranging from 0.18% to 27.00% (P < 2.00E-16). For instance, the increased PhenoAge acceleration mediated 27.00% of the adverse effect of smoking on CRC. Similar mediation results were observed in sensitivity analyses (Supplementary Table 19). No statistically significant interaction between unhealthy lifestyles and biological aging on CRC risk was found (Supplementary Table 20).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29806,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Genomic MR identified the association of epigenetic clocks with CRC risk",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "To understand the relationship of biological aging with CRC from an epigenetic perspective, four epigenetic clocks were included in the genomic MR. The F-statistics for all IVs were larger than the conventional value of 10, suggesting that the IV were sufficiently strong (Supplementary Table 7). DNAm GrimAge was found to be positively associated with the risk of CRC (OR [95% CI] per SD increment: 1.11 [1.02â1.20], P = 0.018) with nominal significance and colon cancer (OR [95% CI] per SD increment: 1.22 [1.04â1.43], P = 0.007) passing multiple testing correction (Fig. 2, Supplementary Table 21). Whereas, no significant association between DNAm IEAA, DNAm PhenoAge, or DNAm Hannum and CRC was found. There was no detectable evidence of horizontal pleiotropy according to the MR Egger intercept test (Ppleiotropy>0.05), and no evidence of heterogeneity was observed (Pheterogeneity>0.05) (Supplementary Table 21).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 30725,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Epigenetic MR and colocalization revealed 15 aging-related DNAm sites for CRC",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "In the epigenetic MR, altered methylation at 27 aging-related CpG sites was found to be associated with CRC risk (PBonferroni<0.05), including 16 positive associations and 11 inverse associations (Fig. 3, Supplementary Table 22). 23 CpGs had overlapping SNPs in the same genomic coordinate, but none of these SNPs are mQTLs of these CpGs or have been reported to be associated with CRC risk (Supplementary Table 22). Among them, altered methylation at 9 aging-related CpGs (i.e., cg0065405, cg06200092, cg04219099, cg04425624, cg05516295, cg09037630, cg03037030, cg09076123, cg17775003) and 2 CpGs (i.e., cg09037630, cg03037030) were also associated with the risk of colon cancer and rectal cancer at the nominal significance level (P < 0.05), respectively, with consistent effect direction. No evidence of heterogeneity and pleiotropy was observed (Pheterogeneity>0.05, Ppleiotropy>0.05) (Supplementary Tables 23â25). 15 CpGs were further supported by high colocalization evidence (PPH4>0.8) (Supplementary Table 26), suggesting a high probability for a shared genetic variant for aging-related CpGs and CRC risk. Of them, 10 aging-related CpG sites were mapped to 6 genes (i.e., TNF, BICC1, TBX3, SUCNR1, NCF2, DIP2B), and the altered methylation of cg03037030 located in TNF was associated with the risk of CRC, colon cancer, and rectal cancer, with consistent effect direction (Fig. 3, Supplementary Table 22).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 32140,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Epigenetic MR and colocalization revealed 15 aging-related DNAm sites for CRC",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "Three-step MR indicated the effect of aging-related CpGs on CRC by regulating gene expression.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 32235,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Epigenetic MR and colocalization revealed 15 aging-related DNAm sites for CRC",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "To explore how aging-related CpGs affected the CRC risk, we further performed MR analysis to investigate the relationship between the altered methylation at the identified aging-related CpGs and the expression level of five of their mapped genes with available GWAS summary data of gene expression. We found that the altered methylation at cg04425624 and cg03037030 (TNF), cg13634423 (SUCNR1), cg08353444, cg23963517, cg06424110, and cg09578524 (BICC1), cg09076123 (NCF2), and cg05512157 (DIP2B) were associated with the expression of their mapped genes (P < 0.05) (Table 3). The genetically determined blood expression levels of 4 (TNF, BICC1, NCF2, and DIP2B) of 5 mapped genes were also significantly associated with CRC risk (P < 0.05). Specifically, the associations of the methylation at cg04425624 and cg03037030, cg09076123, and cg05512157 with CRC might be mediated by decreasing the expression level of their located gene TNF, NCF2, and DIP2B, respectively. The associations of the methylation at 4 CpGs (cg08353444, cg23963517, cg06424110, cg09578524) with CRC might be mediated by increasing the expression level of their located gene BICC1.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 33389,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "In this study, we integrated an observational with a MR analysis to provide a comprehensive investigation regarding the relationship between multidimensional biological aging, unhealthy lifestyles, aging-related DNAm, gene expression, and CRC risk. Our findings showed that biological aging (mainly PhenoAge acceleration and HD score) was associated with increased risk of CRC and its subgroups, especially with EOCRC. As has been observed previously,2 we also found that an unhealthy lifestyle (i.e., currently smoke, alcohol drinking, inadequate physically activity, and consume an unhealthy diet) overall, as well as for each lifestyle factor individually, were associated with a higher risk of CRC and these associations were partly mediated by biological aging acceleration. These results suggested that adherence to a healthy lifestyle might hinder biological aging acceleration and subsequently decrease the risk of CRC. From the epigenetic perspective, our findings highlighted that genetic susceptibility to DNAm GrimAge was associated with a higher risk of CRC, and modified DNA methylation at aging-related CpGs and altered gene (i.e., TNF, BICC1, DIP2B, NCF2) expression patterns contributed to this biological association.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 34625,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Aging is thought to be closely linked to cancer development.47 We evaluated the relationship between biological aging and CRC risk from multiple dimensions and highlighted the positive association of HD score and PhenoAge acceleration with CRC risk. The HD score and PhenoAge acceleration seemed to show a stronger effect on EOCRC. Differences in biological aging, while likely the result of different genetics, lifestyles or other factors, may help to partly explain the phenomenon that some young adults are more likely to develop CRC than their peers of the same chronological age. It implies individuals with accelerated biological aging may be a higher-risk subpopulation of developing CRC, with the potential to benefit most from health intervention. Biological aging is thought to serve as a promising candidate biomarker for predicting CRC risk and improving risk stratification.48 A longitudinal cohort study also found that the clinical biomarker-based HD score and PhenoAge acceleration were significantly associated with a higher risk of CRC.15 HD score implies multi-system physiological dysregulation10,25 that involves increased vulnerability, chronic inflammation, and metabolic dysregulation,49 which may contribute to the development of CRC. PhenoAge, built using mortality (including deaths from malignant neoplasms) as output, can capture the risk of mortality, which may explain the detection ability of PhenoAge acceleration on the incidence of CRC with a relatively high mortality rate. Furthermore, another longitudinal study reported a positive association between DNAm-based PhenoAge and CRC.16 However, no evidence of DNAm PhenoAge on CRC risk was observed in the current MR analysis, but we observed a positive association of DNAm GrimAge with CRC risk, consistent with the findings of a previous MR study.13 DNAm GrimAge, derived from sex, chronological age, and DNAm-based proxies for smoking and several plasma protein levels, with all-cause mortality as output, has been reported to stand out from other epigenetic clocks in predicting mortality.50 It is understandable that the clock can detect the incidence of CRC with a relatively high mortality rate. Similar results have been observed in breast cancer. A longitudinal cohort study reported that clinical biomarker-based PhenoAge was positively associated with breast cancer risk,51 whereas a null association between DNAm PhenoAge and breast cancer was observed in a pooled analysis of longitudinal studies.52 The difference in the components between clinical biomarker-based PhenoAge which was constructed by blood chemistries and chronological age (training outcome: mortality) and DNAm PhenoAge which was constructed by DNAm data (training outcome: PhenoAge) may contribute to the inconsistent findings. Overall, different aging phenotypes were trained on different indexes, tissues, and populations, which may capture distinct aging processes, pathways, and mechanisms, leading to differential associations with cancer risks.53",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 37645,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Different from chronological age, biological age can be influenced by modifiable risk factors such as diet, physical activity, and other behaviors.17,18 We constructed an integrated lifestyle index for diet, physical activity, smoking status, and alcohol consumption status, and observed that an unhealthy lifestyle index and several of its components individually (smoking, inadequate physical activity, unhealthy diet) were positively associated with PhenoAge acceleration and HD score. Further, a higher PhenoAge acceleration or HD score partly mediated the adverse effect of unhealthy lifestyle and its components on CRC, especially for smoking. Similarly, Harris, K. et al. found that tobacco use and no exercise were associated with faster biological aging across several aging clocks in a cohort study,54 and another cohort study reported that moderate to vigorous physical activity was associated with lower DunedinPACE scores (a DNAm-based clock).55 Adhering to a healthy lifestyle was found to help promote healthy aging and longevity,56 which might be attributed in part to the regulation effect of healthy diet and lifestyle on gut microbiome.57 Our findings supported the positive association of unhealthy lifestyles with biological aging and expanded the evidence on the combination of unhealthy lifestyles, accelerated aging, and CRC risk, which suggested potential intervention opportunities by adhering to healthy lifestyles to delay biological aging and decrease the risk of CRC. However, only a part of the effect of unhealthy lifestyles on CRC risk is explained by biological aging, and many intrinsic and other unknown mechanisms deserve further investigation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 39327,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Although the intricate details governing aging and cancer have not been revealed, epigenetic alteration is one of the primary hallmarks of both aging and cancer.5 In this study, we identified 15 aging-related CpGs for CRC risk and prioritized four potential regulatory genes (TNF, BICC1, NCF2, and DIP2B) underlying the association. TNF (tumor necrosis factor) encodes a multifunctional inflammatory cytokine originally identified for its ability to promote hemorrhagic necrosis of transplanted solid tumors and for its cytotoxic activity against tumor cell lines.58 TNF polymorphisms are thought to be closely linked to human aging and longevity.59,60 Studies also have reported the significant association between TNF polymorphisms and CRC.61 Coupling TNF with alpha(V) integrin ligands showed improved antineoplastic activity in animal experiments.58 Our findings indicated that the TNF gene expression might mediate the association of methylation at cg04425624 and cg03037030 with CRC. DIP2B, encoding a protein with a DNA methyltransferase 1 associated protein 1 binding domain, is thought to play an important role in DNA methylation machinery.62 Previous meta-GWAS and eQTL analyses have reported DIP2B as a susceptibility gene for CRC.63,64 Our findings expanded this evidence and indicated that a higher methylation level at cg05512157 of DIP2B was associated with a lower expression of DIP2B and a higher risk of CRC. BICC1 encodes an RNA-binding protein that plays an important role in cell polarity regulation and signaling.65,66 While no direct evidence regarding BICC1 and CRC has been reported, BICC1 has been found to drive pancreatic cancer progression via inducing VEGF-independent angiogenesis and might serve as a promising anti-angiogenic therapeutic target.66 In addition, BICC1 was highly expressed in gastric cancer and significantly associated with tumor grade.67 Similarly, our results suggested the carcinogenic effect of BICC1 on CRC and BICC1 expression might mediate the adverse effect of higher methylation at 4 CpGs of BICC1 gene on CRC. Our findings also implied that higher methylation at cg09076123 of NCF2 might decrease its expression level and promote CRC development. The protein encoded by NCF2 is a component of NADPH oxidase, which is involved in the regulation of cellular oxidative stress, immune responses, and inflammatory responses in the tumor microenvironment.68,69 NCF2 was identified as a potential suppresser gene for non-small cell lung cancer and was associated with better survival.70 The exact mechanism regarding the gene and CRC still needs further study.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 41941,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "This study has several strengths. Firstly, we systematically evaluated the relationships of biological aging with the risk of CRC and its subgroups from multiple dimensions considering modifiable risk factors, which helps to comprehensively understand the relationship of biological aging with CRC and also implies intervention opportunities by adhering to healthy lifestyles. We further evaluated the association of aging-related DNAm, gene expression and CRC to discover the key CpGs (genes) and elucidate possible molecular processes underlying aging and CRC, which provided insights into the etiological pathways of biological aging in the development of CRC and potential targets for CRC treatment. In addition, this study used an MR design and colocalization analysis based on well-designed and larger-scale GWAS data, which enhances statistical power and reduces the risk of confounding bias and reverse causality. However, this study also has several limitations. Firstly, the current study population consisted of individuals of European origin due to the small sample size for non-whites in UKBB and current uncertainty on analysis in pooled ethnic samples for biological aging markers.54 Therefore, the generalizability of the current findings to other ancestries or potential ethnic differences requires further assessment. Secondly, the statistical power may be low in stratified analyses due to the small number of cases, especially for EOCRC. Thirdly, lifestyle information was collected using self-reported questionnaires, which might result in misclassification. Almost all lifestyle factors had only a single measure at baseline. We could not capture the long-term lifestyle changes at earlier life stages and during follow-up, except for smoking (never/former/current). Fourthly, methylation levels from the array data could be influenced by overlapping SNPs. Most CRC-related CpG sites have overlapping SNPs. Although none of these SNPs are mQTLs of these CpGs or have been reported to be associated with CRC risk, suggesting that the current results are unlikely to be influenced by these overlapping SNPs, the interpretation of these findings should still be cautious. Fifth, at least nine epigenetic clocks have been developed.71 However, we only tested the association between four epigenetic clocks and CRC due to the lack of GWAS summary data for other epigenetic clocks. Similarly, due to the limited data in UKBB, we couldn't assess frailty based on more comprehensive methods (e.g., Essential Frailty Toolset, EFT). Future studies focusing on other epigenetic clocks and using EFT to assess frailty are needed after data is available. Sixth, the main biological aging indices and summary level data of aging-related CpGs were derived from blood, and DNAm in colorectal tissue was not evaluated due to the limited data. While blood tissue is usually a proxy for internal organs directly involved in the etiology of diseases and blood-based biomarkers are valuable due to their accessibility and potential for non-invasive screening, they may not fully reflect epigenetic changes occurring in colorectal tissue. Although previous studies have shown that blood-derived biological aging indices or DNAm exhibit consistency or a degree of conservation across multiple tissue types, including colon tissue,9,72 caution is needed in interpreting the current results as direct indicators of colorectal tissue changes. Therefore, our findings should be viewed as suggestive of systemic processes potentially associated with CRC risk rather than colorectal tissue-specific mechanisms. Future studies using colorectal tissue methylation data may be valuable to validate the association between aging-related CpGs and CRC and further assess the potential effect on EOCRC.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 45730,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "In conclusion, our study provided multidimensional evidence for the positive association of biological aging with CRC risk and implied potential intervention opportunities by adherence to healthy lifestyles to delay biological aging and decrease CRC risk. In addition, our findings highlighted that the adverse effect of biological aging on CRC might be underpinned by modified DNAm at aging-related CpGs and altered gene expression patterns, which provided insights into the etiology and potential therapeutic targets of CRC. Further studies among non-European populations based on precise measurements of lifestyle and colorectal tissue-derived biological aging indices or DNAm are needed to validate the current findings.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 46455,
+          "infons": {
+            "section_title_1": "Contributors",
+            "iao_name_1": "author contributions section",
+            "iao_id_1": "IAO:0000323"
+          },
+          "text": "X.L., J.S.: conceptualization. J.S., M.L.: formal analysis, software, visualization, and writing â original draft. J.S., XâX.L., J-Y.Y., J-H.Z.: data curation, methodology, and data interpretation. X-Q.Z., Z-S.Y., HâS.J., Y-Q.T., Z-L.B.: project administration and investigation. X.L., H.W., Q.C., E.T., S.SâW, M-Y.S., M.D., D-F.Z.: resources, supervision, and writing â review & editing. X.L., XâX.L., and J-Y.Y. have accessed and verified the data. X.L. was responsible for the decision to submit the manuscript. All authors critically reviewed the manuscript and contributed important intellectual content. All authors have read and approved the final manuscript as submitted.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 47135,
+          "infons": {
+            "section_title_1": "Data sharing Statement",
+            "iao_name_1": "availability section",
+            "iao_id_1": "IAO:0000611"
+          },
+          "text": "The results of this study are included in this published article and its supplementary information files. The UK Biobank is an open access resource and bona fide researchers can apply to utilize the UK Biobank dataset by registering and applying at http://ukbiobank.ac.uk/register-apply/. This study used the UK Biobank data under application number 66354. The GWAS summary data for CRC, colon cancer, and rectal cancer are available through the GWAS catalog (accession no. GCST90255675, GCST90011811, GCST90011810). The GWAS summary data of epigenetic clocks are available through the GWAS catalog (accession no. GCST90014292, GCST90014288, GCST90014290, GCST90014289). The mQTLs data from GoDMC are available at http://mqtldb.godmc.org.uk/. The eQTLs data from eQTLGen are available at https://www.eqtlgen.org/.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 47949,
+          "infons": {
+            "section_title_1": "Declaration of interests",
+            "iao_name_1": "conflict of interest section",
+            "iao_id_1": "IAO:0000616"
+          },
+          "text": "The authors declare no potential conflicts of interest.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 48005,
+          "infons": {
+            "section_title_1": "Acknowledgements",
+            "iao_name_1": "acknowledgements section",
+            "iao_id_1": "IAO:0000324"
+          },
+          "text": "The authors thank all the participants from UK Biobank, CRC GWASs, GoDMC, eQTLGen, the institutions and their staff for providing data. Our work was supported by the National Nature Science Foundation of China (82204019, 82202411), Zhejiang Provincial Clinical Research Center for CANCER (2022E50008, 2024ZY01056), and the National Natural Science Foundation of China (82073641). Mingyang Song was supported by National Institutes of Health (NIH) grant (R01CA285851).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 48473,
+          "infons": {
+            "section_title_1": "Footnotes",
+            "iao_name_1": "footnote section",
+            "iao_id_1": "IAO:0000325"
+          },
+          "text": "Appendix ASupplementary data related to this article can be found at https://doi.org/10.1016/j.ebiom.2025.106005.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 48587,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "CA Cancer J Clin",
+            "year": "2024",
+            "volume": "74",
+            "doi": "10.3322/caac.21834",
+            "pmid": "38572751"
+          },
+          "text": "1 F. Bray, M. Laversanne, H. Sung Et al., Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries, CA Cancer J Clin, 2024;74",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 48775,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Nat Rev Gastroenterol Hepatol",
+            "year": "2019",
+            "volume": "16",
+            "doi": "10.1038/s41575-019-0189-8",
+            "pmid": "31455888"
+          },
+          "text": "2 N. Keum, E. Giovannucci, Global burden of colorectal cancer: emerging trends, risk factors and prevention strategies, Nat Rev Gastroenterol Hepatol, 2019;16",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 48934,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "N Engl J Med",
+            "year": "2022",
+            "volume": "386",
+            "doi": "10.1056/NEJMra2200869",
+            "pmid": "35443109"
+          },
+          "text": "3 F.A. Sinicrope, Increasing incidence of early-onset colorectal cancer, N Engl J Med, 2022;386",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 49030,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Int J Mol Sci",
+            "year": "2020",
+            "volume": "22",
+            "doi": "10.3390/ijms22010200",
+            "pmid": "33379143"
+          },
+          "text": "4 A. Maugeri, M. Barchitta, R. Magnano San Lio, G. Li Destri, A. Agodi, G. Basile, Epigenetic aging and colorectal cancer: state of the art and perspectives for future research, Int J Mol Sci, 2020;22",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 49231,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Cell",
+            "year": "2023",
+            "volume": "186",
+            "doi": "10.1016/j.cell.2022.11.001",
+            "pmid": "36599349"
+          },
+          "text": "5 C. LÃ³pez-OtÃ­n, M.A. Blasco, L. Partridge, M. Serrano, G. Kroemer, Hallmarks of aging: an expanding universe, Cell, 2023;186",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 49357,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Science",
+            "year": "2015",
+            "volume": "350",
+            "doi": "10.1126/science.aab3389",
+            "pmid": "26785477"
+          },
+          "text": "6 E.H. Blackburn, E.S. Epel, J. Lin, Human telomere biology: a contributory and interactive factor in aging, disease risks, and protection, Science, 2015;350",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 49515,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Aging Cell",
+            "year": "2015",
+            "volume": "14",
+            "doi": "10.1111/acel.12402",
+            "pmid": "26416593"
+          },
+          "text": "7 Q. Li, S. Wang, E. Milot Et al., Homeostatic dysregulation proceeds in parallel in multiple physiological systems, Aging Cell, 2015;14",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 49652,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Mech Ageing Dev",
+            "year": "2006",
+            "volume": "127",
+            "doi": "10.1016/j.mad.2005.10.004",
+            "pmid": "16318865"
+          },
+          "text": "8 P. Klemera, S. Doubal, A new approach to the concept and computation of biological age, Mech Ageing Dev, 2006;127",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 49768,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Aging",
+            "year": "2018",
+            "volume": "10",
+            "doi": "10.18632/aging.101414",
+            "pmid": "29676998"
+          },
+          "text": "9 M.E. Levine, A.T. Lu, A. Quach Et al., An epigenetic biomarker of aging for lifespan and healthspan, Aging, 2018;10",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 49886,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Mech Ageing Dev",
+            "year": "2013",
+            "volume": "134",
+            "doi": "10.1016/j.mad.2013.01.004",
+            "pmid": "23376244"
+          },
+          "text": "10 A.A. Cohen, E. Milot, J. Yong Et al., A novel statistical approach shows evidence for multi-system physiological dysregulation during aging, Mech Ageing Dev, 2013;134",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 50056,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "J Gerontol A Biol Sci Med Sci",
+            "year": "2001",
+            "volume": "56",
+            "doi": "10.1093/gerona/56.3.m146",
+            "pmid": "11253156"
+          },
+          "text": "11 L.P. Fried, C.M. Tangen, J. Walston Et al., Frailty in older adults: evidence for a phenotype, J Gerontol A Biol Sci Med Sci, 2001;56",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 50193,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Int J Mol Sci",
+            "year": "2024",
+            "volume": "25",
+            "doi": "10.3390/ijms25094850",
+            "pmid": "38732069"
+          },
+          "text": "12 S. Malyutina, O. Chervova, V. Maximov, T. Nikitenko, A. Ryabikov, M. Voevoda, Blood-based epigenetic age acceleration and incident colorectal cancer risk: findings from a population-based case-control study, Int J Mol Sci, 2024;25",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 50427,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "eLife",
+            "year": "2022",
+            "volume": "11",
+            "doi": "10.7554/eLife.75374",
+            "pmid": "35346416"
+          },
+          "text": "13 F. Morales Berstein, D.L. McCartney, A.T. Lu Et al., Assessing the causal role of epigenetic clocks in the development of multiple cancers: a Mendelian randomization study, eLife, 2022;11",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 50618,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "World J Gastroenterol",
+            "year": "2017",
+            "volume": "23",
+            "doi": "10.3748/wjg.v23.i37.6877",
+            "pmid": "29085230"
+          },
+          "text": "14 S.J. Kim, B.J. Kim, H. Kang, Measurement of biological age may help to assess the risk of colorectal adenoma in screening colonoscopy, World J Gastroenterol, 2017;23",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 50787,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Br J Cancer",
+            "year": "2023",
+            "volume": "129",
+            "doi": "10.1038/s41416-023-02288-w",
+            "pmid": "37120669"
+          },
+          "text": "15 J.K.L. Mak, C.E. McMurran, R. Kuja-Halkola Et al., Clinical biomarker-based biological aging and risk of cancer in the UK biobank, Br J Cancer, 2023;129",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 50943,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "JNCI Cancer Spectr",
+            "year": "2021",
+            "volume": "5",
+            "doi": "10.1093/jncics/pkaa109",
+            "pmid": "33442664"
+          },
+          "text": "16 P.A. DuguÃ©, J.K. Bassett, E.M. Wong Et al., Biological aging measures based on blood DNA methylation and risk of cancer: a prospective study, JNCI Cancer Spectr, 2021;5",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 51115,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Aging Cell",
+            "year": "2021",
+            "volume": "20",
+            "doi": "10.1111/acel.13439",
+            "pmid": "34535961"
+          },
+          "text": "17 G. Fiorito, S. Caini, D. Palli Et al., DNA methylation-based biomarkers of aging were slowed down in a two-year diet and physical activity intervention trial: the DAMA study, Aging Cell, 2021;20",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 51313,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Nat Rev Genet",
+            "year": "2018",
+            "volume": "19",
+            "doi": "10.1038/s41576-018-0004-3",
+            "pmid": "29643443"
+          },
+          "text": "18 S. Horvath, K. Raj, DNA methylation-based biomarkers and the epigenetic clock theory of ageing, Nat Rev Genet, 2018;19",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 51435,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Biochim Biophys Acta Rev Cancer",
+            "year": "2022",
+            "volume": "1877",
+            "doi": "10.1016/j.bbcan.2022.188722",
+            "pmid": "35307512"
+          },
+          "text": "19 D. MÃ¼ller, B. GyÅrffy, DNA methylation-based diagnostic, prognostic, and predictive biomarkers in colorectal cancer, Biochim Biophys Acta Rev Cancer, 2022;1877",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 51598,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Nat Rev Gastroenterol Hepatol",
+            "year": "2020",
+            "volume": "17",
+            "doi": "10.1038/s41575-019-0230-y",
+            "pmid": "31900466"
+          },
+          "text": "20 G. Jung, E. HernÃ¡ndez-IllÃ¡n, L. Moreira, F. Balaguer, A. Goel, Epigenetics of colorectal cancer: biomarker and therapeutic potential, Nat Rev Gastroenterol Hepatol, 2020;17",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 51774,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Br J Cancer",
+            "year": "2023",
+            "volume": "129",
+            "doi": "10.1038/s41416-023-02397-6",
+            "pmid": "37608097"
+          },
+          "text": "21 X. Zhou, Q. Xiao, F. Jiang Et al., Dissecting the pathogenic effects of smoking and its hallmarks in blood DNA methylation on colorectal cancer risk, Br J Cancer, 2023;129",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 51949,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "PLoS Med",
+            "year": "2015",
+            "volume": "12",
+            "doi": "10.1371/journal.pmed.1001779",
+            "pmid": "25826379"
+          },
+          "text": "22 C. Sudlow, J. Gallacher, N. Allen Et al., UK biobank: an open access resource for identifying the causes of a wide range of complex diseases of middle and old age, PLoS Med, 2015;12",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 52134,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Nature Aging",
+            "year": "2022",
+            "volume": "2",
+            "doi": "10.1038/s43587-021-00166-9",
+            "pmid": "37117760"
+          },
+          "text": "23 V. Codd, M. Denniff, C. Swinfield Et al., Measurement and initial characterization of leukocyte telomere length in 474,074 participants in UK biobank, Nature Aging, 2022;2",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 52309,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Nature Commun",
+            "year": "2023",
+            "volume": "14",
+            "doi": "10.1038/s41467-023-38013-7",
+            "pmid": "37080981"
+          },
+          "text": "24 X. Gao, T. Geng, M. Jiang Et al., Accelerated biological aging and risk of depression and anxiety: evidence from 424,299 UK biobank participants, Nature Commun, 2023;14",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 52481,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "GeroScience",
+            "year": "2021",
+            "volume": "43",
+            "doi": "10.1007/s11357-021-00480-5",
+            "pmid": "34725754"
+          },
+          "text": "25 D. Kwon, D.W. Belsky, A toolkit for quantification of biological age from blood chemistry and organ function test data: bioage, GeroScience, 2021;43",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 52633,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Lancet Public Health",
+            "year": "2018",
+            "volume": "3",
+            "doi": "10.1016/S2468-2667(18)30091-4",
+            "pmid": "29908859"
+          },
+          "text": "26 P. Hanlon, B.I. Nicholl, B.D. Jani, D. Lee, R. McQueenie, F.S. Mair, Frailty and pre-frailty in middle-aged and older adults and its association with multimorbidity and mortality: a prospective analysis of 493 737 UK biobank participants, Lancet Public Health, 2018;3",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 52904,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "27 American cancer society cancer risk and prevention https://www.cancer.org/cancer/risk-prevention/diet-physical-activity/alcohol-use-and-cancer.html",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53055,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "BMC Med",
+            "year": "2023",
+            "volume": "21",
+            "doi": "10.1186/s12916-023-03136-7",
+            "pmid": "37940980"
+          },
+          "text": "28 L. Tang, D. Li, Y. Ma, F. Cui, J. Wang, Y. Tian, The association between telomere length and non-alcoholic fatty liver disease: a prospective study, BMC Med, 2023;21",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53224,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "29 Qiu W. Chavarro J. Lazarus R. Rosner B. J M. powerSurvEpi: power and sample size calculation for survival analysis of epidemiological studies. R package version 015 https://CRAN.R-project.org/package=powerSurvEpi 2025",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53445,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "J Stat Software",
+            "year": "2011",
+            "volume": "45"
+          },
+          "text": "30 S. van Buuren, K. Groothuis-Oudshoorn, Mice: multivariate imputation by chained equations in R, J Stat Software, 2011;45",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53569,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "31 Tidycmprsk T.F. DD. S Competing risks estimation. R package version 1.1.0 https://github.com/MSKCC-Epi-Bio/tidycmprsk 2024",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53695,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Nature Aging",
+            "year": "2024",
+            "volume": "4",
+            "doi": "10.1038/s43587-024-00655-7",
+            "pmid": "38987645"
+          },
+          "text": "32 D.A. Gadd, R.F. Hillary, Z. Kuncheva Et al., Blood protein assessment of leading incident diseases and mortality in the UK biobank, Nature Aging, 2024;4",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53851,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Psychol Methods",
+            "year": "2010",
+            "volume": "15",
+            "doi": "10.1037/a0020761",
+            "pmid": "20954780"
+          },
+          "text": "33 K. Imai, L. Keele, D. Tingley, A general approach to causal mediation analysis, Psychol Methods, 2010;15",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53959,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "34 Heiss A. Generating inverse probability weights for both binary and continuous treatments 10.59350/1svkc-rkv91",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 54073,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Genome Biol",
+            "year": "2021",
+            "volume": "22",
+            "doi": "10.1186/s13059-021-02398-9",
+            "pmid": "34187551"
+          },
+          "text": "35 D.L. McCartney, J.L. Min, R.C. Richmond Et al., Genome-wide association studies identify 137 genetic loci for DNA methylation biomarkers of aging, Genome Biol, 2021;22",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 54244,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "BMC Genomics",
+            "year": "2015",
+            "volume": "16",
+            "doi": "10.1186/s12864-015-1381-z",
+            "pmid": "25888029"
+          },
+          "text": "36 S. Marttila, L. Kananen, S. HÃ¤yrynen Et al., Ageing-associated changes in the human DNA methylome: genomic locations and effects on gene expression, BMC Genomics, 2015;16",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 54418,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Nat Genet",
+            "year": "2021",
+            "volume": "53",
+            "doi": "10.1038/s41588-021-00923-x",
+            "pmid": "34493871"
+          },
+          "text": "37 J.L. Min, G. Hemani, E. Hannon Et al., Genomic and phenotypic insights from an atlas of genetic effects on DNA methylation, Nat Genet, 2021;53",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 54564,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Nature Genet",
+            "year": "2021",
+            "volume": "53",
+            "doi": "10.1038/s41588-021-00913-z",
+            "pmid": "34475573"
+          },
+          "text": "38 U. VÃµsa, A. Claringbould, H.J. Westra Et al., Large-scale cis- and trans-eQTL analyses identify thousands of genetic loci and polygenic scores that regulate blood gene expression, Nature Genet, 2021;53",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 54769,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Nature Genet",
+            "year": "2023",
+            "volume": "55",
+            "doi": "10.1038/s41588-022-01222-9",
+            "pmid": "36539618"
+          },
+          "text": "39 C. Fernandez-Rozadilla, M. Timofeeva, Z. Chen Et al., Deciphering colorectal cancer genetics through multi-omic analysis of 100,204 cases and 154,587 controls of European and East Asian ancestries, Nature Genet, 2023;55",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 54992,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Nat Commun",
+            "year": "2020",
+            "volume": "11",
+            "doi": "10.1038/s41467-020-18246-6",
+            "pmid": "32887889"
+          },
+          "text": "40 S.R. Rashkin, R.E. Graff, L. Kachuri Et al., Pan-cancer study detects genetic risk variants and shared genetic basis in two large cohorts, Nat Commun, 2020;11",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 55154,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "eLife",
+            "year": "2018",
+            "volume": "7",
+            "doi": "10.7554/eLife.34408",
+            "pmid": "29846171"
+          },
+          "text": "41 G. Hemani, J. Zheng, B. Elsworth Et al., The MR-Base platform supports systematic causal inference across the human phenome, eLife, 2018;7",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 55296,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "BMJ",
+            "year": "2018",
+            "volume": "362",
+            "doi": "10.1136/bmj.k601",
+            "pmid": "30002074"
+          },
+          "text": "42 N.M. Davies, M.V. Holmes, G. Davey Smith, Reading Mendelian randomisation studies: a guide, glossary, and checklist for clinicians, BMJ, 2018;362",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 55445,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Curr Protoc",
+            "year": "2022",
+            "volume": "2",
+            "doi": "10.1002/cpz1.627",
+            "pmid": "36515558"
+          },
+          "text": "43 D. Rasooly, G.M. Peloso, C. Giambartolomei, Bayesian genetic colocalization test of two traits using coloc, Curr Protoc, 2022;2",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 55576,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Addiction",
+            "year": "2024",
+            "volume": "119",
+            "doi": "10.1111/add.16465",
+            "pmid": "38523595"
+          },
+          "text": "44 X. Shi, M. Li, J. Yao, M.D. Li, Z. Yang, Alcohol drinking, DNA methylation and psychiatric disorders: a multi-omics Mendelian randomization study to investigate causal pathways, Addiction, 2024;119",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 55777,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "J Natl Cancer Inst",
+            "year": "2024",
+            "volume": "116",
+            "doi": "10.1093/jnci/djae089",
+            "pmid": "38648753"
+          },
+          "text": "45 J. Sun, J. Zhao, S. Zhou Et al., Systematic investigation of genetically determined plasma and urinary metabolites to discover potential interventional targets for colorectal cancer, J Natl Cancer Inst, 2024;116",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 55992,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Nat Commun",
+            "year": "2018",
+            "volume": "9",
+            "doi": "10.1038/s41467-018-03371-0",
+            "pmid": "29500431"
+          },
+          "text": "46 Y. Wu, J. Zeng, F. Zhang Et al., Integrative analysis of omics summary data reveals putative mechanisms underlying complex traits, Nat Commun, 2018;9",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 56145,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Mol Cancer",
+            "year": "2024",
+            "volume": "23",
+            "doi": "10.1186/s12943-024-02020-z",
+            "pmid": "38760832"
+          },
+          "text": "47 L. MontÃ©gut, C. LÃ³pez-OtÃ­n, G. Kroemer, Aging and cancer, Mol Cancer, 2024;23",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 56226,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Eur J Surg Oncol",
+            "year": "2020",
+            "volume": "46",
+            "doi": "10.1016/j.ejso.2019.11.003",
+            "pmid": "31761509"
+          },
+          "text": "48 S. HÃ¤gg, J. JylhÃ¤vÃ¤, Should we invest in biological age predictors to treat colorectal cancer in older adults?, Eur J Surg Oncol, 2020;46",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 56367,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Cell",
+            "year": "2015",
+            "volume": "160",
+            "doi": "10.1016/j.cell.2015.02.010",
+            "pmid": "25723161"
+          },
+          "text": "49 M.E. Kotas, R. Medzhitov, Homeostasis, inflammation, and disease susceptibility, Cell, 2015;160",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 56466,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Aging",
+            "year": "2019",
+            "volume": "11",
+            "doi": "10.18632/aging.101684",
+            "pmid": "30669119"
+          },
+          "text": "50 A.T. Lu, A. Quach, J.G. Wilson Et al., DNA methylation GrimAge strongly predicts lifespan and healthspan, Aging, 2019;11",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 56590,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "eLife",
+            "year": "2024",
+            "volume": "13",
+            "doi": "10.7554/eLife.91101",
+            "pmid": "38687190"
+          },
+          "text": "51 L. Bian, Z. Ma, X. Fu Et al., Associations of combined phenotypic aging and genetic risk with incident cancer: a prospective cohort study, eLife, 2024;13",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 56747,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Breast Cancer Res",
+            "year": "2022",
+            "volume": "24",
+            "doi": "10.1186/s13058-022-01554-8",
+            "pmid": "36068634"
+          },
+          "text": "52 P.A. DuguÃ©, C. Bodelon, F.F. Chung Et al., Methylation-based markers of aging and lifestyle-related factors and risk of breast cancer: a pooled analysis of four prospective studies, Breast Cancer Res, 2022;24",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 56959,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Aging Cell",
+            "year": "2020",
+            "volume": "19",
+            "doi": "10.1111/acel.13229",
+            "pmid": "32930491"
+          },
+          "text": "53 Z. Liu, D. Leung, K. Thrush Et al., Underlying features of epigenetic aging clocks in vivo and in vitro, Aging Cell, 2020;19",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 57087,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "JAMA Network Open",
+            "year": "2024",
+            "volume": "7",
+            "doi": "10.1001/jamanetworkopen.2024.27889",
+            "pmid": "39073811"
+          },
+          "text": "54 K.M. Harris, B. Levitt, L. Gaydosh Et al., Sociodemographic and lifestyle factors and epigenetic aging in US young adults: NIMHD social epigenomics program, JAMA Network Open, 2024;7",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 57273,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "JAMA Network Open",
+            "year": "2024",
+            "volume": "7",
+            "doi": "10.1001/jamanetworkopen.2024.21889",
+            "pmid": "39073814"
+          },
+          "text": "55 A.K. Maunakea, K. Phankitnirundorn, R. Peres Et al., Socioeconomic status, lifestyle, and DNA methylation age among racially and ethnically diverse adults: NIMHD social epigenomics program, JAMA Network Open, 2024;7",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 57492,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "JAMA Network Open",
+            "year": "2024",
+            "volume": "7",
+            "doi": "10.1001/jamanetworkopen.2024.17931",
+            "pmid": "38900423"
+          },
+          "text": "56 Y. Li, K. Wang, G. Jigeer Et al., Healthy lifestyle and the likelihood of becoming a Centenarian, JAMA Network Open, 2024;7",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 57619,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Annu Rev Food Sci Technol",
+            "year": "2024",
+            "volume": "15",
+            "doi": "10.1146/annurev-food-072023-034458",
+            "pmid": "38941492"
+          },
+          "text": "57 M. Tamayo, M. Olivares, P. Ruas-Madiedo Et al., How diet and lifestyle can fine-tune gut microbiomes for healthy aging, Annu Rev Food Sci Technol, 2024;15",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 57777,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Cancer Res",
+            "year": "2004",
+            "volume": "64",
+            "doi": "10.1158/0008-5472.can-03-1753",
+            "pmid": "14744770"
+          },
+          "text": "58 F. Curnis, A. Gasparri, A. Sacchi, R. Longhi, A. Corti, Coupling tumor necrosis factor-alpha with alphaV integrin ligands improves its antineoplastic activity, Cancer Res, 2004;64",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 57960,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Ann N Y Acad Sci",
+            "year": "2006",
+            "volume": "1067",
+            "doi": "10.1196/annals.1354.033",
+            "pmid": "16803995"
+          },
+          "text": "59 M. Capri, S. Salvioli, F. Sevini Et al., The genetics of human longevity, Ann N Y Acad Sci, 2006;1067",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 58065,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Cytokine",
+            "year": "2011",
+            "volume": "56",
+            "doi": "10.1016/j.cyto.2011.07.023",
+            "pmid": "21865054"
+          },
+          "text": "60 V. Napolioni, F.M. Carpi, P. GiannÃ¬ Et al., Age- and gender-specific epistasis between ADA and TNF-Î± influences human life-expectancy, Cytokine, 2011;56",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 58221,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Biosci Rep",
+            "year": "2019",
+            "volume": "39",
+            "doi": "10.1042/BSR20181750",
+            "pmid": "30509966"
+          },
+          "text": "61 X. Huang, S. Qin, Y. Liu, L. Tao, H. Jiang, Associations of tumor necrosis factor-Î± polymorphisms with the risk of colorectal cancer: a meta-analysis, Biosci Rep, 2019;39",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 58395,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Am J Hum Genet",
+            "year": "2007",
+            "volume": "80",
+            "doi": "10.1086/510800",
+            "pmid": "17236128"
+          },
+          "text": "62 B. Winnepenninckx, K. Debacker, J. Ramsay Et al., CGG-repeat expansion in the DIP2B gene is associated with the fragile site FRA12A on chromosome 12q13.1, Am J Hum Genet, 2007;80",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 58577,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Nat Genet",
+            "year": "2010",
+            "volume": "42",
+            "doi": "10.1038/ng.670",
+            "pmid": "20972440"
+          },
+          "text": "63 R.S. Houlston, J. Cheadle, S.E. Dobbins Et al., Meta-analysis of three genome-wide association studies identifies susceptibility loci for colorectal cancer at 1q41, 3q26.2, 12q13.13 and 20q13.33, Nat Genet, 2010;42",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 58795,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Carcinogenesis",
+            "year": "2014",
+            "volume": "35",
+            "doi": "10.1093/carcin/bgu092",
+            "pmid": "24760461"
+          },
+          "text": "64 A. Closa, D. Cordero, R. Sanz-Pamplona Et al., Identification of candidate susceptibility genes for colorectal cancer through eQTL analysis, Carcinogenesis, 2014;35",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 58963,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Signal Transduct Target Ther",
+            "year": "2023",
+            "volume": "8",
+            "doi": "10.1038/s41392-023-01478-5",
+            "pmid": "37443111"
+          },
+          "text": "65 C. Huang, H. Li, Y. Xu Et al., BICC1 drives pancreatic cancer progression by inducing VEGF-independent angiogenesis, Signal Transduct Target Ther, 2023;8",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 59120,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Sci Adv",
+            "year": "2024",
+            "volume": "10",
+            "doi": "10.1126/sciadv.adj8650",
+            "pmid": "38896624"
+          },
+          "text": "66 H. Sun, H. Li, Y. Guan Et al., BICC1 drives pancreatic cancer stemness and chemoresistance by facilitating tryptophan metabolism, Sci Adv, 2024;10",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 59270,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Int Immunopharmacol",
+            "year": "2020",
+            "volume": "87",
+            "doi": "10.1016/j.intimp.2020.106828",
+            "pmid": "32736193"
+          },
+          "text": "67 R. Zhao, C. Peng, C. Song Et al., BICC1 as a novel prognostic biomarker in gastric cancer correlating with immune infiltrates, Int Immunopharmacol, 2020;87",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 59429,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Haematologica",
+            "year": "2022",
+            "volume": "107",
+            "doi": "10.3324/haematol.2021.279889",
+            "pmid": "35172562"
+          },
+          "text": "68 R. Paolillo, M. Boulanger, P. GÃ¢tel Et al., The NADPH oxidase NOX2 is a marker of adverse prognosis involved in chemoresistance of acute myeloid leukemias, Haematologica, 2022;107",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 59612,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Nat Commun",
+            "year": "2024",
+            "volume": "15",
+            "doi": "10.1038/s41467-024-49549-7",
+            "pmid": "38886341"
+          },
+          "text": "69 L. Li, R. Mao, S. Yuan Et al., NCF4 attenuates colorectal cancer progression by modulating inflammasome activation and immune surveillance, Nat Commun, 2024;15",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 59775,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Cancer Immunol Immunother",
+            "year": "2021",
+            "volume": "70",
+            "doi": "10.1007/s00262-021-02877-9",
+            "pmid": "33651148"
+          },
+          "text": "70 S. Yang, D. Tang, Y.C. Zhao Et al., Potentially functional variants of ERAP1, PSMF1 and NCF2 in the MHC-I-related pathway predict non-small cell lung cancer survival, Cancer Immunol Immunother, 2021;70",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 59980,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Ageing Res Rev",
+            "year": "2024",
+            "volume": "96",
+            "doi": "10.1016/j.arr.2024.102253",
+            "pmid": "38447609"
+          },
+          "text": "71 F. Prattichizzo, C. FrigÃ©, V. Pellegrini Et al., Organ-specific biological clocks: ageotyping for personalized anti-aging medicine, Ageing Res Rev, 2024;96",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 60139,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Epigenetics Chromatin",
+            "year": "2013",
+            "volume": "6",
+            "doi": "10.1186/1756-8935-6-26",
+            "pmid": "23919675"
+          },
+          "text": "72 R.C. Slieker, S.D. Bos, J.J. Goeman Et al., Identification and systematic annotation of tissue-specific differentially methylated regions using the illumina 450k array, Epigenetics Chromatin, 2013;6",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

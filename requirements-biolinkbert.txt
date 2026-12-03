@@ -1,0 +1,10 @@
+# Install a CUDA build of torch first if pip would pick the CPU one, e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch>=2.6
+transformers>=4.45
+safetensors
+numpy
+# used by predict/evaluate.py via main.py
+regex
+ollama
+pydantic

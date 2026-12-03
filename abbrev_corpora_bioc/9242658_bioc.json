@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9242658",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9242658/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9242658",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Ca2+ binding to the first epidermal growth factor-like domain of factor VIIa increases amidolytic activity and tissue factor affinity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 135,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Coagulation factor VIIa belongs to a family of homologous enzymes, including factors IXa and Xa and activated protein C, composed of two epidermal growth factor-like domains located between an N-terminal domain rich in gamma-carboxyglutamic acid residues and a C-terminal serine protease domain. The first epidermal growth factor-like domain in factor VIIa contains a Ca2+ binding site, the function of which is largely unknown. Site-directed mutagenesis of two Ca2+-liganding Asp residues in this domain abolished Ca2+ binding and resulted in a 2-3-fold decrease in amidolytic activity at optimal Ca2+ concentrations. The lower amidolytic activity persisted in complex with soluble tissue factor, apparently due to a lower kcat of the mutant factor VIIa. Mutant and wild-type factor VIIa bound to lipidated tissue factor were equally efficient activators of factor X. The dissociation constants, derived from amidolytic activity and surface plasmon resonance measurements, were 2-5 nM and 50-60 nM for the interactions between wild-type and mutant factor VIIa, respectively, and soluble tissue factor. Binding to lipidated tissue factor was characterized by dissociation constants of 7.5 pM for factor VIIa and 160 pM for the factor VIIa mutant. Hence, a functional Ca2+ binding site in the first epidermal growth factor-like domain added 7-8 kJ/mol to the total binding energy of the interaction with both lipidated and soluble tissue factor.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

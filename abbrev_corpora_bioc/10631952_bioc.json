@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10631952",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10631952/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10631952",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The impact of the non-classical MHC proteins HLA-DM and HLA-DO on loading of MHC class II molecules. Peptide binding to classical major histocompatibility complex (MHC) class II molecules is known to be determined by the properties of the class II peptide binding groove but recently it turned out to be co-controlled by the activity of the non-classical MHC molecules HLA-DM and HLA-DO: HLA-DM functions as a mediator of peptide exchange. In addition, HLA-DM is a chaperone for MHC class II molecules in endosomal and lysosomal loading compartments because it stabilizes the empty MHC class II peptide binding groove and keeps it receptive for peptide loading until appropriate peptide ligands are captured. Since HLA-DM favors the generation of high-stability peptide-MHC class II complexes by releasing low-stability peptide ligands, DM activity affects the peptide repertoire presented on the cell surface of antigen-presenting cells. HLA-DO is expressed mainly in B cells and binds tightly to HLA-DM thereby modulating its activity. Together, HLA-DM and HLA-DO are critical factors in shaping the MHC class II-associated self or foreign peptide repertoire of antigen presenting cells and, hence, govern initiation or prevention of an immune response.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

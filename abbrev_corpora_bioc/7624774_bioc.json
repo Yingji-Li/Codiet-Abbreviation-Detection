@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7624774",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7624774/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "7624774",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Interaction of papillomavirus E6 oncoproteins with a putative calcium-binding protein. Human papillomaviruses (HPVs) are associated with the majority of cervical cancers and encode a transforming protein, E6, that interacts with the tumor suppressor protein p53. Because E6 has p53-independent transforming activity, the yeast two-hybrid system was used to search for other E6-binding proteins. One such protein, E6BP, interacted with cancer-associated HPV E6 and with bovine papillomavirus type 1 (BPV-1) E6. The transforming activity of BPV-1 E6 mutants correlated with their E6BP-binding ability. E6BP is identical to a putative calcium-binding protein, ERC-55, that appears to be localized in the endoplasmic reticulum.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10773092",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10773092/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10773092",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Histone deacetylase-independent transcriptional repression by methyl-CpG-binding protein 2. Methyl-CpG-binding protein 2 (MeCP2) contains a transcriptional repression domain (TRD), which can act by recruitment of a large transcriptional co-repressor complex containing histone deacetylases HDAC1 and 2. We demonstrate here that transient transcription from the SV40 enhancer/promoter or the SV40 promoter is strongly repressed in a histone deacetylase-independent manner, since repression is not alleviated by Trichostatin A (TSA). In a mutational analysis, repression depends on a conserved 30 residue sequence containing two clusters of basic amino acids. Mutation of the first of these clusters inhibits in vitro interaction between TRD and mSin3A. Furthermore, a subdomain of the TRD containing the conserved 30-residue sequence and 16 flanking amino acids was sufficient to compromise VP16-activated transcription. In summary, our results indicate an alternative, histone deacetylase-independent pathway of transcriptional repression by MeCP2.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

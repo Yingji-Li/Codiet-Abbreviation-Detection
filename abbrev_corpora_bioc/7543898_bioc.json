@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7543898",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7543898/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "7543898",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Characterization of a novel Src-like adapter protein that associates with the Eck receptor tyrosine kinase. The Eph family of receptor protein tyrosine kinases (RPTKs) is the largest family of RPTKs. The signal transduction pathways initiated by this family have only recently begun to be explored. Using a yeast two-hybrid screen to identify molecules that interact with the cytoplasmic domain of Eck, it was previously shown that activated Eck RPTK bound to and stimulated phosphatidylinositol 3-kinase (Pandey, A., Lazar, D.F., Saltiel, A. R., and Dixit, V.M. (1994) J. Biol. Chem. 269, 30154-30157). Also isolated from this same screen was a novel protein containing SH3 and SH2 adapter modules that had striking homology to those found in the Src family of non-receptor tyrosine kinases. However, unlike other Src family members, it lacked a catalytic tyrosine kinase domain. Hence, this protein was designated SLAP for Src-like adapter protein. Using glutathione S-transferase fusion Proteins, it was demonstrated that SLAP bound to activated Eck receptor tyrosine kinase. Therefore, SLAP is a novel candidate downstream signaling intermediate and the first member of the Src family that resembles an adapter molecule.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

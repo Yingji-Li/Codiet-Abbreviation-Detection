@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12585406",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12585406/",
+    "dataset": "ALICE",
+    "journal": "Chemical communications (Cambridge, England)",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12585406",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Effect of pressure and temperature upon tin alkoxide-promoted ring-opening polymerisation of epsilon-caprolactone in supercritical carbon dioxide.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 147,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Ring-opening polymerisation of epsilon-caprolactone in supercritical carbon dioxide is slowed down by a carbonation reaction, resulting in a positive volume of activation and a higher energy of activation as compared to polymerisation in a regular hydrocarbon solvent.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8779720",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8779720/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "8779720",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The C5a chemoattractant receptor mediates mucosal defence to infection. A family of G-protein-coupled chemoattractant receptors is known to mediate the transport and activation of neutrophils and macrophages This family includes receptors for chemokines, such as interleukin-8, bacterial formylated peptides, platelet-activating factor, leukotriene B4, and the complement anaphylatoxins. The apparent redundancy of these receptors suggests that they have an important underlying role in host defence. To isolate the contribution of particular molecules, we disrupted a gene that encodes a single chemoattractant receptor. Here we show that mice deficient in the chemoattractant C5a receptor, in comparison to their wild-type littermates, were unable to clear intrapulmonary-instilled Pseudomonas aeruginosa, despite a marked increase in neutrophil influx, and succumbed to pneumonia. These C5a-receptor-deficient mice challenged with sublethal inocula of Pseudomonas become superinfected with secondary bacterial strains. We conclude that the C5a receptor has a non-redundant function, and is required for mucosal host defence in the lung.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

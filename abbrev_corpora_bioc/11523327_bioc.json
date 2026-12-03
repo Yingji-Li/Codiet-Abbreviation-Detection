@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11523327",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11523327/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11523327",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Non-aqueous-phase-liquid breakthrough during evaporative drying of clay barriers.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 82,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In this study, an attempt has been made to model a real field scenario, whereby an initially almost saturated clay liner in a waste site is gradually drying, due to evaporation at its lower boundary. A detailed conceptual model that deals with the penetration and breakthrough of non-aqueous-phase-liquid (NAPL) in clay liners is introduced. Water content of clay samples was monitored during ambient evaporation through apertures at the base of sample holders. Clay drying rate served as the primary parameter for the NAPL breakthrough study. The interconnection between drying rates, structural damage formation (cracks and suction) and NAPL penetration is especially addressed. The processes taking place in the clay samples during drying appear to be associated with the capillary effects between the different fluid phases in the vicinity of either the NAPL-clay or the clay-air boundaries. A conceptual model of NAPL penetration and breakthrough of the clay layer has been considered, based on both indirect and direct observations of structural damages produced on either clay boundaries. A mutual interaction between these two boundaries is suggested and discussed. NAPL breakthrough is suggested to take place through cracks initiated on the upper soil surface.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

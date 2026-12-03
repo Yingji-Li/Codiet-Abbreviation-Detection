@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9393857",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9393857/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9393857",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Avian hairy gene expression identifies a molecular clock linked to vertebrate segmentation and somitogenesis",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 109,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We have identified and characterized c-hairy1, an avian homolog of the Drosophila segmentation gene, hairy. c-hairy1 is strongly expressed in the presomitic mesoderm, where its mRNA exhibits cyclic waves of expression whose temporal periodicity corresponds to the formation time of one somite (90 min). The apparent movement of these waves is due to coordinated pulses of c-hairy1 expression, not to cell displacement along the anteroposterior axis, nor to propagation of an activating signal. Rather, the rhythmic c-hairy mRNA expression is an autonomous property of the paraxial mesoderm. These results provide molecular evidence for a developmental clock linked to segmentation and somitogenesis of the paraxial mesoderm, and support the possibility that segmentation mechanisms used by invertebrates and vertebrates have been conserved.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

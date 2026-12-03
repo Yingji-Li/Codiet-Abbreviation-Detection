@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9616246",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9616246/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9616246",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Cervical ecchordosis physaliphora: CT and MR features.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 55,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We report a case of cervical ecchordosis physaliphora in an elderly man who presented with hemihypoaesthesia and contralateral hemiparesis. MRI showed a well defined, non-enhancing extradural mass lesion on the dorsal surface of the odontoid process of the axis. The lesion was of intermediate signal intensity on T1 weighted images and of low signal intensity on T2 weighted images. CT showed a small bony defect on the adjacent cortex of the odontoid process. Recognition of the imaging features of ecchordosis physaliphora is helpful in suggesting the diagnosis and differentiating the lesion from chordoma.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

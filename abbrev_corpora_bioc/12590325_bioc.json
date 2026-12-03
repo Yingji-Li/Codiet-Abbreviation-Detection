@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12590325",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12590325/",
+    "dataset": "ALICE",
+    "journal": "Infection",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12590325",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A predictive model for the management of community-acquired pneumonia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 71,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: Understanding what determines the prognosis of community-acquired pneumonia (CAP) is especially important for decisions on hospitalization and antimicrobial therapy. The objective of the present study was to compare the predictability of mortality in our patients to that of the pneumonia patient outcomes research team (PORT) study. PATIENTS AND METHODS: Data of 320 patients admitted with CAP were retrospectively evaluated and classified according to the published scheme. RESULTS: One-month mortality was 14.4%; 1-year mortality was 27.8%, two-thirds from new episodes. Univariate logistic regression risk factors for the 1-month mortality rate included leukocytosis, anemia, hypoalbuminemia, elevated blood urea nitrogen, >or= two comorbidities, tachycardia, tachypnea, acidosis, stupor, age > 65 years and high serum lactic dehydrogenase. These variables, except the last two, plus pleural effusion and bilateral infiltration were also risk factors for 1-year mortality. In the multivariate models, eight of these factors were significant risk factors, four for 1-month mortality and six for 1-year mortality. Our model for prediction of 1-month mortality had a sensitivity of 65%, specificity of 95% and accuracy of 91%. CONCLUSION: Agreement between predictions by our model and the published model was considerable, showing that most patients in the low score groups should not have been hospitalized.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

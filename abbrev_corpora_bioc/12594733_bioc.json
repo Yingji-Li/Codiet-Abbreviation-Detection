@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12594733",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12594733/",
+    "dataset": "ALICE",
+    "journal": "Glia",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12594733",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "AMPA/kainate receptors in mouse spinal cord cell-specific display of receptor subunits by oligodendrocytes and astrocytes and at the nodes of Ranvier.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 151,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Spinal cord white matter is susceptible to AMPA/kainate (KA)-type glutamate receptor-mediated excitotoxicity. To understand this vulnerability, it is important to characterize the distribution of AMPA/KA receptor subunits in this tissue. Using immunohistochemistry and laser confocal microscopy, we studied the expression sites of AMPA/KA receptor subunits in mouse spinal cord. The white matter showed consistent immunoreactivity for AMPA receptor subunit GluR2/3 and KA receptor subunits GluR6/7 and KA2. In contrast, antibodies against GluR1, GluR2, GluR4 (AMPA), and GluR5 (KA) subunits showed only weak and occasional labeling of white matter. However, gray matter neurons did express GluR1 and GluR2, as well as GluR2/3. The white matter astrocytes were GluR2/3 and GluR6/7 immunopositive, while the gray matter astrocytes displayed primarily GluR6/7. Both exclusively and abundantly, KA2 labeled oligodendrocytes and myelin, identified by CNPase expression. Interestingly, myelin basic protein, another myelin marker, showed less correlation with KA2 expression, placing KA2 at specific CNPase-containing subdomains. Focal points of dense KA2 labeling showed colocalization with limited, but distinct, axonal regions. These regions were identified as nodes of Ranvier by coexpressing the nodal marker, ankyrin G. Overall, axonal tracts showed little, if any, AMPA/KA receptor expression. The proximity of oligodendrocytic KA2 to the axonal node and the paucity of axonal AMPA/kainate receptor expression suggest that excitotoxic axonal damage may be secondary and, possibly, mediated by oligodendrocytes. Our data demonstrate differential expression of glutamate AMPA and KA receptor subunits in mouse spinal cord white matter and point to astrocytes and oligodendrocytes as potential targets for pharmacological intervention in white matter glutamate excitotoxicity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

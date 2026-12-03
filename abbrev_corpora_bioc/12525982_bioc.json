@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12525982",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12525982/",
+    "dataset": "ALICE",
+    "journal": "RoFo : Fortschritte auf dem Gebiete der Rontgenstrahlen und der Nuklearmedizin",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12525982",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Prognostic value of pretreatment CT regarding local control in oropharyngeal cancer after primary surgical resection].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 120,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "PURPOSE: To evaluate the prognostic implication of tumor infiltration and volume in primarily operated oropharyngeal carcinomas. MATERIAL AND METHODS: In 80 patients with oropharyngeal squamous cell carcinomas (pT 1 = 22, pT 2 = 30, pT 3 = 19 and pT 4 = 9), the tumor volume was measured by pretreatment CT and the extent of tumor infiltration determined by postoperative histologic examination. All patients were followed clinically for local tumor recurrence for at least two years after therapy. The statistical analysis consisted of chi 2 and U tests. RESULTS: The local control rate was 79 % (63/80). Of all evaluated anatomic structures, only midline crossing correlated significantly with local recurrence (p = 0.06). No correlation of tumor volume (p = 0.19) or T stage (p = 0.60) with the local recurrence rate was found. CONCLUSION: After primary surgery, oropharyngeal carcinomas with midline crossing have an increased risk of local recurrence, whereas the tumor volume only has a minor impact on the recurrence rate. This is in contrast to laryngeal or hypopharyngeal carcinomas.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12502036",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12502036/",
+    "dataset": "ALICE",
+    "journal": "Marine environmental research",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12502036",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Serum antibody levels against select bacterial pathogens in Atlantic bottlenose dolphins, Tursiops truncatus, from Beaufort NC USA and Charleston Harbor, Charleston, SC, USA.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 175,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Concern over the emergence of zoonotic diseases in marine organisms is growing. In response to this concern, this study set out to measure antibody activities against bacterial pathogens in Atlantic bottlenose dolphins, Tursiops truncatus, from the coastal estuaries of NC and SC, USA. Individuals from Charleston SC harbor, a heavily industrialized shipping harbor estuary, and from Beaufort NC, a non-shipping estuary, were examined. Purified IgG was obtained from pooled sera using ammonium sulfate precipitation steps and protein-G procedures, which was then used to generate a panel of IgG-specific monoclonal antibodies. Two of these antibodies, mAbs BB-10-2 (IgG1) and BB-32-2 (IgG2b), were then used to determine total serum IgG concentrations using a sandwich capture ELISA. Circulating IgG levels were variable between individuals and between the two pods. MAb BB-10-2 was then used in an indirect ELISA to determine serum antibody activities against several common marine bacteria as well as the human pathogens E. coli and E. coli strain 0157:H7, Vibrio parahemolyticus, V. vulnificus, V. cholerae, Mycobacteria marinum, M. fortuitum, and M. chelonae. The highest antibody activities were against mycobacteria, two of which are zoonotic pathogens. Males had the highest antibody activities, thus suggesting low cell-mediated immunity against intracellular pathogens in these individuals. T-cell proliferation in response to Con-A, an indicator of cell-mediated immune function, was then measured in the Beaufort population. Males had the lowest proliferation responses, however a negative correlation between antibody activities and T-cell proliferation in individuals could not be established for either of the Mycobacteria species. Overall, antibody activities against all bacteria, including innocuous species such as V. anguillarum, V. natrigens, and M. xenopi were highly variable between individual dolphins and the two pods, with some animals exhibiting very high activities. These studies suggests that dolphin populations should be monitored by following the health and seroprevalence of pathogens of interest in select individual animals over time.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

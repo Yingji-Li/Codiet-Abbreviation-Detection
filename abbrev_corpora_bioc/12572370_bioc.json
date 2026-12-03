@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12572370",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12572370/",
+    "dataset": "ALICE",
+    "journal": "Wei sheng yan jiu = Journal of hygiene research",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12572370",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Hazards of radio frequency magnetic field and their prevention and control].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 78,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The paper briefs the sources of radio frequency (RF) electromagnetic field, their hazards to human health and the hygienic standards of RF electro-magnetic field for occupational exposure and for general population exposure. Based on the physical properties of RF electromagnetic field, the author put forward the comprehensive measures for controlling the electromagnetic radiation to meet the hygienic standards. These measures are improvement of the technology to lower the intensity of RF electromagnetic radiation, shielding the RF radiation sources to reduce the radio frequency levels in accessible areas, increasing the distance between the sources and human, and using personal RF protecting devices in area of high radio frequency levels, etc.. In protecting the general population from exposing to RF radiation, measures keeping a safe distance between the sources and the public play very important role, in which good city planning and the effective control of new and existing RF sources are very important. Referring to the RF electromagnetic problems by using electrical devices in the household, different measures based on the above principles for controlling RF hazards are also cited.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

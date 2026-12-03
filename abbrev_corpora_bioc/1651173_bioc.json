@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1651173",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1651173/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "1651173",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A direct repeat in the cellular retinol-binding protein type II gene confers differential regulation by RXR and RAR. The vitamin A derivative retinoic acid exerts its effects on transcription through two distinct classes of nuclear receptors, the retinoic acid receptor (RAR) and the retinoid X receptor (RXR). We provide evidence that expression of the gene for cellular retinol-binding protein type II (CRBPII), a key protein in the intestinal absorption of vitamin A, is dramatically up-regulated by retinoic acid in the presence of RXR but not RAR. This regulation is conferred through a specific cis element in the CRBPII promoter that contains five nearly perfect tandem repeats of the sequence AGGTCA spaced by a single nucleotide. The discovery of this new RX response element provides a means for distinguishing between the two retinoid receptor systems and suggests that an RXR-mediated pathway exists for modulating vitamin A metabolism.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

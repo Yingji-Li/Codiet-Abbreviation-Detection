@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8204608",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8204608/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "8204608",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Purification and characterization of the recombinant human calcium-binding S100 proteins CAPL and CACY. The S100 proteins CAPL and CACY are expressed in a tissue- and cell-specific manner and have been reported to be associated with the metastatic phenotype of tumor cells. In order to study the biochemical, cation-binding, and conformational properties, we produced and purified large amounts of the recombinant human proteins in Escherichia coli. Several characteristics of native proteins are shown to correspond to those of the bacterially expressed proteins. Both are able to form homodimers in vitro, probably the biologically active species, but not heterodimers. The Ca(2+)-binding parameters were studied by flow offlysis at physiological ionic strength. Both isotherms show a maximum of two Ca2+ per protein and are insensitive to Mg2+, indicating that the sites are of the Ca(2+)-specific type. The isotherms show slight (CAPL, nH = 1.15) or pronounced (CACY, nH = 1.33) positive cooperativity with K0.5 values of 0.32 mM (CACY) and 0.15 mM (CAPL), indicating that the sites are of the low-affinity type. Conformational changes in the Tyr microenvironment of CACY indicate that Ca2+ binding induces a shift of Tyr to a less polar environment. Mg2+ does not affect the fluorescence properties nor does it induce a difference spectrum, thus suggesting that at physiological ionic conditions it does not interact with the protein. The Ca(2+)-induced difference spectra of CAPL are about 3 times smaller than those of CACY, suggesting that the additional Tyr84 in CACY is much more sensitive to Ca2+ than the two Tyr residues conserved in both proteins.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

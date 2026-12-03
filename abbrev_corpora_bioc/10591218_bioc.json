@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10591218",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10591218/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10591218",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A telomerase component is defective in the human disease dyskeratosis congenita. The X-linked form of the human disease dyskeratosis congenita (DKC) is caused by mutations in the gene encoding dyskerin. Sufferers have defects in highly regenerative tissues such as skin and bone marrow, chromosome instability and a predisposition to develop certain types of malignancy. Dyskerin is a putative pseudouridine synthase, and it has been suggested that DKC may be caused by a defect in ribosomal RNA processing. Here we show that dyskerin is associated not only with H/ACA small nucleolar RNAs, but also with human telomerase RNA, which contains an H/ACA RNA motif. Telomerase adds simple sequence repeats to chromosome ends using an internal region of its RNA as a template, and is required for the indefinite proliferation of primary human cells. We find that primary fibroblasts and lymphoblasts from DKC-affected males are not detectably deficient in conventional H/ACA small nucleolar RNA accumulation or function; however, DKC cells have a lower level of telomerase RNA, produce lower levels of telomerase activity and have shorter telomeres than matched normal cells. The pathology of DKC is consistent with compromised telomerase function leading to a defect in telomere maintenance, which may limit the proliferative capacity of human somatic cells in epithelia and blood.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

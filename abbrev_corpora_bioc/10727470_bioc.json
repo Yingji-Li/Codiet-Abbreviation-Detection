@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10727470",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10727470/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10727470",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification of a human follicular dendritic cell molecule that stimulates germinal center B cell growth. The initial interaction between B cells and follicular dendritic cells (FDCs) appears to be essential for germinal center (GC) formation. To identify molecules regulating this interaction, we generated FDC-staining monoclonal antibodies (mAbs) and screened them for their ability to block FDC-mediated costimulation of growth and differentiation of CD40-stimulated B cells. Using one of the inhibitory mAbs, 8D6, we expression cloned the cDNA encoding the 8D6 antigen (Ag) from a human FDC line, HK. The 8D6 Ag is a novel protein of 282 amino acids that is expressed abundantly on FDCs. Monolayers of COS cells transiently transfected with the 8D6 Ag cDNA stimulate B cell growth. The mAb 8D6 blocks the costimulatory function completely. The inhibitory activity of the mAb 8D6 was demonstrated to be due to an inhibition of cell cycle progression of CD40 ligand-stimulated GC B cells. In addition, the mAb 8D6 inhibits the growth of a lymphoma of GC origin, L3055, which depends on FDCs or HK cells for its growth. These findings suggest that the primary function of FDCs in the GC is to stimulate B cell growth. An FDC signal molecule, 8D6 Ag, may be an important molecule to mediate this function.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

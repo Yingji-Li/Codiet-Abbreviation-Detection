@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10739088",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10739088/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10739088",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "MAL, a proteolipid in glycosphingolipid enriched domains: functional implications in myelin and beyond. The myelin and lymphocyte protein MAL (VIP17/MVP17) is a proteolipid of 17 kD with a hydrophobicity pattern that indicates a four transmembrane domain structure. The MAL cDNA has been cloned from human T-cells, rat oligodendrocytes and the Madin-Darby canine kidney (MDCK) cell line. In the nervous system both myelinating cells, oligodendrocytes and Schwann cells, express MAL protein. MAL expression parallels myelin formation, and MAL is predominantly localized in compact myelin. Prior to myelin formation MAL is also found in immature Schwann cells. Outside the nervous system MAL expression is found in T-cells and in distinct epithelial cells, e.g. in kidney, stomach and thyroid gland, where MAL is localised in the apical plasma membrane. Specific glycosphingolipids, e.g. galactosylceramide and sulfatide, are enriched in such apical kidney and stomach membranes as well as in myelin. MAL copurifies with these glycosphingolipids in detergent insoluble domains, indicating a close association and possible functional interactions of MAL with glycosphingolipids in these tissues. Moreover, recent reports point to additional functions of MAL-glycosphingolipid complexes in signalling, cell differentiation and apical sorting. The role of MAL in the formation, stabilisation and maintenance of glycosphingolipid-enriched membrane microdomains and its contribution to specific membrane properties in myelin and epithelial cells are discussed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

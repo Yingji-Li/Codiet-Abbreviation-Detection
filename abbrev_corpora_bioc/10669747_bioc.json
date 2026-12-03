@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10669747",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10669747/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10669747",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning and characterization of SCHIP-1, a novel protein interacting specifically with spliced isoforms and naturally occurring mutant NF2 proteins. The neurofibromatosis type 2 (NF2) protein, known as schwannomin or merlin, is a tumor suppressor involved in NF2-associated and sporadic schwannomas and meningiomas. It is closely related to the ezrin-radixin-moesin family members, implicated in linking membrane proteins to the cytoskeleton. The molecular mechanism allowing schwannomin to function as a tumor suppressor is unknown. In attempt to shed light on schwannomin function, we have identified a novel coiled-coil protein, SCHIP-1, that specifically associates with schwannomin in vitro and in vivo. Within its coiled-coil region, this protein is homologous to human FEZ proteins and the related Caenorhabditis elegans gene product UNC-76. Immunofluorescent staining of transiently transfected cells shows a partial colocalization of SCHIP-1 and schwannomin, beneath the cytoplasmic membrane. Surprisingly, immunoprecipitation assays reveal that in a cellular context, association with SCHIP-1 can be observed only with some naturally occurring mutants of schwannomin, or a schwannomin spliced isoform lacking exons 2 and 3, but not with the schwannomin isoform exhibiting growth-suppressive activity. Our observations suggest that SCHIP-1 interaction with schwannomin is regulated by conformational changes in schwannomin, possibly induced by posttranslational modifications, alternative splicing, or mutations.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

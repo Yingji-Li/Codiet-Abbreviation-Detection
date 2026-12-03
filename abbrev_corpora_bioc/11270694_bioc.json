@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11270694",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11270694/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11270694",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Spatial aspects of ventricular repolarization in postinfarction patients.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 74,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "QT dispersion has been proposed to reflect the heterogeneity of ventricular repolarization, but a poor reproducibility limits its clinical usefulness. Spatial vectorcardiographic descriptors constitute a novel approach to quantify ventricular repolarization. To test the ability of vectorcardiographic descriptors to discriminate among different subsets of postinfarction patients, 50 consecutively recruited patients with acute MI, 50 patients with history of an old (> 6 months) MI, and 50 healthy controls were evaluated. The maximum and minimum QT and JT intervals and QT and JT dispersion were manually measured from a digitally recorded 12-lead ECG. X, Y, and Z leads were reconstructed from the 12-lead ECG. The amplitude of the maximum spatial T vector (spatial T amplitude), the angle between the maximum spatial QRS and T vectors (spatial QRS-T angle), and the frontal plane QRS-T angle were automatically calculated. The spatial T amplitude and the spatial QRS-T angle did not differ between patients with a recent and those with an old MI (P = 1). QT dispersion was significantly lower in patients with an old MI than in patients with a recent one (P = 0.002). The spatial repolarization descriptors showed better short-term reproducibility than the dispersion indices. In conclusion, the spatial T amplitude and the spatial QRS-T angle are accurate measures of ventricular repolarization that do not differ between patients with recent and those with old MI. The different QT dispersion values observed in this study between the two post-MI groups should be considered cautiously because of the low accuracy of the manual measurements.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

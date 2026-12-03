@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10331946",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10331946/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10331946",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification of SCML2, a second human gene homologous to the Drosophila sex comb on midleg (Scm): A new gene cluster on Xp22. We have identified a novel gene with homologies to the Drosophila Sex comb on midleg (Scm) gene from the short arm of the X chromosome. Scm is a member of the Polycomb group (PcG) genes, which encode transcriptional repressors essential for appropriate development in the fly and in mammals. The newly identified transcript named SCML2 (sex comb on midleg like-2, HGMW-approved symbol) is ubiquitously expressed and encodes a protein of 700 amino acids. SCML2 maps very close to the recently identified SCML1, revealing the presence of a new gene cluster in Xp22. The homology and map location identify SCML2 as a candidate gene for Xp22-linked developmental disorders, including the oral-facial-digital type I (OFDI) syndrome. A study of the SCML1-SCML2 cluster in primates indicates that the two genes are localized to the same region in Old World monkeys, New World monkeys, and prosimians, suggesting that the duplication event leading to the formation of the SCML cluster on Xp22 occurred before primate divergence.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

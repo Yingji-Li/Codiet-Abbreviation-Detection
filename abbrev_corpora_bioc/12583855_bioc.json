@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12583855",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12583855/",
+    "dataset": "ALICE",
+    "journal": "Current cardiology reports",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12583855",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Is tissue-engineered heart valve replacement clinically applicable?",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 68,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Tissue engineering of a heart valve has progressed dramatically in three different arenas: a biodegradable stented valve seeded with autogenous cells, decellularized allograft and xenograft valves that are seeded with autogenous cells, and decellularized allograft and xenograft valves that repopulate by adaptive remodeling in vivo. Preclinical evaluation and implants in sheep have been accomplished in each of these arenas, and clinical use of this emerging technology is occurring in the latter two. The clinical use of decellularized allografts that repopulate in vivo is expanding; however, its impact on allograft durability remains unknown.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

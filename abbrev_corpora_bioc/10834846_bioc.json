@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10834846",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10834846/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10834846",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Intracellular parasitism by the human granulocytic ehrlichiosis bacterium through the P-selectin ligand, PSGL-1. Human granulocytic ehrlichiosis (HGE) is a febrile tick-borne illness caused by a recently discovered intracellular bacterium remarkable for its tropism for professionally phagocytic neutrophils. Monoclonal antibodies against the P-selectin binding domain of the leukocyte P-selectin glycoprotein ligand, PSGL-1, prevented HGE cell binding and infection, as did enzymatic digestion of PSGL-1. Furthermore, simultaneous neoexpression in nonsusceptible cells of complementary DNAs for both PSGL-1 and its modifying alpha-(1,3) fucosyltransferase, Fuc-TVII, allowed binding and infection by HGE. Thus, the HGE bacterium specifically bound to fucosylated leukocyte PSGL-1. Selectin mimicry is likely central to the organism's unique ability to target and infect neutrophils.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

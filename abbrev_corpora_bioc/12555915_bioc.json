@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12555915",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12555915/",
+    "dataset": "ALICE",
+    "journal": "Journal of applied behavior analysis",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12555915",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Effects of mand-tact versus tact-only training on the acquisition of tacts.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 76,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We sought to replicate and extend Carroll and Hesse's (1987) study of the acquisition of tacts by including participants with and without developmental disabilities. As in Carroll and Hesse, the present results showed that mand-tact training, rather than tact-only training, led to more rapid acquisition of tacts. Tacting on follow-up tests did not differ. In addition, our results show that mand-tact training established both verbal operants involved about as rapidly as tact-only training established only one verbal operant. DESCRIPTORS: verbal behavior, tact acquisition, mand-tact training, tact-only training, follow-up",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

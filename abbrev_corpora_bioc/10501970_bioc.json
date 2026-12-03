@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10501970",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10501970/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10501970",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Conservation of the Caenorhabditis elegans timing gene clk-1 from yeast to human: a gene required for ubiquinone biosynthesis with potential implications for aging. Mutations in the Caenorhabditis elegans gene clk-1 have a major effect on slowing development and increasing life span. The Saccharomyces cerevisiae homolog COQ7 encodes a mitochondrial protein involved in ubiquinone biosynthesis and, hence, is required for respiration and gluconeogenesis. In this study, RT-PCR and 5' RACE were used to isolate both human and mouse clk-1/COQ7 homologs. Human CLK-1 was mapped to Chr 16(p12-13.1) by Radiation Hybrid (RH) and fluorescence in situ hybridization (FISH) methods. The number and location of human CLK1 introns were determined, and the location of introns II and IV are the same as in C. elegans. Northern blot analysis showed that three different isoforms of CLK-1 mRNA are present in several tissues and that the isoforms differ in the amount of expression. The functional equivalence of human CLK-1 to the yeast COQ7 homolog was tested by introducing either a single or multicopy plasmid containing human CLK-1 cDNA into yeast coq7 deletion strains and assaying for growth on a nonfermentable carbon source. The human CLK-1 gene was able to functionally complement yeast coq7 deletion mutants. The protein similarities and the conservation of function of the CLK-1/clk-1/COQ7 gene products suggest a potential link between the production of ubiquinone and aging.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

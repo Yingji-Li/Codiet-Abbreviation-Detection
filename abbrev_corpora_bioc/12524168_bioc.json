@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12524168",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12524168/",
+    "dataset": "ALICE",
+    "journal": "Neuroscience letters",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12524168",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Photoresponse from the statocyst hair cell in Lymnaea stagnalis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 65,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Sensory cells for associative learning of light and turbulence were studied in Lymnaea. Intracellular recordings with Lucifer Yellow filled electrodes were made from photoreceptors and statocyst hair cells. Photoreceptors had a long latency, graded depolarizing response to a flash of light; they extended their axon to the cerebral ganglion. The caudal hair cell, one of 12 cells in the statocyst, responded to brief light with a depolarization and superimposed impulse activity. It formed its terminal arborization close to the photoreceptor endings in the cerebral ganglion. Ca(2+)-free saline reversibly abolished the photoresponse in the hair cell, suggesting the information was conveyed via a chemical synapse. These findings demonstrated that sensory information for associative learning was convergent at the statocyst hair cell.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

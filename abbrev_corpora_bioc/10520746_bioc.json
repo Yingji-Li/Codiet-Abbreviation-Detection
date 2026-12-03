@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10520746",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10520746/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10520746",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Computer sequence analysis of human highly conserved zinc finger modules. We defined a sub-family of zinc finger proteins by computer analyses and comparisons of five new finger domains against protein databases. This subclass of the cysteine-cysteine/histidine-histidine motif shows additional well conserved amino acid patterns and belongs to the human kox and gli-Kruppel gene family, sharing also the same stretches of regulatory zinc finger-containing proteins of mouse and Xenopus. We particularly describe ZF6 cDNA which contains the most interesting sequence, encoding a putative multi-domain regulatory protein.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

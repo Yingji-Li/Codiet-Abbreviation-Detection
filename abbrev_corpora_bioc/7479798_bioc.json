@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7479798",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7479798/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "7479798",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning and characterization of a cellular apoptosis susceptibility gene, the human homologue to the yeast chromosome segregation gene CSE1. We recently isolated human cDNA fragments that render MCF-7 breast cancer cells resistant to cell death caused by Pseudomonas exotoxin, Pseudomonas exotoxin-derived immunotoxins, diphtheria toxin, and tumor necrosis factor. We report here that one of these fragments is an antisense fragment of a gene homologous to the essential yeast chromosome segregation gene CSE1. Cloning and analysis of the full-length cDNA of the human CSE1 homologue, which we name CAS for cellular apoptosis susceptibility gene, reveals a protein coding region with similar length (971 amino acids for CAS, 960 amino acids for CSE1) and 59% overall protein homology to the yeast CSE1 protein. The conservation of this gene indicates it has an important function in human cells consistent with the essential role of CSE1 in yeast. CAS is highly expressed in human tumor cell lines and in human testis and fetal liver, tissues that contain actively dividing cells. Furthermore, CAS expression increases when resting human fibroblasts are induced to proliferate and decreases when they are growth-arrested. Thus, CAS appears to play an important role in both toxin and tumor necrosis factor-mediated cell death, as well as in cell proliferation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

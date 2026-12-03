@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10790141",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10790141/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10790141",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Multiplex PCRs for identification of Escherichia coli virulence genes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 71,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "PCRs were developed to detect 11 Escherichia coli virulence genes. Primers amplified the respective genes without cross-reaction with other genes. Specificity was maintained in multiplex reactions; excellent amplification of target genes was possible with a minimum of four multiplex reactions. These reactions successfully identified genes in E. coli from the feces of four dogs.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

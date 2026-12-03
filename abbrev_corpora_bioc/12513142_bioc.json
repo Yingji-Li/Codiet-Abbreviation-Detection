@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12513142",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12513142/",
+    "dataset": "ALICE",
+    "journal": "Physical review letters",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12513142",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Feshbach resonances in rubidium 87: precision measurement and analysis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 72,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "More than 40 Feshbach resonances in rubidium 87 are observed in the magnetic-field range between 0.5 and 1260 G for various spin mixtures in the lower hyperfine ground state. The Feshbach resonances are observed by monitoring the atom loss, and their positions are determined with an accuracy of 30 mG. In a detailed analysis, the resonances are identified and an improved set of model parameters for the rubidium interatomic potential is deduced. The elastic width of the broadest resonance at 1007 G is predicted to be significantly larger than the magnetic-field resolution of the apparatus. This demonstrates the potential for applications based on tuning the scattering length.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12511523",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12511523/",
+    "dataset": "ALICE",
+    "journal": "Hypertension (Dallas, Tex. : 1979)",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12511523",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Angiotensinogen gene haplotype and hypertension: interaction with ACE gene I allele.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 85,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "There are many reports demonstrating the association of renin-angiotensin system gene polymorphisms with hypertension in different populations. In the present study, we used haplotype analyses of the angiotensinogen gene with a new permutation-based hypothesis testing method to determine the association between multilocus angiotensinogen gene polymorphisms and hypertension in a relatively homogeneous Taiwanese population. We also genotyped angiotensin-converting enzyme gene insertion/deletion polymorphism and angiotensin II type 1-receptor gene A1166C polymorphism to detect epistatic gene-gene interactions. There were 408 patients with hypertension (hypertensives) and 286 controls. The angiotensinogen gene haplotype frequencies were significantly different between hypertensives and controls, and this finding was only present in subjects with angiotensin-converting enzyme gene II genotypes when the analysis was stratified by genotype of this polymorphism. In addition, the angiotensinogen gene haplotype structure of hypertensives was more heterogeneous than that of controls. Our results showed that angiotensinogen gene haplotypes were associated with hypertension and might act synergistically with I allele of the angiotensin-converting enzyme gene.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

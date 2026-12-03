@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8486631",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8486631/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "8486631",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A novel form of cytochrome P-450 family 4 in human polymorphonuclear leukocytes. cDNA cloning and expression of leukotriene B4 omega-hydroxylase. Isolation of cDNA clones for human leukotriene B4 (LTB4) omega-hydroxylase clearly demonstrates that the hydroxylase is a member of the cytochrome P-450 (CYP) superfamily. cDNA clones isolated from a human leukocyte cDNA library with CYP4A4 cDNA as a probe encode a protein of 520 amino acids with a molecular weight of 59,805. The deduced amino acid sequence contains an invariant cysteine in the conserved heme-binding domain near the C terminus, characteristic of the P-450 superfamily. The microsomes from yeast cells transfected with an expression vector pAAH5 carrying isolated cDNA catalyzed the omega-hydroxylation of LTB4 with a Km value of 0.71 microM, and its activity was significantly inhibited by carbon monoxide and by antisera against CYP4A4, consistent with the properties previously reported with LTB4 omega-hydroxylase in human polymorphonuclear leukocytes. The amino acid sequence of LTB4 omega-hydroxylase (P-450LTB omega) shows 31-44% similarity to those of CYP4A, CYP4B, and CYP4C, whereas less than 25% similarity was observed with any of the other P-450 families. According to the systematic classification of the P-450 superfamily, P-450LTB omega is classified into the CYP4 family but does not belong to any of the known CYP4 subfamilies. This P-450 composes a new subfamily of CYP4. RNA blot analysis indicated that mRNA hybridized to the cDNA was expressed in the polymorphonuclear leukocytes as well as leukocytes from four individuals. Isolation of the cDNA opens the way to investigate the physiological role and to regulation of the omega-hydroxylase in the inflammation process.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1814247",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1814247/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1814247",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Peripheral beta-endorphin and pain modulation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 47,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Beta-endorphin is a peptide with morphine-like effects produced primarily in the anterior lobe of the pituitary gland. After its cleavage from the parent molecule, proopiomelanocortin, beta-endorphin is circulated via the blood stream to interact with specific opioid receptors located throughout the body. The peptide produces analgesia by inhibiting the firing of peripheral somatosensory fibers. It also affects other senses, such as vision, hearing, and smell. Whereas the ability to increase beta-endorphin secretion during times of surgical stress is positively correlated with amelioration of pain, the administration of exogenous opioids, such as fentanyl, reduces plasma beta-endorphin. Decreased beta-endorphin concentrations may play a role in trigeminal neuralgia, migraine headache, and rheumatoid arthritis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

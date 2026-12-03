@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12587981",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12587981/",
+    "dataset": "ALICE",
+    "journal": "IUBMB life",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12587981",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Clonidine displacement from type 1 imidazoline receptor by p-aminobenzamidine, the prototype of trypsin-like serine protease inhibitors.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 137,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "p-Aminobenzamidine inhibits competitively the catalytic activity of enzymes that recognize preferentially the L-arginyl side chain and related structures. Notably, p-aminobenzamidine is considered as the prototype of trypsin-like serine protease inhibitors. Furthermore, p-aminobenzamidine inhibits the catalytic activity of nitric oxide synthase type I and type II as well as copper amine oxidase. Taking into account the structural similarity between p-aminobenzamidine, agmatine (the putative endogenous ligand of the membrane type 1 imidazoline receptor (I1-R)), and N-amidino-2-hydroxypyrrolidine (the product of agmatine oxidation by copper amine oxidase), the [3H]clonidine displacement from I1-R in rat heart membranes by p-aminobenzamidine was investigated. p-Aminobenzamidine is as effective as agmatine and N-amidino-2-hydroxypyrrolidine and more effective than the antihypertensive drug clonidine to displace [3H]clonidine from I1-R. Therefore, trypsin-like serine protease inhibitors structurally related to p-aminobenzamidine should be administrated under careful control.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

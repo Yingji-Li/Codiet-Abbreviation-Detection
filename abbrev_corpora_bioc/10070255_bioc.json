@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10070255",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10070255/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10070255",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cripto: a novel epidermal growth factor (EGF)-related peptide in mammary gland development and neoplasia. Growth and morphogenesis in the mammary gland depend on locally derived growth factors such as those in the epidermal growth factor (EGF) superfamily. Cripto-1 (CR-1, human; Cr-1, mouse)--also known as teratocarcinoma-derived growth factor-1--is a novel EGF-related protein that induces branching morphogenesis in mammary epithelial cells both in vitro and in vivo and inhibits the expression of various milk proteins. In the mouse, Cr-1 is expressed in the growing terminal end buds in the virgin mouse mammary gland and expression increases during pregnancy and lactation. Cr-1/CR-1 is overexpressed in mouse and human mammary tumors and inappropriate overexpression of Cr-1 in mouse mammary epithelial cells can lead to the clonal expansion of ductal hyperplasias. Taken together, this evidence suggests that Cr-1/CR-1 performs a role in normal mammary gland development and that it might contribute to the early stages of mouse mammary tumorigenesis and the pathobiology of human breast cancer.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

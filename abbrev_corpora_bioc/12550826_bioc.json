@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12550826",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12550826/",
+    "dataset": "ALICE",
+    "journal": "Journal of adolescence",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12550826",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The preliminary development of a new self-report measure for OCD in young people.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 82,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The aim of this study was to develop a reliable self-report instrument to assess obsessive-compulsive disorder (OCD) in young people. The children's Obsessional Compulsive Inventory (CHOCI) had good internal consistency, criterion validity and was significantly correlated with the Children's Yale-Brown Obsessive Compulsive Scale (CY-BOCS). This preliminary new measure could serve to provide a more efficient and accessible way of assessing OCD in young people.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12500259",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12500259/",
+    "dataset": "ALICE",
+    "journal": "Microscopy research and technique",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12500259",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Placenta: regularization of neovascularization. Microvascularization pattern of the rabbit term placenta.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 106,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Mammalian blastocyst produces membranes that gradually attach in the endometrial epithelium and establish a close relationship between fetal and maternal circulatory systems for physiologic exchange. This fact results in the formation of a combined organ, the placenta. Placentation includes extensive neovascularization in maternal and embryonic placental tissues. Recent studies, particularly of genetically altered mice, have greatly improved our understanding of the molecular basis of the development of the vascular system. Numerous factors have been implicated in the regulation of the neovascularization process of the placenta. The aim of this article is to highlight briefly the pattern circulation of the rabbit term placenta as an example of the microvascularization of hemochorial placenta typical of humans and to summarize the main factors responsible for modulating the growth of decidual placental vessels and the vasculogenesis of the basal plate.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

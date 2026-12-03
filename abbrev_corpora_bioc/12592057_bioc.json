@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12592057",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12592057/",
+    "dataset": "ALICE",
+    "journal": "Ophthalmologica. Journal international d'ophtalmologie. International journal of ophthalmology. Zeitschrift fur Augenheilkunde",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12592057",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Ocular complications of the Fernand-Widal triad and its therapy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 65,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: The Fernand-Widal triad (FWT) is the association of non-allergic intrinsic asthma, nasal polyposis and sensitivity to Aspirin. The aim of this paper is to describe the possibility of ocular complications, which we found in 3 cases: in 1 case due to the FWT itself and in the other 2 as a result of corticosteroid treatment. METHODS: Three cases of the FWT with ocular complications were studied, and the pertinent literature was reviewed. RESULTS: No previous description of ocular involvement in individuals with FWT was found in the literature. In the first case, episodes of orbital cellulitis due to superinfected nasal polyposis were found as a complication produced by the disease. In the other 2 cases, corticosteroid treatment created complications: ocular hypertension in both cases and bilateral subcapsular cataracts in 1 case. CONCLUSIONS: Although not rare, the diagnosis of the FWT is often missed. This perhaps explains why no report of ocular complications has yet been published in the literature. Because of the serious clinical consequences, physicians involved in the treatment of these patients should be aware of this diagnosis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10383933",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10383933/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10383933",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Expression pattern of notch1, 2 and 3 and Jagged1 and 2 in lymphoid and stromal thymus components: distinct ligand-receptor interactions in intrathymic T cell development. The suggested role of Notch1 or its mutants in thymocyte differentiation and T cell tumorigenesis raises the question of how the different members of the Notch family influence distinct steps in T cell development and the role played by Notch ligands in the thymus. We report here that different Notch receptor-ligand partnerships may occur inside the thymus, as we observed differential expression of Notch1, 2 and 3 receptors, their ligands Jagged1 and 2, and downstream intracellular effectors hairy and Enhancer of Split homolog 1 (HES-1) and hairy and Enhancer of Split homolog 5 (HES-5), depending on ontogenetic stage and thymic cell populations. Indeed, while Jagged2 is expressed in both stromal cells and thymocytes, Jagged1 expression is restricted to stromal cells. Moreover, a differential distribution of Notch3, with respect to Notch1, was observed in distinct age-related thymocyte subsets. Finally, Notch3 was preferentially up-regulated in thymocytes, following the induction of their differentiation by interaction with thymic epithelial cells expressing the cognate Jagged1 and 2 ligands, suggesting that, besides Notch1, Notch3 may also be involved in distinct steps of thymocyte development. Our results suggest that the Notch signaling pathway is involved in a complex interplay of T cell developmental stages, as a consequence of the heterogeneity and specific expression of members of the Notch receptor family and their cognate ligands, in distinct thymic cell compartments.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

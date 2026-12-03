@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12505779",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12505779/",
+    "dataset": "ALICE",
+    "journal": "Journal of chromatography. B, Analytical technologies in the biomedical and life sciences",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12505779",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "High-performance thin-layer chromatography-bioautography for multiple antibiotic residues in cow's milk.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 105,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "An analytical method to identify and quantify multiple antibiotic residues (chloramphenicol, ampicillin, benzylpenicillin, dicloxacillin and erythromycin) in cow's milk by high-performance thin-layer chromatography (HPTLC) combined with bioautography was developed. The test microorganism used for bioautography was Bacillus subtilis ATCC 6633. Antibiotic residues were extracted with acetonitrile, fat eliminated with petroleum ether and residues isolated with dichloromethane The sensitivity of the method guarantees the detection of the above-mentioned antibiotics at levels below maximum residue limits (MRL) allowed for milk. Percentage recoveries ranged between 90 and 100%, with coefficients of variation between 7.2 and 21.3%. Some advantages of this methodology over thin-layer chromatography (TLC)/bioautography are also discussed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

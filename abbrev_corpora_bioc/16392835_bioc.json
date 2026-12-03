@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "16392835",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/16392835/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "16392835",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Correlations of structure and rates of energy transfer for through-bond energy-transfer cassettes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 99,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Fluorescent DNA-labeling cassettes are designed to have a common absorbing chromophore matched to a single exciting laser wavelength, but up to four different emitters. Experiments reported here have examined the energy-transfer rates and fluorescence polarization characteristics for two different types of cassette, involving three distinct relative orientations of the donor and acceptor transition moments and the axis of the rigid linker. Energy-transfer times range from <200 fs to approximately 20 ps, the fastest transfer times occurring when the transition moments of the donor and acceptor species are aligned parallel to the linker axis. Experimental evidence is presented that supports a through-bond energy-transfer mechanism, in contrast with a commercial DNA-labeling agent, which exhibits much slower transfer times controlled by FRET. These rigid cassettes also exhibit polarized fluorescence from the acceptor species, so that this particular type of DNA-labeling probe has some of the advantages of single-molecule probes such as rhodamine and coumarin dyes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2167591",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2167591/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2167591",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Prognostic criteria of depression]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 36,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Based on a structural dynamic analysis of the development of the depressive syndromes of varying nosology the psychopathological predictors of the disease duration and quality of the outcome from depression were distinguished. Criteria for harmonicity and structural complexity of the depressive condition were attributed to those predictors. The correlation was found between the syndrome structure and the levels of the ensuing remission. The use of an electrooculographic study allowed an objective evaluation of the expected outcome of depressions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

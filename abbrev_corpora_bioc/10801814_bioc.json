@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10801814",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10801814/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10801814",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "MAPK upstream kinase (MUK)-binding inhibitory protein, a negative regulator of MUK/dual leucine zipper-bearing kinase/leucine zipper protein kinase. Mitogen-activated protein kinase upstream kinase/dual leucine zipper-bearing kinase/leucine-zipper protein kinase (MUK/DLK/ZPK) is a MAPKKK class protein kinase that induces JNK/SAPK activation. We report here a protein named MBIP that binds to MUK/DLK/ZPK. MUK-binding inhibitory protein (MBIP) contains two tandemly orientated leucine-zipper-like motifs with a cluster of basic amino acids located between the two motifs. MBIP interacts with one of the two leucine-zipper-like motifs of MUK/DLK/ZPK and inhibits the activity of MUK/DLK/ZPK to induce JNK/SAPK activation. Notably, no similar effect was observed with another JNK/SAPK-inducing MAPKKK, COT/Tpl-2, showing the specificity of MBIP action. Furthermore, the overexpression of MBIP partially inhibits the activation of JNK by 0.3 m sorbitol in 293T cells. Taken together, these observations indicate that MBIP can function as a regulator of MUK/DLK/ZPK, a finding that may provide a clue to understanding the molecular mechanism of JNK/SAPK activation by hyperosmotic stress.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

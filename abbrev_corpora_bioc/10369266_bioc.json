@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10369266",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10369266/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10369266",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Mutations in the homeodomain of the human SIX3 gene cause holoprosencephaly. Holoprosencephaly (HPE) is a common, severe malformation of the brain that involves separation of the central nervous system into left and right halves. Mild HPE can consist of signs such as a single central incisor, hypotelorism, microcephaly, or other craniofacial findings that can be present with or without associated brain malformations. The aetiology of HPE is extremely heterogeneous, with the proposed participation of a minimum of 12 HPE-associated genetic loci as well as the causal involvement of specific teratogens acting at the earliest stages of neurulation. The HPE2 locus was recently characterized as a 1-Mb interval on human chromosome 2p21 that contained a gene associated with HPE. A minimal critical region was defined by a set of six overlapping deletions and three clustered translocations in HPE patients. We describe here the isolation and characterization of the human homeobox-containing SIX3 gene from the HPE2 minimal critical region (MCR). We show that at least 2 of the HPE-associated translocation breakpoints in 2p21 are less than 200 kb from the 5' end of SIX3. Mutational analysis has identified four different mutations in the homeodomain of SIX3 that are predicted to interfere with transcriptional activation and are associated with HPE. We propose that SIX3 is the HPE2 gene, essential for the development of the anterior neural plate and eye in humans.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

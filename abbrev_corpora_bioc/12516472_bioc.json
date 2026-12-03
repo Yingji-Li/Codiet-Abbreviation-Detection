@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12516472",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12516472/",
+    "dataset": "ALICE",
+    "journal": "Zhongguo xiu fu chong jian wai ke za zhi = Zhongguo xiufu chongjian waike zazhi = Chinese journal of reparative and reconstructive surgery",
+    "year": "2000"
+  },
+  "documents": [
+    {
+      "id": "12516472",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Modulation of nerve growth factor on wound healing of burn].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 62,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: To investigate the effect of nerve growth factor(NGF) on the burn wound healing and to study the mechanism of burn wound healing. METHODS: Six domestic pigs weighting around 20 kg were used as experimental animals. Twenty-four burn wound, each 2.5 cm in diameter, were induced on every pigs by scalding. Three different concentrations of NGF, 1 microgram/ml, 2.5 micrograms/ml, 5 micrograms/ml were topically applied after thermal injury, and saline solution used as control group. Biopsy specimens were taken at 3, 5 and 9 days following treatment and immunohistochemistry method was used to detect the epidermal growth factor(EGF), EGF receptor (EGF-R), NGF, NGF receptor (NGF-R), NGF, NGF-R, CD68 and CD3. RESULTS: The expression of EGF, EGF-R, NGF, NGF-R CD68 and CD3 were observed in the experimental group, especially at 5 and 9 days, no expression of those six items in the control group. CONCLUSION: NGF can not only act directly on burn wound, but also modulate other growth factors on the burn wound to accelerate the healing of burn wound.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10400698",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10400698/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10400698",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Src-family tyrosine kinases in activation of ERK-1 and p85/p110-phosphatidylinositol 3-kinase by G/CCKB receptors. We have analyzed in Chinese hamster ovary cells the upstream mediators by which the G protein-coupled receptor, gastrin/CCKB, activates the extracellular-regulated kinases (ERKs) and p85/p110-phosphatidylinositol 3-kinase (PI 3-kinase) pathways. Overexpression of an inhibitory mutant of Shc completely blocked gastrin-stimulated Shc.Grb2 complex formation but partially inhibited ERK-1 activation by this peptide. Expression of Csk, which inactivates Src-family kinases, totally inhibited gastrin-induced Src-like activity detected in anti-Src and anti-Shc precipitates but diminished by 50% Shc phosphorylation and ERK-1 activation. We observed a rapid tyrosine phosphorylation of insulin receptor substrate-1 (IRS-1) and an increase in Src-like kinase activity in anti-IRS-1 immunoprecipitates from gastrin-stimulated cells, suggesting that IRS-1 may be a direct substrate of Src. This hypothesis was supported by the inhibition of gastrin-induced Src. IRS-1 complex formation and IRS-1 phosphorylation in Csk-transfected cells. In addition, the increase in PI 3-kinase activity measured in anti-p85 or anti-IRS-1 precipitates following gastrin stimulation was abolished by Csk. Our results demonstrate the existence of two mechanisms in gastrin-mediated ERKs activation. One requires Shc phosphorylation by Src-family kinases, and the other one is independent of these two proteins. They also indicate that tyrosine phosphorylation of IRS-1 by Src-family kinases could lead to the recruitment and the activation of the p85/p110-PI 3-kinase in response to gastrin.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

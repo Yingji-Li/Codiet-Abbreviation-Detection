@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7436399",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7436399/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7436399",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Spasms of the iris sphincter.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 30,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A patient is described who suffered from intermittent spasms of the pupillary sphincter and ciliary muscle. Both intraocular muscles contracted several times a minute, producing sporadic darkening of vision in the affected eye. The spasms continued for eleven days, so it was possible to document them pupillographically. This curious phenomenon seems to have been the result of a transient \"irritability\" of the ciliary ganglion.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

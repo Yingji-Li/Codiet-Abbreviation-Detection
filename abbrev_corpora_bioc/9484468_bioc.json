@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9484468",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9484468/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9484468",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Conserved Ser residues in the basic region of the bZIP-type transcription factor HBP-1a(17): importance in DNA binding and possible targets for phosphorylation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 161,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "HBP-1a(17) is representative of a group of plant bZIP-type transcription factors which includes HBP-1a proteins and G-box-binding factors. We found kinase activity in wheat nuclear extract that phosphorylated HBP-1a(17). Experiments using recombinant HBP-1a(17) derivatives as substrates revealed that all three of the Ser residues in the basic region, Ser-261, Ser-265, and Ser-269, were phosphorylated in a Ca(2+)-stimulated manner. DNA-binding analysis of mutants with a Ser-to-Glu change, prepared to mimic the phosphorylated proteins, indicated that introduction of a negative charge at position 265 or 269 prevents HBP-1a(17) from binding DNA not only in the homodimer of mutants but also in heterodimers with a wild-type protein. It is therefore suggested that the phosphorylation regulates the function of HBP-1a(17) at least at the level of DNA binding. Since Ser-265 and Ser-269 are highly conserved among the plant bZIP-type factors known to date, a common Ca(2+)-mediated regulatory mechanism may exert an effect on the bZIP-type factors through phosphorylation of these conserved Ser residues.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

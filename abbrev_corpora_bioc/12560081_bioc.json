@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12560081",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12560081/",
+    "dataset": "ALICE",
+    "journal": "FEBS letters",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12560081",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Modulation of EGF receptor autophosphorylation by alpha-hemolysin of Staphylococcus aureus via protein tyrosine phosphatase.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 125,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In the presence of assembled alpha-hemolysin (alpha-HL) of Staphylococcus aureus, the epidermal growth factor receptor (EGFr) is rapidly dephosphorylated. Several obvious possibilities that otherwise would have contributed to the dephosphorylation were ruled out. Instead, an elevation in the activity of a protein tyrosine phosphatase appears to be responsible for the observed loss of phosphorylation signal of EGFr. For this dephosphorylation, the assembly of alpha-HL is necessary while lytic pore formation is not required. In summary, the EGFr is unable to retain its phosphorylation signal in the presence of alpha-HL and the process is irreversible.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

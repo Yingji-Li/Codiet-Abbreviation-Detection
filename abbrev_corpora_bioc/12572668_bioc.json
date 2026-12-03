@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12572668",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12572668/",
+    "dataset": "ALICE",
+    "journal": "Biometals : an international journal on the role of metal ions in biology, biochemistry, and medicine",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12572668",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Copper reduction by copper binding proteins and its relation to neurodegenerative diseases.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 92,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Increasing evidence supports an important role for metals in neurobiology. In fact, copper binding proteins that form bioinorganic complexes are able to display oxidant or anti-oxidant properties, which would impact on neuronal function or in the triggering of neurodegenerative process. Two proteins related to neurodegenerative diseases have been described as copper binding proteins: the amyloid precursor protein (APP), a protein related to Alzheimer's disease, and the Prion protein (PrP), related to Creutzfeldt-Jakob disease. We used different synthetic peptides from APP and PrP sequences in order to evaluate the ability to reduce copper. We observed that APP(135-156), amyloid-beta-peptide (A beta(1-40)), and PrP(59-91) all have copper reducing ability, with the APP(135-156) peptide being more potent than the other fragments. Moreover, we identify His, Cys and Trp residues as key amino acids involved in the copper reduction of A beta, APP and PrP, respectively. We postulated, that in a cellular context, the interaction of these proteins with copper could be necessary to reduce copper on plasma membrane, possibly presenting Cu(I) to the copper transporter, driving the delivery of this metal to antioxidant enzymes. Moreover, protein-metal complexes could be the catalytic centers for the formation of reactive oxygen species involved in the oxidative damage present both in Alzheimer's and Prion disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

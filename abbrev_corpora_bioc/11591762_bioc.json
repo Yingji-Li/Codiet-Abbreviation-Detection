@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11591762",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11591762/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "11591762",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Endothelial cell costimulation of T cell activation through CD58-CD2 interactions involves lipid raft aggregation. Human endothelial cells (EC) costimulate CD4(+) memory T cell activation through CD58-CD2 interactions. In this study we tested the hypothesis that EC activate distinct costimulatory pathways in T cells that target specific transcription factors. AP-1, composed of fos and jun proteins, is a critical effector of TCR signaling and binds several sites in the IL-2 promoter. EC augment c-fos promoter activity in T cells; however, deletion analysis reveals no transcription factor binding sites in the promoter uniquely responsive to EC costimulation. Overexpression of AP-1 proteins in T cells augments the activity of an AP-1-luciferase reporter gene equally in the absence or the presence of EC costimulation. Interestingly, EC stimulate a similar 2- to 3-fold up-regulation of AP-1, NF-AT, NF-kappaB, and NF-IL-2-luciferase reporters. CD2 mAbs completely block EC effects on all of these pathways, as well as costimulation of IL-2 secretion. We conclude that EC costimulation through CD2 does not trigger a single distinct costimulatory pathway in T cells, but rather, it amplifies several pathways downstream of the TCR. Indeed, we find that early EC costimulation acts \" upstream \" of the TCR by promoting lipid raft aggregation, thus amplifying TCR signaling. Soluble CD2 mAbs block EC-induced raft aggregation, whereas cross-linking CD2 promotes aggregation. These data are consistent with the critical role of CD2 in organizing the T cell-APC contact zone.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10391242",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10391242/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10391242",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A stop-codon mutation in the BRI gene associated with familial British dementia. Familial British dementia (FBD), previously designated familial cerebral amyloid angiopathy-British type, is an autosomal dominant disorder of undetermined origin characterized by progressive dementia, spasticity, and cerebellar ataxia, with onset at around the fifth decade of life. Cerebral amyloid angiopathy, non-neuritic and perivascular plaques and neurofibrillary tangles are the predominant pathological lesions. Here we report the identification of a unique 4K protein subunit named ABri from isolated amyloid fibrils. This highly insoluble peptide is a fragment of a putative type-II single-spanning transmembrane precursor that is encoded by a novel gene, BRI, located on chromosome 13. A single base substitution at the stop codon of this gene generates a longer open reading frame, resulting in a larger, 277-residue precursor. Release of the 34 carboxy-terminal amino acids from the mutated precursor generates the ABri amyloid subunit. The mutation creates a cutting site for the restriction enzyme XbaI, which is useful for detecting asymptomatic carriers. Antibodies against the amyloid or homologous synthetic peptides recognize both parenchymal and vascular lesions in FBD patients. A point mutation at the stop codon of BRI therefore results in the generation of the ABri peptide, which is deposited as amyloid fibrils causing neuronal disfunction and dementia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

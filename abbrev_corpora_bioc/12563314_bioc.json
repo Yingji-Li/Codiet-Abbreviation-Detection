@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12563314",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12563314/",
+    "dataset": "ALICE",
+    "journal": "Nature medicine",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12563314",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Host defense against Pseudomonas aeruginosa requires ceramide-rich membrane rafts.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 83,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Pseudomonas aeruginosa infection is a serious complication in patients with cystic fibrosis and in immunocompromised individuals. Here we show that P. aeruginosa infection triggers activation of the acid sphingomyelinase and the release of ceramide in sphingolipid-rich rafts. Ceramide reorganizes these rafts into larger signaling platforms that are required to internalize P. aeruginosa, induce apoptosis and regulate the cytokine response in infected cells. Failure to generate ceramide-enriched membrane platforms in infected cells results in an unabated inflammatory response, massive release of interleukin (IL)-1 and septic death of mice. Our findings show that ceramide-enriched membrane platforms are central to the host defense against this potentially lethal pathogen.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

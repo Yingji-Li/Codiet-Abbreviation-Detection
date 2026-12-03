@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7699900",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7699900/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7699900",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Radiotherapy for myeloma]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 27,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The quality of life, as well as the length of survival, in patients with myeloma has improved since the introduction of melphalan chemotherapy. Although myeloma is a radio-responsive disease, radiotherapy should be chosen for relapsed and refractory myeloma, because prolongation of overall survival is not improved. The aim of radiotherapy for solitary plasmacytomas is to mainly relieve pain, rather than the curative local therapy. On the other hand, total body irradiation has been used, as palliative therapy, for relapsed and refractory myeloma but treatment related toxicity is commonly. The hemibody irradiation and whole bone marrow irradiation developed to decrease radiation pneumonitis and hematologic toxicity. On the other hand, the results of radiotherapy in combination with chemotherapy shows no better survival than that of chemotherapy alone. Radiotherapy should be used for severe intractable bone pain and should be employed, using a limited field in lytic lesions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

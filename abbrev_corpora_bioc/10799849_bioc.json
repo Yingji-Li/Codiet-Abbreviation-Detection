@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10799849",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10799849/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10799849",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cutting edge: inflammatory responses can be triggered by TREM-1, a novel receptor expressed on neutrophils and monocytes. We have identified new activating receptors of the Ig superfamily expressed on human myeloid cells, called TREM (triggering receptor expressed on myeloid cells). TREM-1 is selectively expressed on blood neutrophils and a subset of monocytes and is up-regulated by bacterial LPS. Engagement of TREM-1 triggers secretion of IL-8, monocyte chemotactic protein-1, and TNF-alpha and induces neutrophil degranulation. Intracellularly, TREM-1 induces Ca2+ mobilization and tyrosine phosphorylation of extracellular signal-related kinase 1 (ERK1), ERK2 and phospholipase C-gamma. To mediate activation, TREM-1 associates with the transmembrane adapter molecule DAP12. Thus, TREM-1 mediates activation of neutrophil and monocytes, and may have a predominant role in inflammatory responses.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

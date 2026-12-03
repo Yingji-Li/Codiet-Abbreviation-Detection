@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "903048",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/903048/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "903048",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Accidental fatal drug poisoning with particular erference to dextropropoxyphene.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 81,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A rapid increase in fatal accidental dextropropoxyphene poisonings which is proportional to the increased use of the drug is reported. In 30 accidental poisonings dextropropoxyphene was responsible for 50% of the cases, and is the most common accidental medical poisoning at the present time. This is probably due to the unappreciated narrow margin between therapeutic and fatal dose and the simultaneous intake of alcohol which increases the resorbtion speed from the gastro-intestinal tract. In Denmark a slow-release preparation is frequently used. which is especially dangerous because of repeated dosage by the patient attempting to induce the therapeutic effect more quickly.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

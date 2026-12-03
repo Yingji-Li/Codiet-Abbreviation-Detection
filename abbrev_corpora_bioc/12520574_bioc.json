@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12520574",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12520574/",
+    "dataset": "ALICE",
+    "journal": "The British journal of surgery",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12520574",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Right lobe living donor liver transplantation with or without venovenous bypass.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 81,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: Venovenous bypass was considered necessary to maintain haemodynamic stability and avoid splanchnic and retroperitoneal congestion during the anhepatic phase of liver transplantation. It was essential for right lobe living donor liver transplantation (LDLT) in which the inferior vena cava needed to be cross-clamped to construct wide and short hepatic vein anastomoses. However, many complications related to venovenous bypass have been reported. This study aimed to determine whether venovenous bypass was necessary for right lobe LDLT. METHODS: Between June 1996 and June 2001, 72 patients underwent right lobe LDLT. The outcomes for the first 29 patients who had venovenous bypass during the operation were compared with those of the remaining 43 patients who did not have venovenous bypass. In patients without bypass, blood pressure was maintained during the anhepatic phase by boluses of fluid infusion and vasopressors. RESULTS: Compared with patients undergoing operation without venovenous bypass, patients who had venovenous bypass required significantly more blood, fresh frozen plasma and platelet infusion, and had a lower body temperature; their postoperative hepatic and renal function in the first week was worse than that in patients who did not have a bypass. The time to tracheal extubation was longer and the incidence of reintubation for ventilatory support was higher with venovenous bypass. Six of the 29 patients with venovenous bypass died in hospital, compared with two of the 43 patients without a bypass (P = 0.05). By multivariate analysis, the lowest body temperature during the transplant operation was the most significant factor that determined hospital death. CONCLUSION: Venovenous bypass is not necessary and is probably harmful to patients undergoing right lobe LDLT, and should therefore be avoided.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

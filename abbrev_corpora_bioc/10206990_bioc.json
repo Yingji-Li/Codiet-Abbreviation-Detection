@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10206990",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10206990/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10206990",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Purification, cDNA cloning, and expression of a new human blood plasma glutamate carboxypeptidase homologous to N-acetyl-aspartyl-alpha-glutamate carboxypeptidase/prostate-specific membrane antigen. We describe the identification, cDNA cloning, and biochemical characterization of a new human blood plasma glutamate carboxypeptidase (PGCP). PGCP was co-purified from human placenta with lysosomal carboxypeptidase, cathepsin A, lysosomal endopeptidase, cathepsin D, and a gamma-interferon-inducible protein, IP-30, using an affinity chromatography on a Phe-Leu-agarose column. A PGCP cDNA was obtained as an expressed sequence tag clone and completed at 5'-end by rapid amplification of cDNA ends polymerase chain reaction. The cDNA contained a 1623-base pair open reading frame predicting a 541-amino acid protein, with five putative Asn glycosylation sites and a 21-residue signal peptide. PGCP showed significant amino acid sequence homology to several cocatalytic metallopeptidases including a glutamate carboxypeptidase II also known as N-acetyl-aspartyl-alpha-glutamate carboxypeptidase or as prostate-specific membrane antigen and expressed glutamate carboxypeptidase activity. Expression of the PGCP cDNA in COS-1 cells, followed by Western blotting and metabolic labeling showed that PGCP is synthesized as a 62-kDa precursor, which is processed to a 56-kDa mature form containing two Asn-linked oligosaccharide chains. The mature form of PGCP was secreted into the culture medium, which is consistent with its intracellular localization in secretion granules. In humans, PGCP is found principally in blood plasma, suggesting a potential role in the metabolism of secreted peptides.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

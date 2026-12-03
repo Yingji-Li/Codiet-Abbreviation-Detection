@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6855213",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6855213/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6855213",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Measurement of cardiac pressure-length loops using an improved sonomicrometer. Accuracy and effect of respiration.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 115,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A transit-time sono-micrometer for measurement of myocardial dimensions is described. Crystals of frequencies 1-10 MHz can be used, enabling a large range of distances to be measured. The meter has two channels, operated in sequence to avoid interference between channels. By combining local muscle segment length with the left ventricular pressure in open-chest cats, the pressure-length loop for that segment was continuously displayed. A calibration procedure was developed, permitting calibration to be registered on a recorder and on a storage monitor at any time. Detailed interpretation of loops from normal and ischaemic segments of the left ventricle is presented. Variation of the loop form with respiration is demonstrated, which clearly necessitates a standardized reference point in the respiratory phase for comparing loops from two or more experimental situations.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

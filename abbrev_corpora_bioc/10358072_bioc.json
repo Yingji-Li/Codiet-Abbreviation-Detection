@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10358072",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10358072/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10358072",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification of a novel gene family encoding human liver-specific organic anion transporter LST-1. We have isolated a novel liver-specific organic anion transporter, LST-1, that is expressed exclusively in the human, rat, and mouse liver. LST-1 is a new gene family located between the organic anion transporter family and prostaglandin transporter. LST-1 transports taurocholate (Km = 13.6 microM) in a sodium-independent manner. LST-1 also shows broad substrate specificity. It transports conjugated steroids (dehydroepiandrosterone sulfate, estradiol-17beta-glucuronide, and estrone-3-sulfate), eicosanoids (prostaglandin E2, thromboxane B2, leukotriene C4, leukotriene E4), and thyroid hormones (thyroxine, Km = 3.0 microM and triiodothyronine, Km = 2.7 microM), reflecting hepatic multispecificity. LST-1 is probably the most important transporter in human liver for clearance of bile acids and organic anions because hepatic levels of another organic anion transporter, OATP, is very low. This is also the first report of the human molecule that transports thyroid hormones.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

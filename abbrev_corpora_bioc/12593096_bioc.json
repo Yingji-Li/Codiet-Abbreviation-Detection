@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12593096",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12593096/",
+    "dataset": "ALICE",
+    "journal": "Journal of veterinary dentistry",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12593096",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Physical ergonomics in veterinary dentistry.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 45,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Ergonomics is the application of a body of knowledge addressing the interactions between man and the total working environment, such as atmosphere, heat, light and sound, as well as all tools and equipment of the workplace. Work related musculoskeletal injuries, caused by poor posture, have been discussed in human dentistry for several years. Veterinary dentistry, as a relatively new specialty within veterinary medicine, should address the ergonomics of poor posture without further delay to prevent work-related injuries. The generalist, as well as the specialist and their technicians, are subject to various neck and back disorders if proper ergonomic recommendations are not followed. This review article highlights basic ergonomic design principles for illumination and posture in veterinary dentistry.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

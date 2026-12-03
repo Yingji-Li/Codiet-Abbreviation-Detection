@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3673040",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3673040/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3673040",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Association of Ebstein's disease and aortic coarctation]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 58,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The rare case of a 58 years old male patient with a combination of Ebstein's disease and coarctation of the aorta is reported. The patient presented and died with manifestations of cardiac and respiratory failure. The post mortem examination revealed the combination of Ebstein's disease and coarctation of the aorta. The analysis of the clinical and paraclinical data points to an atypical course of the disease probably due to the opposite hemodynamic characteristics of the two congenital heart diseases.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

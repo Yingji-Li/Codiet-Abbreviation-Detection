@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8581736",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8581736/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "8581736",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning, sequencing and expression of a novel cDNA encoding human vacuolar ATPase (14-kDa subunit). A cDNA encoding the 14-kDa subunit of vacuolar ATPase was cloned from human fetal brain. The sequence was composed of 680 nucleotides containing an open reading frame of 357 nucleotides. The deduced peptide sequence consisted of 119 amino acid residues with a calculated molecular weight of 13,369 Da and a pI of 5.19. Overall, this amino-acid sequence was respectively 69% and 70% identical to those of Manduca sexta and Drosophila melanogaster 14-kDa subunits, although the two representatives of Class Insecta were remarkably similar to one another (91% identity). Three regions in particular (the N-terminal, amino acids 5-36; the middle, residues 58-68; and the C-terminal, residues 88-118) were highly conserved. Hence, we think that the 14-kDa subunits have evolved from the same ancestral gene, and that the three conserved regions are important for the structure and function of vacuolar ATPase. A single 0.8-kb band was detected in various human tissues by Northern blot analysis. Since the human 14-kDa subunit is expressed ubiquitously, it might be a housekeeping protein. A separate transcript found in the cDNA library lacked a 6-bp segment in the 5' non-coding region (nucleotides -40 to -35) and also carried a 23C to T (8Thr to Ile) point mutation in the coding region; these minor differences likely reflected normal polymorphism.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

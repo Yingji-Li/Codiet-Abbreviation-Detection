@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12535531",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12535531/",
+    "dataset": "ALICE",
+    "journal": "Molecular cell",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12535531",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A cell cycle-regulated GATA factor promotes centromeric localization of CENP-A in fission yeast.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 97,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "CENP-A, the centromere-specific histone H3 variant, plays a crucial role in organizing kinetochore chromatin for precise chromosome segregation. We have isolated Ams2, a Daxx-like motif-containing GATA factor, and histone H4, as multicopy suppressors of cnp1-1, an S. pombe CENP-A mutant. While depletion of Ams2 results in the reduction of CENP-A binding to the centromere and chromosome missegregation, increasing its dosage restores association of a CENP-A mutant protein with centromeres. Conversely, overexpression of CENP-A or histone H4 suppresses an ams2 disruptant. The intracellular amount of Ams2 thus affects centromeric nucleosomal constituents. Ams2 is abundant in S phase and associates with chromatin, including the central centromeres through binding to GATA-core sequences. Ams2 is thus a cell cycle-regulated GATA factor that is required for centromere function.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

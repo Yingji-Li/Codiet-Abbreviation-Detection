@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12579949",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12579949/",
+    "dataset": "ALICE",
+    "journal": "Yao xue xue bao = Acta pharmaceutica Sinica",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12579949",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Inhibitory effects of ginkgolide B on proliferation of bovine aortic smooth muscle cells].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 92,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "AIM: To investigate the effects of ginkgolide B (GB) on proliferation of bovine aortic smooth muscle cells (SMC) and its related mechanisms. METHODS: After pretreating with GB or the mixture of ginkgolide A and B (GA:GB) at 37 degrees C for 0.5 h, the VSMC were treated with or without angiotensin II (Ang II) for 24 h. The proliferation of SMC was evaluated by 3H-thymidine incorporation and the cell cycle phase was measured by flow cytometry. Cytotoxicity was reflected by MTT and lactate dehydrogenase (LDH) activity of the supernatant. RESULTS: Whether or not treated with Ang II, GB and GA:GB were shown to suppress SMC proliferation in concentration-dependent fashion at concentrations ranging from 10(-9) mol.L-1 to 10(-5) mol.L-1. The inhibitory effects appeared to be related to a G1-->S block in cell cycle traverse. CONCLUSION: The suppression of SMC proliferation by GB might not only be contributed by blockage of the PAF receptor activity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

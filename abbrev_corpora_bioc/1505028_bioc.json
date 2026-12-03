@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1505028",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1505028/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "1505028",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A tissue-specific MAR/SAR DNA-binding protein with unusual binding site recognition. A human cDNA was cloned that encodes a DNA-binding protein (SATB1) that is expressed predominantly in thymus and binds selectively to the nuclear matrix/scaffold-associating DNAs (MARs/SARs). Missing nucleoside experiments showed that SATB1 selectively binds in a special AT-rich sequence context where one strand consists of mixed A's, T's, and C's, excluding G's (ATC sequences). When this feature is destroyed by mutation, SATB1 binding is greatly reduced even if the direct contact sequence remains intact. Conjunctional SATB1-binding sequences become stably unpaired in supercoiled DNA. Specific mutations that diminish the unwinding potential greatly reduce SATB1 binding. However, SATB1 does not bind single-stranded DNA. Chemical interference assays show that SATB1 binds along the minor groove with very little contact with the bases. This suggests that SATB1 recognizes the ATC sequence indirectly through the altered sugar-phosphate backbone structure present in the double-stranded DNA.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

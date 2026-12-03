@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11094720",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11094720/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11094720",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Kinetics of photoinduced oxidative-reductive transformation of the reaction center P700 in leaves of C3- and C4-plants]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 121,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The light-induced changes in the kinetics of the oxidation of photosystem I reaction center P700 in leaves of C3 and C4 plants, depending on the time of leaf adaptation to dark before the illumination were studied. The EPR 1 signal from oxidized centers P+700 was used to monitor the kinetics of P700 redox transients. Similar dependences of the light-induced changes in the kinetics of P700 versus the adaptation time were observed in leaves of three kinds of plants: bean, orange and maize. These data suggest that the deactivation of the Calvin cycle enzymes, which occurs 1-3 min after ceasing the illumination, is the main factor that causes the retardation of the light-induced oxidation of P700.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

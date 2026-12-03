@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3604554",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3604554/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3604554",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Changes in catecholamine contents in ovarian follicular theca, progesterone contents in granulosa, and LH concentrations in peripheral plasma during the ovulatory cycle in the hen.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 181,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "By the use of high-performance liquid chromatography, the content of norepinephrine (NE) and epinephrine (E) in the theca of the largest and the second largest preovulatory follicle of the ovary of the hen was found to increase from 15 h (NE) or 18 h (E) to reach a peak 9 h (NE) or 9-6 h (E) before ovulation of the largest follicle. The content of progesterone in the granulosa of these follicles and the concentration of LH in the peripheral plasma of the same hen, both of which were measured by radioimmunoassays, showed a peak 6 h before ovulation. The results suggest that the catecholamines are involved in some events occurring in both follicles some several hours before ovulation of the largest follicle during the ovulatory cycle.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

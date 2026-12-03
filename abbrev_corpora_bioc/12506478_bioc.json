@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12506478",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12506478/",
+    "dataset": "ALICE",
+    "journal": "Gan to kagaku ryoho. Cancer & chemotherapy",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12506478",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Treatment of hypercalcemia of malignancy with pamidronate in a patient with advanced recurrent oral cancer].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 110,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Hypercalcemia of malignancy is a common problem for cancer clinicians. Treatment of hypercalcemia of malignancy with pamidronate in a patient with advanced recurrent oral cancer is reported herein. The patient was a 36-year-old man who had neck lymph node metastases due to recurrence of squamous cell carcinoma of the buccal mucosa and complained of cloudiness of consciousness due to hypercalcemia. The patient was administered pamidronate. A fine reduction in serum calcium was observed and cloudiness of consciousness was also alleviated. Although treatment of hypercalcemia with pamidronate is palliative, it is effective against the deterioration of quality of life.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

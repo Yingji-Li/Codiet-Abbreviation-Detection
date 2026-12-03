@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11858650",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11858650/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11858650",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Benign esophageal stricture in the dog and cat: a retrospective study of 20 cases.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 83,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Twenty animals with benign esophageal strictures are presented. Most of the esophageal strictures were thought to be related to gastroesophageal reflux during ovariohysterectomy and were located at the distal portion of the thoracic esophagus (caudal to the base of the heart). For the dilation procedure, the endoscope tip or a balloon catheter was used and the outcome was generally considered to be good. The endoscope tip was an adequate instrument for dilation in some cases.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

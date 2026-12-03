@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2198253",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2198253/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2198253",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Differentiation of Serratia marcescens 274 into swimmer and swarmer cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 75,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We describe a new sensory response in the enteric bacterium Serratia marcescens. When grown in liquid media, the bacteria were short rods with one to two flagella and displayed classical swimming behavior. Upon transfer to a solid surface (0.7 to 0.8T% agar medium), the bacteria underwent a dramatic change of form. They ceased septation, elongated, and expressed numerous (10 to 100) flagella that covered the lateral sides of the cells. The bacteria now displayed a different form of locomotion--swarming--which allowed them to rapidly move over the top of the solid surface. The differentiation to either swimmer or swarmer cells could be reversed by growth on solid or liquid medium, respectively. To identify conditions that influence this differentiation, the growth environment of S. marcescens was manipulated extensively. The swarming response was monitored by visual and microscopic observation of cell movement on solid surfaces, by immunofluorescent labeling followed by microscopic observation for the presence of elongated, profusely flagellated cells, as well as by estimation of induction of flagellin protein, using Western immunoblot analysis. Conditions that imposed a physical constraint on bacterial movement, such as solid or viscous media, were the most efficient at inducing the swarming response. No chemical constituent of the medium that might contribute to the response could be identified, although the existence of such a component cannot be ruled out. Both swimmer and swarmer cells had flagellin proteins of identical molecular weight, which produced similar proteolysis patterns upon digestion with trypsin.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

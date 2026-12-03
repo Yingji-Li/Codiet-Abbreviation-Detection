@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12584389",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12584389/",
+    "dataset": "ALICE",
+    "journal": "Respiration; international review of thoracic diseases",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12584389",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "High-resolution CT features: prognostic significance in peripheral lung adenocarcinoma with bronchioloalveolar carcinoma components.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 133,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: Based on Noguchi's classification, adenocarcinomas with bronchioloalveolar carcinoma (BAC) components have a heterogeneous prognosis. However, until now, the prognostic factors in this tumor category have not been clarified. OBJECTIVES: We studied the prognostic significance of high-resolution CT (HRCT) findings in this tumor subtype. MATERIALS AND METHODS: HRCT findings [lesion size, percentage of ground-glass opacity (GGO) areas in the lesion, presence or absence of lobulation, coarse spiculation, pleural tag, satellite lesion, air bronchogram, and site of the lesion], clinical data (age, gender and surgical method), and pathologic findings (degree of tumor differentiation and presence or absence of nodal metastasis) were analyzed in 52 consecutive patients with adenocarcinoma with BAC components <3 cm (mean, 1.7 cm). The patients included 32 women and 20 men with a mean age of 66 years. The results correlated with survival using univariate and multivariate analysis. The mean follow-up period was 41 months. RESULTS: Nine (17%) of the 52 patients died of lung cancer. In univariate analysis, a significant difference was found for lobulation (p = 0.018), %GGO (p = 0.043), air bronchogram (p = 0.003), site of lesion (p = 0.034), degree of tumor differentiation (p = 0.001), and nodal metastasis (p = 0.040). Multivariate analysis using the 6 factors that were significant in univariate analysis as independent variables revealed that an air bronchogram (p = 0.010) and the degree of tumor differentiation (p = 0.008) were significant independent factors for survival. CONCLUSION: The presence of an air bronchogram on HRCT may have an independent prognostic significance in lung adenocarcinoma with BAC components.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

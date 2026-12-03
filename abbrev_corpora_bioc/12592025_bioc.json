@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12592025",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12592025/",
+    "dataset": "ALICE",
+    "journal": "Protein science : a publication of the Protein Society",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12592025",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Purification of correctly oxidized MHC class I heavy-chain molecules under denaturing conditions: a novel strategy exploiting disulfide assisted protein folding.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 162,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The aim of this study has been to develop a strategy for purifying correctly oxidized denatured major histocompability complex class I (MHC-I) heavy-chain molecules, which on dilution, fold efficiently and become functional. Expression of heavy-chain molecules in bacteria results in the formation of insoluble cellular inclusion bodies, which must be solubilized under denaturing conditions. Their subsequent purification and refolding is complicated by the fact that (1). correct folding can only take place in combined presence of beta(2)-microglobulin and a binding peptide; and (2). optimal in vitro conditions for disulfide bond formation ( approximately pH 8) and peptide binding ( approximately pH 6.6) are far from complementary. Here we present a two-step strategy, which relies on uncoupling the events of disulfide bond formation and peptide binding. In the first phase, heavy-chain molecules with correct disulfide bonding are formed under non-reducing denaturing conditions and separated from scrambled disulfide bond forms by hydrophobic interaction chromatography. In the second step, rapid refolding of the oxidized heavy chains is afforded by disulfide bond-assisted folding in the presence of beta(2)-microglobulin and a specific peptide. Under conditions optimized for peptide binding, refolding and simultaneous peptide binding of the correctly oxidized heavy chain was much more efficient than that of the fully reduced molecule.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

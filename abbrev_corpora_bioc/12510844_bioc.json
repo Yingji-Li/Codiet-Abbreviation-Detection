@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12510844",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12510844/",
+    "dataset": "ALICE",
+    "journal": "Archives of pharmacal research",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12510844",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Pharmacological activities of a new glycosaminoglycan, acharan sulfate isolated from the giant African snail Achatina fulica.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 126,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Acharan sulfate (AS) is a glycosaminoglycan (GAG) prepared from the giant African snail, Achatina fulica. In this study, some biological activities of AS were evaluated on the basis of structural similarities to heparin/heparan sulfate and the biological functions of GAGs. We demonstrated that it exhibited strong immunostimulating activities as measured by carbon clearance test in mice and in vivo phagocytosis. It also exhibited a significant hypoglycemic activity in epinephrine (EP)-induced hyperglycemia as well as antifatigue effects by weight-loaded forced swimming test. And it showed hypolipidemic activities in cholesterol-rich mixture induced hyperlipidemia in rats. The above results indicate that AS has diverse biological activities and suggest therapeutically important target molecules.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

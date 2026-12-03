@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7806230",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7806230/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "7806230",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Fibulin-2 (FBLN2): human cDNA sequence, mRNA expression, and mapping of the gene on human and mouse chromosomes. Fibulin-2 is a new extracellular matrix protein that we recently identified by characterizing mouse cDNA clones. Fibulin-2 mRNA is prominently expressed in mouse heart tissue and is present in low amounts in other tissues. In this study, we isolated and sequenced a 4.1-kb human fibulin-2 cDNA, which encoded a mature protein of 1157 amino acids preceded by a 27-residue signal sequence. The predicted polypeptide contains three consecutive anaphylatoxin-related segments (domain I) in its central region followed by 10 EGF-like repeats (domain II), 9 of which have a consensus sequence for calcium binding. The 408-residue N-terminal region consists of two separate subdomains, a cysteine-rich segment of 150 residues (Na subdomain) and a cysteine-free segment with a stretch of acidic amino acids (Nb subdomain). The 115-residue C-terminal segment (domain III) is similar to the C variant of fibulin-1. The amino acid sequences of the human and mouse fibulin-2 share approximately 90% identity in domains Na, I, II, and III but only 62% identity in domain Nb. The human cDNA lacks an EGF-like repeat, which is alternatively spliced in the mouse cDNA clones, and a potential cell-binding Arg-Gly-Asp sequence found in the Nb domain of the mouse counterpart. Northern blot analysis of mRNA from various human tissues reveals an abundant 4.5-kb transcript in heart, placenta, and ovary tissue. The expression pattern differs from that of fibulin-1. The fibulin-2 gene was localized by in situ hybridization to the p24-p25 region of human chromosome 3 and to the band D-E of mouse chromosome 6.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

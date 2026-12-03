@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9413992",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9413992/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9413992",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Disruption of alpha3 connexin gene leads to proteolysis and cataractogenesis in mice",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 85,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Gap junction channels formed by alpha3 (Cx46) and alpha8 (Cx50) connexin provide pathways for communication between the fiber cells in the normal transparent lens. To determine the specific role of alpha3 connexin in vivo, the alpha3 connexin gene was disrupted in mice. Although the absence of alpha3 connexin had no obvious influence on the early stages of lens formation and the differentiation of lens fibers, mice homozygous for the disrupted alpha3 gene developed nuclear cataracts that were associated with the proteolysis of crystallins. This study establishes the importance of gap junctions in maintaining normal lens transparency by providing a cell-cell signaling pathway or structural component for the proper organization of lens membrane and cytoplasmic proteins.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

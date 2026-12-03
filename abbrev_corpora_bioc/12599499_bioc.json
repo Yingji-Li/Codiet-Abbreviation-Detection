@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12599499",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12599499/",
+    "dataset": "ALICE",
+    "journal": "Organic letters",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12599499",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "New supported beta-amino alcohols as efficient catalysts for the enantioselective addition of diethylzinc to benzaldehyde under flow conditions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 145,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "[formula: see text] Polymeric monoliths 10 containing an amino alcohol moiety derived from an industrial waste material represent one of the best ligands for the enantioselective catalytic addition of ZnEt2 to benzaldehyde (99% ee), being recoverable and usable under flow conditions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

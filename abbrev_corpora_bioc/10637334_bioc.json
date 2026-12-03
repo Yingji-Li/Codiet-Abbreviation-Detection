@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10637334",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10637334/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10637334",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Isolation and characterization of human orthologs of yeast CCR4-NOT complex subunits. The yeast CCR4-NOT protein complex is a global regulator of RNA polymerase II transcription. It is comprised of yeast NOT1 to NOT5, yeast CCR4 and additional proteins like yeast CAF1. Here we report the isolation of cDNAs encoding human NOT2, NOT3, NOT4 and a CAF1-like factor, CALIF. Analysis of their mRNA levels in different human tissues reveals a common ubiquitous expression pattern. A multitude of two-hybrid interactions among the human cDNAs suggest that their encoded proteins also form a complex in mammalian cells. Functional conservation of these proteins throughout evolution is supported by the observation that the isolated human NOT3 and NOT4 cDNAs can partially com-plement corresponding not mutations in yeast. Interestingly, human CALIF is highly homologous to, although clearly different from, a recently described human CAF1 protein. Conserved interactions of this factor with both NOT and CCR4 proteins and co-immunoprecipitation experiments suggest that CALIF is a bona fide component of the human CCR4-NOT complex.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

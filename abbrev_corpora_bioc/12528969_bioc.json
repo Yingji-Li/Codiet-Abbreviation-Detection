@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12528969",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12528969/",
+    "dataset": "ALICE",
+    "journal": "Clinical medicine (London, England)",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12528969",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "'The second greatest benefit to mankind'?",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 42,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In 1739 Samuel Johnson wrote an essay on the life of Dr Hermann Boerhaave, Professor of Physic at the University of Leiden, who died in 1738. Boerhaave, born 11 years after Harvey's death, could be said to have been influenced by Harvey in that he favoured experimental natural philosophy as the gateway to scientific medicine. He was denied entry into the church because he was accused wrongly of being a follower of the philosopher Baruch Spinoza, regarded as a heretic because he criticised established religious practices; this in spite of strongly supporting the love of God and humanity. Boerhaave decided to become a physician as he was, in Johnson's words, 'equally qualified for a profession, not indeed of equal dignity or importance, but which must undoubtedly claim the second place amongst those which are the greatest benefit to mankind'. It is this claim that I wish to examine. Can we still claim this regard for our profession? Is the medicine we practise, and the way we practise, of the greatest benefit to mankind, and how do we ensure that it is?",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

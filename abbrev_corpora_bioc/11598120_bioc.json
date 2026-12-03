@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11598120",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11598120/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11598120",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Multiple activation loop conformations and their regulatory properties in the insulin receptor's kinase domain.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 112,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Low catalytic efficiency of protein kinases often results from intrasteric inhibition caused by the activation loop blocking the active site. In the insulin receptor's kinase domain, Asp-1161 and Tyr-1162 in the peptide substrate-like sequence of the unphosphorylated activation loop can interact with four invariant residues in the active site: Lys-1085, Asp-1132, Arg-1136, and Gln-1208. Contributions of these six residues to intrasteric inhibition were tested by mutagenesis, and the unphosphorylated kinase domains were characterized. The mutations Q1208S, K1085N, and Y1162F each relieved intrasteric inhibition, increasing catalytic efficiency but without changing the rate-limiting step of the reaction. The mutants R1136Q and D1132N were virtually inactive. Steric accessibility of the active site was ranked by relative changes in iodide quenching of intrinsic fluorescence, and A-loop conformation was ranked by limited tryptic cleavage. Together these ranked the openness of the active site cleft as R1136Q approximately D1132N > or = D1161A > Y1162F approximately K1085N > Q1208S > or = wild-type. These findings demonstrate the importance of specific invariant residues for intrasteric inhibition and show that diverse activation loop conformations can produce similar steady-state kinetic properties. This suggests a broader range of regulatory properties for the activation loop than expected from a simple off-versus-on switch for kinase activation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

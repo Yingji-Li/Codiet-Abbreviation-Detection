@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6896258",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6896258/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6896258",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Phase II evaluation of 4'-(9-acridinylamino)-methanesulfon-m--anisidine (AMSA) in patients with advanced head and neck cancers.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 128,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "4-(9-Acridinylamino) methanesulfon-m-anisidine (AMSA) was evaluated in 26 patients with advanced head and neck cancer in a phase II study. All patients were previously treated with one or combinations of the three modalities, namely, surgery, radiation treatment, or chemotherapy. Among the 23 evaluable patients, 2 achieved a partial response, 4 a minimal response, 9 with stable disease, and 8 with disease progression. Side effects were mainly granulocytopenia with mild GI symptoms. AMSA may have activity in recurrent squamous cell cancers of the head and neck and further evaluation in previously untreated patients or combination of AMSA with other chemotherapeutic agents should be considered.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7905839",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7905839/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "7905839",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Human mu opiate receptor. cDNA and genomic clones, pharmacologic characterization and chromosomal assignment. A human mu opiate receptor cDNA has been identified from a cerebral cortical cDNA library using sequences from the rat mu opiate receptor cDNA. The human mu opiate receptor (h mu OR1) shares 95% amino acid identity with the rat sequence. The expressed mu OR1 recognized tested opiate drugs and opioid peptides in a sodium- and GTP-sensitive fashion with affinities virtually identical to those displayed by the rat mu opiate receptor. Effects on cyclic AMP are similar to those noted for the rat mu opiate receptor. An 18 kb genomic clone hybridizing with the h mu OR1 cDNA contains 63 and 489 bp exonic sequences flanked by splice donor/acceptor sequences. Analysis of hybridization to DNA prepared from human rodent hybrid cell lines and chromosomal in situ hybridization studies indicate localization to 6q24-25. An MspI polymorphism, producing a 3.7 kb band, may prove useful in assessing this gene's involvement in neuropsychiatric disorders involving opiatergic systems.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

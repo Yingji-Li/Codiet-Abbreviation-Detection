@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12583437",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12583437/",
+    "dataset": "ALICE",
+    "journal": "APMIS : acta pathologica, microbiologica, et immunologica Scandinavica",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12583437",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Modes of participation of macrophages in the formation of membranocystic lesions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 82,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We investigated the modes of participation of macrophages in the formation of non-specific (i.e., unrelated to membranous lipodystrophy) membranocystic lesions (MCLs). Surgical specimens of atherosclerosis and chronic panniculitis containing MCLs as well as experimentally formed MCLs were examined, using paraffin sections, by Sudan black B (SBB) stain and by immunostaining for CD68, Bax protein and advanced glycation end products (AGEs). In the atherosclerotic lesions, MCLs were formed by a gradual fusion of SBB-positive multivesicular structures in the macrophages, associated with the cell breakdown. MCLs in the panniculitis were formed in the macrophages, as in atherosclerosis, or derived from degenerative fat cells, often with attachment of macrophages. CD68 was demonstrated in some MCLs or around them, and Bax was also present in some MCLs as well as some macrophages in both lesions. On the other hand, macrophages were not involved in the experimental MCLs. AGEs were widely detected in some MCLs, macrophages and degenerative background in all specimens. These results suggest that MCLs share AGEs as common components with various types of fat degeneration, and are formed physicochemically in the event that macrophages cannot dispose of the degenerative fat sufficiently due to their relative functional impairment and/or the physical circumstances.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

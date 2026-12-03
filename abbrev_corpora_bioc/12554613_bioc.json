@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12554613",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12554613/",
+    "dataset": "ALICE",
+    "journal": "Alcohol and alcoholism (Oxford, Oxfordshire)",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12554613",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The prevalence and correlates of hazardous drinking in industrial workers: a study from Goa, India.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 100,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "AIMS: This study aimed to describe the prevalence and associations of hazardous drinking in a male industrial worker population in India. METHODS: A total of 984 subjects from a randomly selected sample of 1013 workers from four industries in Goa, India, were recruited. Interviews included the 10-item Alcohol Use Disorders Identification Test (AUDIT) as an indicator of hazardous drinking and the 12-item General Health Questionnaire (GHQ12) as a measure of common mental disorders (CMDs). RESULTS: The prevalence of hazardous drinking, defined as an AUDIT score of more than 8 was 21%. There was a significant association with CMD (OR 2, P = 0.003). Hazardous drinking was significantly associated with severe health problems, such as head injuries and hospitalization, whereas CMD was found to be a confounder in its association with adverse economic outcomes. CONCLUSIONS: Hazardous drinking is common among male industrial workers in Goa. Interventions in the workplace must target both drinking problems and CMDs, since they often co-exist and are associated with different types of adverse outcomes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

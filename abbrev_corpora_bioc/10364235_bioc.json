@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10364235",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10364235/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10364235",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Human exonuclease 1 functionally complements its yeast homologues in DNA recombination, RNA primer removal, and mutation avoidance. Yeast exonuclease 1 (Exo1) is induced during meiosis and plays an important role in DNA homologous recombination and mismatch correction pathways. The human homolog, an 803-amino acid protein, shares 55% similarity to the yeast Exo1. In this report, we show that the enzyme functionally complements Saccharomyces cerevisiae Exo1 in recombination of direct repeat DNA fragments, UV resistance, and mutation avoidance by in vivo assays. Furthermore, the human enzyme suppresses the conditional lethality of a rad27Delta mutant, symptomatic of defective RNA primer removal. The purified recombinant enzyme not only displays 5'-3' double strand DNA exonuclease activity, but also shows an RNase H activity. This result indicates a back-up function of exonuclease 1 to flap endonuclease-1 in RNA primer removal during lagging strand DNA synthesis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

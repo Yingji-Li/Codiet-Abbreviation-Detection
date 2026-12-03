@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12548940",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12548940/",
+    "dataset": "ALICE",
+    "journal": "Wei sheng wu xue bao = Acta microbiologica Sinica",
+    "year": "2000"
+  },
+  "documents": [
+    {
+      "id": "12548940",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Production of monoclonal antibodies to broad bean wilt virus and application in virus detection].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 99,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Six hybridoma cell lines secretion monoclonal antibodies(MAbs) against broad bean wilt virus(BBWV) were produced by fusing mouse myeloma cells(SP 2/0) with spleen cells from BAL B/c immunized by the BBWV particles. The hybridoma cell lines secreted MAbs stably after cultured in vitro for 3 months or stored in liquid nitrogen and then revived for several times. The titres of ascitic fluids of six MAbs ranged from 1:256,000 to 1:640,000 when measured by indirect ELISA. In agarose gel immunodiffusion test, it showed that the six MAbs represented the same isotype of murine antibodies, IgG1. Six MAbs could detect 4 tested BBWV isolates, but didn't crossreact with other 5 plant viruses. The result of Western blot showed that all the six MAbs can react with the 44.7 kD large coat protein subunit of BBWV. This is the first report of production of MAbs against BBWV.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10333503",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10333503/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10333503",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification of peroxisomal proteins by using M13 phage protein VI phage display: molecular evidence that mammalian peroxisomes contain a 2,4-dienoyl-CoA reductase. To elucidate unknown mammalian peroxisomal enzymes and functions, we subjected M13 phage expressing fusions between the gene encoding protein VI and a rat liver cDNA library to an immunoaffinity selection process in vitro (biopanning) with the use of antibodies raised against peroxisomal subfractions. In an initial series of biopanning experiments, four different cDNA clones were obtained. These cDNA species encoded two previously identified peroxisomal enzymes, catalase and urate oxidase, and two novel proteins that contained a C-terminal peroxisomal targeting signal (PTS1). A primary structure analysis of these novel proteins revealed that one, ending in the tripeptide AKL, is homologous to the yeast peroxisomal 2,4-dienoyl-CoA reductase (EC 1.3.1.34; DCR), an enzyme required for the degradation of unsaturated fatty acids, and that the other, ending in the tripeptide SRL, is a putative member of the short-chain dehydrogenase/reductase (SDR) family, with three isoforms. Green fluorescent protein (GFP) fusions encoding GFP-DCR-AKL, GFP-DCR, GFP-SDR-SRL and GFP-SDR were expressed in mammalian cells. The analysis of the subcellular location of the recombinant fusion proteins confirmed the peroxisomal localization of GFP-DCR-AKL and GFP-SDR-SRL, as well as the functionality of the PTS1. That the AKL protein is indeed an NADPH-dependent DCR was demonstrated by showing DCR activity of the bacterially expressed protein. These results demonstrate at the molecular level that mammalian peroxisomes do indeed contain a DCR. In addition, the results presented here indicate that the protein VI display system is suitable for the isolation of rare cDNA clones from cDNA libraries and that this technology facilitates the identification of novel peroxisomal proteins.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

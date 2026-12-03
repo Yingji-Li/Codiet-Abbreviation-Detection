@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2237324",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2237324/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2237324",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Salmonella and Shigella carriers among refugees from the middle east and Sri Lanka in Denmark.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 95,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "One per cent of ten thousand refugees were asymptomatic carriers of Salmonella and Shigella species found by a differentiated health check programme at a Danish Red Cross arrival centre in Denmark 1985 and 1986. Six patients with typhoid fever and one with S. parathyphi-A septicaemia all fell ill within the first few weeks after arrival. A child of a chronic S. typhi carrier developed typhoid fever four months after arrival. Cases of sporadic and mild diarrhoea occurred due to Salmonella and Shigella species. The carriers were instructed in prophylactic, hygienic measures and no outbreaks developed. The health check system in this period seemed to be sufficient in relation to preventing outbreaks of infections caused by non-typhoid Salmonella and Shigella species. The relative cost-effectiveness of a more intensive S. typhi screening on arrival is questionable. The organization of health check systems should be reviewed regularly, as each refugee situation is different and will change in different periods.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

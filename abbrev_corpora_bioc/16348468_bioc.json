@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "16348468",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/16348468/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "16348468",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Evaluation of Four Aerobiological Sampling Methods for the Retrieval of Aerosolized Pseudomonas syringae.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 106,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The Andersen six-stage impactor, the SAS (Surface Air System) impactor, the AGI-30 impinger, and gravity plates were evaluated for the retrieval of aerosol-released Pseudomonas syringae. The upper limits of the impactor samplers were exceeded at a spray concentration of 10 CFU/ml, indicating that these samplers are not appropriate for monitoring high airborne concentrations. Decreased cell concentrations were retrieved with increased sampling time for the Andersen and AGI samplers, indicating that a minimum sampling time is preferable for monitoring aerosolized vegetative cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

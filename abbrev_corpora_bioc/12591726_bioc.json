@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12591726",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12591726/",
+    "dataset": "ALICE",
+    "journal": "Cancer research",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12591726",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Altered protein kinase C (PKC) isoforms in non-small cell lung cancer cells: PKCdelta promotes cellular survival and chemotherapeutic resistance.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 146,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Drugs that target protein kinase C (PKC) are now being evaluated in patients with non-small cell lung cancer (NSCLC), but the role of PKC in NSCLC cells remains unclear. We report here that NSCLC cell lines show enhanced phosphorylation and altered expression of specific PKC isoforms compared with normal lung epithelial cells. PKC inhibition variably increased apoptosis, with rottlerin, a PKCdelta inhibitor, being most effective and potentiating chemotherapy-induced apoptosis, especially with trastuzumab. Consistent with PKCdelta being anti-apoptotic in NSCLC cells, transient transfection of a kinase-dead mutant of PKCdelta increased apoptosis and potentiated chemotherapy-induced apoptosis. Our studies provide a rationale for targeting PKC isoforms in NSCLC cells, especially PKCdelta.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

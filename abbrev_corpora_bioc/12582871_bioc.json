@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12582871",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12582871/",
+    "dataset": "ALICE",
+    "journal": "TAG. Theoretical and applied genetics. Theoretische und angewandte Genetik",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12582871",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Genetic analysis and QTL mapping of early root bulking in an F1 population of non-inbred parents in cassava ( Manihot esculenta Crantz).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 137,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The genetic basis of early bulking in cassava was studied in a replicated, multi-locational trial using 144 F1 progeny derived from an intra-specific cross between two non-inbred parents. A second, sequential harvest experiment examined the relative importance of eight yield-related traits on early bulking and their QTLs during the crop growth cycle. Our objectives were to identify traits, and genes controlling them, strongly associated with early yield as a first step to marker-assisted improvement of the trait. Multiple linear regression analysis and stepwise regression of early yield on eight yield-related traits revealed harvest index, dry foliage weight and root diameter as the most important factors associated with early yield. A total of 18 QTLs controlling early yield were identified in the first and second experiments and 27 QTLs, 2 for dry foliage weight, 8 for harvest index and 17 for root diameter, in the second experiment. The individual effects of alleles at these QTLs identified ranged from 7% to 33% of the phenotypic variance explained. Seven of 18 QTLs found for early yield (39%) coincided with QTLs associated with one or more traits with significant influence on early yield. The results show that sink and source capacities are very important in determining early yield. The identification of a number of QTLs with positive effect for increased early yield provides an opportunity for marker-assisted selection and improvement of early bulking potential in cassava.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

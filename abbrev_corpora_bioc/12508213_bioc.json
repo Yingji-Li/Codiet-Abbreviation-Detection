@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12508213",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12508213/",
+    "dataset": "ALICE",
+    "journal": "Catheterization and cardiovascular interventions : official journal of the Society for Cardiac Angiography & Interventions",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12508213",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Longitudinal stent fracture 11 months after implantation in the left pulmonary artery and successful management by a stent-in-stent maneuver.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 142,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Fracture of a 12 mm Palmaz stent after implantation in the left pulmonary artery for palliation of postoperative stenosis in a 9-year-old child is described. Successful management by implantation of a second Palmaz stent revealed immediate stabilization and no signs of significant restenosis during 1-year follow-up.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

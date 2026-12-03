@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8377912",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8377912/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8377912",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Haemorrhage in intracerebral arteriovenous malformations: detection with MRI and comparison with clinical history.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 115,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Fifty-one patients with 59 angiographically proven cerebral arteriovenous malformations (AVMs) were examined by high-field MRI to detect blood breakdown products. Results were correlated with the history of intracranial bleeding. Evidence of previous episodes of haemorrhage was seen in 10 of 12 patients (83.3%) with verified bleeding, in 4 of 9 patients (44.4%) with symptoms which could suggest bleeding and in 6 of 30 patients (20%) with negative histories. Because of the known rebleeding rate and the increased risk of associated complications, identification of the subgroup who had had haemorrhage and should therefore be considered for surgery may be beneficial. MRI can make a contribution to management by demonstrating prior haemorrhage in patients with an inadequate clinical history.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

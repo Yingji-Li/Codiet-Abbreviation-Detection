@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10374881",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10374881/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10374881",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "APS, an adaptor protein containing Pleckstrin homology (PH) and Src homology-2 (SH2) domains inhibits the JAK-STAT pathway in collaboration with c-Cbl. We cloned a novel adaptor protein, APS (adaptor molecule containing Pleckstrin homology (PH) and Src Homology-2 (SH2) domains), which was tyrosine phosphorylated in response to c-kit or B cell receptor stimulation. Here, we report that APS was tyrosine phosphorylated by Janus kinase-2 (JAK2) at its C-terminal tyrosine residue and interacted with c-Cbl. Forced expression of APS in an erythropoietin (EPO)-dependent hematopoietic cell line resulted in reduced activation of STAT5 but not cell proliferation in response to EPO. APS bound to the phosphorylated tyrosine residue, Y343 of the erythropoietin receptor cytoplasmic domain. Co-expression of APS and c-Cbl, but not expression of either alone inhibited EPO-dependent STAT5 activation in 293 cells. This required the C-terminal phosphorylation site, as well as PH and SH2 domains of APS. Therefore, one of the major functions of APS is in recruitment of c-Cbl into the receptor/JAK complex, thereby inhibiting JAK signaling activity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

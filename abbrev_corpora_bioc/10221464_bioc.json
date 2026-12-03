@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10221464",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10221464/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10221464",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification and cloning of putative human neuronal voltage-gated calcium channel gamma-2 and gamma-3 subunits: neurologic implications. OBJECTIVE: To identify human genes encoding neuronal voltage-gated calcium channel gamma subunits corresponding to the gamma subunit recently described in mice with hereditary epilepsy, confirm their expression in adult brain, and determine whether a gamma subunit resides in human chromosomal regions with marker genes linked to convulsions. MATERIAL AND METHODS: Human homologues of a recently described mouse gamma subunit were sought by a computerized search of National Center for Biotechnology Information databases. Sequences of interest were mapped electronically to specific chromosomal regions. The proximity of these chromosomal regions to markers linked to convulsive disorders was determined by a MEDLINE search. Predicted gamma subunit sequences were amplified by polymerase chain reaction from a human adult brain complementary DNA (cDNA) library and were subcloned, and full-length sequences were determined or confirmed. Secondary structure and transmembrane regions were predicted by using the TMpredict program. RESULTS: Two putative isoforms (human gamma-2 and gamma-3 calcium channel subunits) were identified, cloned, and sequenced. They mapped to chromosomes 22 and 16, respectively. A marker very close to the gamma-3 gene gives maximal lod scores for an autosomal dominant syndrome of familial infantile convulsions and paroxysmal choreoathetosis. CONCLUSION: Genomic DNA sequence data already existed in GenBank (partial for gamma-2 and complete for gamma-3) for the two putative neuronal calcium channel gamma subunits that we identified. By cloning both of these molecules from a cerebellar cDNA library, we demonstrated for the first time their expression in human brain. The gamma-3 gene is adjacent to a marker for a convulsive disorder. The convulsive phenotype of gamma channelopathies occurring in mice makes the human gamma subunit genes attractive candidate genes for hereditary convulsive disorders.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9563500",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9563500/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "9563500",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Homology between a human apoptosis specific protein and the product of APG5, a gene involved in autophagy in yeast. Apoptosis specific proteins (ASP) are expressed in the cytoplasm of cultured mammalian cells of various lineages following induction of apoptosis. The cDNA encoding ASP has been cloned from a human expression library and has significant homology to the Saccharomyces cerevisiae APG5 gene which is essential for yeast autophagy. The ASP gene, known as hAPG5, can be transcribed to give mRNAs of 3.3 kbp, 2.5 kbp and 1.8 kbp which are present at comparable levels in viable and apoptotic cells, demonstrating that protein expression must be regulated at the translational level. These data indicate a possible relationship between apoptosis and autophagy and suggest evolutionary conservation in mammalian apoptosis of a degradative process present in yeast.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

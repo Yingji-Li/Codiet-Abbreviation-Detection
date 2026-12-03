@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12539578",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12539578/",
+    "dataset": "ALICE",
+    "journal": "Journal of Tongji Medical University = Tong ji yi ke da xue xue bao",
+    "year": "2001"
+  },
+  "documents": [
+    {
+      "id": "12539578",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Application of CD45/SSC gating multiparameter flow cytometry in the classification of acute leukemia--an analysis of 139 cases.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 128,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In order to study the significance of flow cytometry immunophenotyping in the diagnosis of acute leukemia, CD45/SSC gating multiparameter flow cytometry (FCM) was utilized to analyze the immunophenotypes of 139 cases of acute leukemia. 139 cases of acute leukemia were enrolled in our hospital from April 1998 to April 2000. Morphological analysis and FCM immunophenotypic tests were conducted on all cases. Our results showed that CD45/SSC gating multiparameter flow cytometry immunophenotyping could reflect the origin of leukemic cells specifically. It is one of the important methods for the diagnosis of ALL, AML, and HAL. CD45/SSC gating multiparameter FCM analysis is a good technique for immunophenotyping. FCM immunophenotypic analysis can help improve the diagnosis and classification of acute leukemia, and extend the use of FCM in clinical practice.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12552123",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12552123/",
+    "dataset": "ALICE",
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12552123",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Global variation in terrestrial conservation costs, conservation benefits, and unmet conservation needs.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 105,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Our ability to identify cost-efficient priorities for conserving biological diversity is limited by the scarcity of data on conservation costs, particularly at fine scales. Here we address this issue using data for 139 terrestrial programs worldwide. We find that the annual costs of effective field-based conservation vary enormously, across seven orders of magnitude, from <$0.1 to >$1,000,000 per km(2). This variation can be closely predicted from positive associations between costs per unit area and an array of indices of local development. Corresponding measures of conservation benefit are limited but show opposing global trends, being higher in less developed parts of the world. The benefit-to-cost ratio of conservation is thus far greater in less developed regions, yet these are where the shortfall in current conservation spending is most marked. Substantially increased investment in tropical conservation is therefore urgently required if opportunities for cost-effective action are not to be missed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

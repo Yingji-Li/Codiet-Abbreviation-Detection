@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10551889",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10551889/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10551889",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The mitogen-inducible Fn14 gene encodes a type I transmembrane protein that modulates fibroblast adhesion and migration. The binding of polypeptide growth factors to their appropriate cell surface transmembrane receptors triggers numerous biochemical responses, including the transcriptional activation of specific genes. We have used a differential display approach to identify fibroblast growth factor-1-inducible genes in murine NIH 3T3 cells. Here, we report that the fibroblast growth factor-inducible-14 (Fn14) gene is a growth factor-regulated, immediate-early response gene expressed in a developmental stage- and adult tissue-specific manner in vivo. This gene, located on mouse chromosome 17, is predicted to encode an 129-amino acid type Ia membrane protein with no significant sequence similarity to any known protein. We have used two experimental approaches, direct fluorescence microscopy and immunoprecipitation analysis of biotinylated cell surface proteins, to demonstrate that Fn14 is located on the plasma membrane. To examine the biological consequences of constitutive Fn14 expression, we isolated NIH 3T3 cell lines expressing variable levels of epitope-tagged Fn14 and analyzed their phenotypic properties in vitro. These experiments revealed that Fn14 expression decreased cellular adhesion to the extracellular matrix proteins fibronectin and vitronectin and also reduced serum-stimulated cell growth and migration. These results indicate that Fn14 is a novel plasma membrane-spanning molecule that may play a role in cell-matrix interactions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1913620",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1913620/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1913620",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Ornithine decarboxylase induction in mouse kidney as indicator of renal damage. Differential nephrotoxic effect of anticancer antifolate drugs.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 144,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "High doses of folate and its quinazoline analogue with antitumour activity, N10-propargyl-5,8-dideazafolic acid (CB 3717), caused severe renal damage in mice, leading in the case of folate to death. The mouse kidneys increased in weight, which was accompanied by time- and dose-dependent induction of ornithine decarboxylase (ODC) activity. In contrast, methotrexate (MTX) had negligible effect on mouse kidneys except when applied together with the non-steroidal antiinflammatory drug, indomethacin.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

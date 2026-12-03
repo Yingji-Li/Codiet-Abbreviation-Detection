@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7098717",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7098717/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7098717",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Intratympanic pressure changes during general anaesthesia (author's transl)]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 78,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A common observation during otologic surgery under general anaesthesia, notably with nitrous oxide, is tympanic membrane graft displacement due to elevated intratympanic pressure. It can be assumed that nitrous oxide increases the intratympanic pressure. The authors measured the intratympanic pressure changes with the Madsen Impedance measuring instrument Z073. The results of the measurements of 84 ears are discussed and the tendencies of the connection between pressure in the middle ear and the size of the mastoid bone are shown.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

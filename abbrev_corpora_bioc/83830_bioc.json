@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "83830",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/83830/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "83830",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Effects of diets rich in triglycerides and phospholipids on lipase and phospholipase A activities in rat pancreatic juice and pancreas]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 137,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Lipase and phospholipase A activities were increased in the pancreas and pancreatic juice of rats ingesting during two months 20% phospholipids- or triglycerides-rich diets. The activity of lipase is higher with the triglycerides-rich diet and the phospholipase A activity is higher with the phospholipids-rich diet. After seven days of the experiment, these two enzymes activities were less increased with diet containing 40% lipids.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10638746",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10638746/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10638746",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Crystal structure of the hereditary haemochromatosis protein HFE complexed with transferrin receptor. HFE is related to major histocompatibility complex (MHC) class I proteins and is mutated in the iron-overload disease hereditary haemochromatosis. HFE binds to the transferrin receptor (TfR), a receptor by which cells acquire iron-loaded transferrin. The 2.8 A crystal structure of a complex between the extracellular portions of HFE and TfR shows two HFE molecules which grasp each side of a twofold symmetric TfR dimer. On a cell membrane containing both proteins, HFE would 'lie down' parallel to the membrane, such that the HFE helices that delineate the counterpart of the MHC peptide-binding groove make extensive contacts with helices in the TfR dimerization domain. The structures of TfR alone and complexed with HFE differ in their domain arrangement and dimer interfaces, providing a mechanism for communicating binding events between TfR chains. The HFE-TfR complex suggests a binding site for transferrin on TfR and sheds light upon the function of HFE in regulating iron homeostasis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

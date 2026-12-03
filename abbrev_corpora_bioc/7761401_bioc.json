@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7761401",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7761401/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7761401",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Mimics of the binding sites of opioid receptors obtained by molecular imprinting of enkephalin and morphine.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 109,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Molecular imprinting of morphine and the endogenous neuropeptide [Leu5]enkephalin (Leu-enkephalin) in methacrylic acid-ethylene glycol dimethacrylate copolymers is described. Such molecular imprints possess the capacity to mimic the binding activity of opioid receptors. The recognition properties of the resultant imprints were analyzed by radioactive ligand binding analysis. We demonstrate that imprinted polymers also show high binding affinity and selectivity in aqueous buffers. This is a major breakthrough for molecular imprinting technology, since the binding reaction occurs under conditions relevant to biological systems. The antimorphine imprints showed high binding affinity for morphine, with Kd values as low as 10(-7) M, and levels of selectivity similar to those of antibodies. Preparation of imprints against Leu-enkephalin was greatly facilitated by the use of the anilide derivative rather than the free peptide as the print molecule, due to improved solubility in the polymerization mixture. Free Leu-enkephalin was efficiently recognized by this polymer (Kd values as low as 10(-7) M were observed). Four tetra- and pentapeptides, with unrelated amino acid sequences, were not bound. The imprints showed only weak affinity for two D-amino acid-containing analogues of Leu-enkephalin. Enantioselective recognition of the L-enantiomer of phenylalanylglycine anilide, a truncated analogue of the N-terminal end of enkephalin, was observed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

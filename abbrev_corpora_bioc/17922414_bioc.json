@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "17922414",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/17922414/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "17922414",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Analysis of SOX4 gene mutation in non-small cell lung cancer tissues.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 70,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: To investigate the mutation of SOX4 gene in the different tumor tissues with pathological stages and types of non-small cell lung cancer (NSCLC), and to explore its roles in the progression of lung carcinoma. METHODS: The SOX4 gene HMG-box of lung cancer tissues and paracancerous tissues were amplified by PCR, 20 cases shown difference by single strand conformation polymorphyism analysis were sequenced. The DNA sequences were compared with normal sequences by software Clustal and DNAStar. RESULTS: In the 90 NSCLCs, 18 cases were found with mutations of SOX4 gene and were sequenced, and there were 2 mutational points. Seven were detected from squamous cell carcinoma, five from adenocarcinoma and six from adeno-squamous. Three were obtained from tissues in stage I, five in stage II, six in stage III, and four in stage IV. The mutation rate in stage II, III and IV was significantly higher than that in stage I. CONCLUSION: SOX4 gene mutation is not associated with pathology histological types of tumor, but it is significantly associated with pathological stages and the mutation rate increases gradually, which has relation with advanced pathological stages in NSCLC. The results indicate that the SOX4 gene mutations might be related in the lung carcinogenesis and tumor metastasis. The study also provides molecular data for study the links between the mutation of SOX gene and human oncogenesis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

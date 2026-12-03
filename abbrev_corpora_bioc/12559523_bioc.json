@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12559523",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12559523/",
+    "dataset": "ALICE",
+    "journal": "Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12559523",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Influence of haemoglobin concentration and peripheral muscle pO2 on tumour oxygenation in advanced head and neck tumours.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 122,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Haemoglobin concentrations and tumour-pO(2) were evaluated pre-therapy in 30 patients with head and neck cancers. Anterior tibialis muscle-pO(2) was additionally measured in 16 of these patients. Tumour-pO(2) was lower in the most anaemic patients (P=0.032) and correlated with muscle-pO(2) (r=0.809, P<0.001). These results suggest that haemoglobin concentration influences tumour-oxygenation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

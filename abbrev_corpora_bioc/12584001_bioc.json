@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12584001",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12584001/",
+    "dataset": "ALICE",
+    "journal": "Plasmid",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12584001",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Bacillus subtilis soil isolates: plasmid replicon analysis and construction of a new theta-replicating vector.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 111,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We have searched for plasmids in a collection of 55 Bacillus subtilis strains isolated from various natural sources of the territory of Belarus. Twenty percent of the strains contained one or two plasmids of either 6-8 or approximately 90 kb. Small plasmids were shown to carry a rolling circle replicon of the pC194 type. Four out of the eight large plasmids contained a related theta replicon that has no homolog in databases as shown by sequence determination. A B. subtilis/Escherichia coli shuttle vector based on this replicon was constructed. It has a low copy number (6 units per chromosome) and is stably inherited in B. subtilis. It might thus be a useful tool for DNA cloning. These data extend previous observations, indicating that most of the small plasmids of B. subtilis replicate as rolling circles and belong to the pC194 family. On the contrary, large plasmids appear to form a large pool of theta-replicating determinants, since three different replicons have already been isolated from them.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12572420",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12572420/",
+    "dataset": "ALICE",
+    "journal": "Zhong yao cai = Zhongyaocai = Journal of Chinese medicinal materials",
+    "year": "1997"
+  },
+  "documents": [
+    {
+      "id": "12572420",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Herbal research of uigurian drug Mandragora officinarum].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 59,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Mandragora officinarum L. is one of the traditional drug recorded in Uigurian document, but Uigurian doctors mistake Panax ginseng C. A. Mey. for Mandragora officinarum L. By herbal study and research of systematic botany for Uigurian drug Mandragora officinarum L., this paper considers that is doesn't substitute Panax ginseng C. A. Mey. for Mandragora officinarum L.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

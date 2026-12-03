@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12588294",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12588294/",
+    "dataset": "ALICE",
+    "journal": "Environmental microbiology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12588294",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Bacteria and Archaea Group II introns: additional mobile genetic elements in the environment.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 94,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Self-splicing group II introns are present in the organelles of lower eukaryotes, plants and Bacteria and have been found recently in Archaea. It is generally accepted that group II introns originated in bacteria before spreading to mitochondria and chloroplasts. These introns are thought to be related to the progenitors of spliceosomal introns. Group II introns are also mobile genetic elements. In bacteria, they appear to spread using either other mobile genetic elements or low-expression regions as target sites. Bacteria and Archaea genome sequence annotations have revealed the diversity of group II intron classes and that they are involved in vertical and horizontal inheritance.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

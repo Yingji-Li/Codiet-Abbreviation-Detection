@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8505317",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8505317/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "8505317",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning of human cDNAs encoding mitochondrial and cytosolic serine hydroxymethyltransferases and chromosomal localization. Human cDNAs for cytosolic and mitochondrial serine hydroxymethyltransferase (SHMT) were cloned by functional complementation of an Escherichia coli glyA mutant with a human cDNA library. The cDNA for the cytosolic enzyme encodes a 483-residue protein of M(r) 53,020. The cDNA for the mitochondrial enzyme encodes a mature protein of 474 residues of M(r) 52,400. The deduced protein sequences share a high degree of sequence identity to each other (63%), and the individual isozymes are highly homologous to the analogous rabbit liver cytosolic (92% identity) and mitochondrial (97% identity) SHMT isozymes (Martini, F., Angelaccio, S., Pascarella, S., Barra, D., Bossa, F., and Schirch, V. (1987) J. Biol. Chem. 262, 5499-5509; Martini, F., Maras, B., Tanci, P., Angelaccio, S., Pascarella, S., Barra, D., Bossa, F., and Schirch, V. (1989) J. Biol. Chem. 264, 8509-8519). SHMT is a highly conserved protein with the human isozymes retaining about 43% sequence identity with the E. coli protein. The human cytosolic and mitochondrial SHMT genes were localized to chromosome regions 17p11.2 and 12q13, respectively. The high degree of nucleotide sequence identity between the two isozymes, and the presence of keratin genes in both chromosomal regions, is consistent with these regions of chromosome 12 and 17 arising by a duplication event.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

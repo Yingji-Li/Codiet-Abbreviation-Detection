@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12512851",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12512851/",
+    "dataset": "ALICE",
+    "journal": "AIDS education and prevention : official publication of the International Society for AIDS Education",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12512851",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Increasing condom use by undermining perceived invulnerability to HIV.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 71,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "An intervention to increase condom use by undermining perceptions of invulnerability to HIV was tested in a sample of 128 college students. Participants were randomly assigned to the invulnerability undermined (IU) condition or a demand characteristic control (DCC) condition. The IU condition used tasks that highlighted past failures to protect oneself and the failure of illusory protection strategies. Participants in the DCC condition watched a video on protecting oneself from HIV. Participants in the IU condition, relative to those in the DCC group, had lower perceptions of invulnerability to HIV and higher intentions to use condoms on the immediate postintervention measures; they reported more condom use at the 3-month follow-up. Contrary to prediction, perceptions of invulnerability did not mediate the effects of the intervention on condom use intentions or condom use. The advantage of indirect methods of reducing denial of vulnerability is discussed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,1072 @@
+{
+  "source": "Auto-CORPus (XML)",
+  "date": "20261102",
+  "key": "autocorpus_fulltext.key",
+  "infons": {
+    "pmcid": "PMC9953606",
+    "pmid": "36831145",
+    "doi": "10.3390/biomedicines11020609",
+    "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9953606/",
+    "journal": "Biomedicines",
+    "pub_type": "Article",
+    "year": "2023",
+    "license": "Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/)."
+  },
+  "documents": [
+    {
+      "id": "PMC9953606",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Assessing the Effects of a Perioperative Nutritional Support and Counseling in Gastrointestinal Cancer Patients: A Retrospective Comparative Study with Historical Controls",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 172,
+          "infons": {
+            "section_title_1": "Keywords",
+            "iao_name_1": "keywords section",
+            "iao_id_1": "IAO:0000630"
+          },
+          "text": "gastrointestinal cancer; dietary counseling; nutritional support; perioperative nutritional therapy; microbiota",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 284,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The aim of this study was to investigate the effects of perioperative nutritional therapy care in gastrointestinal (esophageal, gastric, gastroesophageal) cancer patients on nutritional status and disease progression (complications, hospitalization, mortality). We considered 62 gastrointestinal cancer patients treated at the Center for Integrated Oncology (CIO), University Hospital Bonn, Germany (August 2017âJuly 2019). Of these, 42 patients (as intervention group: IG) received pre- and postoperative nutritional support with counseling, while 20 patients (as historical control group CG) received only postoperative nutritional therapy. Several clinical parameters, such as Body Mass Index (BMI), nutritional risk screening (NRS), phase angle, postoperative complications, length of hospital stay, and mortality, were determined. There were significantly fewer patients with gastric cancer/CDH1 gene mutation and more with esophageal cancer in IG (p = 0.001). Significantly more patients received neoadjuvant therapy in IG (p = 0.036). No significant differences were found between the groups regarding BMI, NRS, complications, length of hospital stay, and mortality. However, the comparison of post- and preoperative parameters in IG showed a tendency to lose 1.74 kg of weight (p = 0.046), a decrease in phase angle by 0.59Â° (p = 0.004), and an increase in NRS of 1.34 points (p < 0.001). Contrary to prior reports, we found no significant effect of perioperative nutritional therapy care in gastrointestinal cancer patients; however, the small cohort size and infrequent standardization in nutritional status may possibly account for the variance. Considering that oncological pathways and metabolic nutritional pathways are interrelated, dividing patients into subgroups to provide a personalized nutritional approach may help in improving their treatment.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 2151,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Tumor-associated malnutrition is a major problem in oncology that is often inadequately addressed in the therapeutic regimens of affected patients. Malnutrition is caused by cancer itself and the tumor-associated treatment (surgery, chemotherapy, or radiotherapy), as well as by lack of nutritional therapeutic measures. It is now well established that maintaining body weight can help cancer patients not only avoid the adverse effects of treatment therapies, but also improve their survival rate. At the same time, it cannot be completely ignored that cancer and cancer therapies independently lead to metabolic derailments varying from loss of appetite (malnutrition) to a highly complex cachexia state (systemic inflammation, unfavorable protein and energy balance, loss of lean body mass) in patients. Considering this, the German Society for Nutritional Medicine (DGEM) and the European Society for Clinical Nutrition and Metabolism (ESPEN) have recommended updated guidelines to improve body resources, tolerability of cancer treatments, overall prognosis, and follow-up in terms of patient quality [1,2].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 3264,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Notably, gastrointestinal (GI) cancers often remain in the focus, primarily due to the higher risk of malnutrition owing to poor digestion, malabsorption caused by a blocked GI tract, and therapies such as surgical resection and chemotherapy. After surgical treatment, patients have a reduced food intake and complications, such as inadequate absorption of nutrients, and intolerance can occur [3,4,5,6]. The goals of nutritional therapy for cancer patients include not only preventing weight loss and malnutrition, but also improved and individually adapted dietary intake and reduction of metabolic disorders. There have been reports that patients with gastric and esophageal cancer have significant weight loss at the time of diagnosis, which continues to advance during therapy [7,8,9]. Rosania and colleagues showed that preoperative nutritional status directly affects postoperative prognosis in gastric cancer (GC) patients; also, perioperative nutritional support reduces overall complications, but not mortality [10]. Whether or not oral nutritional treatment provides any clinical benefits for long-term oncological outcomes in GI remains unclear, but several studies continue to evaluate the effects of different nutritional interventions (ONS: oral nutritional supplements, EN: enteral nutrition, PN: parenteral nutrition) in cancer patients (e.g., gastric cancer) [11]. Interestingly, a few studies have investigated the influence of nutritional support (EN versus PN) on gastrointestinal microbiota [12], and the link between gastric microbiota and gastric cancer is certainly an emerging area of research [13,14].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 4893,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Considering that adequate nutritional intake can improve chemotherapy tolerance and survival [15], it has been demonstrated that stable weight compared with weight loss or preoperative cachexia in patients with gastrointestinal cancer leads to a significant increase in survival, quality of life, and shorter hospital stay [16,17]. Here, we investigated the effects of perioperative nutritional therapy care in gastrointestinal (esophageal, gastric, gastroesophageal) cancer patients treated at the Center for Integrated Oncology (CIO), University Hospital Bonn, Germany (August 2017âJuly 2019). In this single-center study, we classified all the clinically well-defined patient groups and measured several outcome and medical parameters (body mass index, nutritional risk screening, phase angle, postoperative complications, length of hospital stay, and mortality).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 5760,
+          "infons": {
+            "section_title_1": "Materials and Methods",
+            "section_title_2": "Patients",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "All enrolled patients (n = 62) were diagnosed with GI cancer (esophageal cancer, gastroesophageal junction cancer, gastric cancer) and were treated (including surgery and nutritional support by a dietitian) at the CIO, University Hospital Bonn, Germany (August 2017âJuly 2019). The diagnosis was made using the TNM classification with a cancer staging process according to the Union for International Cancer Control (UICC) [18,19]. Patients with CDH1 gene mutation (risk factor for gastric cancer) and gastrectomy were also specified. Notably, due to the reorganization in standard nutritional therapy care from 2017 to 2019, patients initially received nutritional therapy only postoperatively, while preoperative nutritional therapy was later implemented into the standard care. For comprehensive analysis, patients were classified into an intervention group (IG, n = 42), which received preoperative and postoperative nutritional support with counseling, and a historical control group (CG, n = 20), which received only postoperative nutritional therapy (as they were treated before the reorganization of the standard care). The detailed clinical characteristics of the study population are presented in Table 1.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 6976,
+          "infons": {
+            "section_title_1": "Materials and Methods",
+            "section_title_2": "Study Design",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "In this single-center retrospective study, the nutritional status and multiple clinical parameters, such as nutritional risk screening (NRS), bioelectrical impedance analysis (BIA) phase angle, weight loss, postoperative complications, lengths of hospital stay, and mortality, were investigated. Specifically, changes in NRS, phase angle, and weight within IG were examined pre- and postoperatively. Other required information was extracted from patientsâ electronic health records.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 7459,
+          "infons": {
+            "section_title_1": "Materials and Methods",
+            "section_title_2": "Nutritional Therapy",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "IG patients were consulted (at least once pre- and postoperatively) for detailed nutritional counseling, which lasted approximately 45 min. However, a few additional counseling sessions were also provided at the request of physicians. Nutritional history, including anthropometric data, such as weight, disease-related weight loss, and height, was obtained by the dietitian. Quantitative and qualitative food intake, appetite, and gastrointestinal symptoms were also asked. In case of persistent nutritional problems, such as low food intake or malnutrition, high-caloric fluid supplements (2â3 potions (200 mL) per day with 2.0 kcal/mL) and enteral or parenteral nutrition were prescribed. In addition to the changes in nutritional physiology and/or possible complications from the surgery, some practical recommendations to avoid gastrointestinal symptoms, the risk of malnutrition, possible symptoms of dumping syndrome, the necessity of pancreatic enzyme supplementation, and possible lactose intolerance were also discussed. We also calculated the energy requirements and derived a recommendation for protein intake, weight maintenance, and weight gain, respectively. The total energy expenditure was calculated as 25â30 kcal/kg body weight per day, depending on patient activity, and recommended protein intake was calculated as 1.2â1.5 g/kg body weight per day, according to DGEM and ESPEN guidelines [1,2]. Additionally, each patient received written nutritional recommendations related to surgery or individual symptoms, and the contents of the nutritional therapy were documented in the electronic medical record. A standard stepwise introduction to a full diet was further provided to the patients in accordance with the Enhanced Recovery after Surgery (ERAS) Standard Operating Procedure (SOP). All patients received supportive parenteral nutrition (SMOF lipid at 2200 kcal/d) for at least the first 4 postoperative days. All parts of nutritional therapy followed the recommendations of standardized clinical practice guidelines from DGEM and ESPEN. It is worth mentioning that the postoperative nutritional treatment was comparable in both study groups. ",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 9627,
+          "infons": {
+            "section_title_1": "Materials and Methods",
+            "section_title_2": "Outcome Parameters",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "The outcome parameters (weight, NRS, phase angle) on the nutritional status were collected during dietary counseling by the nutritionist. Weight was measured with a calibrated body scale (seca 769), and patients wore light clothing. Phase angle, as a marker for the quality of the muscle mass, was collected by bioelectrical impedance analysis. For this purpose, the multifrequency impedance analyzer Nutriguard-MS Version 2 (Data Input GmbH; PÃ¶cking, Germany) was used. The implementation of the BIA measurement was based on the specifications of Data Input GmbH and official guidelines [20]. It is worth mentioning that the NRS 2002 serves as an evaluated and validated screening tool to determine the risk of malnutrition, taking into account nutritional history (food intake, current weight, weight loss) and disease severity and higher risk in elderly patients [21,22]. It is important to mention that nutritional counseling was irregular in the preoperative and postoperative periods, so the parameters were not standardized over time. As CGs did not receive preoperative nutritional counseling, their outcome parameters on nutritional status were omitted. Instead, the postoperative parameters were compared between the study groups. The medical parameters used to assess the effects of nutritional therapy include postoperative complications, hospitalization, and mortality. The postoperative complications were evaluated using the ClavienâDindo classification, and a score of IIIb and/or higher was classified as severe complication. The parameter for hospital stay was subdivided into different levels of care (ICU: intensive care unit, MCU: medium care unit, normal ward). The NRS was used to combine the severity of the disease with the nutritional status.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 11396,
+          "infons": {
+            "section_title_1": "Materials and Methods",
+            "section_title_2": "Statistical Analysis",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "All statistical analyses were performed using IBM SPSS Statistics for Windows (Version 25.0. Armonk, NY, USA: IBM Corp.), and a p-value < 0.05 was considered statistically significant. Changes in NRS, phase angle, and weight within IG at two different time points (preoperative and postoperative) were determined using the paired-samples T test, and the results are presented as mean Â± standard deviation and as difference in mean Â± difference in standard deviations. To compare the outcome parameters of IG and CG, metric data are presented as mean Â± standard deviation; also, hospitalization is indicated as median values and is analyzed with the MannâWhitney U test (no normal distribution was given). The categorical variables are presented as absolute frequencies and relative frequencies in percentages. The categorical data with the condition of an expected cell count <5 in no more than 20% of the counts were analyzed with Pearsonâs chi square test (gender, treatment, postoperative complications (yes/no), NRS) [23]. In case of more than 20% of the cells with an expected cell count <5 (postoperative complications scored by Clavien-Dindo, disease stage, diagnosis, mortality, and postoperative BMI), the Fisher exact test was used.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 12639,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Patientsâ Characteristics",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "As shown in Table 1, patients with gastrointestinal cancer were divided into subgroups (esophageal cancer, gastroesophageal junction cancer, gastric cancer, CDH1 gene mutation), and analysis was performed by comparing two groups (IG versus CG). No significant gender difference was observed between these two groups. Similarly, in the context of age, the initial diagnosis was made at an age of 59 Â± 13 years, and no statistically significant age-related difference was found. Interestingly, the overall distribution of diagnoses differed significantly between these groups (p = 0.001). Since mutation or transcriptional silencing of the CDH1 gene is associated with gastric cancer, we also screened for the presence/absence of the mutation in this particular gene. Of the 33.3% of IGs diagnosed with gastric cancer in our cohort, only 4.8% were found to be harboring mutation in the CDH1 gene, whereas this ratio was comparatively high in the case of CGs (55% diagnosed with gastric cancer, 30% carrying a mutation in the CDH1 gene). It is worth mentioning that the number of patients was generally predominating in IG (esophageal cancerâIG: 26.2%, CG: 10%; gastroesophageal junction cancerâIG: 35.7%, CG: 5%). The majority of the study population was at stage I (41.7%), followed by stage II (26.7%), stage III (18.3%), and stage IV (8.3%). Notably, there was one missing value for disease stage in IG and CG. Here again, no significant difference was observed between these groups at different stages of the disease according to the Union for International Cancer Control (UICC). While CG had resective surgery within 52 Â± 54 days of diagnosis, IG underwent surgery within 93 Â± 40 days of diagnosis (p = 0.009). This is also attributed to the more time IG received for further neoadjuvant therapies compared with CG (IG: 73.8%, CG: 40% (p = 0.036)). Overall, no significant differences in adjuvant therapy were found when comparing the two groups. ",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 14591,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Evaluation of Pre- and Postoperative Nutritional Consultation in IG and CG",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "Of the patients, 40.5% received preoperative nutritional counseling within 2 days before surgery (Figure 1). Overall, preoperative consultation took place at an average of 22 days before surgery (median = 6). Concerning the timing of postoperative counseling, in IG, nutritional counseling was provided on average 15 days after surgery, whereas in CG, it occurred much earlier, that is, on the ninth postoperative day (Figure 2). However, no significant difference was observed in a median (MD) comparison (MD: IG = 10; CG = 7). The same scenario was observed in a long range (approx. 60 days) of nutritional consultation. Notably, a few patients were identified as statistical outliers in both groups (IG: n = 5, 49 days; CG: n = 3, 23 days) because they received postoperative nutrition counseling considerably later. Here, it is important to mention that counseling was performed on an individual basis, when the patients were receptive and had made sufficient recovery following surgery. Since the duration of the gradual transition to a full diet was highly personalized, there were some patients who needed counseling earlier than others. This led to minor disparity between the IG and CG groups.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 15794,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Comparison of Pre- and Postoperative Parameters in IG",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "The average time between pre- and postoperative nutritional counseling was 37 Â± 35 days with a range of 119 days and a median of 21 days. Among the four parameters considered (NRS, weight, BMI, phase angle), a significant postoperative increase in NRS of 1.34 points (p < 0.001) was observed (Table 2). As compared with preoperative (mean score of 2.37), postoperative (mean score of 3.71) were found to be associated with an increased risk of malnutrition (â¥3 points). It is worth mentioning that all patients were generally at risk of malnutrition after surgery, but a subset of patients (45.2%) was at high risk of malnutrition before surgery (more than 2 points). A trend of minor differences was also observed in the case of weight; for instance, the proportion of patients who were underweight preoperatively was 2.4%, which increased to 4.9% after surgery. Perioperative weight loss was on average 1.74 kg (p = 0.046). It is worth mentioning that, according to NRS prescreening, 9.5% of the patients had critical BMI (<20.5 kg/mÂ²) before surgery, whereas postsurgery, this number rose to 12.2%. Although perioperative weight loss was significant, a decrease in BMI of 0.5 kg/mÂ² was not significant.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 17000,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Comparison of Pre- and Postoperative Parameters in IG",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "The phase angle, an additional parameter we used to assess the quality of muscle mass, was already too low before the surgery (mean value of 4.83Â°, ideal value â¥ 5.0Â°) and further decreased perioperatively by 0.59Â° (p = 0.004). Overall, 44.1% of patients had a reduced phase angle before surgery compared with 72.7% postoperatively. ",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 17334,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Comparison of Outcomes between IG and CG",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "No difference was observed in total length of hospital stay (ICU, MCU, normal ward) in both groups, and the majority of patients showed quite a similar pattern (IG: 14â35 days, CG: 12â28 days) (Figure 3, Table 3). For instance, IG spent 9 Â± 19 days in ICU, while CG was only for 2 Â± 3 days, but the median of these two in ICU did not differ between groups (p = 0.735).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 17703,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Comparison of Outcomes between IG and CG",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "Likewise, no significant differences were observed in the number of patients with complications and/or with severe complications in these groups. A slight difference in complications that occurred in the IG group may be due to differences in diagnosis (fewer CDH1 gene mutations) and higher overall risk. In addition, significantly more patients in the IG group received neoadjuvant treatment. Nevertheless, the differences in complications between the two groups were not found to be significant. Overall mortality was found to be 6.5%, but without any statistical significance. Postoperatively, all the patients had NRS of at least 3, indicating increased nutritional risk, with the highest score achieved being 5. The distribution of the BMI was also found to be similar in both groups. The majority of patients had normal weight (44.3%) or were overweight (32.8%), and a few were obese (18%) or underweight (4.9%).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 18622,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Although a positive effect of nutritional therapy care can be assumed in oncological and surgical patients, there are only a few studies that have investigated or been able to show this. Here, we investigated the effect of perioperative nutritional support and counselling on various outcome parameters in patients with gastrointestinal (esophageal, gastric, gastroesophageal) cancers. In this single-center study, we found no significant differences between groups concerning BMI, NRS, complications, length of hospital stay, and mortality. However, the comparison of post- and preoperative parameters in IG showed a tendency to lose 1.74 kg of weight (p = 0.046), a decrease in phase angle by 0.59Â° (p = 0.004), and an increase in NRS of 1.34 points (p < 0.001).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 19387,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Cancer, being a complex and heterogeneous disease [24,25], completely relies on the efficiency of cancer therapies, which broadly not only affect cancer cells, but also have a strong toxic effect on neighboring healthy tissues. Besides, the altered metabolism due to the cancer itself or malfunctioning of the organ affected by the cancer can easily lead to a state of malnutrition or weakness, which further complicates the therapeutic regimen. To avoid such malnutrition related complications, nutritional oncology acts as a multidisciplinary approach to support the performance of traditional therapies (chemotherapy and radiotherapy) and enhances the patientâs survival rate. The necessity of nutritional therapy/counseling can be evident from the fact that if not timely (preoperative and postoperative) provided, the patientâs malnutrition state (e.g., weight loss) may lead to clinical challenges, such as early termination of ongoing therapy. Some studies have linked nutritional status with favorable outcome measures, such as decrease in length of hospital stay, reduced postoperative complications, and improvements in the quality of life [10,16,17,26,27,28,29]. A few others have shown an association of nutritional status with weight loss, low BMI, and high postoperative mortality [30,31]. Notably, gastrointestinal (GI) cancers often have additional concerns, first, due to higher risk of malnutrition owing to poor digestion, and second, the tumor progression blocks the areas of the GI tract to interrupt the nutrient absorption. Therefore, the notion of nutritional support in GI cancers always remains a major area of interest [10,32,33].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 21045,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "So far, few studies have investigated not only nutritional status but also the effects of nutritional therapeutic care or counseling on the outcome. For instance, one study showed that even a fact sheet with nutritional information could improve the lack of knowledge of patients with breast cancer [34]. Another study that examined the effects of intensive perioperative nutritional therapy care as part of multidisciplinary management (in surgical patients with esophageal cancer) revealed that in the absence of such approach, higher weight loss and more frequent postoperative complications can be expected [35]. However, in our present study, no significant results were observed. Since most studies focus mainly on nutritional status or enteral/parenteral nutrition, the effects of nutritional counseling are often ignored. However, we have incorporated all in-depth information on this issue. The insufficient awareness of the impact of malnutrition in the medical community is worth mentioning. Thus, our study underlines the importance of nutritional therapy as part of cancer treatment and the work of interprofessional nutrition teams. Another key strength of the study involves the standardized nutritional therapy and counseling according to DGEM and ESPEN guidelines [1,2] and the Enhanced Recovery after Surgery (ERAS) Standard Operating Procedure (SOP), which was similar in both groups. It is important to mention the limitations of our study, such as (1) the timing of nutritional counseling was not standardized; thus the assessment of anthropometric parameters displayed variations in some cases. (2) The lack of comparable CG, as our retrospective study used only a historical CG, where patients were treated before the implementation of perioperative nutritional therapy. (3) The small cohort size, as subgroup analysis could not be performed because of the small numbers of cases within each diagnosis. As previously mentioned, counseling was performed on an individual basis, when the patients were receptive and had made sufficient recovery following surgery. This also led to some differences between the IG and CG groups.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 23194,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "However, when comparing our data especially for IGs with other studies, we obtained quite similar conclusions. For instance, the percentage of patients in the IG who had an increased risk of malnutrition preoperatively was comparable to other studies [36,37]. The average perioperative weight loss of 2.16% within 5 weeks in our study was even lower compared with an independent study involving a multidisciplinary nutrition team (weight loss of 6.4% with nutritional care compared with 10.3% without intensive care) [35]. Notably, the variation in low phase angle that we observed was also previously considered to be an independent risk factor for postoperative complications [38], and even a phase angle of less than 4.8Â° was found to be linked with shorter survival in hepatocellular carcinoma [26]. One study showed that intensive nutritional support from a nutritionist was associated with a significant reduction in severe postoperative complications in patients with esophageal cancer [39]. Compared with the above-mentioned study, the patients in the present study received less intensive preoperative care, but it is still noticeable that the patients experienced a lower complication rate and a shorter length of hospital stay. Based on our observations, it is reasonable to assume that preoperative care may require more attention. Several other studies have also pointed out that intensive preoperative care can significantly improve patient outcomes [35,39]. However, stringent methodological criteria are required to clearly distinguish the benefits of preoperative versus postoperative nutritional interventions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 24823,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "On a future prospective of such nutritional oncology studies, we would like to point out some early studies that have investigated the impact of nutritional support (EN versus PN) on the gastrointestinal microbiota [12]. Since the relationship between gastric microbiota and gastric cancer has already been pointed out [13,14], we therefore suggest to enhance translational studies using a personalized nutritional approach to connect gastrointestinal microbiota and inter-/intraindividual patient therapeutic variability. As systemic inflammation is another important factor influencing the clinical outcome of patients, it would also be beneficial to consider this parameter in future studies. Future studies in this area should focus also on intensive nutritional care preoperatively with postoperative follow-up to ensure positive effects on treatment outcome. This could help to improve the nutritional counseling, therapy, and outcome of cancer patients. Considering the differences in diagnosis between the groups in our study, future studies should focus only on one tumor entity to gain better results. Given that only a few studies examine the cumulative effect of nutritional status and nutritional counseling in cancers, more randomized intervention trials should be conducted to gain deeper insights into their utility for standard patient care.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 26182,
+          "infons": {
+            "section_title_1": "Conclusions",
+            "iao_name_1": "conclusion section",
+            "iao_id_1": "IAO:0000615"
+          },
+          "text": "Contrary to prior reports, we found no significant effects of perioperative nutritional therapy care in gastrointestinal cancer patients; however, the small cohort size and infrequent standardization (immediate/long-term assessment) in nutritional status may possibly account for the variance in our single-center study. Considering that oncological pathways and metabolic nutritional pathways are interrelated, dividing patients into subgroups primarily based on the personalized nutritional approach may help in improving their treatment. Intensive preoperative dietary intervention may also improve the nutritional state of patients undergoing surgery and should be considered in further studies.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 26882,
+          "infons": {
+            "section_title_1": "Acknowledgments",
+            "iao_name_1": "acknowledgements section",
+            "iao_id_1": "IAO:0000324"
+          },
+          "text": "We would like to thank Regina Heuser (nutritionist) and Rolf Fimmers (statistician) for their assistance with this work.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 27003,
+          "infons": {
+            "section_title_1": "Funding Statement",
+            "iao_name_1": "funding source declaration section",
+            "iao_id_1": "IAO:0000623"
+          },
+          "text": "The CIO is kindly funded by Deutsche Krebshilfe, Bonn, Germany.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 27067,
+          "infons": {
+            "section_title_1": "Footnotes",
+            "iao_name_1": "footnote section",
+            "iao_id_1": "IAO:0000325"
+          },
+          "text": "Disclaimer/Publisherâs Note: The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 27437,
+          "infons": {
+            "section_title_1": "Author Contributions",
+            "iao_name_1": "author contributions section",
+            "iao_id_1": "IAO:0000323"
+          },
+          "text": "Conceptualization and methodology: D.K., C.S. (Carmen Strauch), I.G.H.S.-W.; Validation & Writingâoriginal draft: B.A., P.L., H.M., T.V., M.A.G.-C., A.H., M.G., A.S., C.S. (Christian Strassburg) and J.C.K.; Supervision: I.G.H.S.-W. All authors have read and agreed to the published version of the manuscript.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 27746,
+          "infons": {
+            "section_title_1": "Institutional Review Board Statement",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "No approval by the Ethical Committee of the University of Bonn was needed, because it was a retrospective design in which all of the patients received the standard nutritional support, which is part of the basic care of the University Hospital Bonn.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 27996,
+          "infons": {
+            "section_title_1": "Informed Consent Statement",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "The manuscript does not include any identifying information, including names, initials, date of birth or hospital numbers, images, or statements from any patients. Thus, no consents for publication have been acquired.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 28214,
+          "infons": {
+            "section_title_1": "Data Availability Statement",
+            "iao_name_1": "availability section",
+            "iao_id_1": "IAO:0000611"
+          },
+          "text": "The datasets used and/or analyzed during the current study are available upon request from the corresponding author.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 28331,
+          "infons": {
+            "section_title_1": "Conflicts of Interest",
+            "iao_name_1": "conflict of interest section",
+            "iao_id_1": "IAO:0000616"
+          },
+          "text": "The authors declare no conflict of interest.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 28376,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Aktuelle Ernahr.",
+            "year": "2015",
+            "volume": "40",
+            "doi": "10.1055/s-0035-1552741"
+          },
+          "text": "1. J. Arends, H. Bertz, S.C. Bischoff, R. Fietkau, H.J. Herrmann, E. Holm, M. Horneber, E. HÃ¼tterer, J. KÃ¶rber, I. Schmid Et al., S3-Leitline der Deutschen Gesellschaft fÃ¼r ErnÃ¤hrungsmedizin e. V. (DGEM) in Kooperation mit der Deutschen Gesellschaft fÃ¼r HÃ¤matologie und Onkologie e. V. (DGHO), der Arbeitsgemeinschaft âSupportive MaÃnahmen in der Onkologie, Rehabilitation und Sozialmedizinâ der Deutschen Krebsgesellschaft (ASORS) und der Ãsterreichischen Arbeitsgemeinschaft fÃ¼r klinische ErnÃ¤hrung (AKE), Aktuelle Ernahr., 2015;40",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 28910,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Clin. Nutr.",
+            "year": "2021",
+            "volume": "40",
+            "doi": "10.1016/j.clnu.2021.02.005",
+            "pmid": "33946039"
+          },
+          "text": "2. M. Muscaritoli, J. Arends, P. Bachmann, V. Baracos, N. Barthelemy, H. Bertz, F. Bozzetti, E. HÃ¼tterer, E. Isenring, S. Kaasa Et al., ESPEN practical guideline: Clinical Nutrition in cancer, Clin. Nutr., 2021;40",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29124,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Z. Fur Gastroenterol.",
+            "year": "2011",
+            "volume": "49",
+            "doi": "10.1055/s-0031-1273201",
+            "pmid": "21476183"
+          },
+          "text": "3. M. Moehler, S.-E. Al-Batran, T. Andus, M. Anthuber, J. Arends, D. Arnold, D. Aust, P. Baier, G. Baretton, J. Bernhardt Et al., S3-Leitlinie âMagenkarzinomââDiagnostik und Therapie der Adenokarzinome des Magens und Ã¶sophagogastralen Ãbergangs (AWMF-Regist.-Nr. 032-009-OL) (German S3-guideline âDiagnosis and treatment of esophagogastric cancerâ), Z. Fur Gastroenterol., 2011;49",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29505,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Z. Fur Gastroenterol.",
+            "year": "2019",
+            "volume": "57",
+            "doi": "10.1055/a-0884-5474",
+            "pmid": "30952167"
+          },
+          "text": "4. R. Porschen, W. Fischbach, I. Gockel, S. Hollerbach, A. HÃ¶lscher, P.L. Jansen, S. Miehlke, O. Pech, M. Stahl, P. Thuss-Patience Et al., S3-LeitlinieâDiagnostik und Therapie der Plattenepithelkarzinome und Adenokarzinome des Ãsophagus, Z. Fur Gastroenterol., 2019;57",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29774,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Nutrients",
+            "year": "2021",
+            "volume": "13",
+            "doi": "10.3390/nu13082766",
+            "pmid": "34444926"
+          },
+          "text": "5. G.E. Mulazzani, F. Corti, S. Della Valle, M. Di Bartolomeo, Nutritional Support Indications in Gastroesophageal Cancer Patients: From Perioperative to Palliative Systemic Therapy. A Comprehensive Review of the Last Decade, Nutrients, 2021;13",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 30019,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Surg. Clin. N. Am.",
+            "year": "2017",
+            "volume": "97",
+            "doi": "10.1016/j.suc.2016.11.005",
+            "pmid": "28325187"
+          },
+          "text": "6. J.L. Davis, R.T. Ripley, Postgastrectomy Syndromes and Nutritional Considerations Following Gastric Surgery, Surg. Clin. N. Am., 2017;97",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 30159,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Br. J. Cancer",
+            "year": "2009",
+            "volume": "100",
+            "doi": "10.1038/sj.bjc.6604828",
+            "pmid": "19127266"
+          },
+          "text": "7. D.A.C. Deans, B.H. Tan, S.J. Wigmore, J. A Ross, A.C. De Beaux, S. Paterson-Brown, K.C.H. Fearon, The influence of systemic inflammation, dietary intake and stage of disease on rate of weight loss in patients with gastro-oesophageal cancer, Br. J. Cancer, 2009;100",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 30427,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Der Onkol.",
+            "year": "2007",
+            "volume": "14",
+            "doi": "10.1007/s00761-007-1292-y"
+          },
+          "text": "8. J. Arends, MangelernÃ¤hrung bei Tumorpatienten, Der Onkol., 2007;14",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 30497,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Nutr. Cancer",
+            "year": "2012",
+            "volume": "64",
+            "doi": "10.1080/01635581.2012.670743",
+            "pmid": "22494155"
+          },
+          "text": "9. A. Attar, D. Malka, J.M. SabatÃ©, F. Bonnetain, T. LeComte, T. Aparicio, C. Locher, D. Laharie, J. Ezenfis, J. Taieb, Malnutrition Is High and Underestimated during Chemotherapy in Gastrointestinal Cancer: An AGEO Prospective Cross-Sectional Multicenter Study, Nutr. Cancer, 2012;64",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 30782,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Gastrointest. Tumors",
+            "year": "2015",
+            "volume": "2",
+            "doi": "10.1159/000445188",
+            "pmid": "27403412"
+          },
+          "text": "10. R. Rosania, C. Chiapponi, P. Malfertheiner, M. Venerito, Nutrition in Patients with Gastric Cancer: An Update, Gastrointest. Tumors, 2015;2",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 30926,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Clin. Nutr. ESPEN",
+            "year": "2020",
+            "volume": "38",
+            "doi": "10.1016/j.clnesp.2020.05.007",
+            "pmid": "32690170"
+          },
+          "text": "11. E. Rinninella, M. Cintoni, P. Raoul, C. Pozzo, A. Strippoli, E. Bria, G. Tortora, A. Gasbarrini, M.C. Mele, Effects of nutritional interventions on nutritional status in patients with gastric cancer: A systematic review and meta-analysis of randomized controlled trials, Clin. Nutr. ESPEN, 2020;38",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 31228,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "J. Acad. Nutr. Diet.",
+            "year": "2020",
+            "volume": "120",
+            "doi": "10.1016/j.jand.2020.04.024",
+            "pmid": "32682806"
+          },
+          "text": "12. S. Andersen, M. Banks, J. Bauer, Nutrition Support and the Gastrointestinal Microbiota: A Systematic Review, J. Acad. Nutr. Diet., 2020;120",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 31372,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Lancet Gastroenterol. Hepatol.",
+            "year": "2021",
+            "volume": "6",
+            "doi": "10.1016/S2468-1253(20)30362-9",
+            "pmid": "33743198"
+          },
+          "text": "13. K.D. LaCourse, C.D. Johnston, S. Bullman, The relationship between gastrointestinal cancers and the microbiota, Lancet Gastroenterol. Hepatol., 2021;6",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 31527,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Cancer J.",
+            "year": "2014",
+            "volume": "20",
+            "doi": "10.1097/PPO.0000000000000043",
+            "pmid": "24855010"
+          },
+          "text": "14. K.M. Brawner, C.D. Morrow, P.D. Smith, Gastric Microbiome and Gastric Cancer, Cancer J., 2014;20",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 31628,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Clin. Nutr.",
+            "year": "2017",
+            "volume": "36",
+            "doi": "10.1016/j.clnu.2016.07.015",
+            "pmid": "27637832"
+          },
+          "text": "15. J. Arends, P. Bachmann, V. Baracos, N. Barthelemy, H. Bertz, F. Bozzetti, K. Fearon, E. HÃ¼tterer, E. Isenring, S. Kaasa Et al., ESPEN guidelines on nutrition in cancer patients, Clin. Nutr., 2017;36",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 31831,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Eur. J. Cancer",
+            "year": "1998",
+            "volume": "34",
+            "doi": "10.1016/S0959-8049(97)10090-9",
+            "pmid": "9713300"
+          },
+          "text": "16. H.J.N. Andreyev, A.R. Norman, J. Oates, D. Cunningham, Why do patients with weight loss have a worse outcome when undergoing chemotherapy for gastrointestinal malignancies?, Eur. J. Cancer, 1998;34",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 32033,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Nutrition",
+            "year": "2018",
+            "volume": "58",
+            "doi": "10.1016/j.nut.2018.06.022",
+            "pmid": "30316109"
+          },
+          "text": "17. A. Fukuta, T. Saito, S. Murata, D. Makiura, J. Inoue, M. Okumura, Y. Sakai, R. Ono, Impact of preoperative cachexia on postoperative length of stay in elderly patients with gastrointestinal cancer, Nutrition, 2018;58",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 32254,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "18. Brierley J. Gospodarowicz M.K. Wittekind C. TNM Classification of Malignant Tumours 8th ed. John Wiley & Sons Inc. Chichester, UK Hoboken, NJ, USA 2017",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 32410,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Pathol. Int.",
+            "year": "2015",
+            "volume": "65",
+            "doi": "10.1111/pin.12306",
+            "pmid": "26036980"
+          },
+          "text": "19. C. Wittekind, The development of the TNM classification of gastric cancer, Pathol. Int., 2015;65",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 32511,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Clin. Nutr.",
+            "year": "2004",
+            "volume": "23",
+            "doi": "10.1016/j.clnu.2004.09.012",
+            "pmid": "15556267"
+          },
+          "text": "20. U.G. Kyle, I. Bosaeus, A.D. De Lorenzo, P. Deurenberg, M. Elia, J.M. GÃ³mez, B.L. Heitmann, L. Kent-Smith, J.-C. Melchior, M. Pirlich Et al., Bioelectrical impedance analysisâPart II: Utilization in clinical practice, Clin. Nutr., 2004;23",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 32753,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Aktuelle Ernahr.",
+            "year": "2005",
+            "volume": "30",
+            "doi": "10.1055/s-2004-834733"
+          },
+          "text": "21. T. SchÃ¼tz, L. Valentini, M. Plauth, Nutritional Screening According to the ESPEN Guidelines 2002, Aktuelle Ernahr., 2005;30",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 32881,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Clin. Nutr.",
+            "year": "2003",
+            "volume": "22",
+            "doi": "10.1016/S0261-5614(02)00214-5",
+            "pmid": "12765673"
+          },
+          "text": "22. J. Kondrup, H.H. Rasmussen, O. Hamberg, Z. Stanga, Nutritional risk screening (NRS 2002): A new method based on an analysis of controlled clinical trials, Clin. Nutr., 2003;22",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 33061,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Biochem. Med.",
+            "year": "2013",
+            "volume": "23",
+            "doi": "10.11613/BM.2013.018",
+            "pmid": "23894860"
+          },
+          "text": "23. M.L. McHugh, The Chi-square test of independence, Biochem. Med., 2013;23",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 33138,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Curr. Genom.",
+            "year": "2020",
+            "volume": "21",
+            "doi": "10.2174/1389202921666200102163422",
+            "pmid": "32655296"
+          },
+          "text": "24. A. Sharma, H. Reutter, J. Ellinger, DNA Methylation and Bladder Cancer: Where Genotype does not Predict Phenotype, Curr. Genom., 2020;21",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 33279,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Cancer Investig.",
+            "year": "2021",
+            "volume": "39",
+            "doi": "10.1080/07357907.2021.1872593",
+            "pmid": "33411587"
+          },
+          "text": "25. A. Sharma, H. Liu, M.C. Herwig-Carl, T.C. Dakal, I.G.H. Schmidt-Wolf, Epigenetic Regulatory Enzymes: Mutation Prevalence and Coexistence in Cancers, Cancer Investig., 2021;39",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 33458,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Clin. Nutr.",
+            "year": "2014",
+            "volume": "34",
+            "doi": "10.1016/j.clnu.2014.11.007",
+            "pmid": "25434576"
+          },
+          "text": "26. K. SchÃ¼tte, B. Tippelt, C. Schulz, F.-W. RÃ¶hl, A. Feneberg, R. Seidensticker, J. Arend, P. Malfertheiner, Malnutrition is a prognostic factor in patients with hepatocellular carcinoma (HCC), Clin. Nutr., 2014;34",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 33674,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Nutr. J.",
+            "year": "2015",
+            "volume": "14",
+            "doi": "10.1186/s12937-015-0081-5",
+            "pmid": "26345703"
+          },
+          "text": "27. W.-H. Hu, L.C. Cajas-Monson, S. Eisenstein, L. Parry, B.C. Cosman, S. Ramamoorthy, Preoperative malnutrition assessments as predictors of postoperative mortality and morbidity in colorectal cancer: An analysis of ACS-NSQIP, Nutr. J., 2015;14",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 33920,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Ann. Nutr. Metab.",
+            "year": "2011",
+            "volume": "59",
+            "doi": "10.1159/000332914",
+            "pmid": "22142719"
+          },
+          "text": "28. D. Gupta, P.G. Vashi, C.A. Lammersfeld, D.P. Braun, Role of Nutritional Status in Predicting the Length of Stay in Cancer: A Systematic Review of the Epidemiological Literature, Ann. Nutr. Metab., 2011;59",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 34129,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "J. Clin. Med.",
+            "year": "2019",
+            "volume": "8",
+            "doi": "10.3390/jcm8071065",
+            "pmid": "31330781"
+          },
+          "text": "29. E. Reber, F. Gomes, M.F. Vasiloglou, P. Schuetz, Z. Stanga, Nutritional Risk Screening and Assessment, J. Clin. Med., 2019;8",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 34258,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Ann. Med. Surg.",
+            "year": "2019",
+            "volume": "48",
+            "doi": "10.1016/j.amsu.2019.10.011",
+            "pmid": "31719977"
+          },
+          "text": "30. N. Pokharel, G. Katwal, S.K. Adhikari, Comparison of preoperative Nutritional Risk Index and Body Mass Index for predicting immediate postoperative outcomes following major gastrointestinal surgery: Cohort-study, Ann. Med. Surg., 2019;48",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 34500,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "World J. Urol.",
+            "year": "2020",
+            "volume": "39",
+            "doi": "10.1007/s00345-020-03291-z",
+            "pmid": "32519225"
+          },
+          "text": "31. P.I. Ornaghi, L. Afferi, A. Antonelli, M.A. Cerruto, K. Odorizzi, A. Gozzo, L. Mordasini, A. Mattei, P. Baumeister, J. Cornelius Et al., The impact of preoperative nutritional status on post-surgical complication and mortality rates in patients undergoing radical cystectomy for bladder cancer: A systematic review of the literature, World J. Urol., 2020;39",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 34862,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Gastroenterol. Clin. N. Am.",
+            "year": "2018",
+            "volume": "47",
+            "doi": "10.1016/j.gtc.2017.09.009",
+            "pmid": "29413016"
+          },
+          "text": "32. P. Garla, D.L. Waitzberg, A. Tesser, Nutritional Therapy in Gastrointestinal Cancers, Gastroenterol. Clin. N. Am., 2018;47",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 34989,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Nutr. Cancer",
+            "year": "2017",
+            "volume": "70",
+            "doi": "10.1080/01635581.2017.1374417",
+            "pmid": "29016197"
+          },
+          "text": "33. T. Jordan, D.M. Mastnak, N. Palamar, N.R. Kozjek, Nutritional Therapy for Patients with Esophageal Cancer, Nutr. Cancer, 2017;70",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 35122,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Support. Care Cancer Off. J. Multinatl. Assoc. Support. Care Cancer",
+            "year": "2020",
+            "volume": "28",
+            "doi": "10.1007/s00520-020-05385-1",
+            "pmid": "32146546"
+          },
+          "text": "34. S.E. GroÃ, D. Weidner, N. Cecon, H. Pfaff, C. Strauch, N. Scholten, Does basic information concerning nutrition improve the information needs of breast cancer patients? An evaluation, Support. Care Cancer Off. J. Multinatl. Assoc. Support. Care Cancer, 2020;28",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 35387,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Esophagus Off. J. Jpn. Esophageal Soc.",
+            "year": "2020",
+            "volume": "17",
+            "doi": "10.1007/s10388-020-00721-0",
+            "pmid": "32026048"
+          },
+          "text": "35. S. Kawata, Y. Hiramatsu, Y. Shirai, K. Watanabe, T. Nagafusa, T. Matsumoto, H. Kikuchi, K. Kamiya, H. Takeuchi, Multidisciplinary team management for prevention of pneumonia and long-term weight loss after esophagectomy: A single-center retrospective study, Esophagus Off. J. Jpn. Esophageal Soc., 2020;17",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 35697,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "World J. Gastroenterol.",
+            "year": "2010",
+            "volume": "16",
+            "doi": "10.3748/wjg.v16.i26.3310",
+            "pmid": "20614488"
+          },
+          "text": "36. S.W. Ryu, I.H. Kim., Comparison of different nutritional assessments in detecting malnutrition among gastric cancer patients, World J. Gastroenterol., 2010;16",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 35860,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Nutr. Res. Pract.",
+            "year": "2020",
+            "volume": "14",
+            "doi": "10.4162/nrp.2020.14.1.20",
+            "pmid": "32042370"
+          },
+          "text": "37. W. Dong, X. Liu, S. Zhu, D. Lu, K. Cai, R. Cai, Q. Li, J. Zeng, M. Li, Selection and optimization of nutritional risk screening tools for esophageal cancer patients in China, Nutr. Res. Pract., 2020;14",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 36066,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "J. Gastric Cancer",
+            "year": "2019",
+            "volume": "19",
+            "doi": "10.5230/jgc.2019.19.e22",
+            "pmid": "31598371"
+          },
+          "text": "38. B. Yu, K.B. Park, J.Y. Park, S.S. Lee, O.K. Kwon, H.Y. Chung, Bioelectrical Impedance Analysis for Prediction of Early Complications after Gastrectomy in Elderly Patients with Gastric Cancer: The Phase Angle Measured Using Bioelectrical Impedance Analysis, J. Gastric Cancer, 2019;19",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 36354,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Dis. Esophagus Off. J. Int. Soc. Dis. Esophagus",
+            "year": "2012",
+            "volume": "26",
+            "doi": "10.1111/dote.12008",
+            "pmid": "23237356"
+          },
+          "text": "39. G.C. Ligthart-Melis, P.J.M. Weijs, N.D.T. Boveldt, S. Buskermolen, C.P. Earthman, H. Verheul, E.S.M.D.L.D. Klerk, S.J.B. Van Weyenberg, D.L. Van Der Peet, Dietician-delivered intensive nutritional support is associated with a decrease in severe postoperative complications after surgery in patients with esophageal cancer, Dis. Esophagus Off. J. Int. Soc. Dis. Esophagus, 2012;26",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

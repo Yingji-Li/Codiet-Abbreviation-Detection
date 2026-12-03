@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10777673",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10777673/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10777673",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Molecular cloning and genomic structure of human frizzled-3 at chromosome 8p21. WNT receptors encoded by the Frizzled genes are implicated in carcinogenesis as well as in embryonic development. Human Frizzled-3 (FZD3) gene, encoding seven-transmembrane receptor with the N-terminal cysteine-rich domain, has been cloned and characterized. Expression of the FZD3 mRNAs was investigated by using three FZD3 specific probes: HF3S1, corresponding to the 5'-UTR and a part of the coding region; HF3S2, corresponding to a part of the coding region; HF3S3, corresponding to the 3'-UTR. HF3S1 and HF3S2 hybridized to the 14.0-, 9.0-, 4.0- and 1.8-kb FZD3 mRNA, while HF3S3 hybridized to the 14.0-, 9.0-, and 4.0-kb FZD3 mRNA. The 14. 0-kb FZD3 mRNA was the major transcript in fetal brain and adult cerebellum, while the 1.8-kb FZD3 mRNA was the major transcript in adult pancreas, and many cancer cell lines examined. The 1.8-kb FZD3 mRNA, alternatively polyadenylated by the internal AATAAA signal in the coding region, is predicted to encode the truncated FZD3 protein lacking the region through the second extracellular loop to the C-terminal tail, and might function as the transmembrane-type antagonist for WNTs. The FZD3 gene consists of 8 exons, and has been mapped to human chromosome 8p21.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

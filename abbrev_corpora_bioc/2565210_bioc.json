@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2565210",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2565210/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2565210",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Renal tubular secretion of amiloride and its inhibition by cimetidine in humans and in an animal model.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 104,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The histamine H2 antagonist cimetidine has been shown to reduce the renal tubular secretion of other organic cations through competition for the specific transport system with organic cations in the renal proximal tubule. The potential interaction between cimetidine and the potassium-sparing diuretic amiloride was investigated in humans and in the isolated perfused rat kidney. A chronic dosing study was conducted in eight healthy subjects who received, in random order, amiloride (5 mg daily), cimetidine (400 mg twice daily), both drugs together, and a control phase in which no drug was present. Cimetidine reduced the renal clearance of amiloride by a mean of 17%, from 358 +/- 134 to 299 +/- 118 ml/min (p less than 0.05), and the urinary excretion of amiloride from 65 +/- 11 to 53 +/- 13% of the dose (p less than 0.05). Amiloride reduced the excretion of cimetidine from 43 +/- 7 to 32 +/- 9% of the dose (p less than 0.05) and the area under the plasma concentration-time curve for cimetidine by a mean of 14% (p less than 0.05) but had no effect on the renal clearance of cimetidine. In the perfused rat kidney, cimetidine reduced the amiloride unbound renal clearance to glomerular filtration rate ratio from 5-7:1 to 1-2:1 (p less than 0.05). These studies demonstrate that cimetidine inhibits the renal tubular secretion of amiloride in humans and in rats to a similar extent. In addition, in humans the gastrointestinal absorption of both amiloride and cimetidine appear to be reduced by each other, by an as yet unknown mechanism. (ABSTRACT TRUNCATED AT 250 WORDS)",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

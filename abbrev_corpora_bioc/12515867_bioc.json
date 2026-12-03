@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12515867",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12515867/",
+    "dataset": "ALICE",
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12515867",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Room temperature measurements of the 3D orientation of single CdSe quantum dots using polarization microscopy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 111,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Simple far-field emission polarization microscopy reveals that the emission transition dipole of CdSe colloidal quantum dots (QDs) is twofold degenerate at room temperature. We measure, model, and compare polarization anisotropy statistics of CdSe QDs and DiI (a one-dimensional emitter). We find excellent agreement between experiment and theory if the transition dipole of CdSe QDs is assumed to be twofold degenerate. This implies that the three-dimensional orientation of the unique crystal axis in QDs can be determined at room temperature with polarization microscopy. We describe an optical setup to measure four polarization angles of multiple single QDs simultaneously and in real time (approximately equal to 16 Hz). We use this setup in a proof-of-concept experiment to demonstrate that the rotational motion of QDs can be monitored in various host matrices.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

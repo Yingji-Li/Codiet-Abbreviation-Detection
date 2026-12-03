@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2529273",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2529273/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2529273",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Cavernous angiomas of the anterior visual pathways.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 52,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Three patients with cavernomas of the optic nerve, chiasm, or optic tract are presented. All suffered progressive visual loss due to local hemorrhage and the space-occupying effects of the vascular malformation. Computed tomography scans revealed small lesions with mild contrast enhancement in the suprasellar and parasellar cisterns, whereas angiography was unremarkable. Magnetic resonance imaging was helpful in our cases both for diagnosis and for planning surgical approach, showing typical signs of cavernomas as confirmed by subsequent surgery and histological examination. The clinical and intraoperative findings are presented.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

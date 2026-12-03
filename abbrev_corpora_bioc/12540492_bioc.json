@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12540492",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12540492/",
+    "dataset": "ALICE",
+    "journal": "American journal of respiratory cell and molecular biology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12540492",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The mitochondria-regulated death pathway mediates asbestos-induced alveolar epithelial cell apoptosis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 103,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The mechanisms underlying asbestos-induced pulmonary toxicity are not fully understood. Alveolar epithelial cell (AEC) apoptosis by iron-derived reactive oxygen species (ROS) is one important mechanism implicated. The two major pathways regulating apoptosis include (i) the mitochondrial death (intrinsic) pathway caused by DNA damage, and (ii) the plasma-membrane death receptor (extrinsic) pathway. However, it is unknown whether asbestos activates either death pathway in AEC. We determined whether asbestos triggers AEC mitochondrial dysfunction by exposing cells (A549 and rat alveolar type II) to amosite asbestos and assessing mitochondrial membrane potential changes (deltapsi(m)) using a fluorometric technique involving tetremethylrhodamine ethyl ester (TMRE) and mitotracker green. Unlike inert particulates (titanium dioxide and glass beads), amosite asbestos caused dose- and time-dependent reductions in deltapsi(m). Asbestos-induced deltapsi(m) was associated with the release of cytochrome c from the mitochondria to the cytoplasm as well as activation of caspase 9, a mitochondrial-activated caspase. In contrast, a lower level of caspase 8, the death receptor-activated caspase, was detected in asbestos-exposed AEC. An iron chelator (phytic acid or deferoxamine) or a hydroxyl radical scavenger (sodium benzoate) each blocked asbestos-induced reductions in deltapsi(m) and caspase 9 activation, suggesting a role for iron-derived ROS. Finally, Bcl-X(L), a mitochondrial antiapoptotic protein that prevents cell death by preserving the outer mitochondrial membrane integrity, blocked asbestos-induced decreases in A549 cell deltapsi(m) and reduced apoptosis as assessed by DNA fragmentation. We conclude that asbestos-induced AEC apoptosis results from mitochondrial dysfunction, in part due to iron-derived ROS, which is followed by the release of cytochrome c and caspase 9 activation. Our findings suggest an important role for the mitochondria-regulated death pathway in the pathogenesis of asbestos-associated pulmonary toxicity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

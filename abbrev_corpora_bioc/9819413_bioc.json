@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9819413",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9819413/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9819413",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "C/EBPalpha is critical for the neonatal acute-phase response to inflammation",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 77,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Members of the C/EBP (CCAAT/enhancer binding protein) family of transcription factors play important roles in mediating the acute-phase response (APR), an inflammatory process resulting from infection and/or tissue damage. Among the C/EBP family of proteins, C/EBPbeta and -delta were thought to be the primary mediators of the APR. The function of C/EBPalpha in the APR has not been fully characterized to date. Here, we investigate the role of C/EBPalpha in the APR by using neonatal mice that lack C/EBPalpha expression. Northern blot analysis of acute-phase protein gene expression in neonatal mice treated with purified bacterial lipopolysaccharide or recombinant interleukin 1beta as an inflammation stimulus showed a strong APR in wild-type mice, but a response in C/EBPalpha null animals was completely lacking. The C/EBPalpha knockout and wild-type mice demonstrated elevations in C/EBPbeta and -delta mRNA expression and DNA binding as well as increased DNA binding of NF-kappaB, all of which are known to be important in the APR. Null mice, however, failed to activate STAT3 binding in response to lipopolysaccharide. Our results provide the first evidence that C/EBPalpha is absolutely required for the APR in neonatal mice, is involved in STAT3 regulation, and cannot be compensated for by other C/EBP family members.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

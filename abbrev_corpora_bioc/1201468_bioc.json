@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1201468",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1201468/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1201468",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Body build and preoperative arterial oxygen tensions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 54,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Arterial oxygen tensions were determined in 35 supine unpremedicated surgical patients. Correlations were sought for age, weight, and weight/height, and Pao2. A definite, clear cut linear reduction of Po2 with age was found but not for weight alone. A relationship with weight/height ratio was found. If the weight/height related reduction in FRC following induction is added to that, two potential factors can be seen to contribute to intra-operative hypoxaemia. In a further 20 patients who received phenobarbitone premedication only, arterial oxygen tensions were found to be above the predicted line for their age. This is taken as evidence against respiratory depression due to premedication with barbiturates.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

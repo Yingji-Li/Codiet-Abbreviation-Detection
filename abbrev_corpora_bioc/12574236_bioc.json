@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12574236",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12574236/",
+    "dataset": "ALICE",
+    "journal": "The Journal of clinical endocrinology and metabolism",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12574236",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Ret/PTC chimeric transcripts in an Irish cohort of sporadic papillary thyroid carcinoma.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 89,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Ret rearrangements are common in papillary thyroid carcinoma (PTC), with ret/PTC-3 commonly seen in children exposed to ionizing radiation. In this context ret/PTC-3 has been correlated with solid variant morphology, poorer prognosis, and aggressive tumor behavior. We aimed to assess the prevalence of the common ret chimeric transcripts (ret/PTC-1 and ret/PTC-3) in a group of sporadic PTC and correlate them with tumor morphology. Thyroid follicular cells were laser capture microdissected from sections of archival PTC (n = 28). Total RNA was extracted and analyzed for expression of glyceraldehyde 3-phosphate dehydrogenase, ret/PTC-1, and ret/PTC-3 using TaqMan PCR. Ret/PTC rearrangements were detected in 60% of PTCs. Specifically transcripts of ret/PTC-1 and ret/PTC-3 were detected in 43% and 18% of PTCs, respectively. Ret/PTC-3 was detected in only follicular variant subtype (60%) and was not detected in classic PTC. One case of tall cell variant demonstrated chimeric expression of both ret/PTC-1 and ret/PTC-3 transcripts within the same tumor. This study demonstrated a high prevalence of the two common ret rearrangements in an Irish cohort of PTCs. A correlation of tumor morphology with these common ret rearrangements is suggested.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

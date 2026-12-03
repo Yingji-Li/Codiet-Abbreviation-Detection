@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12534241",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12534241/",
+    "dataset": "ALICE",
+    "journal": "Acta neurologica Belgica",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12534241",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The antiphospholipid syndrome.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 31,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The antiphospholipid syndrome (APS) defines the clinical association between antiphospholipid antibodies and a syndrome of hypercoagulability or thrombophilia (the term of \"sticky blood\" is sometimes used in APS). Antiphospholipid antibodies comprise a broad family of antibodies including both lupus anticoagulants and anticardiolipin antibodies. The pathogenesis of APS remains unclear. Nevertheless, an understanding of the biology, clinical and laboratory diagnosis, and clinical manifestations of APS are important to the neurologist because the brain is commonly affected by the disease. These points are addressed herein focusing on neurological manifestations of APS. Treatment of APS of which anticoagulation is the cornerstone is also discussed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

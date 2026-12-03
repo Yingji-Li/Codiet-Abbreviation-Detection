@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10456317",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10456317/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10456317",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification of a novel gene of the X,K-ATPase beta-subunit family that is predominantly expressed in skeletal and heart muscles. We have identified the fifth member of the mammalian X,K-ATPase beta-subunit gene family. The human and rat genes are largely expressed in skeletal muscle and at a lower level in heart. The deduced human and rat proteins designated as beta(muscle) (beta(m)) consist of 357 and 356 amino acid residues, respectively, and exhibit 89% identity. The sequence homology of beta(m) proteins with known Na,K- and H,K-ATPase beta-subunits are 30.5-39.4%. Unlike other beta-subunits, putative beta(m) proteins have large N-terminal cytoplasmic domains containing long Glu-rich sequences. The data obtained indicate the existence of hitherto unknown X,K-ATPase (most probably Na,K-ATPase) isozymes in muscle cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12582962",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12582962/",
+    "dataset": "ALICE",
+    "journal": "Journal of reconstructive microsurgery",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12582962",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Nerve anastomosis with glue: comparative histologic study of fibrin and cyanoacrylate glue.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 92,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The authors report the results of a comparative experimental nerve study, using a biologic tissue glue (fibrin) and a synthetic glue (2-cyanoacrylate) in a rat model. A tension-free repair is necessary with the use of fibrin glue, or gapping may occur, thus limiting the use of the agent in promoting re-neurotization. In addition, the human origin of fibrin and thrombin allow for the possibility of viral transmission. The aim of the study was to verify if the synthetic glue is a viable alternative, or whether it causes cellular and tissue lesions. Their main finding was that the cyanoacrylate causes a foreign-body inflammatory reaction and retractile fibrosis, often reducing the nerve diameter up to two-thirds. Cyanoacrylate glue is thus not recommended for peripheral nerve repair.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6435654",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6435654/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6435654",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A comparative study of the relative enzyme inducing properties of anticonvulsant drugs in epileptic patients.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 110,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The antipyrine clearance and the urinary excretion of D-glucaric acid (D-GA) were determined in 122 patients receiving chronic anticonvulsant drug treatment and in 21 drug-free control subjects. Patients treated with carbamazepine (CBZ), phenytoin (DPH), primidone (PMD) and phenobarbitone (PB), either alone or in combination, showed higher values of antipyrine clearance and excreted larger amounts of D-GA as compared to controls. While antipyrine clearance values did not differ significantly from one drug group to another, D-GA excretion was significantly higher in patients treated with CBZ than in those treated with DPH. In patients treated with sodium valproate antipyrine clearance did not differ from control values. There was a trend for D-GA excretion to be higher in these patients but the difference was not statistically significant. Significant positive correlations were found between the dosage of CBZ, DPH, PMD and PB and both indices of enzyme induction. These data demonstrate a dose-dependent degree of enzyme induction in patients receiving therapeutic doses of these anticonvulsants. The relative potency at average dose levels for antipyrine clearance was PB (1), DPH (0.92), CBZ (0.84), PMD (0.82) and for log D-GA excretion was PB (1), CBZ (0.96), PMD (0.95), DPH (0.90).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

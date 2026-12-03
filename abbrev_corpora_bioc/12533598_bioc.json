@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12533598",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12533598/",
+    "dataset": "ALICE",
+    "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12533598",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Epsilon PKC is required for the induction of tolerance by ischemic and NMDA-mediated preconditioning in the organotypic hippocampal slice.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 139,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Glutamate receptors and calcium have been implicated as triggering factors in the induction of tolerance by ischemic preconditioning (IPC) in the brain. However, little is known about the signal transduction pathway that ensues after the IPC induction pathway. The main goals of the present study were to determine whether NMDA induces preconditioning via a calcium pathway and promotes translocation of the protein kinase C epsilon (epsilonPKC) isozyme and whether this PKC isozyme is key in the IPC signal transduction pathway. We corroborate here that IPC and a sublethal dose of NMDA were neuroprotective, whereas blockade of NMDA receptors during IPC diminished IPC-induced neuroprotection. Calcium chelation blocked the protection afforded by both NMDA and ischemic preconditioning significantly, suggesting a significant role of calcium. Pharmacological preconditioning with the nonselective PKC isozyme activator phorbol myristate acetate could not emulate IPC, but blockade of PKC activation with chelerythrine during IPC blocked its neuroprotection. These results suggested that there might be a dual involvement of PKC isozymes during IPC. This was corroborated when neuroprotection was blocked when we inhibited epsilonPKC during IPC and NMDA preconditioning, and IPC neuroprotection was emulated with the activator of epsilonPKC. The possible correlation between NMDA, Ca2+, and epsilonPKC was found when we emulated IPC with the diacylglycerol analog oleoylacetyl glycerol, suggesting an indirect pathway by which Ca2+ could activate the calcium-insensitive epsilonPKC isozyme. These results demonstrated that the epsilonPKC isozyme played a key role in both IPC- and NMDA-induced tolerance.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

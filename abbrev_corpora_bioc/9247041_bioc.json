@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9247041",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9247041/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9247041",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Macrophages and respiratory viruses.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 37,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This review highlights some of the interactions between alveolar macrophages and human/swine influenza A viruses, porcine reproductive and respiratory syndrome virus (PRRSV), bovine parainfluenza type-3 (PI-3) virus, bovine respiratory syncytial virus (BRSV) and bovine viral diarrhoea virus (BVDV). In influenza A infection, macrophage-cytokines are believed to mediate the typical constitutional effects and inflammation in the respiratory tract. The same cytokines possibly play a role in influenza-bacterial respiratory disease. PRRSV has a very restricted tropism for alveolar macrophages. The virus causes some secondary infections to be more severe, but this could not be related to impaired macrophage functions. Bovine RSV and PI-3 virus, on the other hand, interfere with selected macrophage functions. In addition, PI-3 virus adversely affects lymphocyte proliferation because it interferes with the accessory role of macrophages. One of the characteristic effects of BVDV on monocytes-macrophages is stimulation of prostaglandin E2 production.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

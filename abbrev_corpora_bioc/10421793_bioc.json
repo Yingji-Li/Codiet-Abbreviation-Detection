@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10421793",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10421793/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10421793",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "IKK-i, a novel lipopolysaccharide-inducible kinase that is related to IkappaB kinases. Using the suppression subtractive hybridization technique, we isolated a novel kinase, IKK-i, whose message is drastically induced by lipopolysaccharide (LPS) in the mouse macrophage cell line RAW264. 7. The predicted protein contains the kinase domain in its N-terminus, which shares 30% identity to that of IKK-alpha or IKK-beta. The C-terminal portion contains a leucine zipper and a potential helix-loop-helix domain, as in the case of IKK-alpha and IKK-beta. IKK-i is expressed mainly in immune cells, and is induced in response to proinflammatory cytokines such as tumor necrosis factor-alpha, IL-1 and IL-6, in addition to LPS. Overexpression of wild-type IKK-i phosphorylated serine residues Ser32 and Ser36 of IkappaB-alpha (preferentially Ser36), and significantly stimulated NF-kappaB activation. These results suggest that IKK-i is an inducible IkappaB kinase which may play a special role in the immune response.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

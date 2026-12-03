@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9883733",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9883733/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9883733",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The retinotopy of visual spatial attention",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 43,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We used high-field (3T) functional magnetic resonance imaging (fMRI) to label cortical activity due to visual spatial attention, relative to flattened cortical maps of the retinotopy and visual areas from the same human subjects. In the main task, the visual stimulus remained constant, but covert visual spatial attention was varied in both location and load. In each of the extrastriate retinotopic areas, we found MR increases at the representations of the attended target. Similar but smaller increases were found in V1. Decreased MR levels were found in the same cortical locations when attention was directed at retinotopically different locations. In and surrounding area MT+, MR increases were lateralized but not otherwise retinotopic. At the representation of eccentricities central to that of the attended targets, prominent MR decreases occurred during spatial attention.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

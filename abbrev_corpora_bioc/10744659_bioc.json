@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10744659",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10744659/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10744659",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A BASH/SLP-76-related adaptor protein MIST/Clnk involved in IgE receptor-mediated mast cell degranulation. Cross-linking of the high-affinity IgE receptor (FcepsilonRI) on mast cells by IgE-antigen complex triggers signal transduction cascades leading to the release of inflammatory mediators and production of cytokines, which are critical for the development of allergic reactions. We have identified a novel member of the BASH/SLP-76 immunoreceptor-coupled adaptor family expressed in mast cells, termed MIST (for mast cell immunoreceptor signal transducer), which has later been found to be identical to a recently reported cytokine-dependent hemopoietic cell linker, Clnk. Upon FcepsilonRI cross-linking, MIST/Clnk is tyrosine phosphorylated and associates with signaling proteins, phospholipase Cgamma, Vav, Grb2 and linker for activation of T cells (LAT). Overexpression of a mutant form of MIST/Clnk inhibited FcepsilonRI-mediated degranulation, increase in intracellular Ca(2+), NF-AT activation and phosphorylation of LAT. As a crucial signaling component for FcepsilonRI-induced mast cell degranulation, MIST/Clnk might serve as a target for anti-allergic therapy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12544623",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12544623/",
+    "dataset": "ALICE",
+    "journal": "The Journal of nursing administration",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12544623",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Creating a culturally competent organization: use of the diversity competency model.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 85,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Recruiting and retaining an adequate nursing workforce is a priority as well as a challenge, and creating an environment that respects every individual's unique differences is key. The authors describe a method for gauging organizational readiness to respond to this challenge. The Diversity Competency Model is used to conduct an in-depth assessment of one nursing organization's diversity initiatives. Leadership commitment, structural linkages, organizational culture, and continuous measurement constitute the Diversity Competency Model assessment. The authors discuss the model and its use.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

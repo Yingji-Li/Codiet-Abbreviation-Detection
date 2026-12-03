@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6257528",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6257528/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6257528",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Effect of VIP, phenoxybenzamine and prednisolone on cyclic nucleotide content of isolated guinea-pig lung and trachea.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 119,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Vasoactive intestinal polypeptide (VIP) increased the cyclic AMP content of guinea pig lung and tracheal tissues. Combinations of the peptide with prednisolone or with phenoxybenzamine potentiated the effect of VIP on cyclic AMP. The trachea-relaxant effect of VIP also was reinforced by the addition of prednisolone or phenoxybenzamine. At the same time, cyclic GMP content in these tissues changed little in response to these agents. The results provide a biochemical basis for the tracheal-relaxant action of these agents, and for the potentiation of bronchodilation by prednisolone and by alpha-receptor blockade. The findings are also consistent with the view that relaxation of airway smooth muscle is mediated by an elevation of intracellular cyclic AMP.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

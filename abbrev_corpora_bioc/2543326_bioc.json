@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2543326",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2543326/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2543326",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Development of a new therapeutic method in hepatocellular carcinoma using a culture system--the intensifying effect of human epidermal growth factor (hEGF) on the antitumor action of antitumor agents]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 202,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The culture system of hepatocellular carcinoma (HCC) has been established and the effect of hepatotrophic factors on these cell lines have been studied. During this study the effect of the human epidermal growth factor intensifying anti-tumor action of anti-tumor agents will be evaluated. HCC cell lines (C-HC-4, C-HC-20) show logarithmic growth in the serum-free medium. These growth curves after administration of 1 x 10(-12- -8) M of hEGF were measured, and the existence of the hEGF receptors was evaluated using the ABC method. The growth curve of HC-4 transplanted into nude mice was measured in 4 groups; the control group, the hEGF group, the gamma Interferon (gamma IFN) group, and the hEGF + gamma IFN group. The hEGF enhanced the cell growth of C-HC-4 and C-HC-20, and EGF receptors were confirmed immunohistologically. In the hEGF+ gamma IFN group, growth inhibition seems to be most important. The hEGF may intensify the anti-tumor action of the anti-tumor agents.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

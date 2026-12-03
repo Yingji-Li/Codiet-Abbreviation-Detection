@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10660125",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10660125/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10660125",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Selective binding of the truncated form of the chemokine CKbeta8 (25-99) to CC chemokine receptor 1(CCR1). Human CC chemokine receptor 1 (CCR1) has been proposed as a receptor for CKbeta8. To obtain conclusive evidence, binding-displacement studies of 125I-CKbeta8 (25-99) were performed on membranes of Chinese hamster ovary cells expressing human CCR1. The Ic50 for displacement of 125I-CKbeta8 (25-99) with CKbeta8 (25-99) was 0.22 nM. The longer forms of CKbeta8 (24-99 and 1-99) also displaced 125I-CKbeta8, with Ic50 values of 6.5 and 16 nM, respectively. Displacement profiles of 125I-CKbeta8 (25-99) on freshly prepared human monocytes indicated that CCR1 was the major receptor for CKbeta8. We conclude that CCR1 is a receptor for different-length CKbeta8 and that CKbeta8 (25-99) has a similar affinity for CCR1 as macrophage inflammatory protein-1alpha (MIP-1alpha). The longer variants of CKbeta8 are significantly less potent than CKbeta8 (25-99) and MIP-1a on CCR1 and monocytes (P < 0.05).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

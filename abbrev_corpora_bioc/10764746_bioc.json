@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10764746",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10764746/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10764746",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "TTRAP, a novel protein that associates with CD40, tumor necrosis factor (TNF) receptor-75 and TNF receptor-associated factors (TRAFs), and that inhibits nuclear factor-kappa B activation. CD40 belongs to the tumor necrosis factor (TNF) receptor family. CD40 signaling involves the recruitment of TNF receptor-associated factors (TRAFs) to its cytoplasmic domain. We have identified a novel intracellular CD40-binding protein termed TRAF and TNF receptor-associated protein (TTRAP) that also interacts with TNF-R75 and CD30. The region of the CD40 cytoplasmic domain that is required for TTRAP association overlaps with the TRAF6 recognition motif. Association of TTRAP with CD40 increases profoundly in response to treatment of cells with CD40L. Interestingly, TTRAP also associates with TRAFs, with the highest affinity for TRAF6. In transfected cells, TTRAP inhibits in a dose-dependent manner the transcriptional activation of a nuclear factor-kappaB (NF-kappaB)-dependent reporter mediated by CD40, TNF-R75 or Phorbol 12-myristate 13-acetate (PMA) and to a lesser extent by TRAF2, TRAF6, TNF-alpha, or interleukin-1beta (IL-1beta). TTRAP does not affect stimulation of NF-kappaB induced by overexpression of the NF-kappaB-inducing kinase (NIK), the IkappaB kinase alpha (IKKalpha), or the NF-kappaB subunit P65/RelA, suggesting it acts upstream of the latter proteins. Our results indicate that we have isolated a novel regulatory factor that is involved in signal transduction by distinct members of the TNF receptor family.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12526304",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12526304/",
+    "dataset": "ALICE",
+    "journal": "Zhonghua shi yan he lin chuang bing du xue za zhi = Zhonghua shiyan he linchuang bingduxue zazhi = Chinese journal of experimental and clinical virology",
+    "year": "2001"
+  },
+  "documents": [
+    {
+      "id": "12526304",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Preliminary investigation of the relationship between liver lesion and relevant factors in young children with rotavirus diarrhea].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 133,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: To investigate the possibility of liver lesion and its relationship with the relative factors in young children with rotavirus(RV) diarrhea. METHODS: The values of ALT and AST in sera of young children with RV diarrhea were measured to be compared with those of common diarrhea and were analyzed with the multifactors about diarrhea. The genomes of RV from blood serum were tested with reverse-nest polymerase chain reaction. RESULTS: Of the 41 young children with RV diarrhea, 15(36.6%) and 32 cases (75.6%) were abnormally higher in the level of ALT and AST respectively and both the ratio and degree of increase were significant in comparison with that in control group. There was no significant relation between the changes of the values of ALT and AST and the clinical manifestation of diarrhea. 4 out of 41 cases were found to be positive of viremia. CONCLUSION: RV infection might spread from intestine to blood and to other organs resulting in viremia, and the liver may be one of the organs involved.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

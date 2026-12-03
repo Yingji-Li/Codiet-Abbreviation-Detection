@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "16148820",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/16148820/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "16148820",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Hemolytic characteristics of three commercially available centrifugal blood pumps.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 83,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: As compared with traditional extracorporeal roller-occlusion blood pumps, nonocclusive centrifugal pumps offer the benefits of requiring a smaller circuit surface area and, thus, a smaller prime volume. However, centrifugal blood pumps have been reported to generate unacceptable levels of hemolysis. We hypothesize that the newer generation centrifugal pumps have an incidence of hemolysis similar to the traditional roller head pumps and, thus, could be used for extracorporeal membrane oxygenation circuits. DESIGN: Randomized, prospective, bench study. SETTING: University research laboratory. INTERVENTIONS: Three centrifugal blood pumps (Cobe Revolution, Jostra Rotaflow, and Medtronic BioMedicus) were compared with a roller occlusion blood pump (Cobe Century). Hemolysis generation was examined during 6 hrs of continuous use. Two test runs per group were randomly performed on three consecutive days for a total of six test runs for each of the four pumps (n = 24). MEASUREMENTS AND MAIN RESULTS: Plasma free hemoglobin values were determined using a Spectra MaxPlus spectrophotometer. A normalized index of hemolysis was calculated to compare the individual trials. The Cobe Revolution and the Jostra Rotaflow compared favorably with the Cobe Century roller occlusion blood pump in the amount of hemolysis produced. CONCLUSIONS: These data are encouraging for the development of a low-prime, mobile neonatal extracorporeal membrane oxygenation circuit using centrifugal pump technology.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

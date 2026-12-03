@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9763455",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9763455/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "9763455",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The cytoplasmic zinc finger protein ZPR1 accumulates in the nucleolus of proliferating cells. The zinc finger protein ZPR1 translocates from the cytoplasm to the nucleus after treatment of cells with mitogens. The function of nuclear ZPR1 has not been defined. Here we demonstrate that ZPR1 accumulates in the nucleolus of proliferating cells. The role of ZPR1 was examined using a gene disruption strategy. Cells lacking ZPR1 are not viable. Biochemical analysis demonstrated that the loss of ZPR1 caused disruption of nucleolar function, including preribosomal RNA expression. These data establish ZPR1 as an essential protein that is required for normal nucleolar function in proliferating cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

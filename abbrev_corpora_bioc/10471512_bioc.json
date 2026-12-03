@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10471512",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10471512/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10471512",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Globozoospermia in mice lacking the casein kinase II alpha' catalytic subunit. Protein kinase casein kinase II (Ck2) is a cyclic-AMP and calcium-independent serine-threonine kinase that is composed of two catalytic subunits (alpha and alpha') and two regulatory beta-subunits. Ck2 is not a casein kinase in vivo, but over 100 substrates are known. The highly conserved amino acid sequences of its subunits and their broad expression suggest that Ck2 may have a fundamental role in cell function. Ck2 has been implicated in DNA replication, regulation of basal and inducible transcription, translation and control of metabolism. The Ck2alpha and Ck2alpha' isoforms (products of the genes Csnk2a1 and Csnk2a2, respectively) are highly homologous, but the reason for their redundancy and evolutionary conservation is unknown. We find here that Csnk2a2 is preferentially expressed in late stages of spermatogenesis, and male mice in which Csnk2a2 has been disrupted are infertile, with oligospermia and globozoospermia ('round-headed' spermatozoa). This is the first demonstration of a unique role for a Ck2 isoform in development. The primary spermatogenic defect in Csnk2a2-/- testis is a specific abnormality of anterior head shaping of elongating spermatids; this is the first defined gene that regulates sperm head morphogenesis. As the germ cells differentiate, they are capable of undergoing chromatin condensation, although many abnormal cells are deleted through apoptosis or Sertoli cell phagocytosis. The few that survive to populate the epididymis exhibit head abnormalities similar to those described in human globozoospermia, thus Csnk2a2 may be a candidate gene for these inherited syndromes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

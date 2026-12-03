@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8159699",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8159699/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "8159699",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Molecular cloning, sequencing, and functional expression of a cDNA encoding human coproporphyrinogen oxidase. Coproporphyrinogen oxidase (EC 1.3.3.3) catalyzes the sixth step in the heme biosynthetic pathway, the oxidation of coproporphyrinogen III to protoporphyrinogen IX. The activity of this enzyme is deficient in the disease hereditary coproporphyria. The sequence of the cDNA and predicted amino acid sequence of the human coproporphyrinogen oxidase are presented. The human protein sequence contains a region completely homologous to that we obtained by sequencing an 11-amino acid peptide fragment from purified murine liver coproporphyrinogen oxidase. Results of Southern blotting were consistent with the presence of a single human coproporphyrinogen oxidase gene, and Northern blotting demonstrated one transcript of similar size in erythroid and nonerythroid cell lines. Expression of the cDNA coding for the putative mature human coproporphyrinogen oxidase in Escherichia coli resulted in a 17-fold increase in coproporphyrinogen activity over endogenous activity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

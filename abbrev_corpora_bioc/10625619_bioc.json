@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10625619",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10625619/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10625619",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Siglec-8. A novel eosinophil-specific member of the immunoglobulin superfamily. We describe the characterization of siglec-8, a novel sialic acid-binding immunoglobulin-like lectin that is expressed specifically by eosinophils. A full-length cDNA encoding siglec-8 was isolated from a human eosinophil cDNA library. Siglec-8 is predicted to contain three extracellular immunoglobulin-like domains, a transmembrane region, and a cytoplasmic tail of 47 amino acids. The siglec-8 gene mapped on chromosome 19q13.33-41, closely linked to genes encoding CD33 (siglec-3), siglec-5, siglec-6, and siglec-7. When siglec-8 was expressed on COS cells or as a recombinant protein fused to the Fc region of human IgG(1), it was able to mediate sialic acid-dependent binding to human erythrocytes and to soluble sialoglycoconjugates. Using specific monoclonal antibodies, siglec-8 could be detected only on eosinophils and hence appears to be the first example of an eosinophil-specific transmembrane receptor.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "489255",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/489255/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "489255",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Studies on peptides. LXXXI. Application of a new arginine derivative, NG-mesitylene-2-sulfonylarginine, to the synthesis of substance P and neurotensin.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 153,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A new devised arginine derivative, NG-mesitylene-2-sulfonylarginine, Arg(Mts), was employed for the synthesis of hypothalamic substance P and neurotensin. The former was obtained in 74% yield by treatment of the protected undecapeptide amide, Z - Arg(Mts) - Pro - Lys(Z) - Pro - Gln - Gln - Phe - Phe - Gly - Leu - Met(O)-NH2, with methanesulfonic acid in the presence of anisole followed by reduction of the sulfoxide with 2-mercaptoethanol. The latter was obtained in 54% yield by the similar treatment of the protected tridecapeptide ester, Z - Pyr - Leu - Tyr - Glu(OBzl) - Asn - Lys(Z) - Pro - Arg(Mts) - Arg(Mts) - Pro - Tyr - Ile - Leu - OBzl, with methanesulfonic acid. As scavenger, a mixture of anisole-thioanisole-o-cresol (1:1:1, by vol.) was employed to suppress the side reaction, O-mesitylene-2-sulfonation of the Tyr residue.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

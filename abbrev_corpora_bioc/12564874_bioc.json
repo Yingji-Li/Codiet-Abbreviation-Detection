@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12564874",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12564874/",
+    "dataset": "ALICE",
+    "journal": "IEEE transactions on medical imaging",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12564874",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Efficient model-based quantification of left ventricular function in 3-D echocardiography.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 91,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Quantitative functional analysis of the left ventricle plays a very important role in the diagnosis of heart diseases. While in standard two-dimensional echocardiography this quantification is limited to rather crude volume estimation, three-dimensional (3-D) echocardiography not only significantly improves its accuracy but also makes it possible to derive valuable additional information, like various wall-motion measurements. In this paper, we present a new efficient method for the functional evaluation of the left ventricle from 3-D echographic sequences. It comprises a segmentation step that is based on the integration of 3-D deformable surfaces and a four-dimensional statistical heart motion model. The segmentation results in an accurate 3-D + time left ventricle discrete representation. Functional descriptors like local wall-motion indexes are automatically derived from this representation. The method has been successfully tested both on electrocardiography-gated and real-time 3-D data. It has proven to be fast, accurate, and robust.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

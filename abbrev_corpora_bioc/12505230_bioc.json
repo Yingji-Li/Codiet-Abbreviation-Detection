@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12505230",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12505230/",
+    "dataset": "ALICE",
+    "journal": "Journal of the American College of Cardiology",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12505230",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Release of matrix metalloproteinases following alcohol septal ablation in hypertrophic obstructive cardiomyopathy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 115,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVES: This study examined plasma levels of certain matrix metalloproteinase (MMP) and tissue inhibitor of matrix metalloproteinase (TIMP) species before and after alcohol-induced myocardial infarction (MI) in patients with hypertrophic obstructive cardiomyopathy (HOCM). BACKGROUND: Matrix metalloproteinases contribute to tissue remodeling, and endogenous control of MMP activity is achieved by the concordant release and binding of TIMPs. Animal models of MI have demonstrated a role for MMP activation in myocardial remodeling. However, the temporal relationship of MMP and TIMP release following a controlled myocardial injury in humans remains unknown. METHODS: Plasma levels for the gelatinases MMP-2 and MMP-9, and for the collagenases MMP-8 and MMP-13, as well as TIMP-1 profiles were examined (by enzyme-linked immunosorbent assay) at baseline and serially up to 60 h following alcohol injection into the septal perforator artery in order to induce an MI in 51 patients with HOCM (age 55 +/- 2 years). RESULTS: Plasma creatine kinase (MB isoform), indicating myocardial injury, increased 2,150% 18 h post-MI (p < 0.05). Plasma MMP-9 increased by over 400% and MMP-8 by over 100% from baseline values by 12 h post-MI (p < 0.05 vs. baseline). A similar temporal profile was not observed for MMP-2 and MMP-13. In addition, a concomitant increase in plasma TIMP-1 levels did not occur post-MI. As a result, MMP/TIMP stoichiometry (MMP-9/TIMP-1 ratio) increased significantly post-MI, suggestive of reduced TIMP-1 mediated MMP-9 inhibition, which would potentially enhance extracellular myocardial remodeling. CONCLUSIONS: These unique results demonstrated that induction of a controlled myocardial injury in humans, specifically through alcohol-induced MI, caused species- and time-dependent perturbations of MMP/TIMP stoichiometry that would facilitate myocardial remodeling in the early post-MI setting.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

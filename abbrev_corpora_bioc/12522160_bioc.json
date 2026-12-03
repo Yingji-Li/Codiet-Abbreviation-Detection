@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12522160",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12522160/",
+    "dataset": "ALICE",
+    "journal": "Journal of neurophysiology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12522160",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Evidence for functionally distinct synaptic NMDA receptors in ventromedial versus dorsolateral striatum.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 105,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "N-methyl-D-aspartate receptors (NMDARs) are comprised of different subunits. NR2 subunits confer different pharmacological and biophysical properties to NMDARs. Although NR2B subunit expression is uniform throughout striatum, NR2A subunit expression is greater laterally. Pharmacologically isolated NMDAR-mediated excitatory postsynaptic currents (NMDAR-EPSCs) were elicited using minimal local stimulation and recorded in the whole cell configuration to test the hypothesis that biophysical and pharmacological properties of NMDAR-EPSCs of striatal neurons would vary as a function of their location in adult rat striatum. We observed that the decay-time kinetics of NMDAR-EPSCs are significantly slower in neurons of ventromedial versus dorsolateral striatum. Whereas ifenprodil did not differentially affect NMDAR-EPSCs in these regions, application of either glycine or D-serine increased the peak current of NMDAR-EPSCs selectively in dorsolateral striatum. These data provide evidence for functionally distinct NMDARs in the same neuron type in the same brain region of the adult rodent brain. These data thus suggest that the nature of synaptic processing of excitatory input is different in the ventromedial and dorsolateral striatum of the adult rodent brain, regions differentially involved in limbic versus sensorimotor processes, respectively.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

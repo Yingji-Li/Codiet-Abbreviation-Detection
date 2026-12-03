@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7624799",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7624799/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "7624799",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning and characterization of a G protein-activated human phosphoinositide-3 kinase. Phosphoinositide-3 kinase activity is implicated in diverse cellular responses triggered by mammalian cell surface receptors and in the regulation of protein sorting in yeast. Receptors with intrinsic and associated tyrosine kinase activity recruit heterodimeric phosphoinositide-3 kinases that consist of p110 catalytic subunits and p85 adaptor molecules containing Src homology 2 (SH2) domains. A phosphoinositide-3 kinase isotype, p110 gamma, was cloned and characterized. The p110 gamma enzyme was activated in vitro by both the alpha and beta gamma subunits of heterotrimeric guanosine triphosphate (GTP)-binding proteins (G proteins) and did not interact with p85. A potential pleckstrin homology domain is located near its amino terminus. The p110 gamma isotype may link signaling through G protein-coupled receptors to the generation of phosphoinositide second messengers phosphorylated in the D-3 position.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

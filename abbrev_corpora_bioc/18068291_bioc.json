@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "18068291",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/18068291/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "18068291",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Edge-strength of flowable resin-composites.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 44,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVES: To evaluate in vitro the failure-forces of flowable composites at different distances from an interface edge of a bulk material. METHODS: Seven materials were investigated. An edge-strength testing instrument (CK10) was used in this study. Fourteen disc specimens were prepared (12mmx2.5mm) for each material using Teflon moulds, with a layering technique and light curing at 500mW/cm(2). Measurements were made (n=5 per distance) at 0.4mm until 1.0mm distance from the edge with 0.1mm interval. All specimens prepared were stored in distilled water at 37 degrees C for 1 week. The failure-force was recorded for each test and the failure mode was examined under the integral microscope of the CK10. One-way ANOVA followed by Tukey post-hoc test at the significance level of 0.05 was used for statistical analysis. RESULTS: The highest failure-force at 0.5mm (edge-strength) was found with Grandio flow (130.2N) while the lowest was with Filtek flow (103.6N). Significant correlation was found between the failure-forces and the increasing distance from the edge in all flowable composites giving coefficients ranging from r(2)=0.98 to 0.95. However, no correlation was found between the failure-forces and the percent filler (wt.%) of flowable composites at all distances. Two modes of failure were observed cracking and chipping. CONCLUSIONS: Edge-strength of flowable composites could be used to differentiate between materials and predict their clinical margin performance. Edge-fracture resistance of flowable composites is lower towards the margins than towards the centre of restoration.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10980956",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10980956/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10980956",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "New causes and treatments for infectious diarrhea in children.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 63,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Infectious diarrhea is a universal and important health problem in the pediatric population. An expanding number of potential viral, bacterial, and parasitic pathogens have been associated with diarrheal disease. However, the epidemiologic association of a microorganism with diarrhea is only one step in the process of identifying new pathogens. Once the virulence mechanisms of these organisms are elucidated, a causal relationship can be more readily defined. This article reviews the etiologic agents of diarrhea in the pediatric population and focuses on the newer treatment and prevention modalities, including probiotics and vaccinations, which are used increasingly to combat these diseases.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

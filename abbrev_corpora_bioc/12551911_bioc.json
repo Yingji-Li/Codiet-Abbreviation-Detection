@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12551911",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12551911/",
+    "dataset": "ALICE",
+    "journal": "The Journal of biological chemistry",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12551911",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Novel mechanism of the co-regulation of nuclear transport of SmgGDS and Rac1.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 78,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The armadillo protein SmgGDS promotes guanine nucleotide exchange by small GTPases containing a C-terminal polybasic region (PBR), such as Rac1 and RhoA. Because the PBR resembles a nuclear localization signal (NLS) sequence, we investigated the nuclear transport of SmgGDS with Rac1 or RhoA. We show that the Rac1 PBR has significant NLS activity when it is fused to green fluorescent protein (GFP) or in the context of full-length Rac1. In contrast, the RhoA PBR has very poor NLS activity when it is fused to GFP or in the context of full-length RhoA. The nuclear accumulation of both Rac1 and SmgGDS is enhanced by Rac1 activation and diminished by mutation of the Rac1 PBR. Conversely, SmgGDS nuclear accumulation is diminished by interactions with RhoA. An SmgGDS nuclear export signal sequence that we identified promotes SmgGDS nuclear export. These results suggest that SmgGDS. Rac1 complexes accumulate in the nucleus because the Rac1 PBR has NLS activity and because Rac1 supplies the appropriate GTP-dependent signal. In contrast, SmgGDS.RhoA complexes accumulate in the cytoplasm because the RhoA PBR does not have NLS activity. This model may be applicable to other armadillo proteins in addition to SmgGDS, because we demonstrate that activated Rac1 and RhoA also provide stimulatory and inhibitory signals, respectively, for the nuclear accumulation of p120 catenin. These results indicate that small GTPases with a PBR can regulate the nuclear transport of armadillo proteins.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

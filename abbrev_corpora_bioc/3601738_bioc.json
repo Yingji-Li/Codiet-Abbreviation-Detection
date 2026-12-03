@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3601738",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3601738/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3601738",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Diagnosis and treatment of intrapericardial teratoma.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 54,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Intrapericardial teratoma is a rare mediastinal tumor that originates from aberrant clusters of multipotential cells from three germinal layers. Previous reports have used the combination of cardiac angiography, CT scan, and echocardiogram to establish the diagnosis prior to surgery. We report a case of intrapericardial teratoma diagnosed noninvasively and removed surgically within the first three days of life. Furthermore, we compare the diagnostic accuracy of echocardiography and computerized tomography (CT), and discuss the superiority of noninvasive evaluation in the management of these critically ill infants.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

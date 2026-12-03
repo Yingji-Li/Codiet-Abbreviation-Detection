@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2258698",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2258698/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "2258698",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Expression cloning of a human Fc receptor for IgA. IgA, the predominant isotype in secretions, mediates the neutralization and removal of environmental antigens from mucosal sites. Although cell surface receptors for the Fc region of IgA (Fc alpha R) have been implicated in a variety of immune effector mechanisms, the molecular features of Fc alpha R remain only marginally characterized. In this report, we describe the isolation of a clone from a myeloid cell line cDNA library that directs the expression of a cell surface molecule with IgA binding specificity. The cDNA encodes a peptide of Mr 30,000 including a putative transmembrane region with features atypical of conventional membrane-anchored proteins. Databank searches indicate that the human myeloid cell Fc alpha R sequence is unique, is a member of the immunoglobulin gene superfamily, and is related to Fc receptors for IgG (Fc gamma RI, II, and III) and IgE (Fc epsilon RI).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

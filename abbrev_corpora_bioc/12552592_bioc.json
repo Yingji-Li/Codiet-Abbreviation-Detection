@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12552592",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12552592/",
+    "dataset": "ALICE",
+    "journal": "Environmental and molecular mutagenesis",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12552592",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Mutagenic activation of arylamines by subcellular fractions of Chamaelea gallina clams exposed to environmental pollutants.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 124,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Biochemical measurements in the sentinel clam Chamaelea gallina have been used as biomarkers of marine pollution. In this study, S9, cytosolic fractions (CF), and microsomal fractions (MF) prepared from unexposed clams and clams exposed to model pollutants were used to activate 2-aminoanthracene (2-AA) and 2-acetylaminofluorene (AAF) to mutagens in Salmonella typhimurium strain BA149, which overexpresses O-acetyltransferase. Arylamine activation was similar with subcellular fractions from unexposed and Aroclor 1254-exposed clams, but decreased with fractions from As(III)- and Cu(II)-exposed clams. Bioactivation of arylamines by CF was higher than by MF, and higher with NADH than with NADPH as the reducing agent. alpha-Naphthoflavone inhibited AAF activation by CF and MF, but increased 2-AA activation nearly twofold. In contrast to the results with arylamine activation, benzo[a]pyrene hydroxylase (BPH) activity increased twofold in fractions from Aroclor 1254- and Cu(II)-exposed clams. Activation of 2-AA was also evaluated using S9 fractions from clams sampled at littoral sites with different pollutant levels. Compared to a reference site, lower 2-AA bioactivation and higher BPH activity were found in clams containing high levels of copper and organic contaminants, although the differences were not statistically significant. While these findings agree with the results of the model Cu(II) exposure, the effects of other pollutants cannot be ruled out. The results of the study demonstrate that arylamine activation by clams is not preferentially catalyzed by microsomal monooxygenases but by unknown cytosolic system(s), and that bioactivation of 2-AA and AAF appears to occur by different pathways.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12513913",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12513913/",
+    "dataset": "ALICE",
+    "journal": "Journal of interferon & cytokine research : the official journal of the International Society for Interferon and Cytokine Research",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12513913",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Endogenous interleukin-4 downregulates the type 1 CD4 T cell-mediated immune response induced by intramuscular DNA immunization.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 129,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Intramuscular (i.m.) administration of eukaryotic plasmid vectors containing foreign genes is a general immunization strategy capable of inducing protective type 1 immune responses against viral, bacterial, fungal, and parasitic infections. We have described that immunization with a plasmid containing a gene encoding a parasite antigen elicits specific type 1 protective immune responses against experimental infection with the human protozoan parasite Trypanosoma cruzi. However, we had evidence suggesting that DNA immunization concomitantly activated specific type 2 immune responses. To determine precisely the influence of the type 2 cytokine interleukin-4 (IL-4) during DNA immunization, we compared the immune responses of genetically modified IL-4-deficient or wild-type (wt) BALB/c mice. IL-4-deficient mice had a significantly lower ratio of specific serum IgG1/IgG2a, and on in vitro restimulation with antigen, their spleen cells secreted significantly higher amounts of interferon-gamma (IFN-gamma). In contrast, absence of IL-4 did not affect total serum antibody response, T cell proliferative responses, or activation of IFN-gamma-producing CD8(+) T cells. Our results suggested that in contrast to conventional adjuvants, such as alum and complete Freund's adjuvant, specific IgG1 in DNA-immunized BALB/c mice was highly dependent on IL-4. To our knowledge, our study provides the first evidence that endogenous IL-4 selectively downregulates the type 1 CD4(+) T cell-mediated immune response induced by i.m. genetic immunization, a fact that may have implications for the design of certain DNA vaccines.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

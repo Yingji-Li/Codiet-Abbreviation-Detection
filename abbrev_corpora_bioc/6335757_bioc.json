@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6335757",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6335757/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6335757",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Renal origin of rat urinary epidermal growth factor.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The origin of rat urinary epidermal growth factor (EGF) has been investigated. Unilateral nephrectomy decreased the concentration, total output of EGF and EGF/creatinine ratio by approximately 50%, while the output of creatinine was unchanged. Removal of the submandibular glands and duodenal Brunner's glands, organs known to produce EGF, had no influence on the output of EGF in urine. Renal clearance of EGF exceeded that of creatinine, and after bilateral nephrectomy or bilateral ligation of the ureters, the concentration of creatinine in serum increased, while the concentration of EGF was below the detection limit of the assay. Renal production of EGF was confirmed by immunohistochemistry demonstrating EGF immunoreactivity in the afferent arteriole of the juxtaglomerular apparatus. EGF in the submandibular glands and in urine was found to differ with chromatofocusing and reverse-phase HPLC. At isoelectric focusing the pI of submandibular EGF was 4.8 and 5.4 while that of urinary EGF was 5.3 and 6.4. In conclusion, this study demonstrates that urinary EGF mainly originates from the kidneys and is localized to the renal juxtaglomerular apparatus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

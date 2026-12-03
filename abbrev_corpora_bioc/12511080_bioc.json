@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12511080",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12511080/",
+    "dataset": "ALICE",
+    "journal": "Visual neuroscience",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12511080",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Fixational ocular motor control is plastic despite visual deprivation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 71,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The aim of this study was to assess the plasticity of human voluntary fixational eye movement control in relation to visual experience/chronic visual deprivation. Twelve blind adults participated (self-reported vision < or = light perception in each eye; age range = 23-56 years; visual experience range = 0-28 years; blindness duration range = 6-55 years). Infrared-based recordings of horizontal eye movements were made before, during, and immediately after three 30-s periods of auditory ocular motor feedback, while participants were instructed to look straight ahead and keep their eyes as steady as possible. Percent change in horizontal displacement of the eye during and after feedback was compared with the no-feedback baseline. Eleven of the 12 individuals demonstrated feedback-mediated increase in eye stability, which improved as a function of visual experience. Improved eye stability was inversely related to duration of blindness. Clearly, blind adults can use nonvisual external feedback to stabilize gaze. Thus, the fixational subsystem can exhibit improved voluntary control despite chronic visual deprivation. Possible cortical and subcortical mechanisms are discussed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

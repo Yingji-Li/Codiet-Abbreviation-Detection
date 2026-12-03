@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12514595",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12514595/",
+    "dataset": "ALICE",
+    "journal": "Journal of vascular surgery",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12514595",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Fluid flow regulates E-selectin protein levels in human endothelial cells by inhibiting translation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 101,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: The purpose of this study was to determine the mechanism with which fluid flow inhibits endothelial E-selectin expression. METHODS: Cultured human umbilical vein endothelial cells were stimulated with inflammatory agonists (tumor necrosis factor-alpha [TNF-alpha], interleukin-1beta, oncostatin M, or phorbol ester) in the presence or absence of fluid flow (peak shear stress, approximately 12 dynes/cm(2)) imposed with an orbital shaker. E-selectin expression was assessed with ribonuclease protection assay, immunoblotting, enzyme-linked immunosorbent assay, or metabolic labeling as appropriate. RESULTS: All agonists caused human umbilical vein endothelial cells to express E-selectin protein. Fluid flow inhibited E-selectin protein levels by about 50% in response to TNF-alpha but had no effect on total E-selectin messenger RNA (mRNA) expression. Flow inhibited E-selectin protein production even after initiation of E-selectin transcription. Flow did not cause E-selectin to be shed from the cell surface nor was E-selectin degradation accelerated. Although fluid flow did not reduce total cellular E-selectin mRNA levels in response to TNF-alpha, the amount of E-selectin mRNA present in the actively translated polysome fraction was markedly attenuated. CONCLUSION: These findings indicate that E-selectin expression is subject to translational and transcriptional control. Fluid mechanical forces can regulate endothelial phenotype by targeting translational control points.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

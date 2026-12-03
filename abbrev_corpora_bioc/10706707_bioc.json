@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10706707",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10706707/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10706707",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "LST1: a gene with extensive alternative splicing and immunomodulatory function. The gene of the leukocyte-specific transcript (LST1) is encoded within the TNF region of the human MHC. The LST1 gene is constitutively expressed in leukocytes and dendritic cells, and it is characterized by extensive alternative splicing. We identified 7 different LST1 splice variants in PBMC; thus, 14 LST1 splice variants (LST1/A-LST1/N) have been detected in various cell types. These isoforms code for transmembrane as well as soluble LST1 proteins characterized by two alternative open reading frames at their 3' end. We demonstrate the presence of the transmembrane variant LST1/C on the cell surface of the monocytic cell lines U937 and THP1. Recombinant expression of LST1/C permitted its profound inhibitory effect on lymphocyte proliferation to be observed. In contrast, the alternative transmembrane variant LST1/A, the extracellular domain of which shows no amino acid sequence homology to LST1/C exerted a weaker but similar inhibitory effect on PBMC. These data demonstrate the protein expression of LST1 on the cell surface of mononuclear cells, and they show an inhibitory effect on lymphocyte proliferation of two LST1 proteins although they have only a very short amino acid homology.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

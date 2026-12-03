@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12548498",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12548498/",
+    "dataset": "ALICE",
+    "journal": "European journal of pediatric surgery : official journal of Austrian Association of Pediatric Surgery ... [et al] = Zeitschrift fur Kinderchirurgie",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12548498",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Simultaneous correction of duodenal atresia due to annular pancreas and malrotation by laparoscopy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 100,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We report the case of a 3450 g newborn girl with prenatally diagnosed duodenal obstruction. At operation, duodenal atresia due to annular pancreas and intestinal, partially volvulated malrotation became apparent. Surgical correction was completely laparoscopic with 3-mm instruments. The operation consisted of reduction of the volvulated bowel loops, division of obstructing bands, and creation of a side-to-side duodenoduodenostomy. The technique, described in detail, proved to be feasible. No postoperative complication occurred and the girl is doing well 4 months postoperatively.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

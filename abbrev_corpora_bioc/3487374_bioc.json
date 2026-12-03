@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3487374",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3487374/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3487374",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Endoneurial capillary permeability to [14C]sucrose in frog sciatic nerve.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 74,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Using an in situ perfusion technique, we measured the [14C]sucrose permeability-surface area product (PA) in endoneurial capillaries of 48 frog sciatic nerves, as 6.6 +/- 0.6 (S.E.M.) X 10(-5) s-1, and the vascular space as 1.31 +/- 0.10%. Assuming A = 30 cm2/g, P = 2.2 X 10(-6) cm/s. P for sucrose was greater than P in some barrier tissues with tight junctions, but was less than P in all capillaries examined so far except rat cerebral capillaries. These observations demonstrate that endoneurial capillaries are an effective part of the blood-nerve barrier to water-soluble non-electrolytes. The findings are consistent with capillary impermeability to microperoxidase and with capillary ultrastructure.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

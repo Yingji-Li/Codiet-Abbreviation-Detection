@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12524339",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12524339/",
+    "dataset": "ALICE",
+    "journal": "Genetics",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12524339",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Telomeric P elements associated with cytotype regulation of the P transposon family in Drosophila melanogaster.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 112,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "P elements inserted at the left end of the Drosophila X chromosome were isolated genetically from wild-type P strains. Stocks carrying these elements were tested for repression of P-strain-induced gonadal dysgenesis in females and for repression of transposase-catalyzed P-element excision in males and females. Both traits were repressed by stocks carrying either complete or incomplete P elements inserted near the telomere of the X chromosome in cytological region 1A, but not by stocks carrying only nontelomeric X-linked P elements. All three of the telomeric P elements that were analyzed at the molecular level were inserted in one of the 1.8-kb telomere-associated sequence (TAS) repeats near the end of the X chromosome. Stocks with these telomeric P elements strongly repressed P-element excision induced in the male germline by a P strain or by the transposase-producing transgenes H(hsp/CP)2, H(hsp/CP)3, a combination of these two transgenes, and P(ry(+), delta2-3)99B. For H(hsp/CP)2 and P(ry(+), delta2-3)99B, the repression was also effective when the flies were subjected to heat-shock treatments. However, these stocks did not repress the somatic transposase activity of P(ry(+), delta2-3)99B. Repression of transposase activity in the germline required maternal transmission of the telomeric P elements themselves. Paternal transmission of these elements, or maternal transmission of the cytoplasm from carriers, both were insufficient to repress transposase activity. Collectively, these findings indicate that the regulatory abilities of telomeric P elements are similar to those of the P cytotype.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

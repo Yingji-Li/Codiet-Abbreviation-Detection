@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12560032",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12560032/",
+    "dataset": "ALICE",
+    "journal": "Phytochemistry",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12560032",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Cardiobutanolide, a styryllactone from Goniothalamus cardiopetalus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 68,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A styryllactone namely cardiobutanolide was isolated from the stem bark of Goniothalamus cardiopetalus together with four known styryllactones goniothalamin, goniodiol, goniofufurone, goniofupyrone and known acetogenins squamocin and an epimeric mixture of goniodonin and 34-epi-goniodonin. The structure of the new compound was elucidated on the basis of 1D and 2D NMR experiments and mass spectroscopic techniques.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7651517",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7651517/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "7651517",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Molecular mechanism for an inherited cardiac arrhythmia. In the congenital long-QT syndrome, prolongation of the cardiac action potential occurs by an unknown mechanism and predisposes individuals to syncope and sudden death as a result of ventricular arrhythmias. Genetic heterogeneity has been demonstrated for autosomal dominant long-QT syndrome by the identification of multiple distinct loci, and associated mutations in two candidate genes have recently been reported. One form of hereditary long QT (LQT3) has been linked to a mutation in the gene encoding the human heart voltage-gated sodium-channel alpha-subunit (SCN5A on chromosome 3p21). Here we characterize this mutation using heterologous expression of recombinant human heart sodium channels. Mutant channels show a sustained inward current during membrane depolarization. Single-channel recordings indicate that mutant channels fluctuate between normal and non-inactivating gating modes. Persistent inward sodium current explains prolongation of cardiac action potentials, and provides a molecular mechanism for this form of congenital long-QT syndrome.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8332913",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8332913/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "8332913",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Interleukin-1 type II receptor: a decoy target for IL-1 that is regulated by IL-4. Interleukin-1 (IL-1) interacts with cells through two types of binding molecules, IL-1 type I receptor (IL-1R I) and IL-1R II. The function of IL-1R II is unknown. In studies using monoclonal antibodies, IL-1 prolonged the in vitro survival of polymorphonuclear cells (PMN) through IL-1R I, and IL-4 antagonized the action of IL-1 by inducing expression and release of IL-1R II. Dexamethasone also induced expression and release of the IL-1R II in PMN. These results, together with the effect of antibodies to IL-1R on IL-1-induced production of cytokines in monocytes, indicate that IL-1 acts on myelomonocytic cells through IL-1R I and that IL-1R II inhibits IL-1 activity by acting as a decoy target for IL-1. The existence of multiple pathways of regulation emphasizes the need for tight control of IL-1 action.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

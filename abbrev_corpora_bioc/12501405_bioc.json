@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12501405",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12501405/",
+    "dataset": "ALICE",
+    "journal": "The Journal of general and applied microbiology",
+    "year": "1998"
+  },
+  "documents": [
+    {
+      "id": "12501405",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Synthesis and secretion of phosphatases by endophytic isolates of Colletotrichum musae grown under conditions of nutritional starvation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 137,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Even though fungal phosphatases are widely used to study ambient-regulated gene expression, little is known about these enzymes in the agriculturally important genus Colletotrichum. We have therefore identified several phosphatase activities in endophytic isolates of Colletotrichum musae grown under conditions of nutritional sufficiency or starvation for sources of phosphorus (P), nitrogen (N), carbon (C), and sulphur (S). These enzyme forms could be distinguished by substrate specificity, optimum pH, activation and inhibition by some substances, response to nutritional starvation, and pattern of migration in native gel electrophoresis. At least four individual phosphatase activities were identified under the growth conditions employed. A pH 5.0 acid phosphatase and an Mg(2+)-dependent pH 7.5 phosphodiesterase were expressed under all growth conditions at constant rates. Under conditions of P-starvation, derepression of a major pH 6.0-acid phosphatase was observed in cell-free extracts and the culture medium. A synthesis of alkaline phosphatase activities followed a more distinct pattern. Under conditions of nutritional sufficiency of P- or N-starvation, only a single intracellular enzyme form (optimum pH 10) was observed, which was resolved as a single electrophoretic activity band. However, in media lacking C or S sources additional alkaline phosphatase forms were derepressed with a concomitant increase in the overall enzyme activity level measured at pH 10. To our knowledge, this report represents the most detailed study of phosphatases in Colletotrichum and the first partial characterization of the phosphatase system in an endophytic fungus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

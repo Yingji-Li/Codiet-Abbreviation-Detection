@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8240039",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8240039/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8240039",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Regression of tachycardiomyopathy after implant of pacemaker with antitachycardial function]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 94,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A 27-year-old woman with systemic lupus erythematosus and Wolff-Parkinson-White syndrome complicated with refractory tachycardia and class III heart failure treated with pacemaker implantation was described. She had cardiomyopathy that could be due to lupus erythematosus or tachycardia-induced. Nonpharmacologic therapeutic alternative was used and a universal DDD pulse generator with selected programming was chosen. Twenty-four months follow-up showed tachycardia control and regression of symptoms of heart failure to class I as well as improvement of left ventricular function evaluated by echocardiographic method. Thus, pacemaker implant may be an useful alternative approach in patients with tachycardiomyopathy in whose other nonpharmacologic therapeutic options could not be performed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

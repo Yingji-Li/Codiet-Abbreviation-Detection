@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3719199",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3719199/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3719199",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Dysphonia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 11,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Dysphonia, or hoarseness, is a symptom (not a diagnosis) produced by roughening or abnormal movement of the vocal folds. A diagnosis can only be made by viewing the vocal folds. Because of the excellent prognosis for laryngeal carcinoma that is treated early, all patients who complain of dysphonia deserve to have this diagnosis excluded.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

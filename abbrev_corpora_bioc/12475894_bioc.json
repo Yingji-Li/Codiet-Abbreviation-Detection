@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12475894",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12475894/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "12475894",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "ADAM10-mediated cleavage of L1 adhesion molecule at the cell surface and in released membrane vesicles. Cells can release membrane components in a soluble form and as membrane vesicles. L1, an important molecule for cell migration of neural and tumor cells, is released by membrane-proximal cleavage, and soluble L1 promotes cell migration. Release of L1 is enhanced by shedding inducers such as phorbol ester and pervanadate, but it is also enhanced by depletion of cellular cholesterol with methyl-beta-cyclodextrin (MCD). How such different compounds can induce shedding is presently unknown. We show here that ADAM10 is involved in L1 cleavage, which occurs at the cell surface and in the Golgi apparatus. MCD and pervanadate treatment induced the release of microvesicles containing full-length L1 and the active form of ADAM10. L1 cleavage occurred in isolated vesicles. L1-containing microvesicles could trigger haptotactic cell migration. Only the neural L1 form carrying the RSLE signal for clathrin-dependent endocytosis was recruited and cleaved in vesicles. Phorbol ester treatment activated L1 cleavage predominantly at the cell surface. Our results provide evidence for two pathways of L1 cleavage, based on ADAM10 localization, that can be activated differentially: 1) direct cleavage at the cell surface, and 2) release and cleavage in secretory vesicles most likely derived from the Golgi apparatus. The findings establish a novel role for ADAM10 as a vesicle-based protease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

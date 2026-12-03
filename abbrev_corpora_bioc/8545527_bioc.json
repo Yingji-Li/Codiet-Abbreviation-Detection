@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8545527",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8545527/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8545527",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Significance of adrenal corticosteroid secretion for the food restriction-induced enhancement of alcohol drinking in the rat.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 126,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Male Wistar rats with continuous access to 6% ethanol solution and water in their home cages were subjected to food restriction (FR). Reduction of body weight to 80% of normal was associated with a significant increase in ethanol drinking. It is known that the stress of FR gives rise to increased corticosterone secretion, and in line with these findings it was found that the weight of the thymus (whose size is inversely related to corticosterone levels) was reduced to 55% of normal in the present FR rats. Two subsequent experiments indicated that this adrenal activation contributed to the FR-induced enhancement of alcohol drinking. Firstly, adrenalectomized rats showed no evidence of enhanced alcohol drinking during food restriction, suggesting that adrenal corticosterone hypersecretion contributes to the enhanced ethanol consumption during FR. Secondly, treatment of FR rats with the enzyme inhibitor cyanoketone, which blocks stress-induced but not basal corticosterone secretion, at least partly prevented the FR-induced increase in ethanol drinking. These results add further evidence that sustained exposure to corticosterone facilitates ethanol consumption in the rat.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

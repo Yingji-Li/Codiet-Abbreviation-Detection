@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6296930",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6296930/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6296930",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Partial purification and properties of mevalonate kinase from neonatal chick liver.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 84,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Mevalonate kinase from neonatal chick liver has been partially purified by ammonium sulphate precipitation and Sephadex G100 and DEAE-cellulose fractionation. The kinetic characteristics agreed with the sequential mechanism suggested for the enzyme and provided apparent Km values of 0.01 mM for mevalonic acid and 0.25 mM for ATP. Partially purified mevalonate kinase from neonatal chick liver showed an absolute specificity for ATP. Mn2+ was a better activator than Mg2+ at low concentrations (0.1-1.0 mM). Higher Mn2+ concentrations produced a clear inhibition of mevalonate kinase. Likewise, addition of EDTA, with or without metal ions, clearly inhibited the enzymatic reaction.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

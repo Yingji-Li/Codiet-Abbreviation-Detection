@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10399855",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10399855/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10399855",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Clinical applications of gas chromatography and gas chromatography-mass spectrometry of steroids.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 98,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This review article underlines the importance of gas chromatography-mass spectrometry (GC-MS) for determination of steroids in man. The use of steroids labelled with stable isotopes as internal standard and subsequent analysis by GC-MS yields up to now the only reliable measurement of steroids in serum. Isotope dilution GC-MS is the reference method for evaluation of routine analysis of serum steroid hormones. GC-MS is an important tool for detection of steroid hormone doping and combined with a combustion furnace and an isotope ratio mass spectrometer the misuse of testosterone by athletes can be discovered. Finally the so called urinary steroid profile by GC and GC-MS is the method of choice for detection of steroid metabolites in health and disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

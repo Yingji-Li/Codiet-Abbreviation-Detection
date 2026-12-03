@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12529438",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12529438/",
+    "dataset": "ALICE",
+    "journal": "Molecular biology of the cell",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12529438",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Global transcriptional responses of fission yeast to environmental stress.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 75,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We explored transcriptional responses of the fission yeast Schizosaccharomyces pombe to various environmental stresses. DNA microarrays were used to characterize changes in expression profiles of all known and predicted genes in response to five stress conditions: oxidative stress caused by hydrogen peroxide, heavy metal stress caused by cadmium, heat shock caused by temperature increase to 39 degrees C, osmotic stress caused by sorbitol, and DNA damage caused by the alkylating agent methylmethane sulfonate. We define a core environmental stress response (CESR) common to all, or most, stresses. There was a substantial overlap between CESR genes of fission yeast and the genes of budding yeast that are stereotypically regulated during stress. CESR genes were controlled primarily by the stress-activated mitogen-activated protein kinase Sty1p and the transcription factor Atf1p. S. pombe also activated gene expression programs more specialized for a given stress or a subset of stresses. In general, these \"stress-specific\" responses were less dependent on the Sty1p mitogen-activated protein kinase pathway and may involve specific regulatory factors. Promoter motifs associated with some of the groups of coregulated genes were identified. We compare and contrast global regulation of stress genes in fission and budding yeasts and discuss evolutionary implications.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

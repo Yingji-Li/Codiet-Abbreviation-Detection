@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10319585",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10319585/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10319585",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Isolation and chromosomal mapping of a novel human gene showing homology to Na+/PO4 cotransporter. We isolated a cDNA clone which shows a significant similarity with the renal Na+/phosphate cotransporter (NPT) from a human intestine mucosa cDNA library. The cDNA is 2626 bases long, with one open reading frame encoding a protein of 497 amino acids. The deduced amino acids sequence shows an overall homology of 48% with the human renal NPT1 protein. This gene is expressed in intestine, colon, liver, and pancreas. Thus, this gene may code for intestinal type NPT or closely related proteins. The chromosomal location of the gene was determined on the chromosome 6p21.3-p22 region by polymerase chain reaction-based analysis with both a human/rodent mono-chromosomal hybrid cell panel and a radiation hybrid mapping panel.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

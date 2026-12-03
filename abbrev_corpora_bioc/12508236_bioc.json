@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12508236",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12508236/",
+    "dataset": "ALICE",
+    "journal": "Developmental dynamics : an official publication of the American Association of Anatomists",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12508236",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Ci-GATAa, a GATA-class gene from the ascidian Ciona intestinalis: isolation and developmental expression.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 106,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Members of the GATA family of zinc finger transcription factors have been shown to play important roles in controlling gene expression in a variety of cell types in many metazoan. Here, we describe the identification of Ci-GATAa, a member of this gene family, in the ascidian Ciona intestinalis. Whole-mount in situ hybridization showed that Ci-GATAa was expressed in a highly dynamic manner. The maternal transcript was evenly distributed in the embryo during early stages of development; however, the signal gradually decreased until it disappeared at the 64-cell stage. A zygotic transcript was detected at the 110-cell stage in the blastomeres precursors of three different tissues (brain vesicle, mesenchyme, and trunk lateral cells) and the signal was conserved in these territories up to the larval stage, indicating an important role for Ci-GATAa during ascidian differentiation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

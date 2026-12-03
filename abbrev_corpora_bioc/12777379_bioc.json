@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12777379",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12777379/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12777379",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Peptides induce ATP hydrolysis at both subunits of the transporter associated with antigen processing.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 103,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The transporter associated with antigen processing (TAP) plays a key role in the adaptive immune response by pumping antigenic peptides into the endoplasmic reticulum for subsequent loading of major histocompatibility complex class I molecules. TAP is a heterodimer consisting of TAP1 and TAP2. Each subunit is composed of a transmembrane domain and a nucleotide-binding domain, which energizes the peptide transport. To analyze ATP hydrolysis of each subunit we developed a method of trapping 8-azido-nucleotides to TAP in the presence of phosphate transition state analogs followed by photocross-linking, immunoprecipitation, and high resolution SDS-PAGE. Strikingly, trapping of both TAP subunits by beryllium fluoride is peptide-specific. The peptide concentration required for half-maximal trapping is identical for TAP1 and TAP2 and directly correlates with the peptide binding affinity. Only a background level of trapping was observed for low affinity peptides or in the presence of the herpes simplex viral protein ICP47, which specifically blocks peptide binding to TAP. Importantly, the peptide-induced trapped state is reached after ATP hydrolysis and not in a backward reaction of ADP binding and trapping. In the trapped state, TAP can neither bind nor exchange nucleotides, whereas peptide binding is not affected. In summary, these data support the model that peptide binding induces a conformation that triggers ATP hydrolysis in both subunits of the TAP complex within the catalytic cycle.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12194817",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12194817/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "12194817",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Regulation of human separase by securin binding and autocleavage. BACKGROUND: Sister chromatid separation is initiated by separase, a protease that cleaves cohesin and thereby dissolves sister chromatid cohesion. Separase is activated by the degradation of its inhibitor securin and by the removal of inhibitory phosphates. In human cells, separase activation also coincides with the cleavage of separase, but it is not known if this reaction activates separase, which protease cleaves separase, and how separase cleavage is regulated.RESULTS: Inhibition of separase expression in human cells by RNA interference causes the formation of polyploid cells with large lobed nuclei. In mitosis, many of these cells contain abnormal chromosome plates with unseparated sister chromatids. Inhibitor binding experiments in vitro reveal that securin prevents the access of substrate analogs to the active site of separase. Upon securin degradation, the active site of full-length separase becomes accessible, allowing rapid autocatalytic cleavage of separase at one of three sites. The resulting N- and C-terminal fragments remain associated and can be reinhibited by securin. A noncleavable separase mutant retains its ability to cleave cohesin in vitro.CONCLUSIONS: Our results suggest that separase is required for sister chromatid separation during mitosis in human cells. Our data further indicate that securin inhibits separase by blocking the access of substrates to the active site of separase. Securin proteolysis allows autocatalytic processing of separase into a cleaved form, but separase cleavage is not essential for separase activation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

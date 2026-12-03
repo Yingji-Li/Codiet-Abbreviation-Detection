@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8248217",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8248217/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "8248217",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Genomic binding-site cloning reveals an estrogen-responsive gene that encodes a RING finger protein. Estrogen receptor (ER)-binding fragments were isolated from human genomic DNA by using a recombinant ER protein. Using one of these fragments as a probe, we have identified an estrogen-responsive gene that encodes a putative zinc finger protein. It has a RING finger motif present in a family of apparent DNA-binding proteins and is designated estrogen-responsive finger protein (efp). efp cDNA contains a consensus estrogen-responsive element at the 3' untranslated region that can act as a downstream estrogen-dependent enhancer. Moreover, efp is regulated by estrogen as demonstrated at both the mRNA and the protein level in ER-positive cells derived from mammary gland. These data suggest that efp may represent an estrogen-responsive transcription factor that mediates phenotypic expression of the diverse estrogen action. Thus, the genomic binding-site cloning may be applicable for isolation of the target genes of other transcription factors.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

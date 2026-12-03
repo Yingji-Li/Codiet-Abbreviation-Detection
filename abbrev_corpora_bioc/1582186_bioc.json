@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1582186",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1582186/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1582186",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Some chemical properties of the HCl-methanol extract from the puparial cuticle of Drosophila melanogaster.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 107,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "1. The HCl-methanol (HCl-MeOH) soluble fraction from the puparial cuticle of yellow, black and ebony of D. melanogaster was hydrolyzed in hydrochloric acid and examined for beta-alanine, ketocatechol, and acetic acid. 2. Between beta-alanine and ketocatechol and between beta-alanine and acetic acid, a quantitatively inverse relationship was found, respectively. The former relationship was further confirmed by the feeding experiment of beta-alanine to black. 3. Of total beta-alanine in the HCl-MeOH extract, the proportion of those having free amino group was 74.8 per cent. 4. All these results indicate that the HCl-MeOH soluble fraction of the puparial cuticle may be useful for investigating the cross-link structure of the cuticle.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

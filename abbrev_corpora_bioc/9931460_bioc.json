@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9931460",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9931460/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "9931460",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Isolation of hMRE11B: failure to complement yeast mre11 defects due to species-specific protein interactions. The Saccharomyces cerevisiae MRE11 gene plays an important role in meiotic recombination, mitotic DNA repair and telomere maintenance. We present the isolation of hMRE11B cDNA from a human HeLa cell cDNA library as an MRE11 homolog. Compared to the previously identified hMRE11, hMRE11B contains an additional 84bp sequence that results in a 28 amino-acid insertion close to the C-terminus. The expression pattern of hMRE11B in different tissues shows the presence of two mRNA species of approx. 2.6 and 7.5kb. Overexpression of hMRE11B does not complement the alkylation sensitivity of the mre11 null and temperature-sensitive mutant strains. In this study, we examine factors that may explain this lack of complementation. First, both Northern and Western analyses rule out the lack of hMRE11B transcription and/or translation in yeast. Second, we demonstrate that hMre11B, like the yeast Mre11 protein, dimerizes in vivo in a yeast two-hybrid system. This dimerization requires the C-terminal one-third of hMre11B protein, which includes the 28 amino acids absent in hMre11. However, hMre11B does not interact with Mre11, Rad50 and Xrs2. Hence, the lack of protein-protein interaction between hMre11B and the yeast Mre11, Rad50, and Xrs2 may explain the inability of hMRE11B to complement the yeast mre11 mutants. We rule out the hypothesis that the lack of interaction and, in turn of complementation, is due to the absence of sequence homology at the C-terminal domain of hMre11B compared to the yeast Mre11. Instead, we propose that the C-terminus of hMre11B participates in protein-protein interaction and functions in a species-specific manner.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12593631",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12593631/",
+    "dataset": "ALICE",
+    "journal": "Journal of neurosurgery",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12593631",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Continued growth of and increased symptoms from a thrombosed giant aneurysm of the vertebral artery after complete endovascular occlusion and trapping: the role of vasa vasorum. Case report.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 191,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A 58-year-old woman harboring a partially thrombosed giant aneurysm of the vertebral artery (VA) presented with lower cranial nerve palsies and cerebellar ataxia. The authors initially attempted to reduce the mass effect by obliterating the lumen of the aneurysm as well as by trapping of the parent artery with coils. Although there was no angiographically demonstrated evidence of filling, the aneurysm continued to enlarge. Magnetic resonance imaging revealed a marked enhancement around the packed coils close to the neck of the aneurysm. Aneurysmectomy and removal of the coils were performed and resulted in an almost complete cure of the patient's symptoms. Interestingly, at the time of resection, a marked development of vasa vasorum on the occluded VA and the neck of the aneurysm was noted. When the occluded VA was cut, there was blood oozing through the coils packed within its lumen on the side where the aneurysm lay. Histological examination showed the presence of inflammatory cells and neovascularization of a partially organized thrombus around the packed coils in both the aneurysm and occluded VA. The proliferation of vasa vasorum was also recognized histologically. This unique case provides insight into the growth mechanisms of a partially thrombosed giant aneurysm after an apparently complete occlusion by endovascular treatment, especially the role of vaso vasorum on the occluded parent artery in the dynamic process of neovascularization in the incomplete organization of thrombus around the packed coils.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

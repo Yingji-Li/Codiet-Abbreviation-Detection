@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12547295",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12547295/",
+    "dataset": "ALICE",
+    "journal": "Journal of affective disorders",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12547295",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Increased risk of developing dementia in patients with major affective disorders compared to patients with other medical illnesses.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 132,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: The association between affective disorder and subsequent dementia is unclear. Our aim was to investigate whether patients with unipolar or bipolar affective disorder have an increased risk of developing dementia compared to patients with other chronic illnesses. METHOD: By linkage of the psychiatric and somatic nation-wide registers of all hospitalised patients in Denmark, 2007 patients with mania, 11741 patients with depression, 81380 patients with osteoarthritis and 69149 patients with diabetes were identified according to diagnosis at first-ever discharge from a psychiatric or somatic hospital between 1 January 1977 and 31 December 1993. The risk of receiving a diagnosis of dementia on subsequent re-admission was estimated with the use of survival analyses. RESULTS: Patients with unipolar or bipolar affective disorder had a greater risk of receiving a diagnosis of dementia than patients with osteoarthritis or diabetes. Differences in age and gender and the effect of alcohol- or drug-abuse did not explain these associations. CONCLUSION: Patients with unipolar or bipolar affective disorder seem to have an increased risk of developing dementia compared to patients with other illnesses. LIMITATION: The study includes only patients who have been hospitalised at least once. CLINICAL RELEVANCE: Patients with unipolar or bipolar affective disorder may be at increased risk of developing dementia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

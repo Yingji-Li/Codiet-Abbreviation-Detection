@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12559373",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12559373/",
+    "dataset": "ALICE",
+    "journal": "European journal of pharmacology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12559373",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Central injection of astressin inhibits carbon tetrachloride-induced acute liver injury in rats.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 97,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The effect of intracisternal astressin, a specific and potent corticotropin-releasing factor (CRF)(1) and CRF(2) receptor antagonist on carbon tetrachloride (CCl(4))-induced acute liver injury was investigated in rats. Intracisternal astressin inhibited the elevation of serum alanine aminotransferase level induced by CCl(4). Intracisternal astressin also reduced CCl(4)-induced liver histological changes. The protective effect of central astressin on CCl(4)-induced liver damage was abolished by sympathectomy but not by hepatic branch vagotomy. These findings demonstrate that astressin acts in the central nervous system to induce hepatic cytoprotection, possibly through the sympathetic pathways in rats. These results further establish a role of endogenous CRF in the brain in hepatic pathophysiological regulation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

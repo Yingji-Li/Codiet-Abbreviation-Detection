@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12468115",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12468115/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12468115",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The economic impact of malaria in Africa: a critical review of the evidence.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 77,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Information on the economic burden of malaria in Africa is needed to target interventions efficiently and equitably, and to justify investment in research and control. A standard method of estimation has been to sum the direct costs of expenditure on prevention and treatment, and the indirect costs of productive labour time lost. This paper discusses the many problems in using such data to reflect the burden to society or the potential benefits from control. Studies have generally focussed on febrile illness, overestimating the burden of uncomplicated malaria, but underestimating the costs of severe illness, other debilitating manifestations, and mortality. Many use weak data to calculate indirect costs, which fail to account for seasonal variations, the difference between the average and marginal product of labour, and the ways households and firms 'cope' in response to illness episodes. Perhaps most importantly, the costs of coping mechanisms in response to the risk of disease are excluded, although they may significantly affect productive strategies and economic growth. Future work should be rooted in a sound understanding of the health burden of malaria and the organisation of economic activities, and address the impact on the productive environment, and epidemiological and socio-economic geographical variation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8262697",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8262697/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8262697",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "IL-4 receptor expression by SAC-activated B-lymphocytes: its role in B-cell proliferation and the effect of cyclosporine (CsA), prednisolone and verapamil.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 156,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Expression of the IL-4 receptor was studied in a highly purified population of human B-lymphocytes stimulated by Staphylococcus aureus, cowan I (SAC). Flow cytometric analysis showed that incubation with SAC in the absence of detectable levels of IL-2, IL-4 and IL-6 resulted in a striking increase in cellular binding of IL-4. The SAC-stimulated B-cells responded to exogenous IL-4 by DNA synthesis. This response was unaffected by CsA or prednisolone, but was inhibited by the Ca2+ channel blocker verapamil.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

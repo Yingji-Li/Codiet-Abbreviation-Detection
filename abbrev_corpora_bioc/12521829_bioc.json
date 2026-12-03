@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12521829",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12521829/",
+    "dataset": "ALICE",
+    "journal": "Journal of obstetrics and gynaecology : the journal of the Institute of Obstetrics and Gynaecology",
+    "year": "2001"
+  },
+  "documents": [
+    {
+      "id": "12521829",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Maternal request for caesarean section: is it obstetrician driven?",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 67,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "To assess whether maternal request for elective caesarean section was in fact obstetrician driven a postal questionnaire was undertaken in the North Thames Region. One hundred and thirtyfour consultants who undertook NHS obstetrics replied to the questionnaire. Only one (0.8%) offered elective caesarean section to all women, and all suggested trial of scar in selected cases. Eighty-three (61.9%) of respondents felt that maternal request had significantly increased their caesarean section rate. It is concluded that maternal request for caesarean section is not obstetrician led, but patient driven.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10993496",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10993496/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10993496",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Mitochondrial mutations of Leber's hereditary optic neuropathy: a risk factor for multiple sclerosis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 102,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Multiple sclerosis (MS) and Leber's hereditary optic neuropathy (LHON) have been found to occur in combination. Based on an extensive literature search and on a clinical analysis of 55 LHON pedigrees (103 patients) and 40 patients with definite MS, this study concludes that the association of LHON and MS is more than a coincidence, and that carrying a primary LHON mutation is a risk factor for developing MS. All three primary LHON mutations occurring in the European and North American populations have been found to be associated with an MS-like syndrome. The neurological characteristics of MS associated with LHON are indistinguishable from those of MS in general, but the severe and bilateral visual symptoms and signs justify considering these patients as a clinical subgroup of MS and screening them for LHON mutations. However, screening LHON patients for MS appears to be more rewarding.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

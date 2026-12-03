@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10518023",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10518023/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10518023",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification of the cDNA encoding human 6-phosphogluconolactonase, the enzyme catalyzing the second step of the pentose phosphate pathway(1). We report the sequence of a human cDNA encoding a protein homologous to devB (a bacterial gene often found in proximity to the gene encoding glucose-6-phosphate dehydrogenase in bacterial genomes) and to the C-terminal part of human hexose-6-phosphate dehydrogenase. The protein was expressed in Escherichia coli, purified and shown to be 6-phosphogluconolactonase, the enzyme catalyzing the second step of the pentose phosphate pathway. Sequence analysis indicates that bacterial devB proteins, the C-terminal part of hexose-6-phosphate dehydrogenase and yeast Sol1-4 proteins are most likely also 6-phosphogluconolactonases and that these proteins are related to glucosamine-6-phosphate isomerases.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

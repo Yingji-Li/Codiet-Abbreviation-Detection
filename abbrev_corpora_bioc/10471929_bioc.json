@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10471929",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10471929/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10471929",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Genetic screens in yeast to identify mammalian nonreceptor modulators of G-protein signaling. We describe genetic screens in Saccharomyces cerevisiae designed to identify mammalian nonreceptor modulators of G-protein signaling pathways. Strains lacking a pheromone-responsive G-protein coupled receptor and expressing a mammalian-yeast Galpha hybrid protein were made conditional for growth upon either pheromone pathway activation (activator screen) or pheromone pathway inactivation (inhibitor screen). Mammalian cDNAs that conferred plasmid-dependent growth under restrictive conditions were identified. One of the cDNAs identified from the activator screen, a human Ras-related G protein that we term AGS1 (for activator of G-protein signaling), appears to function by facilitating guanosine triphosphate (GTP) exchange on the heterotrimeric Galpha. A cDNA product identified from the inhibitor screen encodes a previously identified regulator of G-protein signaling, human RGS5.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

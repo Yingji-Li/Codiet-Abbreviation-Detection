@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12513863",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12513863/",
+    "dataset": "ALICE",
+    "journal": "Reproductive biomedicine online",
+    "year": "2001"
+  },
+  "documents": [
+    {
+      "id": "12513863",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Luteal phase support.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 22,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Assisted reproductive techniques have become a routine treatment for infertility. The extended use of gonadotrophin-releasing hormone analogues in assisted reproductive techniques has made luteal phase support mandatory, as it has been clearly demonstrated that they alter luteal LH pulsatility. For luteal support, HCG administration, though effective, has a high risk of ovarian hyperstimulation syndrome. Progesterone continues to be the gold standard for supplementation. Vaginal progesterone represents a highly effective alternative to painful intramuscular injections. The vaginal route is mainly characterized by direct delivery of the progesterone to the endometrium, thus producing high levels at the target tissue and a very low incidence of side effects.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10749921",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10749921/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10749921",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A novel helicase-type protein in the nucleolus: protein NOH61. We report the identification, cDNA cloning, and molecular characterization of a novel, constitutive nucleolar protein. The cDNA-deduced amino acid sequence of the human protein defines a polypeptide of a calculated mass of 61.5 kDa and an isoelectric point of 9.9. Inspection of the primary sequence disclosed that the protein is a member of the family of \" DEAD-box \" proteins, representing a subgroup of putative ATP-dependent RNA helicases. ATPase activity of the recombinant protein is evident and stimulated by a variety of polynucleotides tested. Immunolocalization studies revealed that protein NOH61 (nucleolar helicase of 61 kDa) is highly conserved during evolution and shows a strong accumulation in nucleoli. Biochemical experiments have shown that protein NOH61 synthesized in vitro sediments with approximately 11.5 S, i.e., apparently as homo-oligomeric structures. By contrast, sucrose gradient centrifugation analysis of cellular extracts obtained with buffers of elevated ionic strength (600 mM NaCl) revealed that the solubilized native protein sediments with approximately 4 S, suggestive of the monomeric form. Interestingly, protein NOH61 has also been identified as a specific constituent of free nucleoplasmic 65S preribosomal particles but is absent from cytoplasmic ribosomes. Treatment of cultured cells with 1) the transcription inhibitor actinomycin D and 2) RNase A results in a complete dissociation of NOH61 from nucleolar structures. The specific intracellular localization and its striking sequence homology to other known RNA helicases lead to the hypothesis that protein NOH61 might be involved in ribosome synthesis, most likely during the assembly process of the large (60S) ribosomal subunit.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

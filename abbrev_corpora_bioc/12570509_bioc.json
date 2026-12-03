@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12570509",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12570509/",
+    "dataset": "ALICE",
+    "journal": "Physical review letters",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12570509",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Effect of impurities in the large Au-Au distances in gold nanowires.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 69,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Experimentally obtained atomically thin gold nanowires have presented exceedingly large Au-Au interatomic distances before they break. Since no theoretical calculations of pure gold nanowires have been able to produce such large distances, we have investigated, through ab initio calculations, how impurities could affect them. We have studied the effect of H, B, C, N, O, and S impurities on the nanowire electronic and structural properties, in particular how they affect the maximum Au-Au bond length. We find that the most likely candidates to explain the distances in the range of 3.6 A and 4.8 A are H and S impurity atoms, respectively.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

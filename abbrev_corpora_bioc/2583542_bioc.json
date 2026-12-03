@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2583542",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2583542/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2583542",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Biology and physiology of development of aging.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 48,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The presentation of a new language of biology and physiology to undergraduate and graduate students in gerontology is a challenge met with varied approaches in content and form. Major issues in content are presented with reference to encyclopedic and more readable texts and journals. Use of audiovisual, discussion, and written materials are identified. The importance of ongoing evaluation, knowledge and implementation of the most current information, and goals of undergraduate and graduate courses are addressed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

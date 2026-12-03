@@ -1,0 +1,1137 @@
+{
+  "source": "Auto-CORPus (XML)",
+  "date": "20261102",
+  "key": "autocorpus_fulltext.key",
+  "infons": {
+    "pmcid": "PMC12534643",
+    "pmid": "41105319",
+    "doi": "10.1007/s12672-025-03740-4",
+    "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12534643/",
+    "journal": "Discover Oncology",
+    "pub_type": "Analysis",
+    "year": "2025",
+    "license": "Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by-nc-nd/4.0/."
+  },
+  "documents": [
+    {
+      "id": "PMC12534643",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "COVID-19, inflammatory cytokines, and digestive system cancers: a bidirectional Mendelian study and mediation analysis",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 119,
+          "infons": {
+            "section_title_1": "Keywords",
+            "iao_name_1": "keywords section",
+            "iao_id_1": "IAO:0000630"
+          },
+          "text": "COVID-19; Inflammatory cytokine; Digestive system cancers; Genetic; Instrumental variables; Mendelian randomization",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 235,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Background",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Gastrointestinal cancers pose a significant global health burden, contributing to 8% of cancer cases and a substantial number of deaths each year. Meanwhile, the Corona Virus Disease 2019(COVID-19) pandemic has potentially elevated the risk of digestive system cancers (DSCs), and this work aims to investigate the causal relationship between COVID-19 infection andDSCs, and the role of inflammatory cytokines (IC).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 651,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Methods",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This study employs a two-sample mendelian randomization (MR) approach, using COVID-19, ICs, and DSCs single-nucleotide polymorphisms (SNPs) as instrumental variables to investigate their causal relationship. The primary outcome is assessed using the inverse variance-weighted method. Moreover, mediation analysis was conducted using Two-step method.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 1001,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Results",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This work revealed that COVID-19 infection increases the susceptibility of malignant stomach neoplasm and benign small intestine neoplasm, while malignant colorectal cancer and biliary tract neoplasm increase COVID-19 susceptibility. Additionally, 32 ICs were linked to 12 DSCs and 13 ICs associated with all COVID-19 outcomes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 1329,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Conclusions",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "There is a bidirectional causal relationship between COVID-19 and DSCs. ICs are closely associated with both COVID-19 and DSCs, but their mediating role has been overstated in previous studies.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 1523,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Supplementary Information",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The online version contains supplementary material available at 10.1007/s12672-025-03740-4.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 1615,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Gastrointestinal cancer accounts for 8% of global cancer cases, resulting in approximately 40,000 new incidences and sadly contributing to the premature demise of around 260,000 individuals, constituting 3% of cancer-related fatalities [1]. This burden on global health is substantial. Previous investigations have identified various risk factors for gastrointestinal cancer, including obesity, smoking, alcohol consumption, and hepatitis B virus infection [2]. Simultaneously, the COVID-19 continues its global proliferation, resulting in numerous fatalities. As of 7 September 2025, data provided by the World Health Organization (WHO) indicates a staggering 778,612,822 COVID-19 cases and 7,101,631 confirmed deaths. Despite significant reductions in incidence attributed to advancements in prevention, therapeutics, and empirically targeted treatments, morbidity and mortality rates associated with COVID-19 remain alarmingly high [3].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 2555,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Gastrointestinal manifestations of COVID-19 encompass an array of symptoms, including anorexia, nausea, vomiting, diarrhea, abdominal pain, and hepatic impairment. Notably, the triad of symptoms most commonly encountered in COVID-19 patients consists of nausea, anorexia (loss of appetite), diarrhea, and vomiting [4, 5]. Additionally, several reports have documented a subset of patients presenting solely with diarrhea and vomiting, devoid of fever or cough [6].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 3020,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Patients with digestive system damage face an elevated likelihood of progressing to severe or critical illness [7]. Moreover, COVID-19 has emerged as a contributing factor to hepatic deterioration in individuals previously diagnosed with chronic liver conditions, thereby augmenting the risk of severe illness [8].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 3335,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Furthermore, inflammatory cytokines (ICs) play a critical role in both the progression of COVID-19 and tumor development. Studies have shown that following COVID-19 infection, IC are released [5, 9], with their expression levels remaining elevated above baseline even up to 8 months after the resolution of physical symptoms [9]. On the other hand, the prolonged release of IC triggered by inflammatory responses may contribute to tumor progression and has even been implicated as a potential origin of tumors [10]. Additionally, research indicates that tumor-induced changes in the microenvironment can lead to chronic IC release [11]. However, whether chronic aberrations in ICs increase susceptibility to or exacerbate the severity of COVID-19 or DSCs remains unclear. Thus, further investigation is urgently needed to elucidate the causal relationship between COVID-19, IC, and DSCs.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 4223,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Mendelian Randomization (MR) is an epidemiological method that enhances causal inference by utilizing genetic variations as instrumental variables (IVs) for exposure. This approach confers two notable advantages: it minimizes confounding effects, as genetic variations are randomly allocated during conception and are unrelated to environmental or self-selection factors, and it mitigates reverse causality since the onset and progression of diseases cannot influence oneâs genetic lineage. However, no investigations have explored the association between COVID-19 and DSCs. In this study, we conducted an MR investigation to explore the causal associations (Fig. 1).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 4892,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Statistical analysis",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "The two-sample MR method was used to evaluate the relationship, following the Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) guidelines, and Inverse-variance weighted (IVW) was chosen as the primary analysis method, using the Wald ratio when SNPâ<â2, and significance was determined by a p-valueâ<â0.05. Single Nucleotide Polymorphisms (SNPs) are determined as IVs if they satisfy the following three assumptions: (A) They exhibited significant associations with the exposure. (B) They did not show any associations with known confounding factors. (C) The SNPs exerted their effects on outcome exclusively through the IVs of exposure, as is shown in Fig. 1. Finally, two-step and MR analyses were used to identify the mediation effect of ICs.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 5666,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Data acquisition",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "We obtained Genome-Wide Association Study (GWAS) data related to COVID-19 from the COVID-19 Host Genetics Initiative, which included a sample size of 1,683,768 for COVID-19 infection, 1,887,658 for COVID-19 hospitalization, and 1,388,342 for COVID-19 severe disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 5933,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Data acquisition",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "GWAS data for DSCs were obtained from the Finn Gen database, with sample sizes as follows: 174,238 for esophageal cancer, 174,639 for stomach cancer, 181,173 for benign stomach conditions, 174,310 for liver intrahepatic bile ducts, 180,839 for benign liver bile, 180,828 for benign liver conditions, 174,115 for biliary tract cancer, 180,829 for benign pancreas conditions, 174,611 for pancreatic cancer, 180,959 for benign small intestine conditions, 174,258 for small intestine cancer, and 177,028 for colorectal cancer.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 6456,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Data acquisition",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "The ICs GWAS was obtained from the Cytokines GWAS results published by university of Bristol [3, 12]. This GWAS report includes meta-analysis summary statistics for 41 IC and did not adjust for BMI as a covariate in the model, with a total of 8,293 participants. All relevant data used in this study are publicly available. Ethical approval was granted by the respective ethics review boards. Participants in these databases provided informed consent, obviating the need for further ethical scrutiny in this study.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 6971,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Selection of genetic instruments variables",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "SNPs meeting the following two criteria: (A) GWAS-associated P value < 1*10â 5 [13]. (B) linkage disequilibrium (LD) r2 < 0.001, and clumping distance equal to 10,000 kb [14], were considered can minimize the risk of bias from high LD values. Besides, the F statistics were calculated to evaluate the strength of the associations, and SNPs with F statistic values >10 were considered to be independently associated with exposure [15, 16].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 7410,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Selection of genetic instruments variables",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "Additionally, we focused solely on SNPs found within the GWAS results for the MR analysis, as the impact of SNPs not encompassed by the outcome on the results was deemed negligible [14].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 7597,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "MR analysis",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "TwoSampleMR package were used for MR using five complementary methodologies: IVW, MR Egger, weighted median, simple mode, and weighted mode. These diverse approaches enabled us to explore distinct assumptions regarding horizontal pleiotropic effects, all within the framework of a random effects model. The primary outcome was guided by IVW, and a significance level of P < 0.05 indicated a causal relationship between the exposure and the outcome [17]. MR Egger, Weighted median, Simple mode, and Weighted mode served as valuable complements to the IVW method [18] .",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 8165,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "MR analysis",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "Besides, MR-Egger method allowed for the assessment of SNP pleiotropy, where P > 0.05 suggested the absence of pleiotropy, thus affirming the reliability of the MR analysis results. Conversely, P-values below this threshold indicated the presence of SNP pleiotropy, thereby rendering the MR analysis results less reliable [19] .",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 8494,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "MR analysis",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "Furthermore, we employed Cochranâs Q statistic (MR-IVW) and Ruckerâs Q statistic (MR Egger) to discern the presence of heterogeneity in our MR analysis. A significance level of p > 0.05 served as an indicator of the absence of heterogeneity [20]. To gauge the sensitivity of each SNP with respect to the outcome, we adopted the leave-one-out method. Moreover, we harnessed both the TwosampleMR and MR-PRESSO packages to detect potential multi-effectivity among the SNPs [21] .",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 8971,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Mediation analysis",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "Mediation analysis aims to assess the mediating effects through which exposure influences the outcome, thereby helping to explore the underlying mechanisms of the exposureâs impact on the result. In this study, the mediation analysis focuses on examining the mediating role of 41 ICs in the bidirectional causal relationship between COVID-19 and digestive system cancers (DSCs). First, the two-sample MR approach is used to evaluate the causal relationship between COVID-19 and DSCs to obtain beta0. Then, the MR analysis is conducted to assess the causal relationships between COVID-19, DSCs, and the 41 ICs, calculating beta1. Next, MR is applied to identify the independent causal associations between the 41 ICs and COVID-19 and DSCs, yielding beta2. The mediation effect is calculated using a two-step MR approach: mediation effectâ=âbeta1 Ã beta2. The direct effect is computed as (beta0 - mediation effect). The mediation proportion is calculated using the formula: mediation proportion = (mediation effect / beta0) Ã 100%. Based on the results, identified mediators are categorized into different levels of evidence. A triangular relationship alone indicates causal links between exposure and outcome, between mediator and outcome, and between exposure and mediator. Identified ICs are considered potential mediators in the causal relationship between COVID-19 and DSCs. If identified metabolites, peripheral cells, or cytokines not only exist within a triangular relationship but also show significant mediation effects (betaâ>â0), they are regarded as strong mediators with compelling evidence.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 10576,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Relationship between COVID-19 and DSCs",
+            "section_title_3": "Impact of COVID-19 on DSCs",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "As shown in Table S7, all SNPs exhibited F-values greater than 10, indicating a strong association between the IVs and COVID-19. A total of 45 SNPs were strongly associated with COVID-19 infection, 51 SNPs with severe COVID-19, and 41 SNPs with COVID-19-related hospitalization. MR results revealed a clear causal relationship between COVID-19 and malignant stomach neoplasm, with estimates as follows: COVID-19 (betaâ=â0.646, pâ=â0.002), severe COVID-19 (betaâ=â0.130, pâ=â0.017), and COVID-19 hospitalization (betaâ=â0.130, pâ=â0.017). Additionally, very severe COVID-19 infection was found to have a causal relationship with benign small intestine neoplasm (betaâ=â0.148, pâ=â0.012). No clear causal relationship was observed between any severity of COVID-19 and other DSCs (Table 1, other results are provided in Table S1).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 11404,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Relationship between COVID-19 and DSCs",
+            "section_title_3": "Impact of DSCs on COVID-19",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "DSC-related SNPs also demonstrated F-values exceeding 10, with the following associations: 13 SNPs were strongly associated with malignant biliary tract neoplasm, 23 SNPs with colorectal cancer, 11 SNPs with malignant liver and intrahepatic bile duct neoplasms, 18 SNPs with malignant esophageal neoplasm, 16 SNPs with malignant pancreatic neoplasm, 21 SNPs with malignant small intestine neoplasm, 19 SNPs with malignant stomach neoplasm, 13 SNPs with benign liver/bile duct neoplasm, 11 SNPs with benign liver neoplasm, 11 SNPs with benign pancreatic neoplasm, 23 SNPs with benign small intestine neoplasm, and 22 SNPs with benign stomach neoplasm. MR results demonstrated that malignant colorectal cancer increased the risk of COVID-19 infection (betaâ=â0.037, pâ=â0.002), severe COVID-19 (betaâ=â0.120, pâ=â0.008), and COVID-19-related hospitalization (betaâ=â0.096, pâ=â0.001). Malignant biliary tract neoplasm increased the risk of severe COVID-19 (betaâ=â0.022, pâ=â0.044). Furthermore, a causal relationship was found between malignant stomach neoplasm and severe COVID-19 (beta = -0.044, pâ=â0.004) (Table 1, other results are provided in Table S2).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 12563,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Impact of ICs on DSCs and COVID-19",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "MR of ICs with COVID and DSCs was performed using two-sample IVW analysis as the primary method to determine the causal relationship between ICs and DSCs and COVID-19. (The complete results are presented in Table S3-6)",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 12782,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Impact of ICs on DSCs and COVID-19",
+            "section_title_3": "Impact of ICs on DSCs",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "In the 492 MR analyses of 41 serum ICs and DSCs, 69 IVW results showed significant causal associations, including 32 ICs levels associated with 12 DSCs in GWAS (pâ<â0.05). ICs with significant results were selected for further mediation analysis (Table S5).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 13040,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Impact of ICs on DSCs and COVID-19",
+            "section_title_3": "Impact of ICs on COVID-19",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "In the 123 MR analyses of 41 serum ICs and COVID-19, 16 IVW results showed significant causal associations, including 13 ICs levels associated with 3 COVID-19 GWAS results (pâ<â0.05) (Table S6).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 13235,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Mediation analysis",
+            "section_title_3": "Mediation effects of ICs in COVID-19 on DSCs",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "As all COVID-19 GWAS demonstrated causal associations with malignant stomach neoplasm, and severe COVID-19 infection was causally associated with benign small intestine neoplasm, the relevant analysis results were further extracted for mediation analysis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 13491,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Mediation analysis",
+            "section_title_3": "Mediation effects of ICs in COVID-19 on DSCs",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "As shown in Table S5, ICs causally associated with malignant stomach neoplasm include FGFB (beta = -0.402, pâ=â0.0004), IL6 (beta = -0.618, pâ=â0.001), VEGF (betaâ=â0.096, pâ=â0.003), SCGFb (betaâ=â0.226, pâ=â0.007), bNGF (beta = -0.140, pâ=â0.031), IP10 (betaâ=â0.241, pâ=â0.036), and IL1ra (beta = -0.281, pâ=â0.039).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 13811,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Mediation analysis",
+            "section_title_3": "Mediation effects of ICs in COVID-19 on DSCs",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "The results show that in the MR analysis between COVID-19 and ICs, COVID-19 infection is negatively causally associated with VEGF (beta = -0.138, pâ=â0.005). No causal association was observed between other COVID-19 GWAS and ICs related to DSCs. We used a two-step method to calculate the mediation effect. The total effect of COVID-19 infection on malignant stomach neoplasm was 0.646, with a mediation effect of VEGF of -0.013. The direct effect of COVID-19 infection on malignant stomach neoplasm was 0.659.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 14322,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Mediation analysis",
+            "section_title_3": "Mediation effects of ICs in COVID-19 on DSCs",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "The ICs causally associated with benign small intestine neoplasm include IL1ra (beta = -0.632, pâ<â0.001), IL6 (beta = -0.687, pâ=â0.006), and bNGF (betaâ=â0.536, pâ=â0.017). However, the MR results for COVID-19 and IL1ra, IL6, and bNGF did not show a causal relationship, indicating that these ICs are not mediators of the increased risk of benign small intestine neoplasm in severe COVID-19 infection.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 14726,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Mediation analysis",
+            "section_title_3": "Mediation effects of ICs in COVID-19 on DSCs",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "Malignant colorectal cancer increased the risk of COVID-19 infections, so 13 ICs associated with COVID-19 was extracted for further analysis. However, the results indicated that malignant colorectal cancer was not causally associated with these 13 ICs (Table S4), suggesting that the increased risk of COVID-19 due to malignant colorectal cancer is not mediated by these ICs.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 15102,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Mediation analysis",
+            "section_title_3": "Mediation effects of ICs in COVID-19 on DSCs",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "Malignant biliary tract neoplasm increased the risk of severe COVID-19, and mediation analysis revealed a causal association between malignant biliary tract neoplasm and the CTACK (betaâ=â0.0184, pâ=â0.024). The total effect of malignant biliary tract neoplasm on severe COVID-19 was 0.023, with a mediation effect through CTACK of -0.001, and the direct effect of malignant biliary tract neoplasm on severe COVID-19 was 0.024.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 15530,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Mediation analysis",
+            "section_title_3": "Mediation effects of ICs in COVID-19 on DSCs",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "Additionally, the mediation analysis for the causal relationship between malignant stomach neoplasm and severe COVID-19 showed no involvement of ICs in the progress.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 15696,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "This is the first study to analyze the bidirectional causal relationship between COVID-19 and DSCs and to explore the mediating role of serum ICs. The results indicate that all severities of COVID-19 increase the susceptibility of malignant stomach neoplasm. Besides, severe COVID-19 infection is associated with an increased risk of benign small intestine neoplasm. In the reverse analysis, malignant colorectal cancer was found to increase the susceptibility of all severities of COVID-19, malignant biliary tract neoplasm increased the risk of severe COVID-19, and malignant stomach neoplasm reduced the risk of severe COVID-19.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 16328,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Additionally, 32 ICs were associated with 12 DSCs, and 13 ICs were associated with all COVID-19 results. Despite the strong associations between ICs, DSCs, and COVID-19, mediation analysis revealed that only VEGF and CTACK involved in the causal relationship between DSCs and COVID-19 as mediators. Specifically, the downregulation of VEGF caused by COVID-19 infection slightly reduced susceptibility to malignant stomach neoplasm, while the downregulation of CTACK caused by malignant biliary tract neoplasm slightly reduced susceptibility to severe COVID-19.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 16889,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Gastrointestinal distress represents a noteworthy symptom in COVID-19 infections that demands close attention. Research has indicated that individuals typically exhibit clinical symptoms within the initial 3â14 days following COVID-19 infection. These symptoms predominantly include cough, fever, sore throat, myalgia, diarrhea, vomiting, and abdominal pain, even in the absence of radiographic evidence of pneumonia [22, 23]. As the disease advances, approximately one week after the onset, radiological signs of pneumonia become apparent, accompanied by symptoms such as exertional dyspnea, acute cardiac injury, sepsis, and, in severe cases, the emergence of ground-glass opacities that can lead to fatalities [22, 23]. Despite the passage of 6 years, COVID-19 and its variants, including the Delta, Omicron, and other variants, persist in their propagation and cause many after-effects.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 17780,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Our MR analysis results also underscore the causal relationship between 32 ICs and 12 DSCs, which aligns with findings from numerous studies. Specifically, alterations in the levels of IL-8, IL-10, and TNF-Î± have been shown to play pivotal roles in the development of stomach cancer [24]. Furthermore, the TNF-Î±/TNFR1 signaling pathway has been shown to promote the occurrence of stomach tumors [25], while elevated levels of IL-6 are closely associated with an increased risk of colorectal cancer [26]. A literature-based retrospective study has indicated that COVID-19 infection may lead to immune dysfunction, toxic exposure, and an elevated risk of gastrointestinal cancer [27]. Although our study did not observe evidence of COVID-19 increasing ICs at the genetic level, previous research has indicated that COVID-19 infection can induce alterations in the expression levels of ICs in patientsâ serum, including IL-1, IL-1Î², IL-6, IL-8, IL-19, interferons, and TNF-Î± [28â30]. In addition, a review has proposed that COVID infection may influence the expression of signaling pathways, including IL-6/ Janus tyrosine Kinase (JAK)/Signal Transducer and Activator of Transcription (STAT), Interferon-I (IFN-I), and Androgen Receptor signaling. These alterations in signaling pathways have the potential to play a regulatory role in the progression of DSCs [31].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 19143,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Due to the high incidence of DSCs and their tendency to present with mild early symptoms that are challenging to detect, DSCs patients are often diagnosed at an advanced stage. Therefore, it is crucial to perform MR analysis to investigate the causal relationship. Undoubtedly, these efforts could effectively guide individuals at high risk for DSCs to precise diagnostic procedures, including endoscopy, colonoscopy, abdominal ultrasound, and relevant biomarker assessments, and help the early intervention and diagnosis, ultimately leading to improved patient outcomes. The findings of this study indicate that, in comparison to other DSCs, colorectal cancer exhibits a heightened susceptibility to all severities of COVID-19. This suggests that patients with colorectal cancer should prioritize measures to protect themselves from viral infections.,",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 19996,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "This study is with its limitations. First, like most MR analyses, it relies on data from the IEU Open GWAS Project. Consequently, data not included in this dataset but published elsewhere were not considered, which may pose potential challenges. Additionally, MR analyses are sometimes affected by weak instrument effects, which can lead to false-positive results. In our study, we mitigated this risk by applying stringent criteria for SNP selection and by removing potential confounders using the PhenoScanner database, aiming to minimize the impact of weak instruments.Furthermore, MR does not account for interactions between genetic variations and environmental factors, which could lead to incomplete causal estimates. Factors such as education, healthcare, and socioeconomic status might influence the observed relationships but were not considered in our analysis. Additionally, the GWAS data used in this analysis were primarily sourced from European populations. Although data on DSCs from Asian populations are available, there is a lack of relevant GWAS data on COVID-19 for Asian populations, which led to their exclusion from this study. Therefore, the generalizability of the results remains uncertain. To confirm the robustness of our conclusions, large-scale, multi-center, and long-term follow-up studies are necessary to validate the findings of this MR analysis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 21379,
+          "infons": {
+            "section_title_1": "Supplementary Information",
+            "iao_name_1": "supplementary material section",
+            "iao_id_1": "IAO:0000326"
+          },
+          "text": "Below is the link to the electronic supplementary material.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 21439,
+          "infons": {
+            "section_title_1": "Acknowledgements",
+            "iao_name_1": "acknowledgements section",
+            "iao_id_1": "IAO:0000324"
+          },
+          "text": "We thank all participants who provided the GWAS used for the analyses in this paper.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 21524,
+          "infons": {
+            "section_title_1": "Footnotes",
+            "iao_name_1": "footnote section",
+            "iao_id_1": "IAO:0000325"
+          },
+          "text": "Publisherâs noteSpringer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 21659,
+          "infons": {
+            "section_title_1": "Author contributions",
+            "iao_name_1": "author contributions section",
+            "iao_id_1": "IAO:0000323"
+          },
+          "text": "Liang Y and Deng B conceived, designed, and planned the study. Liang Y and Deng B acquired and analyzed the data. Xiao W and Deng B interpreted the results. Liang Y and Chen Q drafted the manuscriptï¼Chen Q and Deng B contributed to the critical revision of the manuscript. All authors read and approved the final manuscript.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 21984,
+          "infons": {
+            "section_title_1": "Funding",
+            "iao_name_1": "funding source declaration section",
+            "iao_id_1": "IAO:0000623"
+          },
+          "text": "This work was supported by the National Natural Science Foundation of China (Grant No. 82574805), the Noncommunicable Chronic Diseases - National Science and Technology Major Project (No. 2023ZD0509400), and the Major Special Project of Scientific Research of Sichuan Provincial Administration of Traditional Chinese Medicine (Grant No. 25ZDAZX005).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 22334,
+          "infons": {
+            "section_title_1": "Data availability",
+            "iao_name_1": "availability section",
+            "iao_id_1": "IAO:0000611"
+          },
+          "text": "All the data generated or analyzed during this study are included in this published article and its supplementary information files.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 22467,
+          "infons": {
+            "section_title_1": "Ethics approval and consent to participate",
+            "iao_name_1": "ethical approval section",
+            "iao_id_1": "IAO:0000620"
+          },
+          "text": "Review and/or approval by an ethics committee was not needed for this study because our research is based on public databases.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 22594,
+          "infons": {
+            "section_title_1": "Consent for publication",
+            "iao_name_1": "consent section",
+            "iao_id_1": "IAO:0000618"
+          },
+          "text": "Not applicable.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 22610,
+          "infons": {
+            "section_title_1": "Competing interests",
+            "iao_name_1": "conflict of interest section",
+            "iao_id_1": "IAO:0000616"
+          },
+          "text": "The authors declare no competing interests.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 22654,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Gastroenterology",
+            "year": "2020",
+            "volume": "159",
+            "doi": "10.1053/j.gastro.2020.02.068",
+            "pmid": "32247694"
+          },
+          "text": "1. M Arnold, CC Abnet, RE Neale, J Vignat, EL Giovannucci, KA McGlynn, F Bray, Global burden of 5 major types of Gastrointestinal cancer, Gastroenterology, 2020;159",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 22819,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Int J Cancer",
+            "year": "2023",
+            "volume": "152",
+            "doi": "10.1002/ijc.34284",
+            "pmid": "36093575"
+          },
+          "text": "2. S Yuan, AM Mason, OE Titova, M Vithayathil, S Kar, J Chen, X Li, S Burgess, SC Larsson, Morning chronotype and digestive tract cancers: Mendelian randomization study, Int J Cancer, 2023;152",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 23012,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Obes (Silver Spring Md)",
+            "year": "2021",
+            "volume": "29",
+            "doi": "10.1002/oby.23060",
+            "pmid": "33491305"
+          },
+          "text": "3. M Kalaoja, LJ Corbin, VY Tan, AV Ahola-Olli, AS Havulinna, K Santalahti, N PitkÃ¤nen, T LehtimÃ¤ki, LP LyytikÃ¤inen, E Raitoharju, I SeppÃ¤lÃ¤, M KÃ¤hÃ¶nen, S Ripatti, A Palotie, M Perola, JS Viikari, S Jalkanen, M Maksimow, V Salomaa, M Salmi, OT Raitakari, J Kettunen, NJ Timpson, The role of IC as intermediates in the pathway from increased adiposity to disease, Obes (Silver Spring Md), 2021;29",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 23408,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Dig Dis (Basel Switzerland)",
+            "year": "2022",
+            "volume": "40",
+            "doi": "10.1159/000519412",
+            "pmid": "34510032"
+          },
+          "text": "4. F Chen, Z Dai, C Huang, H Chen, X Wang, X Li, Gastrointestinal disease and COVID-19: A review of current evidence, Dig Dis (Basel Switzerland), 2022;40",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 23563,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Sci (New York NY)",
+            "year": "2022",
+            "volume": "375",
+            "doi": "10.1126/science.abm8108",
+            "pmid": "35271343"
+          },
+          "text": "5. M Merad, CA Blish, F Sallusto, A Iwasaki, The immunology and immunopathology of COVID-19, Sci (New York NY), 2022;375",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 23684,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "World J Gastroenterol",
+            "year": "2020",
+            "volume": "26",
+            "doi": "10.3748/wjg.v26.i31.4579",
+            "pmid": "32884218"
+          },
+          "text": "6. M Galanopoulos, F Gkeros, A Doukatas, G Karianakis, C Pontas, N Tsoukalas, N Viazis, C Liatsos, GJ Mantzaris, COVID-19 pandemic: pathophysiology and manifestations from the Gastrointestinal tract, World J Gastroenterol, 2020;26",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 23915,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "World J Gastroenterol",
+            "year": "2021",
+            "volume": "27",
+            "doi": "10.3748/wjg.v27.i24.3502",
+            "pmid": "34239265"
+          },
+          "text": "7. TT Cao, GQ Zhang, E Pellegrini, Q Zhao, J Li, LJ Luo, HQ Pan, COVID-19 and its effects on the digestive system, World J Gastroenterol, 2021;27",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 24061,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "World J Gastroenterol",
+            "year": "2023",
+            "volume": "29",
+            "doi": "10.3748/wjg.v29.i2.241",
+            "pmid": "36687127"
+          },
+          "text": "8. SW Zhao, YM Li, YL Li, C Su, Liver injury in COVID-19: clinical features, potential mechanisms, risk factors and clinical treatments, World J Gastroenterol, 2023;29",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 24229,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Nature",
+            "year": "2021",
+            "volume": "591",
+            "doi": "10.1038/s41586-021-03207-w",
+            "pmid": "33461210"
+          },
+          "text": "9. C Gaebler, Z Wang, JCC Lorenzi, F Muecksch, S Finkin, M Tokuyama, A Cho, M Jankovic, D Schaefer-Babajew, TY Oliveira, M Cipolla, C Viant, CO Barnes, Y Bram, G Breton, T HÃ¤gglÃ¶f, P Mendoza, A Hurley, M Turroja, K Gordon, KG Millard, V Ramos, F Schmidt, Y Weisblum, D Jha, M Tankelevich, G Martinez-Delgado, J Yee, R Patel, J Dizon, C Unson-OâBrien, I Shimeliovich, DF Robbiani, Z Zhao, A Gazumyan, RE Schwartz, T Hatziioannou, PJ Bjorkman, S Mehandru, PD Bieniasz, M Caskey, MC Nussenzweig, Evolution of antibody immunity to SARS-CoV-2, Nature, 2021;591",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 24785,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Nature",
+            "year": "2002",
+            "volume": "420",
+            "doi": "10.1038/nature01322",
+            "pmid": "12490959"
+          },
+          "text": "10. LM Coussens, Z Werb, Inflammation and cancer, Nature, 2002;420",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 24852,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Signal Transduct Target Therapy",
+            "year": "2023",
+            "volume": "8",
+            "doi": "10.1038/s41392-022-01304-4",
+            "pmid": "36646684"
+          },
+          "text": "11. L Yang, A Li, Y Wang, Y Zhang, Intratumoral microbiota: roles in cancer initiation, development and therapeutic efficacy, Signal Transduct Target Therapy, 2023;8",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 25018,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Am J Hum Genet",
+            "year": "2017",
+            "volume": "100",
+            "doi": "10.1016/j.ajhg.2016.11.007",
+            "pmid": "27989323"
+          },
+          "text": "12. AV Ahola-Olli, P WÃ¼rtz, AS Havulinna, K Aalto, N PitkÃ¤nen, T LehtimÃ¤ki, M KÃ¤hÃ¶nen, LP LyytikÃ¤inen, E Raitoharju, I SeppÃ¤lÃ¤, AP Sarin, S Ripatti, A Palotie, M Perola, JS Viikari, S Jalkanen, M Maksimow, V Salomaa, M Salmi, J Kettunen, OT Raitakari, Genome-wide association study identifies 27 loci influencing concentrations of Circulating cytokines and growth factors, Am J Hum Genet, 2017;100",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 25416,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "13. Miao R, Li J, Meng C, Li Y, Tang H, Wang J, Deng P, Lu Y. Diet-Derived Circulating antioxidants and risk of stroke: A Mendelian randomization Study. Oxidative medicine and cellular longevity. 2022;2022:6457318.PMID:35082970. 10.1155/2022/6457318 PMC8786473 35082970",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 25686,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "EBioMedicine",
+            "year": "2021",
+            "volume": "72",
+            "doi": "10.1016/j.ebiom.2021.103592",
+            "pmid": "34619639"
+          },
+          "text": "14. X Chen, J Kong, J Pan, K Huang, W Zhou, X Diao, J Cai, J Zheng, X Yang, W Xie, H Yu, J Li, L Pei, W Dong, H Qin, J Huang, T Lin, Kidney damage causally affects the brain cortical structure: A Mendelian randomization study, EBioMedicine, 2021;72",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 25935,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Ann Med",
+            "year": "2021",
+            "volume": "53",
+            "doi": "10.1080/07853890.2021.1948603",
+            "pmid": "34259107"
+          },
+          "text": "15. X Wu, C Wang, H Li, H Meng, J Jie, M Fu, Y Bai, G Li, W Wei, Y Feng, M Li, X Guan, M He, X Zhang, H Guo, Circulating white blood cells and lung function impairment: the observational studies and Mendelian randomization analysis, Ann Med, 2021;53",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 26185,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "16. Huang W, Xiao J, Ji J, Chen L. Association of lipid-lowering drugs with COVID-19 outcomes from a Mendelian randomization study. eLife. 2021;10.PMID:34866576. 10.7554/eLife.73873 PMC8709572 34866576",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 26387,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Genet Epidemiol",
+            "year": "2013",
+            "volume": "37",
+            "doi": "10.1002/gepi.21758",
+            "pmid": "24114802"
+          },
+          "text": "17. S Burgess, A Butterworth, SG Thompson, Mendelian randomization analysis with multiple genetic variants using summarized data, Genet Epidemiol, 2013;37",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 26542,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Genet Epidemiol",
+            "year": "2016",
+            "volume": "40",
+            "doi": "10.1002/gepi.21965",
+            "pmid": "27061298"
+          },
+          "text": "18. J Bowden, G Davey Smith, PC Haycock, S Burgess, Consistent Estimation in Mendelian randomization with some invalid instruments using a weighted median estimator, Genet Epidemiol, 2016;40",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 26733,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "19. Meng H, Jiang L, Song Z, Wang F. Causal Associations of Circulating Lipids with Osteoarthritis: A Bidirectional Mendelian Randomization Study. Nutrients. 2022;14(7).PMID:35405941. 10.3390/nu14071327 PMC9000847 35405941",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 26956,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "20. Hemani G, Zheng J, Elsworth B, Wade KH, Haberland V, Baird D, Laurin C, Burgess S, Bowden J, Langdon R, Tan VY, Yarmolinsky J, Shihab HA, Timpson NJ, Evans DM, Relton C, Martin RM, Davey Smith G, Gaunt TR, Haycock PC. The MR-Base platform supports systematic causal inference across the human phenome. eLife. 2018;7.PMID:29846171. 10.7554/eLife.34408 PMC5976434 29846171",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 27331,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Neurol Therapy",
+            "year": "2022",
+            "volume": "11",
+            "doi": "10.1007/s40120-021-00310-y",
+            "pmid": "34904213"
+          },
+          "text": "21. MJ Shu, JR Li, YC Zhu, H Shen, Migraine and ischemic stroke: A Mendelian randomization study, Neurol Therapy, 2022;11",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 27453,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Lancet Respiratory Med",
+            "year": "2020",
+            "volume": "8",
+            "doi": "10.1016/S2213-2600(20)30162-4",
+            "pmid": "32247325"
+          },
+          "text": "22. AL GarcÃ­a-Basteiro, C Chaccour, C Guinovart, A LlupiÃ , J Brew, A Trilla, A Plasencia, Monitoring the COVID-19 epidemic in the context of widespread local transmission, Lancet Respiratory Med, 2020;8",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 27656,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Lancet (London England)",
+            "year": "2020",
+            "volume": "395",
+            "doi": "10.1016/S0140-6736(20)30183-5",
+            "pmid": "31986264"
+          },
+          "text": "23. C Huang, Y Wang, X Li, L Ren, J Zhao, Y Hu, L Zhang, G Fan, J Xu, X Gu, Z Cheng, T Yu, J Xia, Y Wei, W Wu, X Xie, W Yin, H Li, M Liu, Y Xiao, H Gao, L Guo, J Xie, G Wang, R Jiang, Z Gao, Q Jin, J Wang, B Cao, Clinical features of patients infected with 2019 novel coronavirus in Wuhan, China, Lancet (London England), 2020;395",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 27987,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Carcinogenesis",
+            "year": "2005",
+            "volume": "26",
+            "doi": "10.1093/carcin/bgh349",
+            "pmid": "15579481"
+          },
+          "text": "24. W Lu, K Pan, L Zhang, D Lin, X Miao, W You, Genetic polymorphisms of Interleukin (IL)-1B, IL-1RN, IL-8, IL-10 and tumor necrosis factor {alpha} and risk of gastric cancer in a Chinese population, Carcinogenesis, 2005;26",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 28211,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Oncogene",
+            "year": "2014",
+            "volume": "33",
+            "doi": "10.1038/onc.2013.356",
+            "pmid": "23975421"
+          },
+          "text": "25. H Oshima, T Ishikawa, GJ Yoshida, K Naoi, Y Maeda, K Naka, X Ju, Y Yamada, T Minamoto, N Mukaida, H Saya, M Oshima, TNF-Î±/TNFR1 signaling promotes gastric tumorigenesis through induction of Noxo1 and Gna14 in tumor cells, Oncogene, 2014;33",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 28455,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "J Surg Oncol",
+            "year": "2003",
+            "volume": "83",
+            "doi": "10.1002/jso.10269",
+            "pmid": "12884234"
+          },
+          "text": "26. YC Chung, YF Chang, Serum interleukin-6 levels reflect the disease status of colorectal cancer, J Surg Oncol, 2003;83",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 28577,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "27. Kostoff RN, Briggs MB, Kanduc D, Shores DR, Kovatsi L, Drakoulis N, Porter AL, Tsatsakis A, Spandidos DA. Contributing factors common to COVIDâ19 and gastrointestinal cancer. Oncology reports. 2022;47(1).PMID:34779496. 10.3892/or.2021.8227 PMC8611322 34779496",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 28841,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "28. Rad F, Dabbagh A, Dorgalaleh A, Biswas A. The Relationship between IC and Coagulopathy in Patients with COVID-19. Journal of clinical medicine. 2021;10(9).PMID:34065057. 10.3390/jcm10092020 PMC8125898 34065057",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29055,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "29. McGonagle D, Sharif K, OâRegan A, Bridgewood C. The Role of Cytokines including Interleukin-6 in COVID-19 induced Pneumonia and Macrophage Activation Syndrome-Like Disease. Autoimmunity reviews. 2020;19(6):102537.PMID:32251717. 10.1016/j.autrev.2020.102537 PMC7195002 32251717",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29336,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "30. Del Valle DM, Kim-Schulze S, Huang HH, Beckmann ND, Nirenberg S, Wang B, Lavin Y, Swartz TH, Madduri D, Stock A, Marron TU, Xie H, Patel M, Tuballes K, Van Oekelen O, Rahman A, Kovatch P, Aberg JA, Schadt E, Jagannath S, Mazumdar M, Charney AW, Firpo-Betancourt A, Mendu DR, Jhang J, Reich D, Sigel K, Cordon-Cardo C, Feldmann M, Parekh S, Merad M, Gnjatic S. An inflammatory cytokine signature predicts COVID-19 severity and survival. Nature medicine. 2020;26(10):1636-43.PMID:32839624. 10.1038/s41591-020-1051-9 PMC7869028 32839624",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29874,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Mol Cancer",
+            "year": "2021",
+            "volume": "20",
+            "doi": "10.1186/s12943-021-01363-1",
+            "pmid": "34001144"
+          },
+          "text": "31. Z Zong, Y Wei, J Ren, L Zhang, F Zhou, The intersection of COVID-19 and cancer: signaling pathways and treatment implications, Mol Cancer, 2021;20",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

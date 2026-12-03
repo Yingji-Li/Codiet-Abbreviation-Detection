@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "17640871",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/17640871/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "17640871",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A novel ADP-forming succinyl-CoA synthetase in Thermococcus kodakaraensis structurally related to the archaeal nucleoside diphosphate-forming acetyl-CoA synthetases.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 166,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We have identified and characterized a structurally novel succinyl-CoA synthetase (SCS) from the hyperthermophilic Archaea Thermococcus kodakaraensis. The presence of an SCS completes the metabolic pathway from glutamate to succinate in Thermococcales, which had not been clarified because of the absence of classical SCS homologs on their genomes. The SCS from T. kodakaraensis (SCS(Tk)) is a heteromeric enzyme (alpha(2)beta(2)) encoded by TK1880 (alpha-subunit) and TK0943 (beta-subunit). Although both SCS(Tk) and classical SCSs harbor the five domains present in enzymes of the acyl-CoA synthetase (nucleoside diphosphate-forming) superfamily, the domain order and distribution among subunits in SCS(Tk) (alpha-subunit, domains 1-2-5; beta-subunit, domains 3-4) are distinct from those of classical SCSs (alpha-subunit, domains 1-2; beta-subunit, domains 3-4-5) and instead resemble the acetyl-CoA synthetases from Pyrococcus furiosus (ACSs I(Pf) and II(Pf)). Comparison of the four Thermococcales genomes revealed that each strain harbors five alpha- and two beta-subunit homologs. Sequence similarity suggests that the beta-subunit of SCS(Tk) is also a component of the presumed ACS II from T. kodakaraensis (ACS II(Tk)). We coexpressed the alpha/beta-genes of SCS(Tk) (TK1880/TK0943) and of ACS II(Tk) (TK0139/TK0943). ACS II(Tk) recognizes a broad range of hydrophobic/aromatic acid compounds, as is the case with ACS II(Pf), whereas SCS(Tk) displays a distinct and relatively strict substrate specificity for several acids, including succinate. This indicates that the alpha-subunits are responsible for the distinct substrate specificities of SCS(Tk) and ACS II(Tk).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

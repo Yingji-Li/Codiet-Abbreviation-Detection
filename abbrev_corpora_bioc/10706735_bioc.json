@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10706735",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10706735/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10706735",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cutaneous injection of human subjects with macrophage inflammatory protein-1 alpha induces significant recruitment of neutrophils and monocytes. Macrophage inflammatory protein (MIP-1 alpha), a member of the CC chemokine subfamily, has been shown to attract T cells and monocytes in vitro and to be expressed at sites of inflammation. Although the in vitro activities of MIP-1 alpha have been well documented, the in vivo biological activities of MIP-1 alpha in humans have not been studied. To address this, we challenged human subjects by intradermal injection with up to 1000 pmol of MIP-1 alpha and performed biopsies 2, 10, and 24 h later. Although no acute cutaneous or systemic reactions were noted, endothelial cell activation, as indicated by the expression of E-selectin, was observed. In agreement with its in vitro activity, monocyte, lymphocyte, and, to a lesser degree, eosinophil infiltration was observed, peaking at 10-24 h. Surprisingly, in contrast to its reported lack of in vitro neutrophil-stimulating activity, a rapid infiltration of neutrophils was observed in vivo. This neutrophil infiltration occurred as early as 2 h, preceding the appearance of other cells, and peaked at 10 h. Interestingly, we found that neutrophils in whole blood, but not after isolation, expressed CCR1 on their cell surface. This CCR1 was thought to be functional as assessed by neutrophil CD11b up-regulation following whole-blood MIP-1 alpha stimulation. These studies substantiate the biological effects of MIP-1 alpha on monocytes and lymphocytes and uncover the previously unrecognized activity of MIP-1 alpha to induce neutrophil infiltration and endothelial cell activation, underscoring the need to evaluate chemokines in vivo in humans.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

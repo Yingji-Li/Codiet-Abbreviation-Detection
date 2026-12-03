@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12570348",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12570348/",
+    "dataset": "ALICE",
+    "journal": "The Journal of small animal practice",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12570348",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Parotid salivary duct mucocoele and sialolithiasis following parotid duct transposition.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 89,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "An 11-year-old, female neutered English springer spaniel presented with recurrent episodes of mucopurulent discharge from the right eye, 17 months after parotid duct transposition, culminating in the development of a swelling over the infraorbital area. A diagnosis of parotid duct obstruction with resulting rupture of the duct and sialocele was made. On exploratory surgery, three sialoliths were removed from various sites within the duct. Surgical repair of the duct restored normal saliva flow.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

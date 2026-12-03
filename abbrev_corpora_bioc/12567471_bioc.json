@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12567471",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12567471/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12567471",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[The protective immunity in mice immunized with FhGST or AsGST against Schistosoma japonicum cercariae]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 104,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: To study the protective immunity against Schistosoma japonicum (Sj) cercariae challenge in mice immunized with FhGST or AsGST. METHODS: There groups of Kunming mice were immunized three times with rSjGST, FhGST and AsGST, respectively. Then 30 cercariae of Schistosoma japonicum were given per mouse by abdominal skin inoculation. Six weeks later, all mice were killed to collect adult worms, liver, spleen and large intestine for worm count and egg count. RESULTS: The worm burden was reduced by 27.8%-36.4% in the three immune groups compared with the two control groups (P < 0.05). rSj26GST, FhGST and AsGST significantly decreased the number of eggs deposited in the tissues. CONCLUSION: FhGST and AsGST could induce protection against S. japonicum cercariae infection.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

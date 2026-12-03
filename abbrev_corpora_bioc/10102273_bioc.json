@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10102273",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10102273/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10102273",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Akt promotes cell survival by phosphorylating and inhibiting a Forkhead transcription factor. Survival factors can suppress apoptosis in a transcription-independent manner by activating the serine/ threonine kinase Akt, which then phosphorylates and inactivates components of the apoptotic machinery, including BAD and Caspase 9. In this study, we demonstrate that Akt also regulates the activity of FKHRL1, a member of the Forkhead family of transcription factors. In the presence of survival factors, Akt phosphorylates FKHRL1, leading to FKHRL1's association with 14-3-3 proteins and FKHRL1's retention in the cytoplasm. Survival factor withdrawal leads to FKHRL1 dephosphorylation, nuclear translocation, and target gene activation. Within the nucleus, FKHRL1 triggers apoptosis most likely by inducing the expression of genes that are critical for cell death, such as the Fas ligand gene.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

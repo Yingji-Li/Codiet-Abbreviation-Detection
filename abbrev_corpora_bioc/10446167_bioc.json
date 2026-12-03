@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10446167",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10446167/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10446167",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification of the human YVH1 protein-tyrosine phosphatase orthologue reveals a novel zinc binding domain essential for in vivo function. A human orthologue of the Saccharomyces cerevisiae YVH1 protein-tyrosine phosphatase is able to rescue the slow growth defect caused by the disruption of the S. cerevisiae YVH1 gene. The human YVH1 gene is located on chromosome 1q21-q22, which falls in a region amplified in human liposarcomas. The evolutionary conserved COOH-terminal noncatalytic domain of human YVH1 is essential for in vivo function. The cysteine-rich COOH-terminal domain is capable of coordinating 2 mol of zinc/mol of protein, defining it as a novel zinc finger domain. Human YVH1 is the first protein-tyrosine phosphatase that contains and is regulated by a zinc finger domain.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

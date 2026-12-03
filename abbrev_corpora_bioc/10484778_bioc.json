@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10484778",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10484778/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10484778",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Ectodysplasin is a collagenous trimeric type II membrane protein with a tumor necrosis factor-like domain and co-localizes with cytoskeletal structures at lateral and apical surfaces of cells. Anhidrotic ectodermal dysplasia (EDA) is a human genetic disorder of impaired ectodermal appendage development. The EDA gene encodes isoforms of a novel transmembrane protein, ectodysplasin. The sequence of the longest isoform includes an interrupted collagenous domain of 19 Gly-X-Y repeats and a motif conserved in the tumor necrosis factor (TNF)-related ligand family. In order to understand better the function of the ectodysplasin protein molecule and its domains, we have studied the processing and localization of wild-type and mutated isoforms in transfected human fetal kidney 293 and monkey kidney COS-1 cells. Similar to other members of collagenous membrane proteins and members of TNF-related ligands, ectodysplasin is a type II membrane protein and it forms trimers. The membrane localization of ectodysplasin is asymmetrical: it is found on the apical and lateral surfaces of the cells where it co-localizes with cytoskeletal structures. The TNF-like motif and cysteines found near the C-terminus are necessary for correct transport to the cell membrane, but the intracellular and collagenous domains are not required for the localization pattern. Our results suggest that ectodysplasin is a new member in the TNF-related ligand family involved in the early epithelial-mesenchymal interaction that regulates ectodermal appendage formation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

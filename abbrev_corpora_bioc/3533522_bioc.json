@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3533522",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3533522/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3533522",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Characterization of rabbit uterine estrogen receptor proteins by radioiodination and partial peptide mapping.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 110,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Two estrogen binding proteins (Mr = 50,000 and 65,000) were purified from rabbit uterine cytosol using an improved procedure for affinity chromatography on diethylstilbestrol-agarose. The estrogen receptors were radioiodinated while adsorbed to the resin using the lactoperoxidase or Bolton-Hunter techniques. After elution, the labeled receptors were utilized for peptide mapping studies and investigations of receptor function. Partial peptide mapping revealed strong homology between the Mr 50,000 and 65,000 proteins suggesting common structural features. Estrogen receptors labeled by the lactoperoxidase procedure were rendered unable to bind immobilized heparin or hormone; in contrast, the Bolton-Hunter labeling technique yields proteins that retain both their ability to bind hormone and to absorb on heparin-agarose. The development of these iodination methodologies appears useful for the investigation of both the structure and functional properties of the receptor proteins.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

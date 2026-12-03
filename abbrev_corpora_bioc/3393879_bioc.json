@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3393879",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3393879/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3393879",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Exposure to low-frequency electromagnetic fields--a health hazard?",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 67,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Several epidemiologic studies indicate an association between exposure to low-frequency electromagnetic fields and certain types of cancer. However, there is no solid evidence from current experimental studies to support the hypothesis of carcinogenicity. Further research is needed, and in the present extended abstract Swedish epidemiologic studies projected for the future are briefly outlined. The studies will be time-consuming and will involve high costs. However, we anticipate that within the next four years the approach described will contribute significantly to knowledge about the possible health hazards caused by electromagnetic fields.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

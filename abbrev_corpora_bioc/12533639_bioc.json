@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12533639",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12533639/",
+    "dataset": "ALICE",
+    "journal": "Radiographics : a review publication of the Radiological Society of North America, Inc",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12533639",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Primary retroperitoneal neoplasms: CT and MR imaging findings with anatomic and pathologic diagnostic clues.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 109,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Primary retroperitoneal neoplasms are a rare but diverse group of benign and malignant tumors that arise within the retroperitoneal space but outside the major organs in this space. Although computed tomography and magnetic resonance imaging can demonstrate important characteristics of these tumors, diagnosis is often challenging for radiologists. Diagnostic challenges include precise localization of the lesion, determination of the extent of invasion, and characterization of the specific pathologic type. The first step is to determine whether the tumor is located within the retroperitoneal space. Displacement of normal anatomic structures of the retroperitoneum is helpful in this regard. For tumors that are located within the retroperitoneum, the next step is to identify the organ of origin. Specific signs, including the \"beak sign,\" the \"embedded organ sign,\" and the \"phantom (invisible) organ sign,\" are useful for this purpose. When there is no definite sign that suggests the organ of origin, the diagnosis of a primary retroperitoneal tumor becomes likely. Awareness of specific patterns of spread, specific tumor components, and tumor vascularity help in further narrowing the differential diagnosis. Attention to these diagnostic clues is essential in making an accurate radiologic diagnosis of primary retroperitoneal tumors and in obtaining clinically significant information.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

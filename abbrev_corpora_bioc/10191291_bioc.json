@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10191291",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10191291/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10191291",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Characterization of phosphomevalonate kinase: chromosomal localization, regulation, and subcellular targeting. Phosphomevalonate kinase catalyzes the conversion of mevalonate-5-phosphate to mevalonate-5-diphosphate and was originally believed to be a cytosolic enzyme. In this study we have localized the phosphomevalonate kinase gene to chromosome 1p13-1q22-23 and present a genomic map indicating that the gene spans more than 8.4 kb in the human genome. Furthermore, we show that message levels and enzyme activity of rat liver phosphomevalonate kinase are regulated in response to dietary sterol levels and that this regulation is coordinate with 3-hydroxy-3-methylglutaryl coenzyme A reductase, the rate-limiting enzyme of cholesterol biosynthesis. In addition, we demonstrate that phosphomevalonate kinase is a peroxisomal protein which requires the C-terminal peroxisomal targeting signal, Ser-Arg-Leu, for localization to the organelle.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

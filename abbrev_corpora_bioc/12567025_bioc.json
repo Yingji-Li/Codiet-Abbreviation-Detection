@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12567025",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12567025/",
+    "dataset": "ALICE",
+    "journal": "Spine",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12567025",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Histology of tissues within retrieved human titanium mesh cages.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 65,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "STUDY DESIGN: Histologic documentation of contents within retrieved, failed human titanium mesh cages. OBJECTIVES: The purpose of this study is to describe the contents of a series of retrieved, clinically failed titanium mesh cages from human patients. SUMMARY OF BACKGROUND DATA: The use of interbody fusion cages is gaining rapid acceptance, but there is little histologic documentation of tissue within retrieved cages. METHODS: Eleven Titanium Surgical Mesh Cages (Harms; DePuy AcroMed, Raynham, MA) retrieved from 10 patients were histologically analyzed. Indications for cage retrieval included failed fusion or failed fusion with instrumentation failure. The cages had been in situ from 2 to 47 months. Histologic sections were reviewed qualitatively, and the approximate percent of area in the cage occupied by viable bone, necrotic bone, fibrocartilage, hyaline cartilage, fibrous tissue, and bone graft substitute was visually estimated. Particles of metal debris were estimated by a semiquantitative scoring system. RESULTS: All cages except one showed evidence of vascular ingrowth and areas of histologically viable bone, representing incorporating bone graft. At least a few particles of debris were present in 9 of 11 cages. Fibrocartilage of probable intervertebral disc origin ranged from 0% to 70% of the available area. Several cages contained small seams of fibrocartilage connecting segments of bone in a pattern that suggested a response to motion. CONCLUSIONS: Mean viable bone area within 11 retrieved, human titanium mesh cages was approximately 31%. Seams of fibrocartilage within the cages may represent tissue differentiation in response to bending or compressive load.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

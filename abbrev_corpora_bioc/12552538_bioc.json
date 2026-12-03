@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12552538",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12552538/",
+    "dataset": "ALICE",
+    "journal": "Catheterization and cardiovascular interventions : official journal of the Society for Cardiac Angiography & Interventions",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12552538",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Lesion length assessment using a new vessel caliper.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Assessment of coronary lesion length using visual estimation or quantitative coronary angiography can be unreliable. We tested the accuracy of a new handheld caliper device to measure lesion length in a bench-top model and in eight patients undergoing percutaneous coronary intervention (PCI). Caliper-derived length measurements were compared to the known reference distance in the bench-top model and visual or intravascular ultrasound (IVUS)-derived measurements in vivo. In the coronary model, caliper-derived measurements were accurate and correlated well with known reference distances regardless of the angiographic projection. During PCI, there was a poor correlation between the best visual estimate of length and IVUS-derived measurements. In contrast, caliper-derived measurements correlated closely with IVUS-derived measurements. This handheld caliper provides a simple and accurate method of assessing intracoronary lesion length and may be particularly useful during coronary stenting and when adjunctive brachytherapy is performed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

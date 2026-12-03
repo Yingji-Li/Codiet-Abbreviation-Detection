@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12709582",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12709582/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12709582",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Influence of heme and heme oxygenase-1 transfection of pulmonary microvascular endothelium on oxidant generation and cGMP.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 123,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Heme is a co-factor required for the stimulation of soluble guanylate cyclase (sGC) by nitric oxide (NO) and carbon monoxide, and sGC activation by these agents is inhibited by superoxide. Because heme promotes oxidant generation, we examined the influence of rat pulmonary microvascular endothelial cells (PMECs) with a stable human heme oxygenase-1 (HO-1) transfection and heme on oxidant generation and cGMP. Culture of PMEC with low serum heme decreased cGMP and the detection of peroxide with 10 microM 2',7'-dichlorofluorescin diacetate and increased HO-1 further decreased cGMP without altering the peroxide detection under these conditions. Under conditions where heme (30 microM) has been shown to stimulate cGMP production in PMECsby mechanisms involving NO and CO, heme increased the detection of peroxide in a PMEC-dependent manner and HO-1 transfection did not markedly alter the effects heme on peroxide detection. The addition of 1 microM catalase markedly inhibited the effects of heme on peroxide detection whereas increasing (0.1 mM ebselen) or decreasing (depleting glutathione with 7 mM diethylmaleate) rates of intracellular peroxide metabolism or inhibiting the biosynthesis of oxidants (with 10 microM diphenyliodonium or 0.1 mM nitro-L-arginine) had only modest effects. The detection of superoxide by 10 microM dihydroethidium from PMECs was not increased by exposure to heme. These actions of oxidant probes suggest that intracellular oxidants have a minimal influence on the response to heme. Thus, exposure of PMECs to heme causes a complex response involving an extracellular generation of peroxide-derived oxidant species, which do not appear to originate from increases in intracellular superoxide or peroxide. This enables heme and HO to regulate sGC through mechanisms involving NO and CO, which are normally inhibited by superoxide.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

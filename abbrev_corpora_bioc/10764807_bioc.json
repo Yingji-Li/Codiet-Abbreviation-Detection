@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10764807",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10764807/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10764807",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Characterization and tRNA recognition of mammalian mitochondrial seryl-tRNA synthetase. Animal mitochondrial protein synthesis systems contain two serine tRNAs (tRNAs(Ser)) corresponding to the codons AGY and UCN, each possessing an unusual secondary structure; the former lacks the entire D arm, and the latter has a slightly different cloverleaf structure. To elucidate whether these two tRNAs(Ser) can be recognized by the single animal mitochondrial seryl-tRNA synthetase (mt SerRS), we purified mt SerRS from bovine liver 2400-fold and showed that it can aminoacylate both of them. Specific interaction between mt SerRS and either of the tRNAs(Ser) was also observed in a gel retardation assay. cDNA cloning of bovine mt SerRS revealed that the deduced amino acid sequence of the enzyme contains 518 amino acid residues. The cDNAs of human and mouse mt SerRS were obtained by reverse transcription-polymerase chain reaction and expressed sequence tag data base searches. Elaborate inspection of primary sequences of mammalian mt SerRSs revealed diversity in the N-terminal domain responsible for tRNA recognition, indicating that the recognition mechanism of mammalian mt SerRS differs considerably from that of its prokaryotic counterpart. In addition, the human mt SerRS gene was found to be located on chromosome 19q13.1, to which the autosomal deafness locus DFNA4 is mapped.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

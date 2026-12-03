@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15063590",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15063590/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15063590",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Intestinal epithelial tight junctions as targets for enteric bacteria-derived toxins.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 86,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The application of a multidisciplinary approach to study bacterial pathogenesis, along with the recent sequencing of entire microbial genomes have made possible discoveries that are changing the way scientists view the bacterium-host interaction. Today, research on the molecular basis of the pathogenesis of infectious diarrheal diseases of necessity transcends established boundaries between microbiology, cell biology, intestinal pathophysiology, and immunology. Novel multidisciplinary approaches led to the discovery of new bacteria-host cell interactions involving signals regulating intestinal permeability through the modulation of cell cytoskeleton and intercellular tight junctions (TJ). A century ago, TJ were conceptualized as a secreted extracellular cement forming an absolute and unregulated barrier within the paracellular space. Biological studies of the past several decades have shown that TJ are dynamic structures subjected to structural changes that dictate their functional status under a variety of developmental, physiological, and pathological circumstances. To meet the many diverse physiological challenges to which the intestinal epithelial barrier is subjected, TJ must be capable of rapid and coordinated responses. This requires the presence of a complex regulatory system that orchestrates the state of assembly of the TJ multiprotein network. Many pathogenic bacteria exploit this system to accomplish their pathogenic strategies by ultimately modulating intestinal permeability.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

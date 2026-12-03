@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12518224",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12518224/",
+    "dataset": "ALICE",
+    "journal": "Sheng wu hua xue yu sheng wu wu li xue bao Acta biochimica et biophysica Sinica",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12518224",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Expression of human papillomavirus type 6 L1 and L2 isolated in China and self assembly of virus-like particles by the products.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 129,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "To study variations of genome late region of human papillomavirus type 6 (HPV-6) isolated in China and assembling capabilities of the encoded capsid proteins, HPV-6 L1 and L2 sequences were cloned and used for expression in Bac-to-Bac baculovirus expression systems (Gibco BRL). Based upon L1 and L2 overlapping sequence two sequences (GenBank accession number AY015006, AY015008) of HPV-6 late region (2869 bp long) were assembled and classified into HPV-6b by phylogenetic analysis. Compared with prototype sequence, nine point mutations were found, including four missense mutations. L1, instead of L2, could self-assemble into virus-like particles (VLPs) in Sf9 nucleus. VLPs self-assembled by L1 alone (L1-VLPs) and by L1 plus L2 (L1+L2-VLPs) were purified and further characterized. Both types of VLPs were spherical particles with a diameter of approximately 50 nm. L1+L2 VLPs comprising L1 and L2 in the molar ratio of about 4:1 possessed the HPV-6 L1 VLP surface and conformational epitopes. In co-expression assay with a series of MOI combination of L1 and L2 recombinant baculoviruses (total MOI=10), existence of L2 of certain level enhanced L1 production by 0.8 fold and VLP production by 3 - 4 folds under experimental conditions. In conclusion, variation rate of HPV-6 genome late region is less than 0.28% and the substitutions A to G at position 7081 and G to A at 7099 may represent region characteristics. The cloned HPV-6 L1 and L2 sequences can be expressed efficiently in Sf9 cells, and the expressed products (L1 or L1+L2) can self-assemble into VLPs that resemble naturally occurring virions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

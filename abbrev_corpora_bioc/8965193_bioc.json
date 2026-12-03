@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8965193",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8965193/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8965193",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Peptide T and glucose metabolism in AIDS dementia complex.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 59,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "AIDS dementia complex (ADC) is the most common presenting neurologic manifestation of human immunodeficiency virus (HIV)-1 infection. We report FDG-PET studies in a 39-year-old man who had ADC and completed a 12-wk treatment protocol with 1.2 mg/day of intranasal peptide T, one before and one after 12 wk of treatment with peptide T. Peptide T is an octapeptide under investigation for treatment of ADC patients. Values of rCMRglc were converted to Z scores using the mean and standard deviation of values of rCMRglc in three HIV-seronegative matched controls, each of which was studied twice, at the beginning and end of a 12-wk interval. Thirty-five of 60 regions assayed showed Z scores with absolute values > or = 3 (considered abnormal) in the baseline study. Regions with high absolute values of Z scores were located in subcortical areas and in the limbic system, and to a lesser degree in the frontal, temporal and parietal lobes. Thirty-four of these 35 regions showed remission (decrease in the absolute values of Z scores) after treatment. Only one region showed no improvement in the second study. Three regions with absolute values of Z scores < 3 in the baseline study manifested Z scores with magnitudes > or = 3 in the second study. These preliminary observations suggest that functional neuroimaging techniques provide a useful tool in the evaluation of the response to treatment in ADC patients.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

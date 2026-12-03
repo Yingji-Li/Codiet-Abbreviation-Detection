@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10994649",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10994649/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10994649",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A family of heptahelical receptors with adhesion-like domains: a marriage between two super families. Some G protein-coupled receptors (GPCRs) are regulators of cell adhesion via inside-out effector signaling pathways. Such is the case with leukocyte chemokine receptors which stimulate intracellular second messenger pathways resulting in upregulation of integrin adhesion to ligands present in the extracellular matrix or on opposing cells resulting in chemotaxis and extravasation during immune surveillance. Remarkably, a family of GPCRs has recently been discovered that may themselves be triggered by cell-cell or cell-matrix interactions. Along with a canonical heptahelical membrane-spanning region, these intriguing proteins contain putative cell adhesion-like modules. The evidence to date suggests that they are involved in lymphocyte activation, macrophage biology, synaptic exocytosis and planar polarization during organogenesis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

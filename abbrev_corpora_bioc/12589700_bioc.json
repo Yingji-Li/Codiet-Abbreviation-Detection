@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12589700",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12589700/",
+    "dataset": "ALICE",
+    "journal": "Accounts of chemical research",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12589700",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Nonoctahedral structures.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 26,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "There is always a special reason when six-coordinate molecules or complexes are nonoctahedral. The Jahn-Teller distortion is the longest known example. Also well understood now is the steric activity or nonactivity of a nonbonding electron pair, for example XeF(6). In the past few years, it became obvious that six-coordinate d(0) and d(1) complexes with sigma only ligands such as Mo(CH3)(6) are far from octahedral; rather, they are trigonal prismatic or even C(3v) distorted trigonal prismatic. This phenomenon can be explained with simple molecular orbital or valence bond models.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

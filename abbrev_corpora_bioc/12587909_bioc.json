@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12587909",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12587909/",
+    "dataset": "ALICE",
+    "journal": "Physics in medicine and biology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12587909",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Light propagation in dentin: influence of microstructure on anisotropy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 72,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We investigated the dependence of light propagation in human dentin on its microstructure. The main scatterers in dentin are the tubules, the shape of which can be approximated as long cylinders. We calculated the scattering of electromagnetic waves by an infinitely long cylinder and applied the results in a Monte Carlo code that simulates the light propagation in a dentin slab considering multi-scattering. The theory was compared with goniometric measurements. A pronounced anisotropic scattering pattern was found experimentally and theoretically. In addition, intensity peaks were measured which are shown to be caused by light diffraction by the tubules.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

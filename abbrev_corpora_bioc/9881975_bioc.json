@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9881975",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9881975/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9881975",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Target specificity of immunoglobulin class switch recombination is not determined by nucleotide sequences of S regions",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 119,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We describe a model system for class switch recombination (CSR) using CH12F3-2 cells transfected with a DNA construct containing two S sequences transcribed by different promoters and separated by a viral thymidine kinase (TK) gene. Recombination observed using this system shares key properties with physiological CSR: deletion of DNA between two S regions, requirement for cytokine stimulation, and nonhomologous and no consensus breakpoint sequences. Studies on transfectants with variants of this construct led us to the following conclusions: (1) two S sequences are required for CSR; (2) isotype specificity of recombination is not determined by nucleotide sequences of S regions; (3) S sequences are not strand-specific; and (4) induction of recombination activity requires cytokine stimulation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

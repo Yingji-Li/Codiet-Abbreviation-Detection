@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10087504",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10087504/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10087504",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Preliminary characterization of the protein encoded by human testis-enhanced gene transcript (TEGT). TEGT is a conserved, widely expressed gene transcript of unknown function that has been studied previously only at the nucleic acid level. The deduced amino acid sequence predicts a highly hydrophobic, 26.5 kDa integral membrane protein with seven potential transmembrane domains. Little else is known about TEGT protein because of the lack of definitive homology to other known sequences and the absence of informative consensus motifs. The present report details a preliminary study of human TEGT (hTEGT) protein. (i) In vitro translation of hTEGT in reticulocyte lysates required the presence of microsomes for efficient synthesis, suggesting that hTEGT must target to the endoplasmic reticulum to be translated. Immunofluorescence of cells transiently expressing haemagglutinin-tagged hTEGT localized the protein mainly to the endoplasmic reticulum. The protein demonstrated no obvious post-translational modifications such as signal-peptide cleavage, N-linked glycosylation or O-linked glycosylation. (ii) Both hTEGT and haemagglutinin-tagged hTEGT appeared to retain partial secondary and tertiary structure in the presence of SDS. Both electrophoresed as a broad band or doublet with apparent molecular weights of 22-24.5 kDa on SDS-PAGE, aggregated either homotypically or heterotypically when boiled in SDS, and were toxic after 24 h when highly overexpressed in 293 T cells. These properties are believed to be caused by the protein's hydrophobicity. (iii) The protein appeared to associate strongly with other intracellular molecules since haemagglutinin-tagged hTEGT was extracted poorly from transiently transfected HeLa cells. Further study will be required to determine the cellular function of TEGT.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

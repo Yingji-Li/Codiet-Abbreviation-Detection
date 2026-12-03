@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10777582",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10777582/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10777582",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification and cloning of a new calmodulin-like protein from human epidermis. After separating by two-dimensional gel electrophoresis an extract of total proteins from human stratum corneum, two spots were extracted and analyzed for their peptide sequence. The resulting internal protein sequences provided evidence for the identification of a new calcium-binding protein. Cloning of the corresponding full-length cDNA was achieved by reverse transcriptase-polymerase chain reaction using two keratinocyte libraries, one from proliferating cultured keratinocytes and one from differentiated keratinocytes of reconstructed human epidermis. The cDNA had an open reading frame encoding a new calcium-binding protein of 146 amino acids, a member of the calmodulin family. We named this new protein calmodulin-like skin protein (CLSP), since reverse transcriptase-polymerase chain reaction studies of CLSP expression in 10 different human tissues revealed that this protein was particularly abundant in the epidermis where its expression is directly related to keratinocyte differentiation. Expression of the cloned cDNA in Escherichia coli yielded a recombinant protein which allowed its further characterization. rCLSP is able to bind calcium, and similarly to calmodulin, exposes thereafter hydrophobic parts which most likely interact with target proteins. Epidermal proteins retained by CaM affinity column are quantitatively and qualitatively distinct from those of the rCLSP column. Sequencing of a rCLSP affinity purified protein revealed 100% identity with transglutaminase 3, a key enzyme in terminal differentiation, indicating an important role of CLSP in this process.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

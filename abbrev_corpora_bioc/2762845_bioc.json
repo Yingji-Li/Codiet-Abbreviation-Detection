@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2762845",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2762845/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2762845",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Comparison of promoting the proliferation and fusion of myoblast between conditioned media from fibroblasts of chick embryo and fetal mouse]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 142,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Conditioned media were prepared by using the collected media which had cultured fibroblasts from muscle tissue of fetal mouse (ICR) or chick embryo (Leghorn chicken). The effects of these media on the proliferation and fusion in mouse or chick myoblast were studied quantitatively. The results were as follows: (1) the conditioned medium from fibroblasts of fetal mouse promoted the proliferation of mouse or chick embryonic myoblasts by 2.65 times (P less than 0.001) or 2.35 times (P less than 0.01) as compared with control groups respectively. (2) The conditioned medium from fibroblasts of embryonic chicken promoted the proliferation of chick or mouse embryonic myoblasts by 2.66 times (P less than 0.01) or 2.17 times (P less than 0.01) respectively. (3) The conditioned medium from fibroblasts of fetal mouse enhanced the fused rate of mouse or chick myoblasts by 1.9 or 2.6 times respectively. The conditioned medium from fibroblasts of embryonic chick enhanced the rate of chick myoblast fusion by 2.1 times, but the effect on the mouse myoblast fusion was not remarkable. The results suggest that the effect of fibroblast conditioned media on myoblast proliferation is similar in the two species, but the effect on the fusion of myoblasts is somewhat species-specific.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

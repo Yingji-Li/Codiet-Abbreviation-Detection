@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12524403",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12524403/",
+    "dataset": "ALICE",
+    "journal": "Gut",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12524403",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Early effects of gliadin on enterocyte intracellular signalling involved in intestinal barrier function.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 105,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND AND AIMS: Despite the progress made in understanding the immunological aspects of the pathogenesis of coeliac disease (CD), the early steps that allow gliadin to cross the intestinal barrier are still largely unknown. The aim of this study was to establish whether gliadin activates a zonulin dependent enterocyte intracellular signalling pathway(s) leading to increased intestinal permeability. METHODS: The effect of gliadin on the enterocyte actin cytoskeleton was studied on rat intestinal epithelial (IEC-6) cell cultures by fluorescence microscopy and spectrofluorimetry. Zonulin concentration was measured on cell culture supernatants by enzyme linked immunosorbent assay. Transepithelial intestinal resistance (Rt) was measured on ex vivo intestinal tissues mounted in Ussing chambers. RESULTS: Incubation of cells with gliadin led to a reversible protein kinase C (PKC) mediated actin polymerisation temporarily coincident with zonulin release. A significant reduction in Rt was observed after gliadin addition on rabbit intestinal mucosa mounted in Ussing chambers. Pretreatment with the zonulin inhibitor FZI/0 abolished the gliadin induced actin polymerisation and Rt reduction but not zonulin release. CONCLUSIONS: Gliadin induces zonulin release in intestinal epithelial cells in vitro. Activation of the zonulin pathway by PKC mediated cytoskeleton reorganisation and tight junction opening leads to a rapid increase in intestinal permeability.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

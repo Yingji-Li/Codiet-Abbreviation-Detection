@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12513475",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12513475/",
+    "dataset": "ALICE",
+    "journal": "Physical review. E, Statistical, nonlinear, and soft matter physics",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12513475",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "NMR visualization of displacement correlations for flow in porous media.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 73,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The temporal correlations of velocities for both water and a water-glycerol mixture flowing through a random packings of monodisperse spherical particles have been investigated using two-dimensional nuclear magnetic resonance methods. By combining various flow rates, fluid viscosities, and bead sizes, a wide range of flow parameters has been covered, the dimensionless Peclet number ranging from 100 to 100 000. The velocity exchange spectroscopy (VEXSY) technique has been employed to measure the correlation between velocities during two intervals separated from each other by a mixing time tau(m). This time is made both large and small compared with the time constant tau(c), required for a fluid element possessing the average flow velocity to cover a distance equal to the characteristic size in the system, the bead diameter. The two-dimensional conditional probability of displacement resulting from the VEXSY method reveals the existence of different \"subensembles\" of molecules, including a slow moving pool whose displacement is dominated by Brownian motion, an intermediate ensemble whose velocities change little over the mixing time, and a fast flowing ensemble which loses correlation due to mechanical dispersion. We find that that the approach to asymptotic dispersion, as tau(c)/tau(m) increases, depends strongly on the Peclet number, the deviation of the velocity autocorrelation function from a monoexponential Ornstein-Uhlenbeck process becoming more pronounced with increasing Peclet number.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

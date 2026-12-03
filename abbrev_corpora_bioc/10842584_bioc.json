@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10842584",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10842584/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10842584",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Acute and chronic effects of aminoglycosides on cochlear hair cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 69,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The first detectable effect on the auditory system after a single high-dose injection of an aminoglycosidic antibiotic (AA) like gentamicin (GM) is the reversible blockade of medial efferent function, probably via blockade of calcium channels at the base of the outer hair cells (OHC). The kinetics of this effect are compatible with that of the molecule in perilymph. In the course of chronic treatment with lower doses, however, ototoxicity develops only after several days of treatment. Still GM can be observed inside the OHCs as soon as 24 hours after the first injection, and will be still present in some OHCs as long as 11 months after a chronic, nonototoxic 6-day treatment. In vitro, the short-term viability of isolated OHCs is not affected by exposure to AAs, but their transduction channels and their response to acetylcholine are reversibly blocked. However, developing organs of Corti in culture are highly and rapidly affected by exposure to AAs. Yet during direct intracochlear perilymphatic perfusion of GM, 2-mM solutions are not ototoxic, and with perfusion with a 20-mM solution ototoxicity develops only after several days of perfusion. From these various observations one can describe some aspects of the mechanisms of ototoxicity of AAs, from their access to perilymph and endolymph, to penetration in the hair cells, likely via endocytosis at their apical pole, and intracellular cytotoxic events.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

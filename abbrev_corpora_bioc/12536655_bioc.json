@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12536655",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12536655/",
+    "dataset": "ALICE",
+    "journal": "Hunan yi ke da xue xue bao = Hunan yike daxue xuebao = Bulletin of Hunan Medical University",
+    "year": "2001"
+  },
+  "documents": [
+    {
+      "id": "12536655",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Clinical features of acute myocardial infarction in the young and middle-aged patients: analysis of 68 cases of coronary artery angiography].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 143,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: This study was to evaluate the clinical features of acute myocardial infarction (AMI) in young and middle-aged patients. METHODS: Eighty-seven patients were classified into two groups according to the age. Among them, 61 patients were 60 years old and above, 26 patients below 50 year old. Selective coronary artery angiography was performed on 68 cases and a scoring method which reflects the extent of narrowing of coronary artery was also used. RESULTS: The older group had more risk factors than the young group. The angina pectoris in the young group was less than the older group. The incidence of acute heart failure in the young group was higher than the older group. The mortality of both two groups had no significant differences. CONCLUSION: The high risk of AMI in the young and middle-aged patients should be paid more attention in the clinic.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

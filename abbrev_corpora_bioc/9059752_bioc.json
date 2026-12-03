@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9059752",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9059752/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9059752",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "HELLP syndrome in a pregnant patient with a past history of splenectomy for idiopathic thrombocytopenic purpura. Case report.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 126,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Case: We present a case of HELLP syndrome occuring in a patient who at the age of 8 years had undergone a splenectomy for idiopathic thrombocytopenic purpura. She was diagnosed as having HELLP syndrome 37 weeks of gestation and had a cesarean section.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

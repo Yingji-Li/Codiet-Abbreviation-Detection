@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9265852",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9265852/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9265852",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The costs of production diseases in dairy herds in England.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 60,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Economic losses due to common health problems in dairy cattle were investigated in 90 Friesian/Holstein herds (average size 152 cows), which calved in England during the 1992/1993 season with an average annual yield of about 6000 l per cow. By using only the direct costs of common production diseases and other health problems (mastitis, lameness, vulval discharge, treatments for oestrus-not-observed, retained foetal membranes, milk fever, twinning, calf mortality and aid at calving), the cost of ill health in a 100 cow herd with average rates of these problems (compared with target levels) was estimated at Pounds 6300 per year. The costs ranged from Pounds 1200 (average of the top 10%) to Pounds 13600 (average of the worst 10% of the herds). The main losses were due to mastitis and lameness (38 and 27% of health cost, respectively).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

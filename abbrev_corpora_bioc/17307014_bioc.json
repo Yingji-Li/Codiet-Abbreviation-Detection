@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "17307014",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/17307014/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "17307014",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "High efficient ECG compression based on reversible round-off non-recursive 1-D discrete periodized wavelet transform.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 118,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Error propagation and word-length-growth are two intrinsic effects influencing the performance of wavelet-based ECG data compression methods. To overcome these influences, a non-recursive 1-D discrete periodized wavelet transform (1-D NRDPWT) and a reversible round-off linear transformation (RROLT) theorem are developed. The 1-D NRDPWT can resist truncation error propagation in decomposition processes. By suppressing the word- length-growth effect, RROLT theorem enables the 1-D NRDPWT process to obtain reversible octave coefficients with minimum dynamic range (MDR). A non-linear quantization algorithm with high compression ratio (CR) is also developed. This algorithm supplies high and low octave coefficients with small and large decimal quantization scales, respectively. Evaluation is based on the percentage root-mean-square difference (PRD) performance measure, the maximum amplitude error (MAE), and visual inspection of the reconstructed signals. By using the MIT-BIH arrhythmia database, the experimental results show that this new approach can obtain a superior compression performance, particularly in high CR situations.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

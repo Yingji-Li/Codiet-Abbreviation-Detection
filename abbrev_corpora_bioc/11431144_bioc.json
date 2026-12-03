@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11431144",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11431144/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11431144",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Interleukin-6 inhibits the expression of luteinizing hormone receptor mRNA during the maturation of cultured rat granulosa cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 130,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Interleukin-6 (IL-6) and its receptor components have been shown to be present in rat follicular granulosa cells. The present study was designed to examine the effect of this cytokine on changes in expression of the luteinizing hormone receptor (LHR) messenger RNA and of the steroidogenic enzyme, CYP11A1 (cytochrome P450 scc) in an in vitro model of granulosa cell maturation. Ovarian granulosa cells harvested from immature rats 2 days after treatment with equine chorionic gonadotropin were cultured for 48 h in media containing 10% fetal bovine serum. They were then transferred to a chemically defined serum-free medium and cultured for an additional 72 h. Within 24 h of transfer, the expressions of LHR and CYP11A1 mRNA increased significantly and remained increased for 72 h. The cells responded to exposure to FSH, but not LH, by an increase in production of cAMP before the additional 72 h of culture. The cAMP response to LH was attained within 24 h and persisted for 72 h, whereas the response to FSH decreased continuously with time. Inclusion of IL-6 in the culture medium caused a dose-dependent decrease in expression of LHR mRNA, in addition to a decrease in the cAMP response to LH. Immunoneutralization of endogenous granulosa cell IL-6 resulted in an increase in expression of LHR mRNA, but not CYP11A1 mRNA. The results are consistent with the view that IL-6 may have a physiological role in the maturation of ovarian follicles by modulating the attainment of the LHR in granulosa cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

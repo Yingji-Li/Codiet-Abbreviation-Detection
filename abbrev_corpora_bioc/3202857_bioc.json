@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3202857",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3202857/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "3202857",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Molecular cloning and primary structure of human 15-lipoxygenase. A full-length cDNA encoding 15-lipoxygenase has been isolated from a human reticulocyte cDNA library. The predicted primary structure of the enzyme exhibits a sequence similarity of 61% and 45% with human 5-lipoxygenase and the soybean lipoxygenase isoenzyme I, respectively. When all three lipoxygenases are aligned, there are two distinct regions of significant sequence identity including a cluster of five histidine residues conserved in all three lipoxygenases. Because histidines can serve as ligands for the enzymatically active iron, this region may be critical to enzymatic function. These results provide a basis for exploring functional domains of lipoxygenases.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

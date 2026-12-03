@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9428525",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9428525/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9428525",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Extrachromosomal rDNA circles--a cause of aging in yeast",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 57,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Although many cellular and organismal changes have been described in aging individuals, a precise, molecular cause of aging has yet to be found. A prior study of aging yeast mother cells showed a progressive enlargement and fragmentation of the nucleolus. Here we show that these nucleolar changes are likely due to the accumulation of extrachromosomal rDNA circles (ERCs) in old cells and that, in fact, ERCs cause aging. Mutants for sgs1, the yeast homolog of the Werner's syndrome gene, accumulate ERCs more rapidly, leading to premature aging and a shorter life span. We speculate on the generality of this molecular cause of aging in higher species, including mammals.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

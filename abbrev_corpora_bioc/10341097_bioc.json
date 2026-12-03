@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10341097",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10341097/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10341097",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The major brain isoform of kif1b lacks the putative mitochondria-binding domain. Kinesin and kinesin superfamily proteins are molecular motors involved in important intracellular functions such as organelle transport and cell division. They are microtubule-activated ATPases composed of a motor domain that binds to microtubules and a cargo-binding domain that binds to specific organelles. While searching for the slow Wallerian degeneration mutation (WldS) on distal mouse Chromosome (Chr) 4, we have identified a member of the kinesin superfamily whose predicted gene product has the N-terminal motor domain of Kif1b and a novel C-terminal cargo-binding domain homologous to Kif1a. Kif1b is responsible for the movement of mitochondria along the axon, but the novel isoform containing the alternative C-terminal domain is likely to have a different cargo-binding specificity. cDNA library screening and Northern blot analysis indicate that the alternatively spliced form of Kif1b containing the novel 3'end accounts for the most part of Kif1b expression. We also found more alternatively spliced exons that can give rise to heterogeneous transcripts. Therefore, alternative splicing, as well as multiple genes, may contribute to the selective movement of diverse organelles by anterograde axonal transport. Kif1b maps on distal mouse Chr 4, within the Wld genetic candidate interval, but outside the recently identified triplication. There is, however, no evidence that Kif1b is the Wld gene.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

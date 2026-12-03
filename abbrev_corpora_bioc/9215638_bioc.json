@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9215638",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9215638/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "9215638",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The MAD-related protein Smad7 associates with the TGFbeta receptor and functions as an antagonist of TGFbeta signaling. TGFbeta signaling is initiated when the type I receptor phosphorylates the MAD-related protein, Smad2, on C-terminal serine residues. This leads to Smad2 association with Smad4, translocation to the nucleus, and regulation of transcriptional responses. Here we demonstrate that Smad7 is an inhibitor of TGFbeta signaling. Smad7 prevents TGFbeta-dependent formation of Smad2/Smad4 complexes and inhibits the nuclear accumulation of Smad2. Smad7 interacts stably with the activated TGFbeta type I receptor, thereby blocking the association, phosphorylation, and activation of Smad2. Furthermore, mutations in Smad7 that interfere with receptor binding disrupt its inhibitory activity. These studies thus define a novel function for MAD-related proteins as intracellular antagonists of the type I kinase domain of TGFbeta family receptors.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

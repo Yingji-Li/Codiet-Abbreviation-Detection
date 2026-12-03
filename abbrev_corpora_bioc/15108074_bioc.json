@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15108074",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15108074/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15108074",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Telomerase activation and expression of its catalytic subunits in benign and malignant tumors of the parathyroid.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 114,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "PURPOSE: Telomerase activity (TA) has been extensively studied in tumors of many organs, but not the parathyroid gland. Therefore, we investigated TA in parathyroid tumors, and examined the mRNA expression of its catalytic subunits. METHODS: We examined 17 single adenomas, one hyperplastic parathyroid gland, and one metastatic parathyroid cancer and quantified TA by fluorescence-based TRAP analysis. We also studied the expression of telomerase catalytic subunits in nine adenomas and one cancer by reverse transcription - polymerase chain reaction (RT-PCR) analysis. RESULTS: Telomerase activity was not detected in any of the adenomas or the hyperplastic gland; however, the metastatic cancer was highly positive for TA. Both human telomerase RNA ( hTR) and human telomerase-associated pretein (hTEP-1) mRNA were detected universally in every specimen tested. Conversely, human telomerase reverse transcriptase (hTERT) mRNA was not detected by the conventional electrophoresis-based technique. Faint expression of hTERT mRNA was detected by real-time RT-PCR only in the sample of parathyroid cancer. DISCUSSION: We hypothesize that TA plays a role in the malignant transformation of parathyroid disease and suggest that hTERT mRNA expression could be the key step for TA as in other malignancies. Telomerase activity and hTERT may be useful molecular targets of parathyroid cancer.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

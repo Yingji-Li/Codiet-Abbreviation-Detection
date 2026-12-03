@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12502914",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12502914/",
+    "dataset": "ALICE",
+    "journal": "The American journal of geriatric cardiology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12502914",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Sexual activity and the cardiac patient.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 41,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Coronary heart disease is the major cause of morbidity and mortality in the elderly population in the United States, affecting both men and women. Advances in cardiac therapies have enabled cardiac patients to remain both physically and sexually active even into their eighties and nineties. However, both patients and physicians are reluctant to discuss sexual issues. A significant number of patients will have sexual dysfunction following a diagnosis of cardiovascular disease. It is therefore imperative that physicians initiate discussions regarding sexual activity and potential risks to the patient such as myocardial infarction, sudden death, and arrhythmia. Risk stratification based on objective criteria and in particular cases, functional testing, may be useful in counseling patients regarding individual risk. Newly available pharmacologic therapies such as sildenafil may be useful, but must be used with caution in patients with known cardiovascular disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

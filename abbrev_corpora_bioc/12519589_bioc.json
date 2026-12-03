@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12519589",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12519589/",
+    "dataset": "ALICE",
+    "journal": "The Cochrane database of systematic reviews",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12519589",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Psychostimulants for hypersomnia (excessive daytime sleepiness) in myotonic dystrophy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 87,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: Excessive daytime sleepiness is a common symptom of myotonic dystrophy. Psychostimulants are drugs increasingly used to treat hypersomnia in myotonic dystrophy. OBJECTIVES: To search systematically for, and combine all evidence from, randomised trials relating to the effects of psychostimulants in myotonic dystrophy patients with hypersomnia. SEARCH STRATEGY: We searched the Cochrane Neuromuscular Disease Trial Register (searched May 2001) for randomised trials concerning psychostimulants in myotonic dystrophy, we searched of the bibliographies of identified papers and we contacted the authors of the papers. SELECTION CRITERIA: We considered all randomised or quasi randomised trials that have evaluated any type of psychostimulants (versus a placebo or no treatment) in children or adults with proven myotonic dystrophy and hypersomnia. DATA COLLECTION AND ANALYSIS: Potentially relevant papers were scrutinised by two reviewers and the selection of eligible studies was agreed by them and a third reviewer. Data were extracted by one reviewer and checked by a second reviewer. MAIN RESULTS: Primary outcome We found no trial that assessed the effect of a psychostimulant on the results of the maintenance of wakefulness tests. Secondary outcomes Only one eligible trial was found. In this crossover double blind study of 10 patients with myotonic dystrophy, the efficacy of selegiline was evaluated against a placebo on the multiple sleep latency test. There was no difference between the selegiline and placebo periods in mean improvement in the multiple sleep latency test scale. REVIEWER'S CONCLUSIONS: There is no evidence to support the use of a psychostimulant to treat hypersomnia in myotonic dystrophy. Randomised trials are needed to evaluate the efficacy and safety of psychostimulants.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

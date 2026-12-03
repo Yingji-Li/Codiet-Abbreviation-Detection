@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10493931",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10493931/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10493931",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification of two human dimethylarginine dimethylaminohydrolases with distinct tissue distributions and homology with microbial arginine deiminases. Methylarginines inhibit nitric oxide synthases (NOS). Cellular concentrations of methylarginines are determined in part by the activity of dimethylarginine dimethylaminohydrolase (DDAH; EC 3.5.3. 18). We have cloned human DDAH and identified and expressed a second novel DDAH isoform (DDAH I and II respectively). DDAH I predominates in tissues that express neuronal NOS. DDAH II predominates in tissues expressing endothelial NOS. These results strengthen the hypothesis that methylarginine concentration is actively regulated and identify molecular targets for the tissue and cell-specific regulation of methylarginine concentration.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

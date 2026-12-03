@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11519462",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11519462/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11519462",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Effects of working conditions in the production of synthetic rubber on workers' health]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 89,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Examination of 325 Kazan workers engaged in the production of synthetic rubber revealed a high (35.6%) prevalence of thyroid pathology. Patients with thyroid disease and apparently healthy workers manufacturing synthetic rubber were found to have lower levels of T3, T4, and zinc and higher levels of thyroglobulin antibodies and chromium in the serum than in apparently healthy individuals not contacting with noxious agents. The magnitude of increases in the workers' serum concentration of chromium was related to the length of service. The changes were more pronounced in patients with thyroid disease. Correlation analysis revealed that there were direct relationships between the serum levels of T3, T4, and zinc in all groups. There was an inverse correlation between the levels of T4 and the length of service in noxious production in the workers with thyroid disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

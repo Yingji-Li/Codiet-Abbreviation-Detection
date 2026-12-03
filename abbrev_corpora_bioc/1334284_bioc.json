@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1334284",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1334284/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1334284",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Treatment with lisinopril or nifedipine in essential hypertension. A Norwegian multicenter study of the effect, tolerance and quality of life of 828 patients]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 160,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In a randomized, parallel, double-blind study, lisinopril (n = 412) reduced systolic and diastolic blood pressure more than nifedipine did (n = 416) after ten weeks treatment in patients (40-70 years) with mild to moderate essential hypertension. Lisinopril was tolerated better than nifedipine, with fewer withdrawals. Adverse experiences reported after a general question on discomfort were significantly lower for lisinopril than for nifedipine. Questions referring specifically to symptoms revealed higher frequency of coughing with lisinopril, while flushing, edema, palpitations, dizziness, tiredness and rash were reported more frequently with nifedipine. Quality of life was similarly assessed by both patients and spouses. No significant differences in well-being during treatment were found for either drug, except in the case of the highest dose level of nifedipine, which caused a deterioration of well-being.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

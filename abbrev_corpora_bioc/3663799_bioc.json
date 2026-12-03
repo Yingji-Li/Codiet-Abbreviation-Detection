@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3663799",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3663799/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3663799",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Neurofunctional assessment of schizophrenia: a preliminary investigation of the presence of eye-tracking (SPEMs) and quality extinction test (QET) abnormalities in a sample of schizophrenic patients.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 200,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This preliminary study evaluated the simultaneous presence of abnormalities in the regulation of eye-tracking and neuropsychological tests performance (tactile extinction) in a sample of schizophrenic patients. Both those measures of central malfunctioning appears to be quite specific to schizophrenic disorders and more related to the trait, rather than state characteristics. Even though preliminary, the results indicate a significant relationship between abnormalities in SPEM regulation and the distribution of tactile abnormalities, with more left-side extinguishing patients showing abnormal SPEMs. Some interpretations of the findings are given in the context of current hypotheses on the neurofunctional abnormalities of schizophrenics.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

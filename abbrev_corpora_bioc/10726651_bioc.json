@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10726651",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10726651/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10726651",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Evaluation of chlamydia and gonorrhea screening criteria: San Francisco sexually transmitted disease clinic: 1997 to 1998.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 123,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND AND OBJECTIVES: The advent of more sensitive diagnostic testing technologies and competition in public healthcare spending have resulted in a reevaluation of sexually transmitted disease (STD) screening practices in an attempt to target populations at greatest risk. Screening among populations with a < 2% prevalence of chlamydia and a < 1% prevalence of gonorrhea may not be cost-effective. GOAL: To identify subpopulations with a low prevalence of chlamydia or gonorrhea. STUDY DESIGN: The prevalence of genital chlamydia and gonorrhea among asymptomatic STD patients screened from 1997 to 1998 at San Francisco City Clinic was stratified by demographic and behavioral risk factors. RESULTS: The prevalence of chlamydia and gonorrhea was 3.4% and 1.1% among asymptomatic women and 4.0% and 1.0% among asymptomatic men, respectively. Two low-prevalence subpopulations identified among asymptomatic patients were women older than 29 years (chlamydia, 1.2%) and men who have sex with women (gonorrhea, 0.8%). CONCLUSIONS: These data identified low-prevalence subpopulations among asymptomatic STD patients. As a result, the STD screening criteria at San Francisco City Clinic were changed accordingly.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

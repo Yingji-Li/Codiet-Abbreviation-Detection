@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12554084",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12554084/",
+    "dataset": "ALICE",
+    "journal": "Molecular and biochemical parasitology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12554084",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "An unusual receptor tyrosine kinase of Schistosoma mansoni contains a Venus Flytrap module.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 92,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Previous studies have suggested that successful development of the parasitic helminth Schistosoma mansoni must be dependent on an adaptative molecular dialogue with its hosts and on the existence of receptors for growth factors and hormones. Attempts to identify a homolog of the insulin receptor (IR) have led us to characterize a new receptor tyrosine kinase (RTK) molecule in S. mansoni. SmRTK-1 is an integral membrane protein with a single membrane-spanning sequence separating an extracellular ligand-binding domain and a cytoplasmic TK domain. Structural and phylogenetic analyses of the kinase domain of SmRTK-1 confirmed its similarity to IR catalytic domains. However, sequence analysis of the extracellular domain of SmRTK-1 revealed similarity with various proteins (such as drug receptors) that share a structure known as the Venus Flytrap (VFT) module. Alignment with other VFT modules for which the structure has been solved was used to generate a 3D model of the putative VFT module of SmRTK-1. Phylogenetic analysis indicated that the SmRTK-1 VFT module was closer to that of the GABA(B) receptor. Numerous RTK genes recently discovered in vertebrate and invertebrate species code for large families of modular proteins with diverse structures and ligand-binding specificities. SmRTK-1 probably represents a new class of RTK whose function remains to be determined. RTKs are present in all metazoans and associated with the control of metabolism, growth and development. The preferential localization of SmRTK-1 in sporocyst germinal cells and ovocytes could be in favor of its function in schistosome growth and differentiation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

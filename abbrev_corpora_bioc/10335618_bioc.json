@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10335618",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10335618/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10335618",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Working gases in thermoacoustic engines.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 41,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The best working gases for thermoacoustic refrigeration have high ratios of specific heats and low Prandtl numbers. These properties can be optimized by the use of a mixture of light and heavy noble gases. In this paper it is shown that light noble gas-heavy polyatomic gas mixtures can result in useful working gases. In addition, it is demonstrated that the onset temperature of a heat driven prime mover can be minimized with a gas with large Prandtl number and small ratio of specific heats. The gas properties must be optimized for the particular application of thermoacoustics; it cannot be assumed that high specific heat ratio and low Prandtl number are always desirable.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

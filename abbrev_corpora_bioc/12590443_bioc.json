@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12590443",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12590443/",
+    "dataset": "ALICE",
+    "journal": "Journal of agricultural and food chemistry",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12590443",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Identification on commercialized products of AFLP markers able to discriminate slow- from fast-growing chicken strains.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 120,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The European chicken meat market is characterized by numerous quality marks: \"Label de Qualite Wallon\" in Belgium, \"Label Rouge\" in France, denominations of geographical origin, organic agriculture, etc. Most of those certified productions have specifications requiring the use of slow-growing chicken strains. The amplified fragment length polymorphism (AFLP) technique has been used to search molecular markers able to discriminate slow-growing chicken strains from fast-growing ones and to authenticate certified products. Two pairs of restriction enzymes (EcoRI/MseI and EcoRI/TaqI) and 121 selective primer combinations were tested on individual DNA samples from chicken products essentially in carcass form that were ascribed as belonging to either slow- or fast-growing strains. Within the resulting fingerprints, two fragments were identified as type-strains specific markers. One primer combination gives a band (333 bp) that is specific for slow-growing chickens, and another primer pair generates a band (372 bp) that was found to be characteristic of fast-growing chickens. The two markers were isolated, cloned, and sequenced. The effectiveness and the specificity of the two interesting determinants were assessed on individuals of two well-known strains (ISA 657 and Cobb 500) and on commercialized products coming from various origins.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

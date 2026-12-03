@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10893302",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10893302/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10893302",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Antimalarial, antitrypanosomal, and antileishmanial activities and cytotoxicity of bis(9-amino-6-chloro-2-methoxyacridines): influence of the linker.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 150,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Forty bis(9-amino-6-chloro-2-methoxyacridines), in which acridine moieties are joined by alkanediamines, polyamines, or polyamines substituted by a side chain, were synthesized and tested for their in vitro activity upon the erythrocytic stage of Plasmodium falciparum, trypomastigote stage of Trypanosoma brucei, and amastigote stage of Trypanosoma cruzi and Leishmania infantum as well as for their cytotoxic effects upon MRC-5 cells. Results clearly showed the importance of the nature of the linker and of its side chain for antiparasitic activity, cytotoxicity, and cellular localization. Among several compounds devoid of cytotoxic effects at 25 microM upon MRC-5 cells, one displayed IC(50) values ranging from 8 to 18 nM against different P. falciparum strains while three others totally inhibited T. brucei at 1.56 microM.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

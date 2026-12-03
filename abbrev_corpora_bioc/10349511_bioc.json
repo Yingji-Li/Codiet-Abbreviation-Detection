@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10349511",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10349511/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10349511",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Human hexose-6-phosphate dehydrogenase (glucose 1-dehydrogenase) encoded at 1p36: coding sequence and expression. Using the published protein sequence from a rabbit microsomal glucose-6-phosphate dehydrogenase G6PD we have isolated and sequenced a cDNA clone coding for its human equivalent, which is also known as hexose-6-phosphate dehydrogenase (H6PD) and glucose dehydrogenase. The corresponding genomic sequence is in the databases enabling its localization to chromosome 1p36. The gene spans 37 kb and consists of 5 exons, the fifth of which codes for more than half of the 89 kDa protein. The first intron is a 10 kb insertion in the 5' untranslated sequence. The predicted mRNA has an exceptionally long (6.5 kb) 3' untranslated sequence. The predicted protein shows extensive homology with X-linked G6PD, suggesting the two genes share a common ancestor but no intron positions are conserved between the two genes suggesting the gene duplication was an ancient event. The C-terminal portion of the protein is not homologous with G6PD but shows limited homology with proteins of unknown function found throughout evolution and encoded next to G6PD in various micro-organisms. Intriguingly this C-terminal portion has some homology with the N-terminal sequence of Plasmodium falciparum G6PD.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

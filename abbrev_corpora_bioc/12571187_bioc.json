@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12571187",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12571187/",
+    "dataset": "ALICE",
+    "journal": "Human reproduction (Oxford, England)",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12571187",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Quadruplet pregnancy following transfer of two embryos: Case report.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 69,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Following a long period of secondary unexplained infertility, a couple had assisted conception treatment with IVF and transfer of two embryos 2 days later. The woman conceived and was found to have a quadruplet pregnancy. Following spontaneous labour onset at 34 weeks gestation, she was delivered by immediate Caesarean section. All four babies (three boys, one girl) were eventually discharged home with the mother. All the boys were found to be of differing zygosity. The quadruplet pregnancy was attributed to natural conception following intercourse and fertilization of oocytes not collected at the time of IVF. The wisdom of intercourse during a cycle of IVF is discussed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

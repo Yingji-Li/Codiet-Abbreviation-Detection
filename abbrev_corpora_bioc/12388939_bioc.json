@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12388939",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12388939/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12388939",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Adolescence and sickle cell disease]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 38,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Sickle cell disease adds relevant problems to the physical, emotional and social changes that normally occur during adolescence. Specific physical characteristics and complications of the disease can hinder the social and emotional adjustment of the affected teenagers. The cooperation between the physician and the parents is essential in order to assist the teenager to the difficulties of this critical phase of adolescence. Recommendations are best offered in the form of education of the adolescent about the disease, education of the family and the school about the needs of the adolescent, and the preparation of the adolescent for the transition to the adult life and adult medical care.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

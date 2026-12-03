@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8711458",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8711458/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8711458",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Trends in alcohol consumption in Switzerland from 1975-1992]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 62,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Based on four representative surveys independently conducted at 6-year intervals, the study presented here delineates the development of alcohol consumption in the general population of Switzerland between 1975 and 1992. A description of changes in the frequency and quantity of alcohol consumption by sex is presented, as well as specific changes by beverage type. Even though Switzerland remains one of the high consumption countries, a marked decline can be observed. Compared to 1975 when 28% of respondents reported daily alcohol consumption, this figure dropped to 20% in 1992. Although 10% consumed more than 60 grams of pure alcohol in the 1975 sample, this proportion fell to only 3% in 1992. This downward trend, which is also reflected in secondary statistics such as sales and mortality figures, can be mainly attributed to male consumers. In contrast to international trends, which in general demonstrate converging drinking patterns, reduced consumption in Switzerland, a wine-producing country, is mainly due to a decline in beer consumption and not in wine consumption.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

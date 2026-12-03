@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2697956",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2697956/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2697956",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[The importance of ultrasonic study of the right heart ventricle and pulmonary artery in the diagnosis of hypertension of the lesser circulation]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 146,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The data obtained during ultrasonic examination of the right heart ventricle and pulmonary artery are compared to the data of venous catheterization of the heart in 30 patients with chronic pulmonary diseases. Significant direct relationship was established between the correlations of the right and left ventricle volumes, the end diastolic and systolic volumes of the right ventricle, the cross section area of the right main pulmonary artery as was an inverse relationship between the ejection fraction and systolic effective pressure in the right ventricle. In bronchopulmonary diseases, two-dimensional echocardiography is an informative enough method not only in the assessment of hypertrophy, dilatation and failure of the right heart ventricle but also in indirect diagnosis of pulmonary circulation hypertension.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

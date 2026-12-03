@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3199170",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3199170/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3199170",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "International criteria for diagnosis, staging, and response to treatment in patients with neuroblastoma.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 105,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Neuroblastoma is one of the most common tumors in childhood. However, it often has been difficult to compare clinical and laboratory studies of this disease due to a lack of uniform criteria for diagnosis, staging, and response. An international group of conferees addressed each of these issues and reached a consensus. Specific criteria for making a diagnosis of neuroblastoma are defined. A new neuroblastoma staging system is proposed that takes into account the most important elements of current but incompatible systems. Finally, criteria for response to treatment are standardized. The criteria proposed herein represent an international consensus of essentially every major pediatric oncology group or organization in the United States, Europe, and Japan. The staging system should be referred to as the International Neuroblastoma Staging System, and the response criteria as the International Neuroblastoma Response Criteria. Implementation of these criteria will greatly facilitate the comparison of clinical and laboratory studies by different groups and countries. Furthermore, these criteria should serve as a foundation on which future modifications or improvements can be based.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

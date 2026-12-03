@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "18037898",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/18037898/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "18037898",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Engulfment of apoptotic cells: signals for a good meal.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 56,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The clearance of apoptotic cells by phagocytes is an integral component of normal life, and defects in this process can have significant implications for self tolerance and autoimmunity. Recent studies have provided new insights into the engulfment process, including how phagocytes seek apoptotic cells, how they recognize and ingest these targets and how they maintain cellular homeostasis after the 'meal'. Several new factors that regulate engulfment have been identified, whereas the roles of some of the older players require revision. This Review focuses on these recent developments and attempts to highlight some of the important questions in this field.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

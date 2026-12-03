@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12555875",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12555875/",
+    "dataset": "ALICE",
+    "journal": "Clinical oncology (Royal College of Radiologists (Great Britain))",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12555875",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Outpatient intensive chemotherapy for small cell lung cancer: five years experience of modified 'ICE' ifosfamide carboplatin and etoposide.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 140,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "INTRODUCTION: Small Cell Lung Cancer (SCLC) is increasingly being treated in the district general hospital setting. The search for an active regimen which can be given with the least toxicity and best outcomes led us to use a modified ICE (Ifosfamide, Carboplatin and Etoposide) regimen and modify it further by using oral mesna instead of intravenous mesna. METHOD: All patients selected to receive the modified ICE regime over a 5-year period were included in our study. All patients were assessed for performance status and prognostic factors. Only those with WHO performance status 0-1 and Manchester prognostic score 0-3 were considered for ICE chemotherapy. All patients were followed up for 1 year after recruitment was completed. RESULTS: Median survival for all 32 patients was 18.4 months (CI 12.2-24.6) and for the 28 patients with limited disease the median survival was 19.9 months (CI 8.2-31.6). Toxicity levels were low with no neutropenic deaths. One patient died three days after treatment was started due to disease progression. A total of 6 patients remained alive one year after recruitment was completed. Five out of the 6 were followed up for at least 2 years. CONCLUSION: Using this out-patient modified ICE regime we have achieved a median survival comparable to other active chemotherapy regimes for SCLC with no significant increase in toxicity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

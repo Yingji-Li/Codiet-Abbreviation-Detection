@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12561228",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12561228/",
+    "dataset": "ALICE",
+    "journal": "Yi chuan xue bao = Acta genetica Sinica",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12561228",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Genetic analysis of blast resistance in japonica rice landrace heikezijing from Taihu region].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 96,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Japonica rice landrace Heikezijing (HKZJ) from Taihu region is highly resistant to several Chinese and Japanese differential strains of Magnaporthe grisea. The F1, F2 and RIL populations from the cross between the resistant variety Heikezijing and the susceptible variety Lijiangxintuanheigu (LJXTHG) were inoculated by spray with two strains of Ken 54-04 and Hoku 1 in seedling stages. Based on the R:S ratios of segregation in F1, F2 and RIL populations it was showed that there were two independent dominant genes in Heikezijing in responsible for resistance to strain Ken 54-04 and one dominant R gene to strain Hoku 1 which is the same to one of the two genes resistant to Ken 54-04. The allelic test indicated that the gene with resistance to both Hoku 1 and Ken 54-04 is non-allelic to loci of Pi-k, Pi-z, Pi-ta, Pi-b and Pi-t, also neither Pi-i nor Pi-a gene. It is necessary to confirm whether it is an unknown gene.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

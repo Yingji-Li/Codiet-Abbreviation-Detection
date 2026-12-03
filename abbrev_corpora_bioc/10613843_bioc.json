@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10613843",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10613843/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10613843",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification of three novel Ca(2+) channel gamma subunit genes reveals molecular diversification by tandem and chromosome duplication. Gene duplication is believed to be an important evolutionary mechanism for generating functional diversity within genomes. The accumulated products of ancient duplication events can be readily observed among the genes encoding voltage-dependent Ca(2+) ion channels. Ten paralogous genes have been identified that encode isoforms of the alpha(1) subunit, four that encode beta subunits, and three that encode alpha(2)delta subunits. Until recently, only a single gene encoding a muscle-specific isoform of the Ca(2+) channel gamma subunit (CACNG1) was known. Expression of a distantly related gene in the brain was subsequently demonstrated upon isolation of the Cacng2 gene, which is mutated in the mouse neurological mutant stargazer (stg). In this study, we sought to identify additional genes that encoded gamma subunits. Because gene duplication often generates paralogs that remain in close syntenic proximity (tandem duplication) or are copied onto related daughter chromosomes (chromosome or whole-genome duplication), we hypothesized that the known positions of CACNG1 and CACNG2 could be used to predict the likely locations of additional gamma subunit genes. Low-stringency genomic sequence analysis of targeted regions led to the identification of three novel Ca(2+) channel gamma subunit genes, CACNG3, CACNG4, and CACNG5, on chromosomes 16 and 17. These results demonstrate the value of genome evolution models for the identification of distantly related members of gene families.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1778692",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1778692/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1778692",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The work of the National Perinatal Epidemiology Unit. One example of technology assessment in perinatal care.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 110,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This article describes one approach to assessing the effects of perinatal care--that adopted by the National Perinatal Epidemiology Unit in Oxford, England. The unit's research has been based primarily on a combination of simple, descriptive analyses of observational data and statistically robust analyses of evidence derived from randomized controlled trials.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

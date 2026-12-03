@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7817582",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7817582/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7817582",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[A case of Schmidt's syndrome]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 31,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A typical case of Schmidt syndrome is reported. The syndrome comprises signs of primary adrenocortical failure and hypothyroidism. Other endocrine and non-endocrine immunopathies may be present also, such as type I diabetes, gonadal failure, Addison-Biermer anaemia, myasthenia gravis, vitiligo or alopecia areata. The possibility of these concomitant changes should be taken into account in the treatment of Schmidt syndrome. The case in a 52-year-old woman is reported in view of rare occurrence of thr syndrome and its few descriptions in the Polish literature as well as diagnostic difficulties.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12500025",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12500025/",
+    "dataset": "ALICE",
+    "journal": "Journal of cardiovascular pharmacology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12500025",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Renoprotective effects of chronic candesartan treatment in uninephrectomized rat.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 82,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The authors recently observed an age-dependent reduction in the diuretic and natriuretic responses to plasma volume expansion in uninephrectomized control and glucose-intolerant rats. To determine the involvement of angiotensin II AT receptors in this phenomenon, the authors tested the hypothesis that chronic candesartan treatment preserves renal excretory function in the uninephrectomized rat. Control and glucose-intolerant rats underwent right nephrectomy at 4 weeks of age. Two weeks later, the animals in each group were further subdivided and maintained on tap water containing either candesartan cilexetil (10 mg. kg(-1). day(-1) ) or vehicle. Renal excretory responses to acute extracellular fluid volume expansion (5% of body weight over 30 min) were determined in the 9-month-old conscious animal. Candesartan treatment markedly reduced the mean arterial pressure of controls and glucose-intolerant rats. Nonetheless, the baseline rates of fluid and electrolyte excretion, as well as the saline volume-induced diuretic, natriuretic, and kaliuretic responses, were greater in the candesartan-treated rats than in their vehicle-treated counterparts. The augmented baseline rates of fluid and sodium excretion in candesartan-treated rats were caused by a reduction in tubular reabsorption activity and an increase in glomerular filtration rate. However, the candesartan-mediated enhancement in saline volume-induced diuresis and natriuresis was caused by a reduction in tubular reabsorption activity. In addition to improving renal function, candesartan treatment reduced proteinuria in both groups. In conclusion, chronic blockade of the angiotensin II receptors exerts hypotensive and renoprotective effects in the aging uninephrectomized rat.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

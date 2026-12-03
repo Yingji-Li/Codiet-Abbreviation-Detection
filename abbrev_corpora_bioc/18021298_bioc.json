@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "18021298",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/18021298/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "18021298",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Accelerated release of exosome-associated GM1 ganglioside (GM1) by endocytic pathway abnormality: another putative pathway for GM1-induced amyloid fibril formation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 165,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Exosomes are extracellularly released small vesicles that are derived from multivesicular bodies formed via the endocytic pathway. We treated pheochromocytoma PC12 cells with chloroquine, an acidotropic agent, which potently perturbs membrane trafficking from endosomes to lysosomes. Chloroquine treatment increased the level of GM1 ganglioside in cell media only when the cells were exposed to KCl for depolarization, which is known to enhance exosome release from neurons. In the sucrose-density-gradient fractionation of cell media, GM1 ganglioside was exclusively recovered with Alix, a specific marker of exosomes, in the fractions with the density corrresponding to that of exosomes. Notably, amyloid-beta assembly was markedly accelerated when incubated with the exosome fraction prepared from the culture media of PC12 cells treated with chloroquine and KCl. Furthermore, amyloid-beta assembly was significantly suppressed by the co-incubation with an antibody specific to GM1-bound amyloid-beta, an endogenous seed for amyloid formation of Alzheimer's disease. Together with our previous finding that chloroquine treatment induces the accumulation of GM1 ganglioside in early endosomes, results of this study suggest that endocytic pathway abnormality accelerates the release of exosome-associated GM1 ganglioside following its accumulation in early endosomes. Furthermore, this study also suggests that extracellular amyloid fibril formation is induced by not only GM1 gangliosides accumulated on the surface of the cells but also those released in association with exosomes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

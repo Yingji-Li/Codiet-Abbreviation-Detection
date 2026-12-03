@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8085408",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8085408/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8085408",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Intracellular calcium homeostasis. Calmodulin and Ca(2+)-ATPase of the plasma membrane of Trypanosomatids]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 108,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The intracellular Ca2+ concentration in all eukaryotic cells so far studied is 4 orders of magnitude lower than in the extracellular milieu. In trypanosomatids, the intracellular concentration of this cation is around 50 nM, even lower than in higher eukaryotics. This differential concentration is maintained by diverse transport systems at the plasma membrane level and at certain intracellular organelles. In the case of trypanosomatids it have been identified the presence of an electrophoretic uniporter at the internal membrane of the unique giant mitochondrion of these parasites, showing identical kinetics properties to the homologous system of higher eukaryotics. Thus, the low Ca2+ affinity of this system is not compatible with its putative function of maintaining intracellular Ca2+ at the submicromolar level. Contrary to previous reports, we have identified a Ca(2+)-ATPase in the plasma membrane of Leishmania braziliensis, Leishmania mexicana, Trypanosoma cruzi and Trypanosoma brucei. The enzyme possesses a high Ca2+ affinity (Km Ca2+ = 0.5 microM), is Mg(2+)-dependent and activatable by calmodulin purified from these hemoflagellates. The Ca(2+)-ATPase is sensitive to vanadate (Ki = 1 microM), thus typifying it as a \"P\" type ion pump. Vesicles from the plasma membrane of these parasites are able to accumulate Ca2+ against a concentration gradient. The kinetic properties of both transport and ATPase are essentially the same, thus suggesting the same molecular entity. The above results strongly suggest that the Ca(2+)-ATPase is the mechanism responsible for the long-term fine-tuning of intracellular Ca2+ at the submicromolar lever in trypanosomatids.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

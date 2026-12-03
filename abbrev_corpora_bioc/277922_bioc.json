@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "277922",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/277922/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "277922",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Disulfide-linked high molecular weight protein associated with human cataract.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 79,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A major high molecular weight disulfide-linked protein has been isolated from cataractous lenses. It is only present in the water-insoluble protein fractions. This species has not been found in normal lenses of comparable age. Upon reduction of this fraction, polypeptides having molecular weights of approximately 60,000, 43,000, and 20,000 as well as a noncharacterized heterogeneous species are released. Similar sized polypeptides have been found in various noncovalently linked aggregates in both normal and cataractous lenses. Examination of the disulfide-linked protein fraction indicates that approximately 70% of the sulfhydryl groups are in the oxidized state. Although little change in the sizes of the other major polypeptides in the water-insoluble fraction is observed upon reduction, these components were also found to contain an appreciable disulfide content. Such results indicate that the only major lens fraction containing disulfide-linked polypeptide is the high molecular weight species and that the disulfides present in the remaining fractions are either intrachain disulfides or link polypeptides to small peptides.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

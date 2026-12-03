@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12568416",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12568416/",
+    "dataset": "ALICE",
+    "journal": "Journal of bone and mineral research : the official journal of the American Society for Bone and Mineral Research",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12568416",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Identification of a novel tandem duplication in exon 1 of the TNFRSF11A gene in two unrelated patients with familial expansile osteolysis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 139,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Familial expansile osteolysis (FEO) is a rare autosomal dominant disorder characterized by striking focal expansile osteolytic bone lesions and generalized osteopenia, often accompanied by characteristic early hearing loss and dental disease. The TNFRSF11A gene encodes the receptor activator of nuclear factor-kappaB (RANK), which has been demonstrated to be essential in bone remodeling and osteoclast differentiation. Identical insertional mutations in the first exon of RANK have been identified in all published FEO kindreds. The mutation is an 18 base pair tandem duplication in the sequence coding for the signal peptide of RANK, which causes an increase in NF-kappaB signaling. We report the identification and mutational analysis of two unrelated FEO patients. One had no family history of FEO, but presented with bilateral hearing loss at an early age, deterioration of teeth, and severe pain and swelling in the distal tibia before the age of 20. The second patient had a family history of FEO and exhibited an extensive expansile tibial lesion and lesions in one humerus and a phalanx. She also had early hearing loss and dental disease. Mutational analysis of the TNFRSF11A gene in our patients demonstrated an 18 base pair tandem duplication, one base proximal to the duplications previously reported. This novel mutation results in addition of the same six amino acids to the RANK signal peptide that has been observed previously. Further analysis of the exon 1 sequence demonstrated that it has the ability to form a stable secondary structure that may facilitate the generation of tandem duplications.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

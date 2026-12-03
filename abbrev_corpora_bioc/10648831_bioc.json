@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10648831",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10648831/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10648831",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Isolation and characterisation of the human rab18 gene after stimulation of endothelial cells with histamine. Here we report the isolation of a cDNA encoding the complete human rab18 protein from histamine-stimulated endothelial cells using differential display. The amino acid sequence showed 98% homology with the previously isolated mouse rab18 protein, which is implicated in apical/basolateral endocytosis. Northern blot analysis revealed two transcripts (2.5 kb and 1 kb) ubiquitously expressed in all examined organs, as well as in human umbilical vein endothelial and aortic cells. In blood cells rab18 transcripts were hardly detectable. The histamine-induced time-dependent increase of rab18 mRNA expression in human umbilical vein endothelial cells and peripheral blood mononuclear cells indicates for the first time a link between receptor-mediated signal transduction and the regulation of rab gene expression. This finding might also imply a role for rab proteins in inflammation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

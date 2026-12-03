@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8643607",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8643607/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "8643607",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning and characterization of a specific coactivator, ARA70, for the androgen receptor in human prostate cells. The androgen receptor (AR) is a member of the steroid receptor superfamily that plays an important role in male sexual differentiation and prostate cell proliferation. Mutations or abnormal expression of AR in prostate cancer can play a key role in the process that changes prostate cancer from androgen-dependent to an androgen-independent stage. Using a yeast two-hybrid system, we were able to isolate a ligand-dependent AR-associated protein (ARA70), which functions as an activator to enhance AR transcriptional activity 10-fold in the presence of 10(-10) M dihydrotestosterone or 10(-9) M testosterone, but not 10(-6) M hydroxyflutamide in human prostate cancer DU145 cells. Our data further indicated that ARA70 Will only slightly induce the transcriptional activity of other steroid receptors such as estrogen receptor, glucocorticoid receptor, and progesterone receptor in DU145 cells. Together, these data suggest that AR may need a specific coactivator(s) such as ARA70 for optimal androgen activity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

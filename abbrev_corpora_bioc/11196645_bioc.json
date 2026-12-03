@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11196645",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11196645/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "11196645",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification of the platelet ADP receptor targeted by antithrombotic drugs. Platelets have a crucial role in the maintenance of normal haemostasis, and perturbations of this system can lead to pathological thrombus formation and vascular occlusion, resulting in stroke, myocardial infarction and unstable angina. ADP released from damaged vessels and red blood cells induces platelet aggregation through activation of the integrin GPIIb-IIIa and subsequent binding of fibrinogen. ADP is also secreted from platelets on activation, providing positive feedback that potentiates the actions of many platelet activators. ADP mediates platelet aggregation through its action on two G-protein-coupled receptor subtypes. The P2Y1 receptor couples to Gq and mobilizes intracellular calcium ions to mediate platelet shape change and aggregation. The second ADP receptor required for aggregation (variously called P2Y(ADP), P2Y(AC), P2Ycyc or P2T(AC)) is coupled to the inhibition of adenylyl cyclase through Gi. The molecular identity of the Gi-linked receptor is still elusive, even though it is the target of efficacious antithrombotic agents, such as ticlopidine and clopidogrel and AR-C66096 (ref. 9). Here we describe the cloning of this receptor, designated P2Y12, and provide evidence that a patient with a bleeding disorder has a defect in this gene. Cloning of the P2Y12 receptor should facilitate the development of better antiplatelet agents to treat cardiovascular diseases.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

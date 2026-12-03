@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12501553",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12501553/",
+    "dataset": "ALICE",
+    "journal": "The West Indian medical journal",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12501553",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Disseminated donovanosis (granuloma inguinale) with osteomyelitis of both wrists.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 82,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Donovanosis is a sexually transmitted infection which presents with genital ulceration and inguinal lymphadenopathy. Rarely, it presents with extra-genital manifestations. We present a case of disseminated donovanosis with cervical ulceration, massive pelvic lymphadenopathy, osteomyelitis of the wrists and septic arthritis of the knees and right elbow. A 23-year-old gravida two presented with wasting, oedema, ascites, bilateral iliac lymphadenopathy, anaemia and a large ulcer of the cervix uteri. Two months later in the outpatient clinic, she was much improved but still had post-coital bleeding and a hyperaemic cervix, suggestive of persistent infection. The course of antibiotics was therefore repeated. Histopathological examination of a specimen from colposcopic biopsy of the cervix uteri revealed granuloma inguinale. She improved after several courses of antibiotics, blood transfusion, surgical debridement and aspiration of affected joints.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

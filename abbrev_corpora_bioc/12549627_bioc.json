@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12549627",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12549627/",
+    "dataset": "ALICE",
+    "journal": "Oncology research",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12549627",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Antitumor polycyclic acridines. Part 12. Physical and biological properties of 8,13-diethyl-6-methylquino[4,3,2-kl]acridinium iodide: a lead compound in anticancer drug design.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 177,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The biophysical and biological characterization of 8,13-diethyl-6-methylquino[4,3,2-k]lacridinium iodide (6) is reported. The compound binds to DNA, as measured by UV, fluorescence, and circular dichroism studies, and stabilizes the double helix and higher order DNA structures (DNA triplexes and quadruplexes) against thermal denaturation. Unlike many DNA ligands, (6) shows no specificity for binding to specific base pair combinations and does not inhibit topoisomerase I (topo I) or topo II activity. Furthermore, the biological fingerprint elicited by (6) in in vitro evaluations does not compare with clinical agents of the topo II inhibition class. The compound provokes cell cycle arrest in response to DNA damage and the biological sequelae are dependent on the p53 status of the cell line. DNA damage by (6) upregulates p53 and p21(CIP/WAF1) proteins. The unusual structure of (6) and its ease of synthesis in a \"one-pot\" reaction are features that are being exploited in the design and development of a new series of G-quadruplex stabilizing telomerase inhibitors. However, although the second-generation compounds that resulted from (6) present strong telomerase inhibition, (6) in itself presents yet a different mode of action, with a strong preference for triplex DNA, sequences often found in a number of genes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

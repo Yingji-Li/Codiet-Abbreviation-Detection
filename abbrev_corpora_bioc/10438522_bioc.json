@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10438522",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10438522/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10438522",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning and characterization of ADAMTS11, an aggrecanase from the ADAMTS family. Aggrecan is responsible for the mechanical properties of cartilage. One of the earliest changes observed in arthritis is the depletion of cartilage aggrecan due to increased proteolytic cleavage within the interglobular domain. Two major sites of cleavage have been identified in this region at Asn(341)-Phe(342) and Glu(373)-Ala(374). While several matrix metalloproteinases have been shown to cleave at Asn(341)-Phe(342), an as yet unidentified protein termed \" aggrecanase \" is responsible for cleavage at Glu(373)-Ala(374) and is hypothesized to play a pivotal role in cartilage damage. We have identified and cloned a novel disintegrin metalloproteinase with thrombospondin motifs that possesses aggrecanase activity, ADAMTS11 (aggrecanase-2), which has extensive homology to ADAMTS4 (aggrecanase-1) and the inflammation-associated gene ADAMTS1. ADAMTS11 possesses a number of conserved domains that have been shown to play a role in integrin binding, cell-cell interactions, and extracellular matrix binding. We have expressed recombinant human ADAMTS11 in insect cells and shown that it cleaves aggrecan at the Glu(373)-Ala(374) site, with the cleavage pattern and inhibitor profile being indistinguishable from that observed with native aggrecanase. A comparison of the structure and expression patterns of ADAMTS11, ADAMTS4, and ADAMTS1 is also described. Our findings will facilitate the study of the mechanisms of cartilage degradation and provide targets to search for effective inhibitors of cartilage depletion in arthritic disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

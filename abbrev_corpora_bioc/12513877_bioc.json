@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12513877",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12513877/",
+    "dataset": "ALICE",
+    "journal": "Reproductive biomedicine online",
+    "year": "2001"
+  },
+  "documents": [
+    {
+      "id": "12513877",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Ovarian differentiation and human embryo quality. 1. Molecular and morphogenetic homologies between oocytes and embryos in Drosophila, C. elegans, Xenopus and mammals.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 168,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Knowledge on the formation of oocytes and follicles in Drosophila, C. elegans and Xenopus, and the genetic regulation of polarities and embryo growth, has been related to comparable data in mammalian oocytes and embryos. Initially, details of the nature of the regulatory processes in the non-mammals are described, with considerable attention being paid to the role of individual genes and their specific functions. The molecular genetic aspects of these developmental processes are discussed in detail. Attention then turns to mammals, to identify, describe and evaluate their homologies with the lower animals and flies. Several of these homologies are described, including genes regulating primary ovarian failure and various aspects of early embryonic growth. The polarized distribution of genes in mammalian oocytes and embyros is discussed, together with the implications in the form of differentiation in the early embryo. Morphogenetic systems operative during follicle maturation, fertilization and cleavage are described and related to similar processes in lower forms. These events include ooplasmic and pronuclear rotations, the form of ooplasmic inheritance in early blastomeres and the establishment of embryonic axes. Models of early mammalian development are considered.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

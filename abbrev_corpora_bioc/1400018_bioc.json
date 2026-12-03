@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1400018",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1400018/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1400018",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Influences of NREM sleep on the activity of tonic vs. inspiratory phasic muscles in normal men.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 96,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Studies of sleep influences on human pharyngeal and other respiratory muscles suggest that the activity of these muscles may be affected by non-rapid-eye-movement (NREM) sleep in a nonuniform manner. This variable sleep response may relate to the pattern of activation of the muscle (inspiratory phasic vs. tonic) and peripheral events occurring in the airway. Furthermore, the ability of these muscles to respond to respiratory stimuli during NREM sleep may also differ. To systematically investigate the effect of NREM sleep on respiratory muscle activity, we studied two tonic muscles [tensor palatini (TP), masseter (M)] and two inspiratory phasic ones [genioglossus (GG), diaphragm (D)], also measuring the response of these muscles to inspiratory resistive loading (12 cmH2O.l-1.s) during wakefulness and NREM sleep. Seven normal male subjects were studied on a single night with intramuscular electrodes placed in the TP and GG and surface electrodes placed over the D and M. Sleep stage, inspiratory airflow, and moving time average electromyograph (EMG) of the above four muscles were continuously recorded. The EMG of both tonic muscles fell significantly (P less than 0.05) during NREM sleep [TP awake, 4.3 +/- 0.05 (SE) arbitrary units, stage 2, 1.1 +/- 0.2; stage 3/4, 1.0 +/- 0.2. Masseter awake, 4.8 +/- 0.6; stage 2, 3.3 +/- 0.5; stage 3/4, 3.1 +/- 0.5]. On the other hand, the peak phasic EMG of both inspiratory phasic muscles (GG and D) was well maintained. (ABSTRACT TRUNCATED AT 250 WORDS)",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

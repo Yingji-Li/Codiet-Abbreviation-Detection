@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10521462",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10521462/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10521462",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "TNIK, a novel member of the germinal center kinase family that activates the c-Jun N-terminal kinase pathway and regulates the cytoskeleton. Germinal center kinases (GCKs) compose a subgroup of the Ste20 family of kinases. Here we describe the cloning and characterization of a novel GCK family kinase, Traf2- and Nck-interacting kinase (TNIK) that interacts with both Traf2 and Nck. TNIK encodes a polypeptide of 1360 amino acids with eight spliced isoforms. It has 90% amino acid identity to the Nck-interacting kinase in both the N-terminal kinase domain and the C-terminal germinal center kinase homology region. The homology drops to 53% in the intermediate region. TNIK specifically activates the c-Jun N-terminal kinase pathway when transfected into Phoenix-A cells (derivatives of 293 cells), similar to many GCKs. However, in contrast to other GCKs, this activation is mediated solely by the GCK homology region of TNIK. In addition, in Phoenix-A, NIH-3T3, and Hela cells, overexpression of wild type TNIK, but not the kinase mutant form of TNIK, results in the disruption of F-actin structure and the inhibition of cell spreading. Furthermore, TNIK can phosphorylate Gelsolin in vitro. This is the first time that a GCK family kinase is shown to be potentially involved in the regulation of cytoskeleton.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

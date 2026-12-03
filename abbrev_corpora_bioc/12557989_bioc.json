@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12557989",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12557989/",
+    "dataset": "ALICE",
+    "journal": "Health marketing quarterly",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12557989",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Changing drivers' intentions and behaviours using fear-based driver fatigue advertisements.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 92,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This paper examines the effects of fear arousal and perceived efficacy on the acceptance and rejection of road safety advertising messages that are typical in Australia and New Zealand. Our results suggest that the level of fear arousal could be lowered without a significant effect on the message acceptance rates but could result in a lower rate of message rejection. Our results also suggest that the inclusion of explicit coping strategies in the road safety advertisements has a significant positive effect on message acceptance.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12009968",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12009968/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12009968",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Novel method for detecting bovine immunoglobulin G in dried porcine plasma as an indicator of bovine plasma contamination.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 123,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Current U.S. Food and Drug Administration regulations prohibit feeding of protein derived from mammalian tissue, excluding blood and blood products and any product that consists entirely of porcine or equine protein. A novel lateral flow immunoassay device has been developed that can quickly and qualitatively determine the presence of bovine immunoglobulin G (IgG), a major component in blood products, at very low levels (0.01% v/v). The device can be used to test for bovine IgG commingling in spray-dried porcine plasma used in the feed industry. Producers and consumers alike could use this device to verify product content at threshold levels.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

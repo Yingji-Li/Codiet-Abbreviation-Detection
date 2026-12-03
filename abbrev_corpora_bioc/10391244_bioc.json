@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10391244",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10391244/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10391244",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The prolyl isomerase Pin1 restores the function of Alzheimer-associated phosphorylated tau protein. One of the neuropathological hallmarks of Alzheimer's disease is the neurofibrillary tangle, which contains paired helical filaments (PHFs) composed of the microtubule-associated protein tau. Tau is hyperphosphorylated in PHFs, and phosphorylation of tau abolishes its ability to bind microtubules and promote microtubule assembly. Restoring the function of phosphorylated tau might prevent or reverse PHF formation in Alzheimer's disease. Phosphorylation on a serine or threonine that precedes proline (pS/T-P) alters the rate of prolyl isomerization and creates a binding site for the WW domain of the prolyl isomerase Pin1. Pin1 specifically isomerizes pS/T-P bonds and regulates the function of mitotic phosphoproteins. Here we show that Pin1 binds to only one pT-P motif in tau and copurifies with PHFs, resulting in depletion of soluble Pin1 in the brains of Alzheimer's disease patients. Pin1 can restore the ability of phosphorylated tau to bind microtubules and promote microtubule assembly in vitro. As depletion of Pin1 induces mitotic arrest and apoptotic cell death, sequestration of Pin1 into PHFs may contribute to neuronal death. These findings provide a new insight into the pathogenesis of Alzheimer's disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

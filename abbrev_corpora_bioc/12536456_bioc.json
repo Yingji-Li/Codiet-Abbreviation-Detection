@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12536456",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12536456/",
+    "dataset": "ALICE",
+    "journal": "Fa yi xue za zhi",
+    "year": "2000"
+  },
+  "documents": [
+    {
+      "id": "12536456",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Gas chromatography with dual nitrogen-phosphorus detection and flame ionization detection for screening abuse drugs].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 119,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A dual-detection Gas chromatographic method for screening out abuse drugs is described. A single capillary separation column is connected to a nitrogen-phosphorus detection (NPD) and a flame ionization detection (FID) by an Y-connector. The ratio responded by NPD/FID is influenced by operational conditions. But the relative ratio is not influenced when carbetane is used as a reference. The ratio and the relative ratio can be used to screening abuse drugs.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

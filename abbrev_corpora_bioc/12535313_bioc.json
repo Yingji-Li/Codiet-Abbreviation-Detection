@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12535313",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12535313/",
+    "dataset": "ALICE",
+    "journal": "Scandinavian journal of medicine & science in sports",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12535313",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Muscle performance, sex hormones and training in peri-menopausal and post-menopausal women.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 92,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Age-related deterioration in muscle performance is one of the major reasons for decreased functional capacity and disability in older people. In women, impaired muscle performance has already been observed during peri-menopause in concert with rapid and dramatic decrease in ovarian hormone production. This observation suggests that female sex steroids may have an important role among other agents in regulating muscle performance in middle-aged and older women. Previous experimental studies have shown that hormone replacement therapy (HRT) and intensive physical training have positive effects on muscle force and explosive power in healthy post-menopausal women. Hormone replacement therapy in combination with physical training may exert even greater gains in muscle performance than HRT and training alone. Despite the significant mean increase in muscle force and power by HRT and/or training, a considerable variability in the individual responses is observed. The mechanism, by which female sex steroids act on muscle performance, is still unclear. Therefore, more research is needed in order to explore all the pathways, by which these steroids could act on skeletal muscle in peri-menopausal and post-menopausal women.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

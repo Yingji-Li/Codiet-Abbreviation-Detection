@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10551805",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10551805/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10551805",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification of a novel PSD-95/Dlg/ZO-1 (PDZ)-like protein interacting with the C terminus of presenilin-1. Presenilin-1 (PS-1) is the most causative Alzheimer gene product, and its function is not well understood. In an attempt to elucidate the function of PS-1, we screened a human brain cDNA library for PS-1-interacting proteins using the yeast two-hybrid system and isolated a novel protein containing a PSD-95/Dlg/ZO-1 (PDZ)-like domain. This novel PS-1-associated protein (PSAP) shares a significant similarity with a Caenorhabditis elegans protein of unknown function. Northern blot analysis revealed that PSAP is predominantly expressed in the brain. Deletion of the first four C-terminal amino acid residues of PS-1, which contain the PDZ domain-binding motif (Gln-Phe-Tyr-Ile), reduced the binding activity of PS-1 toward PSAP 4-fold. These data suggest that PS-1 may associate with a PDZ-like domain-containing protein in vivo and thus may participate in receptor or channel clustering and intracellular signaling events in the brain.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

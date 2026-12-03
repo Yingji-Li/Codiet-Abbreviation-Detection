@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9258282",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9258282/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9258282",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Plasma total homocysteine concentrations in epileptic patients taking anticonvulsants.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 87,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Plasma total homocysteine (tHcy) and serum folate (FA) concentrations were measured in 130 epileptic patients taking anticonvulsant drugs. A significant inverse correlation was found between FA and tHcy. This was greater in the older group (> or = 15 years) than in the younger group (1 to 14 years). There were four FA-deficient patients (FA concentration < 3 ng/mL regardless of symptoms), including three patients in the older group and one in the younger group. All FA-deficient patients had received long-term treatment (> 7 years) with multiple anticonvulsants. Their tHcy levels were higher than the 90th percentile of those in control subjects. Two patients showed extremely high levels of tHcy (57.9 and 29.1 mumol/L) and subnormal plasma methionine levels. After FA therapy, their tHcy decreased to levels the same as or less than those of control subjects and FA increased to above the normal range. Based on these findings, we conclude that measuring FA and tHcy concentrations may be useful for preventing thrombosis due to hyperhomocysteinemia in epileptic patients taking anticonvulsants, particularly those who receive long-term treatment with multiple agents.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

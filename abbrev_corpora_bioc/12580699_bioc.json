@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12580699",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12580699/",
+    "dataset": "ALICE",
+    "journal": "Archives of neurology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12580699",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Hashimoto encephalopathy: syndrome or myth?",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 44,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: Hashimoto encephalopathy has been described as a syndrome of encephalopathy and high serum antithyroid antibody concentrations that is responsive to glucocorticoid therapy, but these could be chance associations. OBJECTIVE: To study a patient with Hashimoto encephalopathy and to review the literature to determine whether Hashimoto encephalopathy is an identifiable syndrome. DATA SOURCES AND EXTRACTION: We searched the MEDLINE database to June 2002 for \"Hashimoto\" or \"autoimmune thyroiditis\" and \"encephalopathy\" and examined all identified articles and articles referenced therein, including all languages. We included all patients with noninfectious encephalopathy (clouding of consciousness and impaired cognitive function) and high serum antithyroid antibody concentrations. We excluded patients if they did not meet these inclusion criteria or if their symptoms could be explained by another neurologic disorder. We recorded clinical features and the results of imaging, electroencephalographic, thyroid function, and cerebrospinal fluid studies. DATA SYNTHESIS: We identified 85 patients (69 women and 16 men; mean age, 44 years) with encephalopathy and high serum antithyroid antibody concentrations. Among these patients, 23 (27%) had strokelike signs, 56 (66%) had seizures, 32 (38%) had psychosis, 66 (78%) had a high cerebrospinal fluid protein concentration, and 80 (98%) of 82 had abnormal electroencephalographic findings. Thyroid function varied from overt hypothyroidism to overt hyperthyroidism; the most common abnormality was subclinical hypothyroidism (30 patients [35%]). Among patients treated with glucocorticoids, 66 (96%) improved. CONCLUSIONS: The combination of encephalopathy, high serum antithyroid antibody concentrations, and responsiveness to glucocorticoid therapy seems unlikely to be due to chance. However, there is no evidence of a pathogenic role for the antibodies, which are probably markers of some other autoimmune disorder affecting the brain.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10799510",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10799510/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10799510",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The lymphotoxin-beta receptor is necessary and sufficient for LIGHT-mediated apoptosis of tumor cells. LIGHT is a tumor necrosis factor (TNF) ligand superfamily member, which binds two known cellular receptors, lymphotoxin-beta receptor (LTbetaR) and the herpesvirus entry mediator (HveA). LIGHT is a homotrimer that activates proapoptotic and integrin-inducing pathways. Receptor binding residues via LIGHT were identified by introducing point mutations in the A' --> A \" and D --> E loops of LIGHT, which altered binding to LTbetaR and HveA. One mutant of LIGHT exhibits selective binding to HveA and is inactive triggering cell death in HT29.14s cells or induction of ICAM-1 in fibroblasts. Studies with HveA- or LTbetaR-specific antibodies further indicated that HveA does not contribute, either cooperatively or by direct signaling, to the death pathway activated by LIGHT. LTbetaR, not HveA, recruits TNF receptor-associated factor-3 (TRAF3), and LIGHT-induced death is blocked by a dominant negative TRAF3 mutant. Together, these results indicate that TRAF3 recruitment propagates death signals initiated by LIGHT-LTbetaR interaction and implicates a distinct biological role for LIGHT-HveA system.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

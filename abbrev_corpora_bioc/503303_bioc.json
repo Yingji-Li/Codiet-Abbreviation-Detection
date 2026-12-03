@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "503303",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/503303/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "503303",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Interhemispheric and sex differences in the visual evoked response recovery cycle.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 83,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The recovery cycle of the flash-evoked response was studied in 6 female and 6 male right-handed subjects of comparable age. The aim of the study was to evidence possible interhemispheric differences between occipital leads. Two flashes, presented at graded time intervals between 20 and 150 msec, allowed the computation of an amplitude ratio between the second and the first evoked response, considering the III--IV peak-to-peak amplitude. A faster recovery was found for the left hemisphere, with more pronounced interhemispheric differences in male than in female subjects. Women showed a more reduced amplitude recovery than men and a somewhat different time-course of the recovery function. Women also showed less waveshape similarity between evoked responses elicited by the second of a pair of flashes in the right and left hemisphere. These findings are discussed in terms of differences in speed of information processing by both cerebral hemispheres. It is suggested that recovery cycle studies may contribute to brain laterality research and be of particular relevance to psychiatric studies involving assumptions about differential hemispheric excitability.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

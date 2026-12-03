@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12547806",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12547806/",
+    "dataset": "ALICE",
+    "journal": "Biophysical journal",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12547806",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Role of side-chain conformational entropy in transmembrane helix dimerization of glycophorin A.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 96,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Dimerization of the transmembrane domain of glycophorin A is mediated by a seven residue motif LIxxGVxxGVxxT through a combination of van der Waals and hydrogen bonding interactions. One of the unusual features of the motif is the large number of beta-branched amino acids that may limit the entropic cost of dimerization by restricting side-chain motion in the monomeric transmembrane helix. Deuterium NMR spectroscopy is used to characterize the dynamics of fully deuterated Val80 and Val84, two essential amino acids of the dimerization motif. Deuterium spectra of the glycophorin A transmembrane dimer were obtained using synthetic peptides corresponding to the transmembrane sequence containing either perdeuterated Val80 or Val84. These data were compared with spectra of monomeric glycophorin A peptides deuterated at Val84. In all cases, the deuterium line shapes are characterized by fast methyl group rotation with virtually no motion about the C(alpha)-C(beta) bond. This is consistent with restriction of the side chain in both the monomer and dimer due to intrahelical packing interactions involving the beta-methyl groups, and indicates that there is no energy cost associated with dimerization due to loss of conformational entropy. In contrast, deuterium NMR spectra of Met81 and Val82, in the lipid interface, reflected greater motional averaging and fast exchange between different side-chain conformers.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

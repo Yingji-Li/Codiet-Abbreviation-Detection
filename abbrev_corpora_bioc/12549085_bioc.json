@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12549085",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12549085/",
+    "dataset": "ALICE",
+    "journal": "Wei sheng wu xue bao = Acta microbiologica Sinica",
+    "year": "2001"
+  },
+  "documents": [
+    {
+      "id": "12549085",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Cloning and expression of VHB gene in D-arabitol producing yeast].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 68,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Recombinant plasmid pVgb-EX2 containing Vitreoscilla hemoglobin gene vgb and formaldehyde resistant gene SFA1 was constructed and transformed into D-arabitol producing yeast strain Saccharomyces sp. X-62. The fact that the amount of VHb in transformant cells was considerably higher than that in control cells indicated that gene vgb was expressed in transformant cells. D-arabitol productivity and yield of fermentation by transformants were improved. The most improvement of D-arabitol productivity in repeat experiments reached 27.3%. It appeared that the fermentation productivity of D-arabitol was relative to the amount of VHb in cells under experimental conditions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

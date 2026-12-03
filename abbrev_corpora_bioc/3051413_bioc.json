@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3051413",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3051413/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3051413",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Postoperative jaundice.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 24,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Jaundice in the postoperative patient is a common complication of surgery that may be a confusing and potentially serious problem. The surgical patient is subjected to a variety of stresses, such as hypotension, infection, drugs, and anesthetic agents, many of which are potentially hepatotoxic. Management of the patient with postoperative jaundice can be difficult because the precise cause of the hepatic insult is frequently indeterminate. It is important for the clinician to recognize the patterns of liver injury that may occur in the postoperative period in order to initiate appropriate management.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

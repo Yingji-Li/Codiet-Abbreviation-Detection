@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8579579",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8579579/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "8579579",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning, chromosomal localization, and tissue expression of autotaxin from human teratocarcinoma cells. Autotaxin, a potent human tumor cell motility-stimulating exophosphodiesterase, was isolated and cloned from the human teratocarcinoma cell line NTera2D1. The deduced amino acid sequence for the teratocarcinoma autotaxin has 94% identity to the melanoma-derived protein, 90% identity to rat brain phosphodiesterase I/nucleotide pyrophosphatase (PD-I alpha), and 44% identity to the plasma cell membrane marker PC-I. Utilizing polymerase chain reaction screening of the CEPH YAC library, we localized the autotaxin gene to human chromosome 8q23-24. Northern blot analysis of relative mRNA from multiple human tissues revealed that autotaxin mRNA steady state expression is most abundant in brain, placenta, ovary, and small intestine.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

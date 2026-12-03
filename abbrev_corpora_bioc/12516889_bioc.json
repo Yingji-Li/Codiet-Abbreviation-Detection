@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12516889",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12516889/",
+    "dataset": "ALICE",
+    "journal": "Best practice & research. Clinical anaesthesiology",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12516889",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Cellular mechanisms of opioid tolerance and the clinical approach to the opioid tolerant patient in the post-operative period.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 127,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The high prevalence of opioid use for recreational purposes in the USA and the European Union, as well as the use of opioids for the treatment of chronic non-malignant pain, has resulted in an increase in the number of patients with opioid tolerance who undergo surgery and require post-operative pain management. The approach to post-operative pain control in these patients is significantly different to the strategies used in opioid naive patients. Fortunately, better understanding of the cellular mechanisms of opioid tolerance in animals has resulted in the transfer of concepts from the 'bench' to the clinical arena. This chapter describes the new developments in opioid tolerance and how this knowledge can be applied to clinical practice.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

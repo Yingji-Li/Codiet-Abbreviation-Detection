@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6495519",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6495519/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6495519",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Roentgenomorphological changes in gastric and duodenal stumps after pylorus-sparing operations]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 97,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Rentgenological examinations of 114 patients subjected to pylorus-preserving resections of 3 types for ulcer disease and benign tumors of the stomach have revealed characteristic alterations of the stump of the stomach, gastro-gastroanastomosis, duodenal bulb in different variants of operations.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

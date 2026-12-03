@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12529832",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12529832/",
+    "dataset": "ALICE",
+    "journal": "Fortschritte der Neurologie-Psychiatrie",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12529832",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[The HPA-axis as a possible link between depression, diabetes mellitus and cognitive dysfunction].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 99,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Patients suffering from diabetes mellitus and depressive patients show a hyperactivity of the hypothalamic-pituitary-adrenocortical axis (HPA-axis) with hypercortisolemia. Hypercortisolemia is associated with cognitive dysfunction. These neuroendocrinological disturbances can cause an insulin resistance syndrome which complicates the regulation of blood glucose. Cognitive and depressive disorders in patients with diabetes mellitus might be associated with a hyperactivity of the HPA-axis. By normalising the HPA-axis both disorders could be improved. In addition, one can expect that antidepressive treatment with normalization of the HPA-axis could improve the metabolic situation and cognitive dysfunction. There is need for further research to study the associations between depression, diabetes mellitus and cognitive dysfunction.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

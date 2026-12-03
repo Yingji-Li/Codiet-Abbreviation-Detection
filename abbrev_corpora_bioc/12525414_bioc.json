@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12525414",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12525414/",
+    "dataset": "ALICE",
+    "journal": "Academic medicine : journal of the Association of American Medical Colleges",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12525414",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Didactic teaching conferences for IM residents: who attends, and is attendance related to medical certifying examination scores?",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 129,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "PURPOSE: Didactic teaching conferences are a cornerstone of residents' training in internal medicine, yet these programs have received little formal evaluation. This study determines the factors associated with residents' attendance at didactic teaching conferences and the relationship of attendance to residents' scores on medical certification examinations. METHOD: The attendance of 81 residents was recorded at 199 conferences at one university hospital's internal medicine residency program during the 1996-97 academic year. Characteristics of the conferences were recorded, including the date, whether lunch was provided, the daily census on the medicine general wards, daily ambient temperature, and conference type. Residents' scores on the United States Medical Licensing Examination (USMLE) Step 2 and American Board of Internal Medicine (ABIM) certification examination were collected. RESULTS: Residents' attendance at conferences was 34% overall or 54% excluding excused absences. Adjusting for the conferences' and residents' characteristics, attendance declined by one third as the year progressed. Providing lunch at noon conferences enhanced residents' attendance (odds ratio [OR] 1.26 overall and OR 1.64 for residents on inpatient rotations). Higher attendance was not associated with improvement in standardized medical knowledge test scores. CONCLUSIONS: Absenteeism and waning attendance through the year have important implications for structuring didactic internal medicine teaching. Providing lunch improves attendance, but this incentive should be weighed against the potential burdens of the pharmaceutical industry's funding of these lunches. The lack of relationship between attendance and residents' adjusted board scores calls for a better understanding of the value of this high-intensity medical education intervention.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

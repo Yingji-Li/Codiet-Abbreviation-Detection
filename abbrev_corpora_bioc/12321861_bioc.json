@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12321861",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12321861/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12321861",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Training involves many factors.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 32,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The effectiveness of training to improve provider practices depends upon factors such as who is trained and where, what providers are learning and how the information is taught, whether training is reinforced, and how training results are measured. Training should begin with a thorough understanding of providers' abilities, needs, and the settings in which they work. It is also important to consider during the early planning phase how skills acquired during training can be sustained. Needs assessments can identify obstacles to successful training. Existing provider knowledge and skills must also be assessed. Whom and where to train, the training process, the training of clinical procedures, evaluating training, and maintaining skills are discussed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

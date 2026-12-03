@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9862446",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9862446/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "9862446",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification of a retinoic acid responsive aldoketoreductase expressed in HL60 leukaemic cells. Neutrophil and monocyte differentiation can be induced in HL60 leukaemia cells by all-trans-retinoic acid (ATRA) and 1alpha,25-dihydroxyvitamin D3 (D3), respectively, whose differentiating effects can be enhanced by exposure to 'anti-inflammatory agents' and steroids. We have provided evidence that this potentiation is via inhibition of the activity of an enzyme of the aldoketoreductase (AKR) family, but had failed to identify expression of known AKRs in HL60 cells. In this study, we have identified a previously unclassified aldoketoreductase family member (termed HAKR e) that is expressed in HL60 cells. HAKR e is dramatically and transiently up-regulated in HL60 cells within 24 h of exposure to ATRA, further supporting the proposition that a member(s) of this family of enzymes play(s) a role in controlling cell growth and/or differentiation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

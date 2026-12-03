@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11899659",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11899659/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11899659",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Retention of a memory trace of learning induced by a new and extinctive stimulus in C57BL/6J and BALB/c mice]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 111,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Influence of preliminary habituation to the experimental box on passive avoidance learning was studied in mice of C57BL/6J and BALB/c strains. The 20-fold preexposure of mice to the environmental stimulus inhibited the acquisition and consequent retention of a memory trace in BALB/c mice and did not affect the acquisition in C57BL/6J mice. Subsequent retention in this strain was facilitated. The interstrain differences are discussed with respect to detected genetically determined types of behavior and exstinctive inhibition at the habituation stage.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

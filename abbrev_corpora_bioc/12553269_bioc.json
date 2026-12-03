@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12553269",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12553269/",
+    "dataset": "ALICE",
+    "journal": "Sheng wu yi xue gong cheng xue za zhi = Journal of biomedical engineering = Shengwu yixue gongchengxue zazhi",
+    "year": "1999"
+  },
+  "documents": [
+    {
+      "id": "12553269",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Three-dimensional finite element study on periodontal membrane of central maxillary incisor under physiological load].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 120,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This paper presents the development of a three-dimensional finite element model of central maxillary incisor. Stress distribution of the periodontal membrane was obtained by calculation under physiological load exerted to the natural tooth and tooth restored with post respectively. And it was compared with the stress distribution of the implate (contact with bone and without periodontal membrane). The result indicated that, under physiological load, when the natural tooth was compared with tooth restored with post, there were no apparent diferences in stress distribution of periodontal membrane and in stress values on inner surface and outer surface of periodontal membrane. It suggests that periodontal membrane has apparent cushioning action against stress.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

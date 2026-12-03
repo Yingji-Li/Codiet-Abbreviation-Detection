@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9792917",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9792917/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "9792917",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification of a principal mRNA species for human 3alpha-hydroxysteroid dehydrogenase isoform (AKR1C3) that exhibits high prostaglandin D2 11-ketoreductase activity. Human 3alpha-hydroxysteroid dehydrogenase exists in four isoforms, which belong to the aldo-keto reductase (AKR) superfamily and are named AKR1C1-AKR1C4. The properties of AKR1C3 have not been fully characterized compared to the other isoforms. In addition, a cDNA that shows more than 99% homology with AKR1C3 cDNA has been cloned from human myeloblasts. We have here expressed and purified a recombinant enzyme (designated as DBDH) from this cDNA. DBDH oxidized xenobiotic alicyclic alcohols and 3alpha- or 17beta-hydroxy-5beta-androstanes, and catalyzed the reversible conversion between prostaglandin D2 and 9alpha,11beta-prostaglandin F2 more efficiently than that of 3alpha- or 17beta-hydroxysteroids:the respective Km values were 0.6 and 6.8 microM, and kcat/Km values were about 1,000 min-1.mM-1. Anti-inflammatory drugs highly inhibited the enzyme. The recombinant AKR1C3 prepared by site-directed mutagenesis of DBDH also showed the same properties as the wild-type DBDH. Analyses of expression of mRNAs for DBDH and AKR1C3 by reverse transcription-PCR indicated that only one mRNA species for DBDH is expressed in 33 human specimens of liver, kidney, lung, brain, heart, spleen, adrenal gland, small intestine, placenta, prostate, and testis. These results suggest that AKR1C3 acts as prostaglandin D2 11-ketoreductase, and that its principal gene in the human has a coding region represented by DBDH cDNA.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

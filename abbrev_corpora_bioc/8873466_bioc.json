@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8873466",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8873466/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8873466",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Population structure of the yellow-footed rock-wallaby Petrogale xanthopus (Gray, 1854) inferred from mtDNA sequences and microsatellite loci.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 143,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The yellow-footed rock-wallaby Petrogale xanthopus is considered to be potentially vulnerable to extinction. This wallaby inhabits naturally disjunct rocky outcrops which could restrict dispersal between populations, but the extent to which that occurs is unknown. Genetic differences between populations were assessed using mitochondrial DNA (control region) sequencing and analysis of variation at four microsatellite loci among three geographically close sites in south-west Queensland (P. x. celeris) and, for mtDNA only, samples from South Australia (P. x. xanthopus) as well. Populations from South Australia and Queensland had phylogenetically distinct mtDNA, supporting the present classification of these two groups as evolutionarily distinct entities. Within Queensland, populations separated by 70 km of unsuitable habitat differed significantly for mtDNA and at microsatellite loci. Populations separated by 10 km of apparently suitable habitat had statistically homogeneous mtDNA, but a significant difference in allele frequency at one microsatellite locus. Tests for Hardy-Weinberg equilibrium and microgeographical variation at microsatellite loci did not detect any substructuring between two wallaby aggregations within a colony encircling a single rock outcrop. Although the present study was limited by small sample sizes at two of the three Queensland locations examined, the genetic results suggest that dispersal between colonies is limited, consistent with an ecological study of dispersal at one of the sites. Considering both the genetic and ecological data, we suggest that management of yellow-footed rock-wallabies should treat each colony as an independent unit and that conservation of the Queensland and South Australian populations as separate entities is warranted.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

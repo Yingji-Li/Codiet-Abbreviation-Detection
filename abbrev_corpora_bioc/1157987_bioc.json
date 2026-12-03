@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1157987",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1157987/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1157987",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Puzzles and further explorations in the interrelationships of successive births with husband's income, spouses' education and race.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 132,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "When fertility is examined in the detail of individual parity progressions and birth-order transitions, important interactions between the effects of income and education are seen. Among the findings are: the negative effect of education on fertility is stronger at all parities for less educated compared to more highly educated women. Additional income has a more positive effect for more highly educated than for less educated women. For women with 0-8 years of education the effect of more income is positive when the family has no children but negative thereafter, but for college-educated women the effect of more income is positive. And additional income has a less positive (more negative) effect on fertility among nonwhites than among whites.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

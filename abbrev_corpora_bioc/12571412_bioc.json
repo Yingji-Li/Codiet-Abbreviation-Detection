@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12571412",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12571412/",
+    "dataset": "ALICE",
+    "journal": "Pharmacology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12571412",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Possible involvement of prostaglandins F(2alpha) and D(2) in acetylcholine-induced positive inotropy in isolated mouse left atria.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 131,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The inotropic action of prostaglandins PGF(2alpha), PGD(2) and PGE(2) on isolated mouse left atria was characterized and compared with the positive inotropic action of acetylcholine, which has previously been shown to be mediated by prostaglandins released from the endocardial endothelium. PGF(2alpha), PGD(2) and PGE(2) produced positive inotropic responses; the time course of the change in contractile force induced by PGF(2alpha) and PGD(2) was about the same as that by acetylcholine, while that by PGE(2) was slower. Fluprostenol and sulprostone, FP and EP receptor agonists, respectively, had positive inotropic effects while BW-245C, a DP receptor agonist, had no effect. AH-6809, a DP receptor antagonist, had no inhibitory effect on the positive inotropic response to PGD(2). Dimethylamiloride, an inhibitor of Na(+)/H(+) exchange, inhibited the positive inotropic response to PGF(2alpha), PGD(2) and acetylcholine, but not PGE(2). Fluorometric pH measurement with carboxy-SNARF-1-loaded atrial myocytes revealed no change in intracellular pH on application of PGF(2alpha). PGF(2alpha) and PGD(2) significantly prolonged the duration of the atrial action potential while PGE(2) had no significant effect. These findings suggest that prostaglandins induce positive inotropic response in mouse atria through FP and EP receptor stimulation and that the former mechanism mediates in part the positive inotropic response to acetylcholine.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

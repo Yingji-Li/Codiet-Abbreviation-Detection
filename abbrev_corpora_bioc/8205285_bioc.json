@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8205285",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8205285/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8205285",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Science, ethics guidelines, and advocacy in epidemiology.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 58,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This article examines current ethics guidelines for recommendations on advocacy as an acceptable activity for epidemiologists. Three sets of guidelines, those produced by the Industrial Epidemiology Forum (IEF), the International Epidemiological Association (IEA), and the Council of International Organizations of Medical Sciences (CIOMS), appear to endorse the role of advocate, although there are differences in their recommendations. The IEF guidelines hint that advocacy is appropriate, the IEA guidelines recommend separating the roles of scientist and advocate, and the CIOMS guidelines recommend advocacy dependent on the quality of epidemiologic research and on causal interpretations of the data. Advocacy in the form of public health recommendations can be justified in terms of the principle of beneficence found in the guidelines, but is a central obligation only if the aims of the profession are enlarged to include not only the study of disease but also a commitment to disease prevention. An important issue in women's health--alcohol and breast cancer--provides an illustrative example.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

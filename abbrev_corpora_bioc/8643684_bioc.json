@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8643684",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8643684/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "8643684",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Intergenic splicing of MDS1 and EVI1 occurs in normal tissues as well as in myeloid leukemia and produces a new member of the PR domain family. The EVI1 gene, located at chromosome band 3q26, is overexpressed in some myeloid leukemia patients with breakpoints either 5' of the gene in the t(3;3)(q21;q26) or 3' of the gene in the inv(3)(q21q26). EVI1 is also expressed as part of a fusion transcript with the transcription factor AML1 in the t(3;21)(q26;q22), associated with myeloid leukemia. In cells with t(3;21), additional fusion transcripts are AML1-MDS1 and AML1-MDS1-EVI1. MDS1 is located at 3q26 170-400 kb upstream (telomeric) of EVI1 in the chromosomal region in which some of the breakpoints 5' of EVI1 have been mapped. MDS1 has been identified as a single gene as well as a previously unreported exon(s) of EVI1 We have analyzed the relationship between MDS1 and EVI1 to determine whether they are two separate genes. In this report, we present evidence indicating that MDS1 exists in normal tissues both as a unique transcript and as a normal fusion transcript with EVI1, with an additional 188 codons at the 5' end of the previously reported EVI1 open reading frame. This additional region has about 40% homology at the amino acid level with the PR domain of the retinoblastoma-interacting zinc-finger protein RIZ. These results are important in view of the fact that EVI1 and MDS1 are involved in leukemia associated with chromosomal translocation breakpoints in the region between these genes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

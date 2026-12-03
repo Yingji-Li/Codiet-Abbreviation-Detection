@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2607440",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2607440/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2607440",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Responses of electroreceptors in the snout of the echidna.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 59,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "1. This is a report of experiments which provide evidence in support of the existence of an electric sense in the echidna, or spiny anteater Tachyglossus aculeatus. It is the first known example of electroreception in a terrestrial animal. 2. In each of four animals anaesthetized with alpha-chloralose, afferent responses were recorded in dissected filaments of the infraorbital branch of the trigeminal nerve which supplies skin of the upper jaw. Recordings were obtained from a total of forty-seven units identified as electroreceptors, by their responses to weak voltage pulses using focal stimulation of the moist skin surface. 3. In the absence of a stimulus, some receptors had an irregular resting discharge; others were silent. The receptive field for each receptor consisted of a discrete spot. Receptive fields were restricted to the tip of the snout. Cathodal stimulation over the receptive spot was excitatory for the duration of an applied voltage pulse. Reversal of stimulus polarity silenced any on-going activity and was followed by a post-anodal rebound excitation. 4. Receptor threshold was best measured not in air but with the snout immersed in tap water. An electric field was applied between a pair of large plate electrodes on either side of the snout. Threshold for thirty receptors lay in the range 1.8-73 mV cm-1. Measurements of response latency and of conduction path length gave estimates of axonal conduction velocities for the afferent fibres of 10-18 m Receptors responded to sinusoidally changing voltage gradients over the range 0.5-200 Hz with a maximum sensitivity at 20 Hz. 5. In one experiment a receptor site was marked with fine pins. Serial sections of the piece of underlying skin revealed a large mucus-secreting gland at the marked spot. Similar glands in skin of the platypus have previously been shown to be the sites of electroreceptors. 6. In a behavioural experiment an echidna was trained to choose between two identical tap water-filled troughs, one of which had a weak electric field across it. The animal learned to detect field strengths down to 1.8 mV cm-1 which corresponded to threshold for the most sensitive receptor measured in a subsequent electro-physiological experiment. It is concluded that the echidna, like the other Australian representative of the monotremes, the platypus, has an electric sense. It remains to be determined what kinds of sources of electric fields the animal encounters in its normal habitat.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

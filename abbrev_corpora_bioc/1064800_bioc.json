@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1064800",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1064800/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1064800",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Physiotherapy and the frozen shoulder: a comparative trial of ice and ultrasonic therapy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 90,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In a prospective study ice and ultrasonic applications have been compared in a series of patients with the frozen shoulder syndrome. No significant advantage of one treatment over the other could be demonstrated. It would appear that both of these physiotherapy methods can shorten the painful stage of the condition and, in conjunction with specific exercises, hasten recovery of the range of shoulder movement.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

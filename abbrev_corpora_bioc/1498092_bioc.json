@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1498092",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1498092/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1498092",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Effects of several growth factors on cultured neurofibroma cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 66,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Neurofibromatosis type 1 (NF1) is a common autosomal dominant disorder characterized by abnormalities affecting multiple tissues derived from the neural crest. The peripheral neurofibromas are numerous and sometimes reach several hundred in number. In this study, the possible involvement of several growth factors in neurofibroma growth was investigated in vitro. When explants of neurofibroma tissue were cultured, macrophage-like cells with pseudopodia migrated out first, and later took on a slender fusiform shape. These cells contained S-100 protein and were identified as Schwann cells. They did not proliferate under standard culture conditions. Nerve growth factor (NGF) was helpful in maintaining the differentiated phenotype of Schwann cells, but did not stimulate their proliferation. Immunohistochemical staining for type IV collagen revealed that some large flattened polygonal cells had a mesh of type IV collagen on the surface. These cells were perineurial cells. The proliferation of cells derived from neurofibroma was stimulated by basic fibroblast growth factor (bFGF), epidermal growth factor (EGF), and transforming growth factor alpha (TGF-alpha). In comparison with skin fibroblasts, the cells derived from neurofibroma responded to these growth factors at considerably lower concentrations. Stimulation by EGF at physiological concentrations indicated the possible involvement of EGF in the development of neurofibromas.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

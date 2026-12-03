@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12579535",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12579535/",
+    "dataset": "ALICE",
+    "journal": "The Journal of pathology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12579535",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Early up-regulation of chemokine expression in fulminant hepatic failure.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 74,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "CC-chemokines recruit and activate macrophages and T lymphocytes, the major components of inflammatory infiltrates in fulminant hepatic failure (FHF). To analyse the role of CC-chemokines in the pathogenesis of FHF, this study examined serum levels and intrahepatic expression of MCP-1, MIP-1alpha, MIP-1beta, and RANTES in the livers and sera of patients with FHF and controls by ELISA, immunohistochemistry, and competitive RT-PCR. Serum levels and intrahepatic expression of all chemokines studied in FHF exceeded the levels in chronic liver diseases and normal controls. Distinct patterns of expression of each chemokine were noted on Kupffer cells, sinusoidal endothelial cells, hepatocytes, lymphocytes, and bile ducts. Intrahepatic chemokine expression correlated closely with the extent of infiltration by macrophages and T lymphocytes (r = 0.65-0.95, p < 0.001). The functional relationship between intrahepatic chemokine release and infiltration was confirmed in chemotaxis assays by inhibiting chemotaxis induced by homogenates of liver tissue obtained from FHF patients with neutralizing MCP-1, MIP-1alpha, MIP-1beta, and RANTES antibodies. The time course of CC-chemokine release was studied in the concanavalin A and the galactosamine/LPS mouse models of FHF. In both models, intrahepatic chemokine up-regulation occurred as an early event prior to hepatic infiltration and liver damage. The data indicate that an abundant intrahepatic release of CC-chemokines is an early and pivotal step in the pathogenesis of FHF.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

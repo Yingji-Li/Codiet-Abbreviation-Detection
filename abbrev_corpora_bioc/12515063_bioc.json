@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12515063",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12515063/",
+    "dataset": "ALICE",
+    "journal": "ASDC journal of dentistry for children",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12515063",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Early diagnosis and treatment of supplemental mandibular tooth: report of a case.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 82,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This report describes a rare case of a supplemental tooth with a morphology similar to a lateral incisor, found in the canine region of the mandible of a 6-year-old male. The purpose of this paper is to report the importance of early diagnosis and treatment during mixed dentition. The treatment was extraction of the primary mandibular left canine soon after the initial diagnosis of the condition to facilitate the spontaneous eruption of the supplemental tooth and his removal. Twenty-nine months after the removal of the supplemental tooth the mandibular left canine was fully erupted into normal position. No complication arose from the presence of this supernumerary and his early diagnosis has been very important for not disrupting the normal erupting or alignment of other teeth.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

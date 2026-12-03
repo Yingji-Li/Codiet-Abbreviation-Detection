@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2187306",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2187306/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2187306",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[The use of echo- and scintigraphic study of the biliary system in chronic cholecystitis]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 90,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Data are reported of a study of the functional state of the biliary in 50 patients with chronic cholecystitis by means of complex employment of dynamic echo- and cholecystography and dynamic computerized gamma-hepatobilioscintigraphy. It was found that dynamic echo- and cholecystography proved highly efficient indicating that ultrasound tomography is of importance not only the diagnosis of structural but also functional disorders in cholecystitis, for the choice of optimal tactics and evaluation of the efficacy of therapeutic measures excluding radiation treatment.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

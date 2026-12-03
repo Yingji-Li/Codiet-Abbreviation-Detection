@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12579955",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12579955/",
+    "dataset": "ALICE",
+    "journal": "Yao xue xue bao = Acta pharmaceutica Sinica",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12579955",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Studies on the triterpenoid constituents from the aerial part of Cimicifuga foetida L].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 89,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "AIM: To look for new active constituents from the aerial part of Cimicifuga foetida L. METHODS: Various column chromatographic techniques were used for the isolation and purification of the ingredients. The structure were elucidated on the basis of spectral evidences and chemical reaction. RESULTS: Five compounds were obtained and identified as 23-O-acetylshengmanol-3-O-alpha-L-arabinopyranoside (1), 23-O-acetylshengmanol-3-O-beta-D-xylopyranoside (2), 25-anhydrocimigenol-3-O-beta-D-xylopyranoside (3), cimigenol-3-O-alpha-L-arabinopyranoside (4), cimigenol-3-O-beta-D-xylopyranoside (5). CONCLUSION: Compound 1 is a new compound, and compounds 2 and 4 were isolated from this plant for the first time.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

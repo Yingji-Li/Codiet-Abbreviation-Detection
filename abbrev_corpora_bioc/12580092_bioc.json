@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12580092",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12580092/",
+    "dataset": "ALICE",
+    "journal": "Yao xue xue bao = Acta pharmaceutica Sinica",
+    "year": "2001"
+  },
+  "documents": [
+    {
+      "id": "12580092",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Tetrandrine loaded sustained-release microcapsules for lung targeting].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 73,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "AIM: To prepare lung targeted tetrandrine (TET) loaded sustained-release drug delivery system by microencapsulation, decrease the toxicity and enhance the therapeutic function of anti-pulmonary hypertension of TET. METHODS: Albumin microcapsules were produced by spray drying-thermal denaturation, a new technique. Some characterization of the prepared microcapsules was evaluated. Distribution of the microcapsules and their anti-pulmonary hypertension effect in vivo were investigated. RESULTS: The spherical microcapsules showed a drug loading of 37.88%. Compared to the original drug, the rate of TET released from the positively charged microcapsules in vitro was significantly decreased and fitted well by Higuchi equation. The TET concentrations in mouse lungs of TET microcapsules were significantly higher than those of TET injection, and the mean retained time of TET in lungs was prolonged from 157.1 h to 223.6 h after microencapsulation. The in vitro--in vivo correlation was established and confirmed (P < 0.001). CONCLUSION: The new spray drying-thermal denaturation method allows the preparation of drug loaded albumin microcapsules with desired results. The prepared microcapsules were found to have the potential function of delivering TET to pulmonary artery via i.v., with low toxicity and high efficacy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

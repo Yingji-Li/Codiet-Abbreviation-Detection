@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12556783",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12556783/",
+    "dataset": "ALICE",
+    "journal": "Gastrointestinal endoscopy",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12556783",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A comparative study of postendoscopic sphincterotomy complications with various types of electrosurgical current in patients with choledocholithiasis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 151,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: Whether the type of electrosurgical current used for endoscopic sphincterotomy influences the frequency of postsphincterotomy complications is unknown. METHODS: One hundred eighty-six patients with choledocholithiasis were prospectively randomized to undergo endoscopic sphincterotomy with pure cutting current (n = 62, Group A), blended current (n = 62, Group B), or pure cutting initially followed by blended current (n = 62, Group C). Serum concentrations of amylase and lipase were evaluated in all patients 12 and 24 hours after sphincterotomy. Clinical pancreatitis was classified as mild, moderate, or severe. Postsphincterotomy bleeding was defined as a decrease in hematocrit of greater than 5%. RESULTS: Serum concentrations of amylase and lipase were greater in Groups B and C at 12 and 24 hours after the procedure, as compared with Group A. Clinical mild pancreatitis occurred in 2 patients in Group A (3.2%), 8 in Group B (12.9%), and in 8 in Group C (12.9%). The differences were statistically significant for Group A compared with either Group B or Group C (p = 0.048). Postsphincterotomy bleeding occurred in 3 patients (1.6%), one in each group. CONCLUSION: The use of pure cutting electrosurgical current during endoscopic sphincterotomy in patients with choledocholithiasis is associated with a lesser degree of pancreatic enzyme elevation and lower frequency of pancreatitis, whereas bleeding is not increased compared with blended current. Changing from pure cutting to blended current after the first 3 to 5 mm of the incision is associated with an increased rate of complications compared to the use of pure cutting current for the entire sphincterotomy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

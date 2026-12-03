@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10064899",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10064899/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10064899",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A specific human lysophospholipase: cDNA cloning, tissue distribution and kinetic characterization. Lysophospholipases are critical enzymes that act on biological membranes to regulate the multifunctional lysophospholipids; increased levels of lysophospholipids are associated with a host of diseases. Herein we report the cDNA cloning of a human brain 25 kDa lysophospholipid-specific lysophospholipase (hLysoPLA). The enzyme (at both mRNA and protein levels) is widely distributed in tissues, but with quite different abundances. The hLysoPLA hydrolyzes lysophosphatidylcholine in both monomeric and micellar forms, and exhibits apparent cooperativity and surface dilution kinetics, but not interfacial activation. Detailed kinetic analysis indicates that the hLysoPLA binds first to the micellar surface and then to the substrate presented on the surface. The kinetic parameters associated with this surface dilution kinetic model are reported, and it is concluded that hLysoPLA has a single substrate binding site and a surface recognition site. The apparent cooperativity observed is likely due to the change of substrate presentation. In contrast to many non-specific lipolytic enzymes that exhibit lysophospholipase activity, hLysoPLA hydrolyzes only lysophospholipids and has no other significant enzymatic activity. Of special interest, hLysoPLA does not act on plasmenylcholine. Of the several inhibitors tested, only methyl arachidonyl fluorophosphonate (MAFP) potently and irreversibly inhibits the enzymatic activity. The inhibition by MAFP is consistent with the catalytic mechanism proposed for the enzyme - a serine hydrolase with a catalytic triad composed of Ser-119, Asp-174 and His-208.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

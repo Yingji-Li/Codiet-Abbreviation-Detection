@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3526330",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3526330/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3526330",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "yes-related protooncogene, syn, belongs to the protein-tyrosine kinase family.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 79,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "An src/yes-related novel gene named syn (SYN in human gene nomenclature) has been identified in the human genome on chromosome 6 and characterized by molecular cloning. Nucleotide sequence analysis of cDNA clones showed that the c-syn gene could encode a protein-tyrosine kinase that is very similar in primary structure to the v-yes and human c-src proteins. A 2.8-kilobase transcript of the c-syn gene, which differs in size from those of the c-yes, c-src, and c-fgr genes, was observed in various cell types. These results show that syn is a new member of the tyrosine kinase oncogene family.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

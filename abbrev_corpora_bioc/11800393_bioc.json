@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11800393",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11800393/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11800393",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Salt stress increases the Ca2+-independent phosphoenolpyruvate carboxylase kinase activity in Sorghum leaves.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 110,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In C4 plants, the photosynthetic enzyme phosphoenolpyruvate carboxylase (PEPCase; EC 4.1.1.31) is subjected to a phosphorylation process via the light-dependent up-regulation of a Ca2+-independent PEPCase-kinase. The present work aimed to study the effect of salt stress on PEPCase phosphorylation in Sorghum vulgare Pers. leaves. The growth of salt-treated plants was reduced compared with that of the control plants. PEPCase activity modestly increased (around 20-40%) whereas PEPCase phosphorylation was markedly enhanced, on a protein basis, in extracts from illuminated leaves. The enhanced protein kinase activity was found to display a low molecular mass in the range 32-35 kDa, to be independent of Ca2+ and to be up-regulated by light. Furthermore, up-regulation was blocked in vivo by the cytosolic protein synthesis inhibitor cycloheximide. Collectively, these data demonstrated that salinity stress altered the Ca2+-independent PEPCase-kinase, presumably by increasing the mesophyll content of the enzyme. Potassium chloride, but not abscisic acid, mimicked the effect of NaCl on PEPCase-kinase activity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

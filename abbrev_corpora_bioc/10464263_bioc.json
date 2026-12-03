@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10464263",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10464263/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10464263",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning and characterization of a close homologue of human UDP-N-acetyl-alpha-D-galactosamine:Polypeptide N-acetylgalactosaminyltransferase-T3, designated GalNAc-T6. Evidence for genetic but not functional redundancy. The UDP-GalNAc:polypeptide N-acetylgalactosaminyltransferase, designated GalNAc-T3, exhibits unique functions. Specific acceptor substrates are used by GalNAc-T3 and not by other GalNAc-transferases. The expression pattern of GalNAc-T3 is restricted, and loss of expression is a characteristic feature of poorly differentiated pancreatic tumors. In the present study, a sixth human UDP-GalNAc:polypeptide N-acetylgalactosaminyltransferase, designated GalNAc-T6, with high similarity to GalNAc-T3, was characterized. GalNAc-T6 exhibited high sequence similarity to GalNAc-T3 throughout the coding region, in contrast to the limited similarity that exists between homologous glycosyltransferase genes, which is usually restricted to the putative catalytic domain. The genomic organizations of GALNT3 and GALNT6 are identical with the coding regions placed in 10 exons, but the genes are localized differently at 2q31 and 12q13, respectively. Acceptor substrate specificities of GalNAc-T3 and -T6 were similar and different from other GalNAc-transferases. Northern analysis revealed distinct expression patterns, which were confirmed by immunocytology using monoclonal antibodies. In contrast to GalNAc-T3, GalNAc-T6 was expressed in WI38 fibroblast cells, indicating that GalNAc-T6 represents a candidate for synthesis of oncofetal fibronectin. The results demonstrate the existence of genetic redundancy of a polypeptide GalNAc-transferase that does not provide full functional redundancy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

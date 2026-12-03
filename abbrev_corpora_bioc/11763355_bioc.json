@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11763355",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11763355/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11763355",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Clustered DNA damages as dosemeters for ionising radiation exposure and biological responses.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 94,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Clustered DNA damages--two or more lesions (oxidised bases. abasic sites, or strand breaks) within a few DNA helical turns on opposing strands--are induced in DNA in solution and in vivo in human cells by ionising radiation. They have been postulated to be difficult to repair, and thus of potentially high biological significance. Since the total of clustered damages produced by ionising radiation is at about 3 to 4 times higher levels than double-strand breaks and are apparently absent in unirradiated cells, levels of clustered damages present immediately alter radiation exposure could serve as sensitive dosemeters of radiation exposure. Since some clusters may not be repairable and may accumulate in cells, they might also be useful as integrating dosemeters of biological effects of radiation damage.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

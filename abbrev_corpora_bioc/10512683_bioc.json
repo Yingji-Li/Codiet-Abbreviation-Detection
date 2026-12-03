@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10512683",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10512683/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10512683",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Genomic cloning and characterization of the human homeobox gene SIX6 reveals a cluster of SIX genes in chromosome 14 and associates SIX6 hemizygosity with bilateral anophthalmia and pituitary anomalies. The Drosophila gene sine oculis (so), a nuclear homeoprotein that is required for eye development, has several homologues in vertebrates (the SIX gene family). Among them, SIX3 is considered to be the functional orthologue of so because it is strongly expressed in the developing eye. However, embryonic SIX3 expression is not limited to the eye field, and SIX3 has been found to be mutated in some patients with holoprosencephaly type 2 (HPE2), suggesting that SIX3 has wide implications in head development. We report here the cloning and characterization of SIX6, a novel human SIX gene that is the homologue of the chick Six6(Optx2) gene. SIX6 is closely related to SIX3 and is expressed in the developing and adult human retina. Data from chick and mouse suggest that the human SIX6 gene is also expressed in the hypothalamic and the pituitary regions. SIX6 spans 2567 bp of genomic DNA and is split in two exons that are transcribed into a 1393-nucleotide-long mRNA. Chromosomal mapping of SIX6 revealed that it is closely linked to SIX1 and SIX4 in human chromosome 14q22.3-q23, which provides clues about the origin and evolution of the vertebrate SIX family. Recently three independent reports have associated interstitial deletions at 14q22.3-q23 with bilateral anophthalmia and pituitary anomalies. Genomic analyses of one of these cases demonstrated SIX6 hemizygosity, strongly suggesting that SIX6 haploinsufficiency is responsible for these developmental disorders.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

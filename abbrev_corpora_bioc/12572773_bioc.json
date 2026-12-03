@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12572773",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12572773/",
+    "dataset": "ALICE",
+    "journal": "Folia neuropathologica",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12572773",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Interleukin 12 and interleukin 10 are affected differentially by treatment of multiple sclerosis with glatiramer acetate (Copaxone).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 133,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Proinflammatory cytokines produced by Th-1 cells and cytokines with immunosuppressive properties play an important role in the pathogenesis of multiple sclerosis (MS). Glatiramer acetate (GA) is one of the most important immunomodulatory agents used in the therapy of MS. The mechanism of action of GA in MS is not yet fully explained. In our previous study we found the significant down-regulation of interleukin 18 (IL-18), a proinflammatory cytokine inducing the production of interferon gamma during therapy with GA in MS patients. The purpose of this study was to evaluate the effect of GA in a dose 20 mg daily in a period of 6 months on interleukins IL-10 and IL-12. Thirty-one patients with definite MS and 30 control subjects were the subject of our study. The interleukins levels in sera were measured by the ELISA test. A significant increase was found of IL-12 and also of IL-10 levels in MS patients in comparison with control group. We also established a significant decrease of IL-12 after 3 and 6 months of GA therapy and some insignificant differences in the level of IL-10 (the decrease after 3 months and the increase after 6 months). IL-12 is a proinflammatory cytokine secreted by blood mononuclear cells, including dendritic cells in response to antigens and mitogens and is thought to contribute to the pathogenesis of MS. Therefore the established downregulation of IL-12 as well as that previously described of IL-18 suggest a marked relationship between the clinical effect and downregulatory action of GA on proinflammatory interleukins. The insignificant change of IL-10 level observed in the course of GA therapy seems to indicate that this cytokine is not connected with the immunomodulatory effect of GA in MS.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

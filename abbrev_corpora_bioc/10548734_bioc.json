@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10548734",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10548734/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10548734",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Isolation and mapping of a human lung-specific gene, TSA1902, encoding a novel chitinase family member. Using differential display technique, we have isolated a novel human gene expressed specifically in the lung. Two forms of the gene, designated TSA1902, were transcribed by alternate mRNA splicing. The transcribed mRNAs, termed TSA1902-L and TSA1902-S, putatively encode proteins of 368 and 315 amino acids, respectively, which show high similarity to human chitotriosidase protein. The N-terminal region of TSA1902-L protein contains the conserved active site residues (DXXDXDXE) of the catalytic center of various chitinases which are essential for chitinase activity. The deduced protein sequence of TSA1902-S, however, does not possess this active site, with the N-terminal 54 amino acids present in TSA1902-L protein having been deleted. Both proteins lacked the secretory sequence of N-termini and, judging from the hydropathy profile, may be soluble proteins in the cytoplasm. Chromosomal mapping by radiation hybrid analysis localized this gene to the chromosome 1p13.1-p21.3.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

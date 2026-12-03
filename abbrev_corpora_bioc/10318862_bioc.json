@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10318862",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10318862/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10318862",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A protein phosphatase methylesterase (PME-1) is one of several novel proteins stably associating with two inactive mutants of protein phosphatase 2A. Carboxymethylation of proteins is a highly conserved means of regulation in eukaryotic cells. The protein phosphatase 2A (PP2A) catalytic (C) subunit is reversibly methylated at its carboxyl terminus by specific methyltransferase and methylesterase enzymes which have been purified, but not cloned. Carboxymethylation affects PP2A activity and varies during the cell cycle. Here, we report that substitution of glutamine for either of two putative active site histidines in the PP2A C subunit results in inactivation of PP2A and formation of stable complexes between PP2A and several cellular proteins. One of these cellular proteins, herein named protein phosphatase methylesterase-1 (PME-1), was purified and microsequenced, and its cDNA was cloned. PME-1 is conserved from yeast to human and contains a motif found in lipases having a catalytic triad-activated serine as their active site nucleophile. Bacterially expressed PME-1 demethylated PP2A C subunit in vitro, and okadaic acid, a known inhibitor of the PP2A methylesterase, inhibited this reaction. To our knowledge, PME-1 represents the first mammalian protein methylesterase to be cloned. Several lines of evidence indicate that, although there appears to be a role for C subunit carboxyl-terminal amino acids in PME-1 binding, amino acids other than those at the extreme carboxyl terminus of the C subunit also play an important role in PME-1 binding to a catalytically inactive mutant.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

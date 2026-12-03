@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10557353",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10557353/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10557353",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Role of the Y5 neuropeptide Y receptor in limbic seizures. Neuropeptide Y (NPY) is an inhibitory neuromodulator expressed abundantly in the central nervous system that is suspected of being an endogenous antiepileptic agent that can control propagation of limbic seizures. Electrophysiological and pharmacological data suggest that these actions of NPY are mediated by G protein-coupled NPY Y2 and NPY Y5 receptors. To determine whether the NPY Y5 receptor (Y5R) is required for normal control of limbic seizures, we examined hippocampal function and responsiveness to kainic acid-induced seizures in Y5R-deficient (Y5R-/-) mice. We report that Y5R-/- mice do not exhibit spontaneous seizure-like activity; however, they are more sensitive to kainic acid-induced seizures. Electrophysiological examination of hippocampal slices from mutant mice revealed normal function, but the antiepileptic effects of exogenously applied NPY were absent. These data demonstrate that Y5R has an important role in mediating NPY's inhibitory actions in the mouse hippocampus and suggest a role for Y5R in the control of limbic seizures.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8000166",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8000166/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8000166",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[The adolescent psychiatric service in the Saxony free state and its contribution to health promotion]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 103,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The tasks of the Public Health Service with particular reference to children and teenagers in the German Federal Land of Saxonia are laid down by legislation enacted by the Ministry for Culture on health care in schools (30.7.92). It is the main task of health promotion in schools to prevent health disorders and disturbed development in children and teens. The following tasks must be performed, among others: medical examination before admittance to school and in the classes 2, 5 and 9; public hours of consultation; and statistical documentation. All the essential demands on modern public health service for children and teens are part of current legislation in Saxonia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

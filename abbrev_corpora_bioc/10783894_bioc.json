@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10783894",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10783894/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10783894",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "AFX-like Forkhead transcription factors mediate cell-cycle regulation by Ras and PKB through p27kip1. The Forkhead transcription factors AFX, FKHR and FKHR-L1 are orthologues of DAF-16, a Forkhead factor that regulates longevity in Caenorhabditis elegans. Here we show that overexpression of these Forkhead transcription factors causes growth suppression in a variety of cell lines, including a Ras-transformed cell line and a cell line lacking the tumour suppressor PTEN. Expression of AFX blocks cell-cycle progression at phase G1, independent of functional retinoblastoma protein (pRb) but dependent on the cell-cycle inhibitor p27kip1. Indeed, AFX transcriptionally activates p27kip1, resulting in increased protein levels. We conclude that AFX-like proteins are involved in cell-cycle regulation and that inactivation of these proteins is an important step in oncogenic transformation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

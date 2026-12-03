@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10318829",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10318829/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10318829",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Targeting proteins to the lumen of endoplasmic reticulum using N-terminal domains of 11beta-hydroxysteroid dehydrogenase and the 50-kDa esterase. Previous studies identified two intrinsic endoplasmic reticulum (ER) proteins, 11beta-hydroxysteroid dehydrogenase, isozyme 1 (11beta-HSD) and the 50-kDa esterase (E3), sharing some amino acid sequence motifs in their N-terminal transmembrane (TM) domains. Both are type II membrane proteins with the C terminus projecting into the lumen of the ER. This finding implied that the N-terminal TM domains of 11beta-HSD and E3 may constitute a lumenal targeting signal (LTS). To investigate this hypothesis we created chimeric fusions using the putative targeting sequences and the reporter gene, Aequorea victoria green fluorescent protein. Transfected COS cells expressing LTS-green fluorescent protein chimeras were examined by fluorescent microscopy and electron microscopic immunogold labeling. The orientation of expressed chimeras was established by immunocytofluorescent staining of selectively permeabilized COS cells. In addition, protease protection assays of membranes in the presence and absence of detergents was used to confirm lumenal or the cytosolic orientation of the constructed chimeras. To investigate the general applicability of the proposed LTS, we fused the N terminus of E3 to the N terminus of the NADH-cytochrome b5 reductase lacking the myristoyl group and N-terminal 30-residue membrane anchor. The orientation of the cytochrome b5 reductase was reversed, from cytosolic to lumenal projection of the active domain. These observations establish that an amino acid sequence consisting of short basic or neutral residues at the N terminus, followed by a specific array of hydrophobic residues terminating with acidic residues, is sufficient for lumenal targeting of single-pass proteins that are structurally and functionally unrelated.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

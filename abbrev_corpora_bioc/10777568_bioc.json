@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10777568",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10777568/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10777568",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Discovery of molecular and catalytic diversity among human diphosphoinositol-polyphosphate phosphohydrolases. An expanding Nudt family. The turnover of the \" high energy \" diphosphoinositol polyphosphates by Ca(2+)- and cyclic nucleotide-modulated enzymes is considered a regulatory, molecular switching activity. Target processes may include intracellular trafficking. Following our earlier identification of a prototype human diphosphoinositol-polyphosphate phosphohydrolase (hDIPP1), we now describe new 21-kDa human isoforms, hDIPP2alpha and hDIPP2beta, distinguished from each other solely by hDIPP2beta possessing one additional amino acid (Gln(86)). Candidate DIPP2alpha and DIPP2beta homologues in rat and mouse were also identified. The rank order for catalytic activity is hDIPP1 > hDIPP2alpha > hDIPP2beta. Differential expression of hDIPP isoforms may provide flexibility in response times of the molecular switches. The 76% identity between hDIPP1 and the hDIPP2s includes conservation of an emerging signature sequence, namely, a Nudt (MutT) motif with a GX(2)GX(6)G carboxy extension. Northern and Western analyses indicate expression of hDIPP2s is broad but atypically controlled; these proteins are translated from multiple mRNAs that differ in the length of the 3'-untranslated region because of utilization of an array of alternative (canonical and noncanonical) polyadenylation signals. Thus, cells can recruit sophisticated molecular processes to regulate diphosphoinositol polyphosphate turnover.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

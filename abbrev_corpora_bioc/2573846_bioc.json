@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2573846",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2573846/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2573846",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Does compliance predict ventricular reduction after shunting for normal pressure hydrocephalus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 96,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Ventricular reduction after shunting for normal pressure hydrocephalus (NPH) was classified on the basis of magnitude and rate of reduction in 35 adult patients. Brain compliance and resistance to outflow of cerebrospinal fluid (RCSF) were determined before shunting. Rapid and marked ventricular reduction (n = 11) was associated with a significantly lower compliance than slow and moderate to marked (n = 16) or minimal to mild (n = 8) reduction. Otherwise ventricular size before as well as after shunting did not correlate with compliance or RCSF. It is concluded that both rate and magnitude of ventricular reduction after shunting for NPH vary widely. Reduced compliance seems to be the best predictor of rapid and marked reduction.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

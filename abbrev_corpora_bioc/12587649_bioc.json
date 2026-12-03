@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12587649",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12587649/",
+    "dataset": "ALICE",
+    "journal": "Journal of human lactation : official journal of International Lactation Consultant Association",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12587649",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Printed advice on initiating and maintaining breastfeeding in mid-20th-century Queensland.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 91,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This article, which is part of a larger historical study of infant-feeding advice received by mothers in Queensland, Australia, identifies and examines print materials that were used by mothers, or that influenced other texts, during the postwar period from 1945 to 1965. The texts are described within the context of their environmental influences and the medical knowledge and research of the time to assess what effect, if any, these latter materials had on the established system of infant-feeding advice. Two innovations that were employed are the use of interviews to identify the most-used texts and the comparison of popular advice books with medical journal material.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

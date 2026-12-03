@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10218979",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10218979/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10218979",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Demonstration of functional oxytocin receptors in human breast Hs578T cells and their up-regulation through a protein kinase C-dependent pathway. Oxytocin (OT) receptors (OTRs) have been demonstrated in a number of human breast tumors and tumor cells, but it was not clear whether the receptors were functional. We examined the regulation and function of OTR in a tumor cell line, Hs578T, derived from human breast. These cells expressed moderate levels of OTR when cultured in 10% FBS, as demonstrated by RT-PCR and binding analyses. Serum deprivation resulted in the loss of OTRs, with no effect on cell viability. Restoration of serum and addition of 1 microM dexamethasone (DEX) increased OTR levels by about 9-fold. Up-regulation was blocked by the addition of phospholipase C and PKC inhibitors. Serum/DEX treatment also increased steady state OTR messenger RNA levels. OT increased intracellular Ca2+ in a time- and dose-responsive manner, and the effects of OT were lost when OTRs were down-regulated by serum starvation. Serum/DEX up-regulation of OTR restored the responsiveness to OT. OT also stimulated ERK-2 (extracellular signal-regulated protein kinase) phosphorylation and PGE2 synthesis in Hs578T cells. In addition to showing that OTRs in the breast tumor cells are functional, these studies show that Hs578T cells can be used to study molecular regulation of OTR gene expression and intracellular signaling pathways stimulated by OT.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11797200",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11797200/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11797200",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Qualitative characteristics of selected species of the genus Echinacea Moench]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 80,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The paper examined the effect of production-technological conditions in relation to the ontogenetic stage of plants in three different species of the genus Echinacea Moench., comparing the species Echinacea purpurea, Echinacea atrorubens, and Echinacea pallida. It also examined the differences in the content of essential oil in different plant organs and evaluated the representation of individual components in the essential oils of the species under study at the stage of the optimal maturity for collection.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

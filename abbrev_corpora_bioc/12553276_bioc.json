@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12553276",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12553276/",
+    "dataset": "ALICE",
+    "journal": "Sheng wu yi xue gong cheng xue za zhi = Journal of biomedical engineering = Shengwu yixue gongchengxue zazhi",
+    "year": "1999"
+  },
+  "documents": [
+    {
+      "id": "12553276",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[The characteristic wave intervals of exercise ECG influenced by changing of heart rate].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 90,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This paper analyzes the characteristic wave intervals of exercise ECG influenced by heart rate changing under exercise test. The most influenced parameter is TP interval, the next is QT interval, and the width of P wave and QRS waves are nearly unchanging. According to the changing characteristic of these waves width mentioned above, we suggest an adaptive adjusting method for ST segment measuring position after the J point, which is of significance to recognizing the characteristic waves and determining the result of exercise test for myocardial ischemia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

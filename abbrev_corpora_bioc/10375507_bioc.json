@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10375507",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10375507/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10375507",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "UNC-84 localizes to the nuclear envelope and is required for nuclear migration and anchoring during C. elegans development. Nuclear migrations are essential for metazoan development. Two nuclear migrations that occur during C. elegans development require the function of the unc-84 gene. unc-84 mutants are also defective in the anchoring of nuclei within the hypodermal syncytium and in the migrations of the two distal tip cells of the gonad. Complementation analyses of 17 unc-84 alleles defined two genetically separable functions. Both functions are required for nuclear and distal tip cell migrations, but only one is required for nuclear anchorage. The DNA lesions associated with these 17 mutations indicate that the two genetically defined functions correspond to two distinct regions of the UNC-84 protein. The UNC-84 protein has a predicted transmembrane domain and a C-terminal region with similarity to the S. pombe spindle pole body protein Sad1 and to two predicted mammalian proteins. Analysis of a green fluorescent protein reporter indicated that UNC-84 is widely expressed and localized to the nuclear envelope. We propose that UNC-84 functions to facilitate a nuclear-centrosomal interaction required for nuclear migration and anchorage.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

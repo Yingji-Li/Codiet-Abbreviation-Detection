@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10510329",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10510329/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10510329",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Heparin-binding protein targeted to mitochondrial compartments protects endothelial cells from apoptosis. Neutrophil-borne heparin-binding protein (HBP) is a multifunctional protein involved in the progression of inflammation. HBP is stored in neutrophil granules and released upon stimulation of the cells in proximity to endothelial cells. HBP affects endothelial cells in multiple ways; however, the molecular and cellular mechanisms underlying the interaction of HBP with these cells are unknown. Affinity isolation and enzymatic degradation demonstrated that HBP released from human neutrophils binds to endothelial cell-surface proteoglycans, such as syndecans and glypican. Flow cytometry indicated that a significant fraction of proteoglycan-bound HBP is taken up by the endothelial cells, and we used radiolabeled HBP to determine the internalization rate of surface-bound HBP. Confocal and electron microscopy revealed that internalized HBP is targeted to perinuclear compartments of endothelial cells, where it colocalizes with mitochondria. Western blotting of isolated mitochondria from HBP-treated endothelial cells showed that HBP is present in 2 forms - 28 and 22 kDa. Internalized HBP markedly reduced growth factor deprivation-induced caspase-3 activation and protected endothelial cells from apoptosis, suggesting that uptake and intracellular routing of exogenous HBP to mitochondria contributes to the sustained viability of endothelial cells in the context of locally activated neutrophils.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

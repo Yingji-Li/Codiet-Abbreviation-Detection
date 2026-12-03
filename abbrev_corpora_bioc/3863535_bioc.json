@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3863535",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3863535/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3863535",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Low serum oestriol and Cushing's syndrome during pregnancy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 60,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Previously in world literature there have been reports of 40 pregnancies in women with untreated Cushing's syndrome. The perinatal mortality in these series has been 12.9%. This paper reports on a case in which low serum oestriol excretion was the first abnormal laboratory value in a patient with only a few signs of Cushing's syndrome habitus and adrenal adenoma.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

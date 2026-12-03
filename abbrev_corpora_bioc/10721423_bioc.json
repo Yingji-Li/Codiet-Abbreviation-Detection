@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10721423",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10721423/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10721423",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Establishment of bovine chromosome region specific high resolution maps using microdissection.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 95,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "An alternative approach for the direct analysis of chromosome regions corresponding to economical traits on the basis of chromosome microdissection is described. Large fragment clones isolated with primer pairs designed from chromosome fragment-specific DNA sequences were localized by FISH to the scraped chromosome region of interest. The chromosome fragment-specific clones are a useful tool for the generation of region specific high density marker and gene maps and represent the source material for the development of a DNA contig including the economical trait.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

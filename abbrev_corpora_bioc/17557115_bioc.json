@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "17557115",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/17557115/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "17557115",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The Fas ligand intracellular domain is released by ADAM10 and SPPL2a cleavage in T-cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 90,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Fas ligand (FasL) is a type II transmembrane protein belonging to the tumor necrosis factor family. Its binding to the cognate Fas receptor triggers the apoptosis that plays a pivotal role in the maintenance of immune system homeostasis. The cell death-inducing property of FasL has been associated with its extracellular domain, which can be cleaved off by metalloprotease activity to produce soluble FasL. The fate of the remaining membrane-anchored N-terminal part of the FasL molecule has not been determined. Here we show that post-translational processing of overexpressed and endogenous FasL in T-cells by the disintegrin and metalloprotease ADAM10 generates a 17-kDa N-terminal fragment, which lacks the receptor-binding extracellular domain. This FasL remnant is membrane anchored and further processed by SPPL2a, a member of the signal peptide peptidase-like family of intramembrane-cleaving proteases. SPPL2a cleavage liberates a smaller and highly unstable fragment mainly containing the intracellular FasL domain (FasL ICD). We show that this fragment translocates to the nucleus and is capable of inhibiting gene transcription. With ADAM10 and SPPL2a we have identified two proteases implicated in FasL processing and release of the FasL ICD, which has been shown to be important for retrograde FasL signaling.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

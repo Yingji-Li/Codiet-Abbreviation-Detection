@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2480805",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2480805/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2480805",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Human epidermal basal keratinocytes express CDw29 antigens.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 60,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Two monoclonal antibodies, K20 and 4B4, assigned to the CDw29 cluster of differentiation antigens, were shown to react with basal keratinocytes (BK). The aim of this study was to identify the antigens recognized by K20 and 4B4 on epidermal cells, and to determine whether they were identical to those found on lymphocytes. Basal keratinocyte-enriched cell suspensions were labelled with 125I and then 1% NP40 cell lysates were used for immunoprecipitation. Under reducing conditions, K20 and 4B4 immunoprecipitated from basal keratinocytes a broad MW 105,000 band and proteins of MW 145,000, 90,000 and 80,000. Under non-reducing conditions, each band was shifted down by approximately 5000 MW. Metabolic labelling studies demonstrated that the MW 145,000 and 105,000 subunits were synthesized by basal keratinocytes. On lymphoid cells, K20 and 4B4 are known to precipitate glycoprotein complexes made of a broad MW 130,000 protein band (beta subunit) associated with a protein of MW 150,000 (alpha subunit) and proteins of MW 90,000 and 80,000 expressed in very low amounts. The MW 145,000 and 105,000 bands immunoprecipitated by K20 from basal keratinocytes correspond to the alpha and beta subunits present on lymphoid cells. It has recently been demonstrated that K20 recognizes the common beta subunit of the very late antigens family (VLA) and that 4B4 defines the helper-inducer subset of T lymphocytes. The present investigation provides evidence that basal keratinocytes share antigens of the VLA family with lymphoid cells and that they play an important role in the immune response in the skin-immune system.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

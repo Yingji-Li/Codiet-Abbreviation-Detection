@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8582368",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8582368/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8582368",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Highly repetitive DNA sequence elements from Orseolia oryzae (Wood-Mason) discriminate between the Indian isolates and the Asian rice gall midge and the paspalum midge.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 169,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We described multicopy DNA clones isolated from a partial genomic library of Orseolia oryzae, based on reverse genomic hybridization, suitable for studying genetic variation in the Asian rice gall midge and other isomorphic species. Three clones produced monomorphic DNA band patterns between biotypes of O. oryzae but polymorphic patterns were produced between O. oryzae and O. fluvialis, the paspalum midge. These probes detect changes in the repetitive sequence structure between species and constitute the first genetic markers for distinguishing between field isolates of rice gall midge and related species of Orseolia. These will be useful in identifying and perhaps eradicating alternative hosts for this pest, and detecting early-season outbreaks of O. oryzae from light trap collections.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

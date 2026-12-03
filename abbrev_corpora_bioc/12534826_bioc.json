@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12534826",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12534826/",
+    "dataset": "ALICE",
+    "journal": "Journal of applied microbiology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12534826",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Liquid formulation of the biocontrol agent Candida sake by modifying water activity or adding protectants.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 107,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "AIMS: To evaluate the effect of modification of water activity (aw) and the addition of protective substances in the preservation medium of liquid formulations of the biocontrol agent Candida sake stored at 4 and 20 degrees C. METHODS AND RESULTS: The aw of the preservation medium of C. sake was modified from 0.72 to 0.95 by adding glycerol or polyethylene glycol (PEG). Moreover, several protectant substances at different concentrations were evaluated. Modification of lower aw-levels (0.721-0.901) with glycerol did not maintain the viability of the yeast cells. Higher aw-levels (0.93-0.95) with either glycerol or PEG improved the viability but not at acceptable viability levels. C. sake cells maintained viabilities >60% when sugars, such as trehalose, and polyols, such as glycerol and PEG were used as protectants in liquid formulations. Moreover, liquid formulations of C. sake stored at 4 degrees C showed higher number of viable counts than at 20 degrees C. When different sugars were tested, all of them, except 10% fructose, resulted in a viability higher than 50% of the C. sake formulations. Biocontrol of liquid formulation treatments was similar to fresh cells in controlling Penicillium expansum on wounded apples. CONCLUSIONS: Sugars such as lactose and trehalose could be considered as good protectants in order to obtain liquid formulations of C. sake cells as they maintain the viability >70% for 4 months at 4 degrees C. SIGNIFICANCE AND IMPACT OF STUDY: This study shows that a suitable liquid formulation for commercial application can be produced with high viability and conservation of biocontrol efficacy. Moreover, if 10% lactose is the protectant used in the formulation, the economic costs would not be limiting for industrial production.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

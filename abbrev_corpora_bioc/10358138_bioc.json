@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10358138",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10358138/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10358138",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cutting edge: human 2B4, an activating NK cell receptor, recruits the protein tyrosine phosphatase SHP-2 and the adaptor signaling protein SAP. The genetic defect in X-linked lymphoproliferative syndrome (XLP) is the Src homology 2 domain-containing protein SAP. SAP constitutively associates with the cell surface molecule, signaling lymphocytic activation molecule (SLAM), and competes with SH2-domain containing protein tyrosine phosphatase-2 (SHP-2) for recruitment to SLAM. SLAM exhibits homology with the mouse cell surface receptor 2B4. The human homologue of 2B4 has now been identified. It is recognized by the c1.7 mAb, a mAb capable of activating human NK cells. Human 2B4 became tyrosine phosphorylated following pervanadate-treatment of transfected cells and recruited SHP-2. SAP was also recruited to 2B4 in activated cells. Importantly, the 2B4-SAP interaction prevented the association between 2B4 and SHP-2. These results suggest that the phenotype of XLP may result from perturbed signaling not only through SLAM, but also other cell surface molecules that utilize SAP as a signaling adaptor protein.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

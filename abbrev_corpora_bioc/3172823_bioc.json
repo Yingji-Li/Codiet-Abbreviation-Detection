@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3172823",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3172823/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3172823",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A simple glass-coated, fire-polished tungsten electrode with conductance adjustment using hydrofluoridic acid.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 111,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A method is described to produce glass-coated tungsten microelectrodes in 4 simple steps: (1) etching of the wire, (2) coating with glass, (3) fire-polishing, and (4) reopening with hydrofluoric acid to adjust the conductance to a final value. Continuous conductance control is provided during the reopening process by means of an admittance meter to guarantee an exact final adjustment of the conductance required. The complete process yields electrodes of high reliability within a few minutes and the quality of the electrodes remains largely unaffected by any of the manufacturing parameters involved, so that high-performance electrodes are produced without sophisticated procedures. The electrodes have been tested successfully over several years recording from cells in the striate visual pathway of the cat.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

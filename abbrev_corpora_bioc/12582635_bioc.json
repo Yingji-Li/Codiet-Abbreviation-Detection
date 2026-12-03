@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12582635",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12582635/",
+    "dataset": "ALICE",
+    "journal": "TAG. Theoretical and applied genetics. Theoretische und angewandte Genetik",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12582635",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Transgenic plants of blue grama grass, Bouteloua gracilis (H.B.K.) Lag. ex Steud., from microprojectile bombardment of highly chlorophyllous embryogenic cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 160,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "For the first time, the production of transgenic plants of the forage grass blue grama, Bouteloua gracilis [H.B.K.] Lag. ex Steud., is reported. Transgenic plants containing a gus Colon, two colons nptll fusion driven by a double CaMV35S promoter were obtained by microprojectile bombardment of the highly chlorophyllous embryogenic cell line 'TIANSJ98'. Transformed B. gracilis cell lines resisted a lethal concentration of 160 mg/l of kanamycin for at least 8 months. Chlorophyll development and growth rate were used as useful criteria for discriminating transformed from non-transformed clones. Stable integration of the transgene in the blue grama genome was demonstrated by PCR and Southern-hybridization analysis. Expression of the NPTll protein in transgenic plants grown under greenhouse conditions was confirmed indirectly by spraying kanamycin (150-250 mg/l) on plant foliage, and directly by ELISA immunological tests. Control plants sprayed with kanamycin showed foliar necrosis and reduced growth (tillering) compared to plants containing the transgene. NPTll was found in transgenic plants in levels ranging between 12.6 and 29.6 ng/mg FW of cells, as determined by ELISA reactions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

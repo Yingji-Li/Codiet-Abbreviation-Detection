@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12585548",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12585548/",
+    "dataset": "ALICE",
+    "journal": "Psychological reports",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12585548",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Comparison of medical students, medical school faculty, primary care physicians, and the general population on attitudes toward psychological help-seeking.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 156,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This study is a preliminary comparison of the attitudes of osteopathic medical students, medical school faculty, primary care providers, and the general population toward seeking professional psychological help. Attitudes were also studied in the former three groups for those who had and had not previously received mental health services. 103 medical students, 22 faculty, 31 primary care providers, and 395 people from the general population responded to the mail-out survey. Attitudes toward help-seeking were more negative among the general population group than among students and providers. For these students, faculty, and providers, attitudes toward seeking help were more positive if they reported having received mental health services in the past.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12592802",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12592802/",
+    "dataset": "ALICE",
+    "journal": "American annals of the deaf",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12592802",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Phonemic awareness and reading ability: an investigation with young readers who are deaf.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 90,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The study examined the relationship between phonemic awareness and reading ability in students who are deaf. The research questions were: (a) What is the relationship between phonemic awareness and reading ability in students who are deaf? (b) Does phonemic awareness facilitate the reading development of these students? Participants were 29 children of primary school age enrolled in a residential school for students who are deaf. The dependent variable, reading ability, was measured by a retelling task. The independent variables were age, language ability, and phonemic awareness. Language ability was determined through expert analysis of participant interviews. Phonemic awareness was measured with a word-to-word matching task. Descriptive techniques and multiple regression analysis were employed to analyze the data. Results indicated that reading ability was significantly correlated to language ability, but not to phonemic awareness. Phonemic awareness did not contribute to any of the variance in reading ability. The study results call into question the role of phonemic awareness as a prerequisite for reading development.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

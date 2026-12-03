@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6262347",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6262347/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6262347",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A terminal labelling assay using 3H-uridine to measure cell-mediated cytotoxic responses against parainfluenza type 3 infected target cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 141,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The standardisation of a terminal labelling cytotoxicity assay which used the incorporation of 3H-uridine to measure target cell survival of the effector phase is described. This assay was applied to a preliminary study of the cell-mediated responses of sheep following intravenous inoculation of Pi-3 virus. The assay provided a simple, accurate, and reproducible method to measure cytotoxic responses against Pi-3 infected target cells. The experimental data did not require mathematical corrections for non-specific effects as in the 51Cr-release assay. When cytotoxicity could be detected in uninfected target cell cultures it was low and statistically insignificant.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

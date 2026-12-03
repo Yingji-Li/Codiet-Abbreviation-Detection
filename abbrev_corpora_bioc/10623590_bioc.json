@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10623590",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10623590/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10623590",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Interaction of the PDZ domain of human PICK1 with class I ADP-ribosylation factors. We have cloned the cDNA encoding human PICK1 (protein interacting with C kinase 1), a PDZ domain-containing protein of 415 amino acids, and also identified the Drosophila homologue by search of the databank. Northern blot analysis shows a single mRNA of about 2.0 kb ubiquitously expressed in human tissues. Although PICK1 proteins harbor a region homologous to arfaptin1 and arfaptin2, two proteins that bind to the ARF (ADP-ribosylation factor), this region of PICK1 does not interact with ARFs in the yeast two-hybrid system. On the other hand, the PDZ domain of PICK1 is capable of interacting with constitutively active, GTP-bound forms of ARF1 and ARF3, but neither with those of ARF5/6 nor with the GDP-bound ARFs. The PICK1-ARF interaction is abrogated by introduction of mutations in the PDZ domain or by deletion of the extreme C-terminus of ARF1. Thus, PICK1 specifically interacts with ARF1/3 in the GTP-bound state, suggesting that PICK1 participates in ARF1/3-mediated cellular processes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

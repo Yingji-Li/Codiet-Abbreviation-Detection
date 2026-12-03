@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2646334",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2646334/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2646334",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Instrumentation for the dermatologic surgeon.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 46,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Because dermatologic surgery continues to enjoy widespread popularity as a leading treatment modality for skin disease, the skill and training of the surgeon are critical to patient care. Equally important, however, are the tools the surgeon uses to perform each particular procedure. Surgical instrumentation has often been a confusing subject for the novice surgeon, one in which personal preference often outweighs technical considerations. This article will present the advantages and short-comings of several instruments that constitute the basic armamentarium of the dermatologic surgeon.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

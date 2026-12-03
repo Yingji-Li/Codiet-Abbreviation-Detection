@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12528668",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12528668/",
+    "dataset": "ALICE",
+    "journal": "Advances in space research : the official journal of the Committee on Space Research (COSPAR)",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12528668",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Adaptation of the macular vestibuloocular reflex to altered gravitational conditions in a fish (Oreochromis mossambicus).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 122,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Young fish (Oreochromis mossambicus) were exposed to microgravity (micro g) for 9 to 10 days, or to hypergravity (hg) for 9 days. For several weeks after termination of micro g and hg, the roll-induced static vestibuloocular reflex (rVOR) was recorded. In stage 11/12-fish, the rVOR amplitude (angle between the maximal up and down movement of an eye during a complete 360 degree lateral roll) of micro g-animals increased significantly by 25% compared to 1 g-controls during the first post-flight week but decreased to the control level during the second post-flight week. Microgravity had no effect in stage 14/16 fish on the rVOR amplitude. After 3 g-exposure, the rVOR amplitude was significantly reduced for both groups compared to their 1 g-controls. Readaptation to 1 g-condition was completed during the second post-3 g week. We postulate a critical period during which the development of the macular vestibuloocular reflex depends on gravitational input, and which is limited by the first appearance of the rVOR. At this period of early development, exposure to microgravity sensitizes the vestibular system while hypergravity desensitizes it.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

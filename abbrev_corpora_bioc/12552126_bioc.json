@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12552126",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12552126/",
+    "dataset": "ALICE",
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12552126",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A critical role for PPARalpha-mediated lipotoxicity in the pathogenesis of diabetic cardiomyopathy: modulation by dietary fat content.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 135,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "To explore the role of peroxisome proliferator-activated receptor alpha (PPARalpha)-mediated derangements in myocardial metabolism in the pathogenesis of diabetic cardiomyopathy, insulinopenic mice with PPARalpha deficiency (PPARalpha(-/-)) or cardiac-restricted overexpression [myosin heavy chain (MHC)-PPAR] were characterized. Whereas PPARalpha(-/-) mice were protected from the development of diabetes-induced cardiac hypertrophy, the combination of diabetes and the MHC-PPAR genotype resulted in a more severe cardiomyopathic phenotype than either did alone. Cardiomyopathy in diabetic MHC-PPAR mice was accompanied by myocardial long-chain triglyceride accumulation. The cardiomyopathic phenotype was exacerbated in MHC-PPAR mice fed a diet enriched in triglyceride containing long-chain fatty acid, an effect that was reversed by discontinuing the high-fat diet and absent in mice given a medium-chain triglyceride-enriched diet. Reactive oxygen intermediates were identified as candidate mediators of cardiomyopathic effects in MHC-PPAR mice. These results link dysregulation of the PPARalpha gene regulatory pathway to cardiac dysfunction in the diabetic and provide a rationale for serum lipid-lowering strategies in the treatment of diabetic cardiomyopathy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

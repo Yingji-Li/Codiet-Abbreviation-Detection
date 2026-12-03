@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12522940",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12522940/",
+    "dataset": "ALICE",
+    "journal": "Revue medicale de la Suisse romande",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12522940",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Infundibulitis, an unusual case of central diabetes insipidus].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 65,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We report the case of a 53 year old patient who was admitted with polyuria, polydipsia associated with fatigue, depression and sexual dysfunction. Central diabetes insipidus with hypogonadotrophic hypogonadism was diagnosed by a water restriction test and different static and dynamic hormonal dosages. Nodular thickening of the pituitary stalk was noted on the MRI and the biopsy permitted a histological diagnosis of infundibulitis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12538902",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12538902/",
+    "dataset": "ALICE",
+    "journal": "Protein science : a publication of the Protein Society",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12538902",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Vibrio cholerae cytolysin is composed of an alpha-hemolysin-like core.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 71,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The enteric pathogen Vibrio cholerae secretes a water-soluble 80-kD cytolysin, Vibrio cholerae cytolysin (VCC) that assembles into pentameric channels following proteolytic activation by exogenous proteases. Until now, VCC has been placed in a unique class of pore-forming toxins, distinct from paradigms such as Staphyloccal alpha-hemolysin. However, as reported here, amino acid sequence analysis and three-dimensional structure modeling indicate that the core component of the VCC toxin is related in sequence and structure to a family of hemolysins from Staphylococcus aureus that include leukocidin F and alpha-hemolysin. Furthermore, our analysis has identified the channel-forming region of VCC and a potential lipid head-group binding site, and suggests a conserved mechanism of assembly and lysis. An additional domain in the VCC toxin is related to plant lectins, conferring additional target cell specificity to the toxin.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

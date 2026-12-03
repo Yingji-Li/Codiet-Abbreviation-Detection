@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12580439",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12580439/",
+    "dataset": "ALICE",
+    "journal": "Advances in experimental medicine and biology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12580439",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Oxygen transport and intracellular bioenergetics on stimulated cat skeletal muscle.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 84,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A unique multiparameter recording of skeletal muscle bioenergetics, biochemistry and biomechanics has permitted determination of novel relationships among hemodynamics, cellular high-energy metabolites and mitochondrial bioenergetics in feline skeletal muscle. The study utilizes 31P NMR, NIR, and NADH fluorescence spectrophotometry, biochemical assays and muscle performance. Seven cats were anesthetized and mechanically ventilated. Calf muscles were stimulated through sciatic nerve electrical stimulation and tension was monitored by a strain gauge connected to the Achilles tendon. We stimulated the muscle to produce several workloads up to Vmax. We also changed FiO2 from normoxia to hypoxia for each %Vmax. From these results, the most sensitive indicators of cellular hypoxia leading to a reduction in muscle performance can be determined. Hemoglobin deoxygenation generally does not correlate with cellular hypoxia, although when the HbO2 drops below 30% saturation there is an increased incidence of cellular hypoxia. The [ADP], which is known to regulate mitochondrial function, has a close relation to the work, not to the hypoxia. On the other hand, the mitochondrial NADH does respond to cellular PO2. The degree of oxidation (NADH decrease) due to the ATP flux shifts with oxygen availability in mild to moderate hypoxia (at FiO2 down to 9%). As cellular hypoxia causes decreases in muscle performance (moderate to severe hypoxia), NADH is being reduced rather than oxidized with increasing workloads.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

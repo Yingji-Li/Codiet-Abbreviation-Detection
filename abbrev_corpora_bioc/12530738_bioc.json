@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12530738",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12530738/",
+    "dataset": "ALICE",
+    "journal": "Psychological reports",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12530738",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Young children's participation in everyday family and community activity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 74,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Patterns of participation in everyday family and community activities are described for children from birth to 6 years of age. Parents or other primary caregivers completed a survey of either family life or community life as sources of children's learning opportunities and experiences. Rates of children's participation in 50 family activities and 50 community activities at different ages were identified and analyzed in terms of similarities and differences in participation patterns. Findings indicated considerable variability in involvement in 100 family and community activities by young children of different ages. Implications for using everyday family and community activities as sources of enriched learning opportunities that enhance children's development are discussed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

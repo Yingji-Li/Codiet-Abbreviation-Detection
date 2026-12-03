@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10734104",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10734104/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10734104",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "CCR11 is a functional receptor for the monocyte chemoattractant protein family of chemokines. Chemokines mediate their diverse activities through G protein-coupled receptors. The human homolog of the bovine orphan receptor PPR1 shares significant similarity to chemokine receptors. Transfection of this receptor into murine L1.2 cells resulted in responsiveness to monocyte chemoattractant protein (MCP)-4, MCP-2, and MCP-1 in chemotaxis assays. Binding studies with radiolabeled MCP-4 demonstrated a single high affinity binding site with an IC(50) of 0.14 nM. As shown by competition binding, other members of the MCP family also recognized this receptor. MCP-2 was the next most potent ligand, with an IC(50) of 0.45 nM. Surprisingly, eotaxin (IC(50) = 6.7 nM) and MCP-3 (IC(50) = 4.1 nM) bind with greater affinity than MCP-1 (IC(50) = 10.7 nM) but only act as agonists in chemotaxis assays at 100-fold higher concentrations. Because of high affinity binding and functional chemotactic responses, we have termed this receptor CCR11. The gene for CCR11 was localized to human chromosome 3q22, which is distinct from most CC chemokine receptor genes at 3p21. Northern blot hybridization was used to identify CCR11 expression in heart, small intestine, and lung. Thus CCR11 shares functional similarity to CCR2 because it recognizes members of the MCP family, but CCR11 has a distinct expression pattern.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

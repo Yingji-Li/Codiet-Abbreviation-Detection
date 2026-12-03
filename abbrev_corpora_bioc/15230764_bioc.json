@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15230764",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15230764/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15230764",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Diagnosis of intraventricular cysticercosis by magnetic resonance imaging: improved detection with three-dimensional spoiled gradient recalled echo sequences.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 159,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Neurocysticercosis (NCC) is caused when the cysticercus larvae of Taenia solium infect the central nervous system. The larvae usually land in the parenchymal tissue, but quite rarely can lodge in the ventricles and cisterns of the brain. Unlike parenchymal NCC, it is not easy to demonstrate the cysticercus cysts within the cerebrospinal fluid spaces. Computed tomography and even conventional MR sequences can fail to detect such cysts. However, obtaining three-dimensional spoiled gradient recalled echo imaging sequences can help in improving the detection of intraventricular NCC, as is borne out by a case described in the present report. The use of such special MR sequences is therefore strongly advocated in suspected cases of intraventricular NCC.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12592861",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12592861/",
+    "dataset": "ALICE",
+    "journal": "Revista latino-americana de enfermagem",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12592861",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Professional image and identity in the building of nursing knowledge].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 72,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Based on a historic qualitative study, using documental analyse we searched for the dispersions in the construction of knowledge in the articles of the Anais do Congresso Brasileiro de Enfermagem, from 1977 through 1987. The dispersions emerged as categories that repeat themselves as subjects of note or as smaller punctuation. Our analyze converged into two main categories: professional image and professional identity. These categories took the shape of a complex and dynamic network, in which there were two explicit sub-categories: professional status and professional role.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

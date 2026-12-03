@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12516348",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12516348/",
+    "dataset": "ALICE",
+    "journal": "Klinicheskaia meditsina",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12516348",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Thymus lipoma complicated by pulmonary artery thromboembolism].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 65,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Combination of mediastinum thymolipoma (rare benign variety of thymus tumor) and chronic thrombosis of the main trunk and branches of pulmonary artery is a relatively rare but not occasional combination (location of the tumor in the zone of vascular fascicle, impediment of diastolic heart function because a tumor being equal to the heart enveloped pericardium) resulting in lethal outcome of patient at young age.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

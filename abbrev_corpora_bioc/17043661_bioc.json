@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "17043661",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/17043661/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "17043661",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A small molecule based on the pRb2/p130 spacer domain leads to inhibition of cdk2 activity, cell cycle arrest and tumor growth reduction in vivo.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 146,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "One strategy in the development of anticancer therapeutics has been to arrest malignant proliferation through inhibition of the enzymatic activity of cyclin-dependent kinases (cdks), which are key regulatory molecules of the cell cycle. Over the past few years, numerous compounds with remarkable cdk inhibitory activity have been studied in cancer therapy, although it is very difficult to point out the best cdk to target. An excellent candidate appears to be cdk2, whose alteration is a pathogenic hallmark of tumorigenesis. The small molecule described in our study showed an inhibitory effect on the kinase activity of cdk2, a significant growth arrest observed in a colony formation assay and a reduction in the size of the tumor in nude mice, thus suggesting its potential role as a promising new type of mechanism-based antitumor drug, also for the treatment of hyperproliferative disorders.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

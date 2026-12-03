@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "17360845",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/17360845/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "17360845",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Risk factors for the presence of high-level shedders of Escherichia coli O157 on Scottish farms.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 97,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Escherichia coli O157 infections are the cause of sporadic or epidemic cases of often bloody diarrhea that can progress to hemolytic uremic syndrome (HUS), a systematic microvascular syndrome with predominantly renal and neurological complications. HUS is responsible for most deaths associated with E. coli O157 infection. From March 2002 to February 2004, approximately 13,000 fecal pat samples from 481 farms with finishing/store cattle throughout Scotland were examined for the presence of E. coli O157. A total of 441 fecal pats from 91 farms tested positive for E. coli O157. From the positive samples, a point estimate for high-level shedders was identified using mixture distribution analysis on counts of E. coli O157. Models were developed based on the confidence interval surrounding this point estimate (high-level shedder, greater than 10(3) or greater than 10(4) CFU g(-1) feces). The mean prevalence on high-level-shedding farms was higher than that on low-level-shedding farms. The presence of a high-level shedder on a farm was found to be associated with a high proportion of low-level shedding, consistent with the possibility of a higher level of transmission. Analysis of risk factors associated with the presence of a high-level shedder on a farm suggested the importance of the pathogen and individual host rather than the farm environment. The proportion of high-level shedders of phage 21/28 was higher than expected by chance. Management-related risk factors that were identified included the type of cattle (female breeding cattle) and cattle stress (movement and weaning), as opposed to environmental factors, such as water supply and feed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9633602",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9633602/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9633602",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A conserved tryptophan at the ferredoxin-binding site of ferredoxin:nitrite oxidoreductase.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 92,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Treatment of spinach leaf ferredoxin-dependent nitrite reductase with N-bromosuccinimide (NBS), under conditions where slightly less than 1 mol of tryptophan is modified per mole of nitrite reductase, inhibits the catalytic activity of the enzyme by ca. 80% without any effect on substrate binding or other enzyme properties. Complex formation between nitrite reductase and ferredoxin completely protects the enzyme against this inhibition. Transient kinetic measurements show that the second-order rate constant for reduction of NBS-modified nitrite reductase by reduced ferredoxin is approximately four-fold larger than that observed for the native, unmodified enzyme. Also, reduction of NBS-modified nitrite reductase by the 5-deazariboflavin radical shows a different kinetic pattern than that observed with the native enzyme, suggesting that tryptophan modification increases access of the radical to the low-potential [4Fe-4S] cluster of the enzyme, decreases the accessibility to the siroheme group of the enzyme, or both. The tryptophan that is modified has been identified as the absolutely conserved W92. A methionine, M73, that is also modified by NBS, has been identified. The ferredoxin-binding site on spinach nitrite reductase thus appears to include W92 and perhaps M73, in addition to the previously identified R375, R556, and K436.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

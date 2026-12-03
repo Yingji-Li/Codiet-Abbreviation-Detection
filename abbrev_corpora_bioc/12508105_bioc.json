@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12508105",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12508105/",
+    "dataset": "ALICE",
+    "journal": "Journal of cell science",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12508105",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Sexy splicing: regulatory interplays governing sex determination from Drosophila to mammals.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 93,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A remarkable array of strategies is used to produce sexual differentiation in different species. Complex gene hierarchies govern sex determination pathways, as exemplified by the classic D. melanogaster paradigm, where an interplay of transcriptional, splicing and translational mechanisms operate. Molecular studies support the hypothesis that genetic sex determination pathways evolved in reverse order, from downstream to upstream genes, in the cascade. The recent identification of a role for the key regulatory factors SRY and WT1(+KTS) in pre-mRNA splicing indicates that important steps in the mammalian sex determination process are likely to operate at the post-transcriptional level.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10207103",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10207103/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10207103",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "hSiah2 is a new Vav binding protein which inhibits Vav-mediated signaling pathways. The hematopoietic proto-oncogene vav has been characterized as a Rac1-GDP/GTP exchanger protein which regulates cytoskeletal reorganization as well as signaling pathways leading to the activation of stress-activated protein kinases (SAPK/JNKs). Furthermore, vav overexpression enhances basal and T-cell receptor (TCR)-mediated stimulation of the nuclear factor of activated T cells (NFAT). We report here the interaction between Vav and hSiah2, a mammalian homolog of Drosophila Seven in absentia (Sina) that has been implicated in R7 photoreceptor cell formation during Drosophila eye development via the proteasome degradation pathway. Vav and hSiah2 interact in vitro and in vivo and colocalize in the cytoplasm of hematopoietic cells. The Src homology domain of Vav and the C-terminal region of hSiah2 are required for this interaction. We provide evidence for a negative regulation by hSiah2 of Vav-induced basal and TCR-mediated NFAT-dependent transcription. Overexpression of hSiah2 also inhibits the onco-Vav-induced JNK activation. Although the Vav-interacting domain is located in the C-terminal portion of hSiah2, the N-terminal region of hSiah2 is necessary for the inhibitory role that seems to be independent of the proteasome degradation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6641768",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6641768/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6641768",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Partial trisomy 3p in two siblings: clinical and pathological findings.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 72,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Two siblings affected with partial trisomy 3p resulting from a maternal balanced translocation 46,XXt(3;10) (p21;q26) are reported. The clinical features of this syndrome are reviewed. The necropsy findings of the two siblings are discussed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

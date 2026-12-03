@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12537666",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12537666/",
+    "dataset": "ALICE",
+    "journal": "Cancer biotherapy & radiopharmaceuticals",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12537666",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Expression of zeta in T cells prior to interleukin-2 therapy as a predictor of response and survival in patients with ovarian carcinoma.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 137,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Expression levels of T-cell receptor (TcR)-associated zeta chain were reported to reflect functional competence of T lymphocytes in patients with cancer. This retrospective study was performed to evaluate zeta chain expression in circulating T cells obtained from clinical responders and nonresponders among 19 patients with advanced ovarian carcinoma treated with intraperitoneal interleukin-2 (IL-2) biotherapy. Banked lymphocytes, which were collected from the patients who participated in a phase I clinical trial performed between 1987 and 1990, were used for quantitative flow cytometry to measure zeta-chain expression in T lymphocytes prior to and at the end of therapy. The data were correlated with 7-year survival. The patients (9 responders and 10 nonresponders) were stratified into two groups based on zeta chain expression in CD3+ T cells above or below the mean. Patients with lower zeta expression in circulating T cells had shorter survival compared to patients whose T cells expressed high zeta. Pretherapy zeta expression was significantly lower (p = 0.03) in CD8+T cells of nonresponders than in CD8+T cells of normal controls. In patients with advanced ovarian carcinoma, low expression of the zeta chain in peripheral blood T cells prior to biotherapy might both reflect a large tumor burden and predict a poor of response to IL-2 bio-therapy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

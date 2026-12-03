@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1799102",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1799102/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1799102",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[A comparative analysis of the functional stability (based on electrophysiological criteria) of slices of the suslik and guinea pig brains maintained under deep hypothermia]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 174,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The effect of prolonged deep cooling has been investigated in hippocampal and septal slices from the brain of hibernating and active ground squirrels, as well as of the guinea pigs. The slices were kept at low temperatures (2-4 degrees C) for various periods of time (from several hours to 6 days) and were periodically tested in a warm (31 degrees C) incubation medium. Hippocampal field potentials (mainly of the field CA1) and spontaneous activity of single neurones of the medial septum were recorded. Significant differences were observed in the recovery of functional activity of the slices after their preparation as well as after cooling between experimental groups of animals. Slices from hibernating ground squirrels retained their activity for 7-9 days, those from active ones--for 6-7 days, whereas slices from guinea pigs did not recover their functional activity after cooling for more than 1-2 days.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

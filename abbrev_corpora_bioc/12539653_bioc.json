@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12539653",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12539653/",
+    "dataset": "ALICE",
+    "journal": "Hua xi kou qiang yi xue za zhi = Huaxi kouqiang yixue zazhi = West China journal of stomatology",
+    "year": "2000"
+  },
+  "documents": [
+    {
+      "id": "12539653",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[The design, functions and clinic applications of lip bumper].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 63,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: This paper introduced the principle of design, methods of fabrication, indications and functions of lip bumper, and advocated the application of lip bumper in orthodontic clinic. METHODS: Two typical cases treated with lip bumper were introduced. Some notices and experiences of applying lip bumpers were summed up. RESULTS: There were following functions of lip bumper: as a space maintainer, Frankel effect, headgear effect, post-maxillary expansion retention, derotation of molars, and combined using with headgear. CONCLUSION: The advantages of lip bumper are inclusions of a wide range of indication, wearing for 24 hours per day, easily fabricating and prefabricating, comfortable and hidden for patients.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2346456",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2346456/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2346456",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Correlation of umbilical cord whole blood viscosity and the presence of fetal distress at birth: a mathematical modelling study.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 129,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This study was designed to investigate the relationship between umbilical cord blood viscosity and clinical parameters such as maternal parity, maternal smoking, mode of delivery, sex of infant and the incidence of fetal distress at birth using mathematical modelling. The results demonstrated vaginal delivery, male infants, infants of primigravidas and low cord whole blood viscosity at a high shear rate were covariables and were associated with an increased incidence of fetal distress and low Apgar scores.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

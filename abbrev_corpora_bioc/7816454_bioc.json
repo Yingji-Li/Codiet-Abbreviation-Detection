@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7816454",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7816454/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7816454",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Clinical pathophysiology of vestibular neurectomy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 51,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This study attempts to characterize the residual vestibular function remaining after incomplete supralabyrinthine vestibular neurectomy performed for disabling vertigo. Patients with bilateral vestibular neurectomy had preserved horizontal vestibulo-ocular reflexes in response to high angular accelerations with gain enhancement over time. A torsional down-beating spontaneous nystagmus and an important tilt of the subjective vertical were observed when the remaining eighth nerve was sectioned after homolateral incomplete supralabyrinthine vestibular neurectomy. These findings suggest that a reorganization of vestibular reflexes may occur after incomplete supralabyrinthine vestibular neurectomy if afferents of the inferior vestibular branch are partially spared. The vestibular function after incomplete supralabyrinthine vestibular neurectomy does not affect the postoperative control of vertiginous attacks and may have positive effects in case of deterioration of the contralateral inner ear.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

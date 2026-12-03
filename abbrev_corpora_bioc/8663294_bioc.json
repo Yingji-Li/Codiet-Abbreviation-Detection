@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8663294",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8663294/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "8663294",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "ICE-LAP6, a novel member of the ICE/Ced-3 gene family, is activated by the cytotoxic T cell protease granzyme B. Members of the ICE/Ced-3 gene family are likely effector components of the cell death machinery. Here, we characterize a novel member of this family designated ICE-LAP6. By phylogenetic analysis, ICE-LAP6 is classified into the Ced-3 subfamily which includes Ced-3, Yama/CPP32/apopain, Mch2, and ICE-LAP3/Mch3/CMH-1. Interestingly, ICE-LAP6 contains an active site QACGG pentapeptide, rather than the QACRG pentapeptide shared by other family members. Overexpression of ICE-LAP6 induces apoptosis in MCF7 breast carcinoma cells. More importantly, ICE-LAP6 is proteolytically processed into an active cysteine protease by granzyme B, an important component of cytotoxic T cell-mediated apoptosis. Once activated, ICE-LAP6 is able to cleave the death substrate poly(ADP-ribose) polymerase into signature apoptotic fragments.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10764791",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10764791/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10764791",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Mapping the glycoprotein Ib-binding site in the von willebrand factor A1 domain. The von Willebrand factor (vWF) mediates platelet adhesion to exposed subendothelium at sites of vascular injury. It does this by forming a bridge between subendothelial collagen and the platelet glycoprotein Ib-IX-V complex (GPIb). The GPIb-binding site within vWF has been localized to the vWF-A1 domain. Based on the crystal structure of the vWF-A1 domain (Emsley, J., Cruz, M., Handin, R., and Liddington, R. (1998) J. Biol. Chem. 273, 10396-10401), we introduced point mutations into 16 candidate residues that might form all or part of the GPIb interaction site. We also introduced two mutations previously reported to impair vWF function yielding a total of 18 mutations. The recombinant vWF-A1 mutant proteins were then expressed in Escherichia coli, and the activity of the purified proteins was assessed by their ability to support flow-dependent platelet adhesion and their ability to inhibit ristocetin-induced platelet agglutination. Six mutations located on the front and upper anterior face of the folded vWF-A1 domain, R524S, G561S, H563T, T594S/E596A, Q604R, and S607R, showed reduced activity in all the assays, and we suggest that these residues form part of the GPIb interaction site. One mutation, G561S, with impaired activity occurs in the naturally occurring variant form of von Willebrand's disease-type 2M underscoring the physiologic relevance of the mutations described here.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

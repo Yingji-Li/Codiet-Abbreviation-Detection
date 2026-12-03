@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12519628",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12519628/",
+    "dataset": "ALICE",
+    "journal": "Journal of liposome research",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12519628",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The transfection of Jurkat T-leukemic cells by use of pH sensitive immunoliposomes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 84,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A gene transfer vector has been developed utilising anionic liposomes as a carrier of plasmid DNA (pEGlacZ, 7.6 kb) to transfect CD3+ T lymphocytes (Jurkat cells). The plasmid DNA that contained the Escherichia coli beta-galactosidase reporter gene was condensed using poly-l-lysine of molecular mass 20,700 (PLK99) to form a polyplex which was interacted with several anionic liposome formulations to form lipopolyplexes. The liposome formulations where based on dioleoylphosphatidylethanolamine (DOPE) in combination with cholesterol and dioleoylphosphatidylcholine (DOPC) and oleic acid, or dimyristoylphosphatidylethanolamine (DMPE). For targeting to the Jurkat cells distearoylphosphatidylethanolamine (DSPE) linked to poly (ethylene glycol) molecular mass 2,000 and coupled to anti-CD3 antibody was incorporated. The polyplexes and lipopolyplexes were characterised in terms of size, zeta potential, agarose gel electrophoresis and electron microscopy and the permeability of the lipopolyplexes to liposome-encapsulated glucose was determined. The polyplexes consisted of a mixed population of rod-like structures (53-160 nm long and 23-31 nm diameter) and spheres (18-30 nm diameter). The lipopolyplexes retained a permeability barrier although were more permeable to glucose than their component liposomes. The poly-l-lysine condensing agent was still susceptible to pronase digestion suggesting that the polyplex was associated with the outer surface of the liposome. The lipopolyplexes with lipid composition DOPE/cholesterol/OA/DSPE-PEG2000 anti-CD3+ PLK99-plasmid DNA had significant gene transfer activity, as monitored by beta-galactosidase expression, that depended on the charge ratio of the component polyplex and the lipid/DNA weight ratio. The anti-CD3 antibody, the liposomal lipid and pH sensitivity were essential for transfection activity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

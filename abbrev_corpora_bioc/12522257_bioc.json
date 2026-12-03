@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12522257",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12522257/",
+    "dataset": "ALICE",
+    "journal": "Science (New York, N.Y.)",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12522257",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "PDGFRA activating mutations in gastrointestinal stromal tumors.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 64,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Most gastrointestinal stromal tumors (GISTs) have activating mutations in the KIT receptor tyrosine kinase, and most patients with GISTs respond well to Gleevec, which inhibits KIT kinase activity. Here we show that approximately 35% (14 of 40) of GISTs lacking KIT mutations have intragenic activation mutations in the related receptor tyrosine kinase, platelet-derived growth factor receptor alpha (PDGFRA). Tumors expressing KIT or PDGFRA oncoproteins were indistinguishable with respect to activation of downstream signaling intermediates and cytogenetic changes associated with tumor progression. Thus, KIT and PDGFRA mutations appear to be alternative and mutually exclusive oncogenic mechanisms in GISTs.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7762395",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7762395/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7762395",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Pharyngeal airflow during sleep.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 33,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This study was conducted to investigate the effects of sleep and nasal resistance on pharyngeal airflow in a group of healthy male adults without complaint of habitual snoring. Twelve subjects aged 21 to 60 years were studied in a sleep laboratory during exclusive nasal breathing. Nasal and pharyngeal airflow variables were measured concomitantly at different stages of sleep. Awake pharyngeal resistance averaged 0.02-0.03 Pa/cm3/s in recumbency. In stage 2 sleep and quiet breathing resistance increased by a factor of 3-4 and by a factor of 7-8 during snoring. Increased nasal loading did not increase pharyngeal resistance further or induce snoring. Mostly, increased pharyngeal resistances were of similar magnitude in both phases of respiration, but in a few instances inspiratory resistance exceeded that in expiration, and in a similar number the reverse was found. Overall, compliance of the pharyngeal airway was not a prominent feature in this group of subjects. The relationship between transpharyngeal pressure and resistance should be studied further in order to simplify future studies of airflow during sleep.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

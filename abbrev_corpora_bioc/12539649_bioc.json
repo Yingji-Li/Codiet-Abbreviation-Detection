@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12539649",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12539649/",
+    "dataset": "ALICE",
+    "journal": "Hua xi kou qiang yi xue za zhi = Huaxi kouqiang yixue zazhi = West China journal of stomatology",
+    "year": "2000"
+  },
+  "documents": [
+    {
+      "id": "12539649",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Distribution of IL-1 beta in periodontium of experimental osteoporosis rats during orthodontic tooth movement].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 113,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: The purpose of this research is to study the expression change of IL-1 beta induced by forces in the periodontium of osteoporosis rats. METHODS: Eighteen SD rats were randomly divided into three groups: the normal controlled, the normal orthodontically controlled and the experimental group of osteoporosis. Six weeks after ovariectomy, the first molars were moved mesially by 50 g force created from elastic-thread for one week in the force loading groups. Then the rats were killed, and the 5 microns-thick mesiodistal sections of maxillary teeth, including the roots and periodontium were made. IL-1 beta were localized immunohistochemically in periodontium, and semiquantitative analysis of cellular-staining intensity was done by microphotometry. RESULTS: The IL-1 beta of periodontal ligament cells without loading force were mildly stained in the controlled group, but the staining intensity increased significantly in the periodontium of orthodontically moved teeth, and it showed more strengthened staining in the periodontium of force-loading teeth in osteoporosis rats. CONCLUSION: The results demonstrate that periodontal ligament cells respond to mechanical force by increased production of IL-1 beta, and this can be enhanced by osteoporosis. IL-1 beta is an important cytokine in the process of orthodontically periodontal remodeling.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

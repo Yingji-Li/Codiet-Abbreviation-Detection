@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "16849611",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/16849611/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "16849611",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The dermal microenvironment induces the expression of the alternative activation marker CD301/mMGL in mononuclear phagocytes, independent of IL-4/IL-13 signaling.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 163,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Recently, we have shown that mononuclear phagocytes comprise the majority of interstitial cells in the mouse dermis, as indicated by their phenotypic and functional characteristics. In particular, these cells express the mouse macrophage galactose-/N-acetylgalactosamine-specific-lectin (mMGL)/CD301, identified by the monoclonal antibody ER-MP23, as well as other macrophage markers. As expression of mMGL is induced by IL-4 or IL-13 and is therefore a marker of alternatively activated macrophages, we asked whether dermal mononuclear phagocytes are genuinely alternatively activated. We observed that these cells expressed, next to mMGL, two other alternative activation markers, namely, the mannose receptor/CD206 and Dectin-1. Yet, as this expression profile was similar in IL-4 receptor alpha knockout mice, neither IL-4 nor IL-13 signaling appeared to be required for this phenotype. We also found that Langerhans cells (LC), which showed only a low level of mMGL in the epidermis, up-regulated mMGL expression upon migration through the dermis, allowing these cells to internalize limited amounts of mMGL ligands. LC isolated from epidermal preparations did not show this up-regulation when cultured in standard medium, but whole skin-conditioned medium did stimulate mMGL expression by LC. The vast majority of mMGL molecules was present in the cytoplasm, however. LC, which arrived in skin-draining lymph nodes, quickly down-regulated mMGL expression, and dermally derived cells retained significant mMGL levels. Taken together, these data suggest that the dermal microenvironment induces mononuclear phagocyte subpopulations to express mMGL and possibly other markers of alternatively activated macrophages, independent of IL-4/IL-13 signaling.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

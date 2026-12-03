@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9819419",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9819419/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9819419",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Isolation and functional characterization of cDNA of serum amyloid A-activating factor that binds to the serum amyloid A promoter",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 130,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Serum amyloid A (SAA), a plasma protein inducible in response to many inflammatory conditions, is associated with the pathogenesis of several diseases including reactive amyloidosis, rheumatoid arthritis, and atherosclerosis. We have previously reported an element of the SAA promoter, designated SAA-activating sequence (SAS), that is involved in the inflammation-induced SAA expression, and a nuclear factor, SAS-binding factor (SAF), that interacts with the SAS element has been identified previously (A. Ray and B. K. Ray, Mol. Cell. Biol. 16:1584-1594, 1996). To evaluate how SAF is involved in SAA promoter activation, we have investigated structural features and functional characteristics of this transcription factor. Our studies indicate that SAF belongs to a family of transcription factors characterized by the presence of multiple zinc finger motifs of the Cys2-His2 type at the carboxyl end. Of the three cloned SAF cDNAs (SAF-1, SAF-5, and SAF-8), SAF-1 isoform showed a high degree of homology to MAZ/ZF87/Pur-1 protein while SAF-5 and SAF-8 isoforms are unique and are related to SAF-1/MAZ/ZF87/Pur-1 at the zinc finger domains but different elsewhere. Although structurally distinct, all members are capable of activating SAS element-mediated expression and display virtually identical sequence specificities. However, varying levels of expression of members of this gene family were observed in different tissues. Functional activity of SAF is regulated by a posttranslational event as SAF DNA-binding and transactivation abilities are increased by a protein phosphatase inhibitor, okadaic acid, and inhibited by a protein kinase inhibitor, H7. Consistent with this observation, increased DNA binding of the cloned SAF and its hyperphosphorylation, in response to okadaic acid treatment of the transfected cells, were observed. Taken together, our results suggest that, in addition to tissue-specific expression, SAFs, a family of zinc finger transcription factors, undergo a modification by a posttranslational event that confers their SAA promoter-binding activity and transactivation potential.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

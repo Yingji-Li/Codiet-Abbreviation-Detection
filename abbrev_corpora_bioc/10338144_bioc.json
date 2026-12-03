@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10338144",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10338144/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10338144",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "pADPRT-2: a novel mammalian polymerizing(ADP-ribosyl)transferase gene related to truncated pADPRT homologues in plants and Caenorhabditis elegans. Until recently, poly(ADP-ribosyl)ation was supposed to be confined only to polymerizing(ADP-ribosyl)transferase/(ADP-ribose)polymerase (E.C. 2.4.2.30). Here, we present novel polymerizing(ADP-ribosyl)transferase homologues from mouse and man that lack all of the N-terminal DNA binding and BRCA1 C-terminus domains and will be designated polymerizing(ADP-ribosyl)transferase-2 as distinguished from the classical polymerizing(ADP-ribosyl)transferase (polymerizing(ADP-ribosyl)transferase-1). The murine polymerizing(ADP-ribosyl)transferase-2 gene shares three identical intron positions with its Caenorhabditis elegans (EMBL nucleotide sequence database Z47075) and one with the Arabidopsis thaliana homologue ('APP', GenBank database AF069298). Expression of the murine polymerizing(ADP-ribosyl)transferase-2 gene was elevated in spleen, thymus and testis and the corresponding poly(ADP-ribosyl)ation activity might account for most of the residual poly(ADP-ribosyl)ation observed in polymerizing(ADP-ribosyl)transferase-1(-/-) mice.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

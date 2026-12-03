@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10760592",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10760592/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10760592",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The human RGL (RalGDS-like) gene: cloning, expression analysis and genomic organization. Ral GDP dissociation stimulator (RalGDS) and its family members RGL, RLF and RGL2 are involved in Ras and Ral signaling pathways as downstream effector proteins. Here we report the precise localization and cloning of two forms of human RGL gene differing at the amino terminus. Transcript A, cloned from liver cDNA libraries has the same amino terminus as the mouse RGL, whereas transcript B cloned from brain has a substitution of 45 amino acids for the first nine amino acids. At the genomic level, exon 1 of transcript A is replaced by two alternative exons (1B1 and 1B2) in transcript B. Both forms share exons 2 through 18. The human RGL protein shares 94% amino acid identity with the mouse protein. Northern blot analysis shows that human RGL is expressed in a wide variety of tissues with strong expression being seen in the heart, brain, kidney, spleen and testis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

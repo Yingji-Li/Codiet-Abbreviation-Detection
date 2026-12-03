@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10488123",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10488123/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10488123",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Molecular characterization of peptidylarginine deiminase in HL-60 cells induced by retinoic acid and 1alpha,25-dihydroxyvitamin D(3). Three types of peptidylarginine deiminase (PAD), which converts a protein arginine residue to a citrulline residue, are widely distributed in animal tissues. Little is known about PAD of hemopoietic cells. We found that PAD activity in human myeloid leukemia HL-60 cells was induced with the granulocyte-inducing agents retinoic acid and dimethyl sulfoxide and with the monocyte-inducing agent 1alpha,25-dihydroxyvitamin D(3). We cloned and characterized a PAD cDNA from retinoic acid-induced cells. The cDNA was 2,238 base pairs long and encoded a 663-amino acid polypeptide. The HL-60 PAD had 50-55% amino acid sequence identities with the three known enzymes and 73% identity with the recently cloned keratinocyte PAD. The recombinant enzyme differs in kinetic properties from the known enzymes. Immunoblotting and Northern blotting with an antiserum against the enzyme and the cDNA, respectively, showed that a protein of approximately 67 kDa increased concomitantly with increase of mRNA of approximately 2.6 kilobases during granulocyte differentiation. During monocyte differentiation the same mRNA and protein increased as in granulocyte differentiation. Neither the enzyme activity nor the protein was found in macrophage-induced cells. These results suggested that expression of the PAD gene is tightly linked to myeloid differentiation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

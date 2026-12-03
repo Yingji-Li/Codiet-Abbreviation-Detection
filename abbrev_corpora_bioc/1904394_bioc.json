@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1904394",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1904394/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1904394",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Synaptophysin in human breast carcinomas.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 42,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Synaptophysin expression was studied immunohistochemically in 109 female and in three male breast carcinomas. Positivity was demonstrated in 10 female and in two male tumours in a high percentage of neoplastic cells. Synaptophysin positive breast carcinomas also expressed other neuroendocrine markers such as chromogranin and neuron-specific enolase.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

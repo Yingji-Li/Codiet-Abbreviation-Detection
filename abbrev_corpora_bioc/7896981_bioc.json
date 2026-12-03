@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7896981",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7896981/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7896981",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Matching individuals to weight loss treatments: a survey of obesity experts.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 77,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "For identification of factors for matching individuals to treatments, experts in the field of obesity were surveyed about the indications and contraindications for 11 common approaches to weight loss. The experts provided 170 client characteristics as possible matching factors, yet only 5 factors were matched to specific programs by 50% or more of the respondents. The results are discussed with regard to potential variables for studies on matching individuals to treatments, working hypotheses to be tested, and the value of matching information for clinical decision making",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

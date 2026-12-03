@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12576135",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12576135/",
+    "dataset": "ALICE",
+    "journal": "Pharmacology & therapeutics",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12576135",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Regulation of cardiac myocyte cell death.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 42,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cardiac myocyte death, whether through necrotic or apoptotic mechanisms, is a contributing factor to many cardiac pathologies. Although necrosis and apoptosis are the widely accepted forms of cell death, they may utilize the same cell death machinery. The environment within the cell probably dictates the final outcome, producing a spectrum of response between the two extremes. This review examines the probable mechanisms involved in myocyte death. Caspases, the generally accepted executioners of apoptosis, are significant in executing cardiac myocyte death, but other proteases (e.g., calpains, cathepsins) also promote cell death, and these are discussed. The two principal cell death pathways (death receptor- and mitochondrial-mediated) are described in relation to the emerging structural information for the principal proteins, and they are discussed relative to current understanding of myocyte cell death mechanisms. Whereas the mitochondrial pathway is probably a significant factor in myocyte death in both acute and chronic phases of myocardial diseases, the death receptor pathway may prove significant in the longer term. The Bcl-2 family of proteins are key regulators of the mitochondrial death pathway. These proteins are described and their possible functions are discussed. The commitment to cell death is also influenced by protein kinase cascades that are activated in the cell. Whereas certain pathways are cytoprotective (e.g., phosphatidylinositol 3'-kinase), the roles of other kinases are less clear. Since myocyte death is implicated in a number of cardiac pathologies, attenuation of the death pathways may prove important in ameliorating such disease states, and possible therapeutic strategies are explored.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

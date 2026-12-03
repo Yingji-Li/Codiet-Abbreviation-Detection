@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6424423",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6424423/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6424423",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Effect of particle size of dried mycobacteria on adjuvant induced arthritis in the rat.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 88,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Freund's complete adjuvant prepared by grinding dried, heat killed Mycobacterium tuberculosis with liquid paraffin was investigated for particle size-weight distribution. Variations in the grinding times and preparative procedure had a marked effect on the arthritogenic action of the adjuvant in the rat. A satisfactory response in the injected foot was found only when the particle size was less than 19 microns and a secondary response in the non-injected foot required particles less than 10 microns in diameter.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

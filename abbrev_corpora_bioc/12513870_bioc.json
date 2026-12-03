@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12513870",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12513870/",
+    "dataset": "ALICE",
+    "journal": "Reproductive biomedicine online",
+    "year": "2001"
+  },
+  "documents": [
+    {
+      "id": "12513870",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Follitropin-alfa for ovarian stimulation during assisted reproduction treatment: a national collaborative study.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 113,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This prospective, observational study investigated the efficacy and tolerability of follitropin-alfa for ovarian stimulation in routine clinical practice. The study involved a large, unselected population of women. Stimulation parameters and treatment outcomes were documented for 767 patients who underwent a total of 1098 cycles of follitropin-alfa according to the clinic's standard protocol. Stimulation lasted a median of 11 days and used a cumulative dosage of 28 ampoules of 75 IU follitropin-alfa. Pituitary down-regulation was used in 81.2% of cycles, predominantly by the long protocol. The desired ovarian development was achieved in 99.5% of cycles and embryo transfer took place in 86.9% of cycles, with an average of 2.5 embryos transferred. The clinical pregnancy rate was 39.5% and the miscarriage rate was 12.2%. Ovarian hyperstimulation syndrome was observed in only 12 cycles (1.1%). In conclusion, follitropin-alfa is effective and well tolerated for ovarian stimulation during routine clinical practice.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

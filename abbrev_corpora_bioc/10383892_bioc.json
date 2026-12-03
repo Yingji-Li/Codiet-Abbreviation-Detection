@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10383892",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10383892/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10383892",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "cDNA cloning, expression and activity of a second human aflatoxin B1-metabolizing member of the aldo-keto reductase superfamily, AKR7A3. The aflatoxin B1 (AFB1) aldehyde metabolite of AFB1 may contribute to the cytotoxicity of this hepatocarcinogen via protein adduction. Aflatoxin B1 aldehyde reductases, specifically the NADPH-dependent aldo-keto reductases of rat (AKR7A1) and human (AKR7A2), are known to metabolize the AFB1 dihydrodiol by forming AFB1 dialcohol. Using a rat AKR7A1 cDNA, we isolated and characterized a distinct aldo-keto reductase (AKR7A3) from an adult human liver cDNA library. The deduced amino acid sequence of AKR7A3 shares 80 and 88% identity with rat AKR7A1 and human AKR7A2, respectively. Recombinant rat AKR7A1 and human AKR7A3 were expressed and purified from Escherichia coli as hexa-histidine tagged fusion proteins. These proteins catalyzed the reduction of several model carbonyl-containing substrates. The NADPH-dependent formation of AFB1 dialcohol by recombinant human AKR7A3 was confirmed by liquid chromatography coupled to electrospray ionization mass spectrometry. Rabbit polyclonal antibodies produced using recombinant rat AKR7A1 protein were shown to detect nanogram amounts of rat and human AKR7A protein. The amount of AKR7A-related protein in hepatic cytosols of 1, 2-dithiole-3-thione-treated rats was 18-fold greater than in cytosols from untreated animals. These antibodies detected AKR7A-related protein in normal human liver samples ranging from 0.3 to 0.8 microg/mg cytosolic protein. Northern blot analysis showed varying levels of expression of AKR7A RNA in human liver and in several extrahepatic tissues, with relatively high levels in the stomach, pancreas, kidney and liver. Based on the kinetic parameters determined using recombinant human AKR7A3 and AFB1 dihydrodiol at pH 7.4, the catalytic efficiency of this reaction (k2/K, per M/s) equals or exceeds those reported for other enzymes, for example cytochrome P450s and glutathione S-transferases, known to metabolize AFB1 in vivo. These findings indicate that, depending on the extent of AFB1 dihydrodiol formation, AKR7A may contribute to the protection against AFB1-induced hepatotoxicity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

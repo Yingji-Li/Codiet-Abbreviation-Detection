@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12552505",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12552505/",
+    "dataset": "ALICE",
+    "journal": "American journal of kidney diseases : the official journal of the National Kidney Foundation",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12552505",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Preexisting intimal hyperplasia of radial artery is associated with early failure of radiocephalic arteriovenous fistula in hemodialysis patients.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 147,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: The radiocephalic arteriovenous fistula (AVF), which provides the best vascular access for hemodialysis, continues to have a high incidence of early failure. Intimal hyperplasia (IH) of the radial artery is observed commonly in uremic patients before hemodialysis, but the impact of this preexisting IH on the early failure of radiocephalic AVFs has not been reported yet. Therefore, we designed this study to: (1) investigate clinical risk factors for IH, and (2) determine whether preexisting IH of the radial artery is associated with early failure of a radiocephalic AVF. METHODS: Specimens from the radial artery were obtained during the radiocephalic AVF operation. IH was measured with trichrome staining, and AVF patency was prospectively followed up for 12 months after the operation. RESULTS: Of the 59 patients, 45 patients had evidence of IH in their radial artery (76.2%). Patients with IH (n = 45) were older than those without IH (n = 14; 58 +/- 12 versus 44 +/- 17 years; P = 0.003). The incidence of diabetes mellitus in patients with IH was greater than that in patients without IH (60.0% versus 28.6%; P = 0.004). Of the 57 patients, except for 2 patients who died before the end point of the study with patent AVFs, fistula failure was observed only in patients with IH (22 of 44 patients; 50% versus 0%; P < 0.001). The intima was thicker in the failed-AVF group than the patent-AVF group (93.1 +/- 37.5 versus 45.6 +/- 17.4 micrometer P < 0.001). CONCLUSION: This study suggests that early failure of radiocephalic AVFs in hemodialysis patients is closely associated with preexisting IH of the radial artery.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

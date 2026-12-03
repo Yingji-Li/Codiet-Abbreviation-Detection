@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6150755",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6150755/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6150755",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Positive serological evidence that Hantaan virus, the etiologic agent of hemorrhagic fever with renal syndrome, is endemic in Canada.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 134,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Hemorrhagic fever with renal syndrome is endemic in most parts of the world. The etiological agent in known as Hantaan virus. More than 2000 Canadian sera from all age groups and provinces were tested for the presence of antibody to this virus by the indirect immunofluorescent antibody technique. The frequency of seropositivity ranged from 0.3 to 4.0%, with the national average being 1.4%. Newfoundland and New Brunswick in the Atlantic region had the highest positivity, being higher than hyperendemic areas in Korea. The inland provinces of Ontario, Manitoba, and Alberta had only 0.5% positives to Hantaan virus. In contrast, approximately 1.5% of sera from Saskatchewan, Quebec, and British Columbia were positive. No correlation in positivity was found between geography or sex, but positivity did increase with age. The highest titres were found in the group aged 65 to 93 years.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

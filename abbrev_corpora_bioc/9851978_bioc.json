@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9851978",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9851978/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9851978",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A novel class of evolutionarily conserved genes defined by piwi are essential for stem cell self-renewal",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 105,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Germ-line stem cells (GSCs) serve as the source for gametogenesis in diverse organisms. We cloned and characterized the Drosophila piwi gene and showed that it is required for the asymmetric division of GSCs to produce and maintain a daughter GSC but is not essential for the further differentiation of the committed daughter cell. Genetic mosaic and RNA in situ analyses suggest that piwi expression in adjacent somatic cells regulates GSC division. piwi encodes a highly basic novel protein, well conserved during evolution. We isolated piwi homologs in Caenorhabditis elegans and humans and also identified Arabidopsis piwi-like genes known to be required for meristem cell maintenance. Decreasing C. elegans piwi expression reduces the proliferation of GSC-equivalent cells. Thus, piwi represents a novel class of genes required for GSC division in diverse organisms.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

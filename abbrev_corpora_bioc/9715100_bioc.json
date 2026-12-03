@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9715100",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9715100/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9715100",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Input and central processing expressed in ERP and heart rate changes to rare target and rare nontarget stimuli.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 112,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Whether late positive components of event-related potentials (ERPs) parallel changes in heart rate (HR) indicative of attention/orienting to rare stimuli has been debated. In the present study, a three-stimulus design was used, with rare target, rare nontarget, and frequent standard stimuli delivered under identical conditions except that instructions to subjects described the targets to which subjects should respond but did not describe the nontargets. In Experiment 1, stimuli varied among modalities; in Experiment 2, auditory stimuli were employed. Both ERPs and HR were consistent with automatic processing preceding two stages of controlled processing. Rare stimuli evoked larger parietal P300 and initial HR deceleration than standards. Presumably because of load-reducing effects of long interstimulus intervals, targets and nontargets were not distinguished before a late slow wave and a late phase of HR acceleration. Neither rare stimulus elicited a recognizable frontal P3a.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

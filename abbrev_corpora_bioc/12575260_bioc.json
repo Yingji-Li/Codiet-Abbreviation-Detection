@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12575260",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12575260/",
+    "dataset": "ALICE",
+    "journal": "Zhong yao cai = Zhongyaocai = Journal of Chinese medicinal materials",
+    "year": "2000"
+  },
+  "documents": [
+    {
+      "id": "12575260",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Experimental studies on antioxidation of extracts from several plants used as both medicines and foods in vitro].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 115,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: The scavenging effects of 8 extracts from several plants used as both medicines and foods on oxygen free radicals were studied in vitro. METHODS: Chemiluminescence (CL) method and ultra-weak luminescence technique were used, meanwhile, macrophage respiratiory burst was also carried out to evaluate the antioxidation reaction. RESULTS: The scavenging activity on superoxide anions (O2-.) differed in the following order: extract of clove (CE) > black tea (BTE) > green tea(GTE) > grape peel/seed (GE) > or = oologn tea (OTE) > > tumeric (TE). In Fenton reaction for hydroxyl radicals (.OH), the order as follows: BTE > CE > or = GTE > GE > OTE > > TE. Most extracts have stronger eliminating efficiency on .OH than on O2-. except CE, which may scavenge the O2-. formation more efficiently. After macrophages (5 x 10(6) cells/ml) were stimulated with phorbol myristate acetate, BTE showed stronger inhibiting action than CE on respiratory burst in macrophages. The results of ultra-weak luminescence measurement indicated that the extracts could delay and depress the DNA damage in CuSO4-Phen-Vc-H2O2-DNA chemiluminescence system. CONCLUSIONS: It suggests that the tested antioxidants could decrase the formation of O2-. or .OH, some have chain-breaking function and preventative function during DNA damage.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

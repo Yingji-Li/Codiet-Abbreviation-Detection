@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9401107",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9401107/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9401107",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Myotonic dystrophy protein kinase gene expression in skeletal muscle from congenitally affected infants.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 105,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Myotonic dystrophy (DM) is an autosomal dominant neuromuscular disorder characterized by marked variability of its clinical manifestations. The mutational basis of DM is an unstable (CTG)n trinucleotide repeat in the 3' untranslated region of the myotonic dystrophy protein kinase gene (DMPK). We used quantitative RT-PCR to determine DMPK mRNA levels in muscular biopsies from three congenitally affected (CDM) and two control infants. The CDM infants had increased DMPK mRNA levels, which were not correlated to increased expression of the mutant allele. This increase may be the consequence of a maturational muscular arrest, which may maintain an elevated level of DMPK mRNA until birth.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

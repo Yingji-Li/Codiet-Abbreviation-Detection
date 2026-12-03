@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10187783",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10187783/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10187783",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "NSP1 defines a novel family of adaptor proteins linking integrin and tyrosine kinase receptors to the c-Jun N-terminal kinase/stress-activated protein kinase signaling pathway. As part of a program to further understand the mechanism by which extracellular signals are coordinated and cell-specific outcomes are generated, we have cloned a novel class of related adaptor molecules (NSP1, NSP2, and NSP3) and have characterized in more detail one of the members, NSP1. NSP1 has an Shc-related SH2 domain and a putative proline/serine-rich SH3 interaction domain. Treatment of cells with epidermal growth factor or insulin leads to NSP1 phosphorylation and increased association with a hypophosphorylated adaptor protein, p130(Cas). In contrast, cell contact with fibronectin results in Cas phosphorylation and a transient dissociation of NSP1 from p130(Cas). Increased expression of NSP1 in 293 cells induces activation of JNK1, but not of ERK2. Consistent with this observation, NSP1 increases the activity of an AP-1-containing promoter. Thus, we have described a novel family of adaptor proteins, one of which may be involved in the process by which receptor tyrosine kinase and integrin receptors control the c-Jun N-terminal kinase/stress-activated protein kinase pathway.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

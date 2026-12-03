@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12579390",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12579390/",
+    "dataset": "ALICE",
+    "journal": "Schmerz (Berlin, Germany)",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12579390",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Correlation between intrathecal opioids and gynecomastia -- a case report].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 77,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "INTRODUCTION: The intrathecal application of opioids is promoted as a safe and cost-efficient method to treat chronic pain of nonmalignant origin. But the way of application could trigger the appearance of otherwise rare side-effects. One of those side-effects could be the alteration of androgen hormones. Can a long-time-application of intrathecal opioids result in gynecomastia? METHODS: Case-report of a 49 year old with chronic back and limb pain. Research for publications. RESULTS: The close link between the begin of intrathecal application of opioids and the onset of gynecomastia in this patient refers to a causal correlation. Historic publications and new findings from animal research are supporting our hypothesis. CONCLUSIONS: Further research is needed to support the clinical suspicion of a correlation between intrathecal opioids and gynecomastia. In case of a opioid-produced gynecomastia tests of the oestrogen-testosterone-ratio should be performed. An early substitution of testosterone could prevent a full fledged gynecomastia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

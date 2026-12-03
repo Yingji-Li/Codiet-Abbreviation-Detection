@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "16945427",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/16945427/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "16945427",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Oligoclonal bands in multiple sclerosis cerebrospinal fluid: an update on methodology and clinical usefulness.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 111,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Two or more oligoclonal IgG bands (OB) detected by separation of cerebrospinal fluid (CSF) proteins while not demonstrable in corresponding serum reflect a local B-cell response accompanying central nervous system (CNS) inflammation. Using optimized, standardized methodology, preferentially protein separation by isoelectric focusing followed by immunoblotting, more than 95% of patients with multiple sclerosis (MS) have CSF OB of IgG class not detectable in serum, thereby providing powerful evidence for the diagnosis of MS. Once present, CSF OB persists in the individual patient irrespective of MS course or therapy. Because of the high sensitivity of CSF OB in MS as well as its high specificity in the appropriate clinical setting, examination of CSF for OB of IgG class can be strongly recommended to obtain support for the diagnosis of MS and identify patients with clinically isolated syndrome (CIS) at increased risk of developing MS. The IgG index equal to CSF/serum IgG:CSF/serum albumin is elevated in about 70% of MS patients, but rarely in CSF OB-negative MS. Because of lower diagnostic sensitivity, IgG index cannot be recommended as replacement of CSF OB in the diagnosis of MS but, when elevated, as additional evidence for an augmented B-cell response within the CNS that is compatible with MS. Although the clinical picture as well as findings from magnetic resonance imaging of the brain and spinal cord are essential for an MS diagnosis, this should be re-evaluated in CSF OB-negative patients, keeping in mind the many disease entities imitating MS. Recommended diagnostic criteria for MS must include definitions of the role of lumbar puncture and of clearly specified, optimized and standardized routine CSF investigations including for the presence of CSF IgG OB. There is a need for concerted long-term follow-up studies of the subgroup of MS patients without CSF OB regarding e.g. prognostic and immunologic features. For inclusion in trials of disease-modulating drugs, it is recommended that patients with MS or CIS are selected regarding presence vs. absence of CSF OB. Development and evaluation of new technologies to define local vs. systemic B-cell responses in patients with MS or CIS vs. patients with other inflammatory neurological diseases should shed new light on the role of CSF OB, which remains enigmatic.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

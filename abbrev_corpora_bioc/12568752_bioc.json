@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12568752",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12568752/",
+    "dataset": "ALICE",
+    "journal": "International journal of food microbiology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12568752",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Growths kinetics comparison of clinical and seafood Listeria monocytogenes isolates in acid and osmotic environment.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 117,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Comparison of pathogenic bacterial strains of clinical origin with strains of the same species isolated from the environment may be a valuable tool for microbial risk assessment, especially for foodborne pathogens. Thus, a number of Listeria monocytogenes strains responsible for human cases of listeriosis, in relation to the consumption of contaminated seafood, have been compared with \"natural\" L. monocytogenes strains isolated from similar seafood products. Complete factorial designs were used to assess quantitatively the growth abilities of four clinical and four seafood isolates of L. monocytogenes placed in various environmental conditions. The cells were submitted to acid and osmotic stress as they were in stationary phase (constant condition) or in exponential phase (dynamic condition). The effects and interactions of pH (5-7) and NaCl concentration (0.5-8% v/v) were studied at two growth temperatures (10 and 20 degrees C). Growth parameters (lag and generation times calculated with Gompertz equation) were used to compare the behavior of the strains with respect to the conditions of culture. The results indicated an overall weak effect of acid stress alone, whereas osmotic stress clearly affected bacterial growth and a synergic effect between these two factors was observed. Clinical strains displayed better adaptation than seafood strains in stationary phase, however, this difference was not verified in exponential phase. Low temperature (10 degrees C) usually confirmed the observations at 20 degrees C, and the differences between clinical and food strains were more pronounced. Finally, a classification of the eight strains, based on the collected data, showed three groups: (i) seafood strains, (ii) three clinical strains and (iii) the last clinical strain, alone due to its high resistance to adverse conditions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

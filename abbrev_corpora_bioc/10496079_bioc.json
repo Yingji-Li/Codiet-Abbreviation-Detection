@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10496079",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10496079/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10496079",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning and characterization of human and mouse PROSC (proline synthetase co-transcribed) genes. Large-scale DNA sequencing, coupled with in silico gene trapping, is a robust approach to identifying unknown genes in selected genomic regions. Using this approach we have isolated a novel human gene, PROSC (for proline synthetase co-transcribed [bacterial homolog]), from human chromosome 8p11.2, and its mouse counterpart. The human PROSC gene spanned 17 kb of genomic DNA; its cDNA was 2530 bp long, with 8 exons that included an open reading frame of 825 bp (275 amino acids). The mouse cDNA (Prosc), 1995 bp long, was predicted to encode 274 amino acids. PROSC is ubiquitously expressed in human tissues and has been highly conserved among divergent species from bacteria to mammals, suggesting its important cellular function. The gene product is likely to be a soluble cytoplasmic protein, but its function remains to be determined.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

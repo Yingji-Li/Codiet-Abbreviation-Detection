@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7373604",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7373604/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7373604",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Endometrial estrogen and progesterone receptors in a uterus didelphys.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 71,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A 23-year-old woman with a uterus didelphys and a totally occluded left tube had a hysterectomy one year after having a child. Endometrial estrogen and progesterone receptors, both cytoplasmic and nuclear, were determined in five longitudinal sections of each horn. The amount and distribution of these receptors were normal, but the receptor content of the right horn was higher than that of the left.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

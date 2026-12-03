@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12537751",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12537751/",
+    "dataset": "ALICE",
+    "journal": "International journal of hyperthermia : the official journal of European Society for Hyperthermic Oncology, North American Hyperthermia Group",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12537751",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Cancer immunotherapy: stress proteins and hyperthermia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 56,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Heat shock proteins (hsps) can induce anti-cancer immune responses by targeting associated tumour antigens to the immune system. Hsps are not merely carriers of antigen but can also induce maturation of dendritic cells (DCs), resulting in a more efficient antigen presentation. However, improvement of hsp-based vaccines is still desirable if one is to realize their full therapeutic potential. Since the immune system consists of different elements functioning together in a highly integrated way, a combination therapy utilizing important immunomodulators together with hsp-based vaccination may improve therapeutic response. Hyperthermia has been shown to have important stimulatory effects on several cellular and organismal endpoints related to the immune system. This review highlights advantages and disadvantages of various ways of using stress proteins in cancer immunotherapy. It also overviews the interaction of hyperthermia with heat shock protein therapy and the related effects on the host's immune response.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

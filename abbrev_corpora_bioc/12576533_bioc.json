@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12576533",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12576533/",
+    "dataset": "ALICE",
+    "journal": "Public health reports (Washington, D.C. : 1974)",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12576533",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Developing scientific and policy methods that support precautionary action in the face of uncertainty--the Institute of Medicine Committee on Agent Orange.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 156,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "To be precautionary, decisions must be made to prevent the impacts of potentially harmful activities even though the nature and magnitude of harm have not been proven scientifically. The Institute of Medicine's Committee on the Health Effects in Vietnam Veterans of Exposures to Herbicides provides a novel example of science and policy structures that support precautionary action in the face of uncertainty. What makes this example unique is the clear set of precautionary decision rules that lowered the standard for evidence, which formed the basis for policy. These rules, established by Congress, strongly influenced the way scientific information was weighed and the subsequent compensation decisions. They encouraged committee members to think outside the confines of their disciplines and develop new tools and methods to fit their unique mandate. The result was a methodology, supported by strong institutional structures, that allowed scientists to discuss the evidence as a whole, reach decisions as a group, and clarify uncertainties.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

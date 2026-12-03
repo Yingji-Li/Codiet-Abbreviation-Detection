@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "16445697",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/16445697/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "16445697",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Identification of differentially expressed genes induced by angiotensin II in rat cardiac fibroblasts.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 103,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "1. Cardiac fibroblasts play an important regulatory role in cardiac remodelling by undergoing proliferation, differentiation and upregulating various gene products, including some cytokines and extracellular matrix (ECM) proteins. A highly potent mediator of cardiac remodelling is angiotensin (Ang) II. 2. In the present study, the suppression subtractive hybridization method was used to identify differentially expressed cDNAs in adult rat cardiac fibroblasts induced by AngII. 3. Following mRNA isolation of non-stimulated and AngII-stimulated cells, cDNAs of both populations were prepared and subtracted by suppression polymerase chain reaction. Sequencing of the partially enriched cDNAs identified 36 genes differentially expressed, including ECM proteins (pro-alpha(1) collagen type III, fibronectin), structural protein (spectrin), enzyme (GTP-specific succinyl-CoA synthetase), transcriptional regulators (glucocorticoid-induced leucine zipper, inhibitor of DNA binding 3) and proteins involved in cell division control (cdc2) or cell signalling (insulin-like growth factor binding protein-3, mutant p53-binding protein, grp75, CGI-121, protein phosphatase type 2A, tspan-2 and Sam68). 4. The diversity of genes identified in the present study further emphasises the central role of AngII in the regulation of cardiac remodelling.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

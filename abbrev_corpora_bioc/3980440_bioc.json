@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3980440",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3980440/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3980440",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Structure of complex flagellar filaments in Rhizobium meliloti.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 64,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The complex flagella of Rhizobium meliloti 2011 and MVII-1 were analyzed with regard to serology, fine structure, subunits, and amino acid composition. The serological identities of flagellar filaments of the two strains were demonstrated by double immunodiffusion with antiflagellin antiserum. The filaments had a diameter of 16 nm. Their morphology was dominated by the prominent undulations of an external three-start helix running at a 10-nm axial distance and at an angle of 32 degrees. Faint nearly axial striations indicated the presence of a tubular core of a different helical order. The complex filaments consisted of 40,000-dalton flagellin monomers. Typically, the amino acid composition was 3 to 4% higher in nonpolar residues and 5 to 7% lower in aspartic and glutamic acids (and their amides) than that of plain flagellar proteins. There were no immunochemical relationships among Pseudomonas rhodos, Rhizobium lupini, and R. meliloti complex flagella, suggesting that the latter represent a new class.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

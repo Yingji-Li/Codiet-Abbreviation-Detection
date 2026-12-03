@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12561079",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12561079/",
+    "dataset": "ALICE",
+    "journal": "The Journal of comparative neurology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12561079",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Visualization of S100B-positive neurons and glia in the central nervous system of EGFP transgenic mice.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 104,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "S100B, the EF-hand Ca(++)-binding protein with gliotrophic and neurotrophic properties implicated in the pathogenesis of Alzheimer's disease, is coined as a glial marker, despite its documented presence in rodent brain neurons. We have generated a transgenic mouse whose EGFP reporter, controlled by the -1,669/+3,106 sequence of the murine S100B gene, allows the direct microscopic observation of most S100B-expressing cells in the central nervous system (CNS). From embryonic day 13 onward, EGFP expression was targeted to selected neuroepithelial, glial, and neuronal cells, indicating that cell-specific expression of S100B is regulated at the transcriptional level during development. In adult mice, the highest level of EGFP expression was found in ependymocytes; astrocytes; and spinal, medullar, pontine, and deep cerebellar S100B neurons. Our results, thus, agree with earlier reports suggesting that S100B is not a CNS glial-specific marker. In addition, we detected EGFP and S100B in forebrain neurons previously thought not to express S100B in the mouse, including neurons of primary motor and somatosensory neocortical areas, the ventral pallidum and prerubral field. Another interesting finding was the selected EGFP targeting to neonatal S100B oligodendrocytes and adult NG2 progenitors as opposed to mature S100B oligodendrocytes. This finding suggests that, except for oligodendrocytes at the last stage of myelin maturation, the -1,669/+3,106 sequence of the S100B gene is a useful reagent for driving expression of transgenes in most S100B-expressing cells of mouse brain.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11363389",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11363389/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11363389",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "CMV: the other virus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 22,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The Food and Drug Administration (FDA) approved the use of Gilead Sciences' intravenous drug, cidofovir, for people with CMV retinitis. The FDA also granted final marketing approval for ganciclovir eye implants sold by Chiron Vision. Chiron and Hoffmann-La Roche are co-marketing the device. The device costs $4,000, plus the cost of surgically fastening the device to the eye, which can be as much as $6,000. The device needs to be replaced every six months. The FDA advisory panel also recommended approving cidofovir as systemic treatment for new or relapsing CMV retinitis in people with AIDS. The drug is currently available free in an expanded access program or as a follow-up to trials. Participants must have experienced CMV relapse on either ganciclovir or foscarnet. Many fear that levels of the drug reaching the eye from oral doses are suboptimal and may induce drug resistance, although observations suggest that resistance is a rare occurrence.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

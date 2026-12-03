@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12567220",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12567220/",
+    "dataset": "ALICE",
+    "journal": "European child & adolescent psychiatry",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12567220",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The outcome of adolescent eating disorders: findings from an international collaborative study.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 96,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Within the International Collaborative Outcome Study of Eating Disorders in Adolescence (ICOSEDA) we studied the clinical features, treatment, and outcome in consecutive cohorts of adolescent patients at five sites in former West Berlin and East Berlin, Zurich, Sofia and Bucharest. A total of N = 242 patients were followed up after a mean interval of 6.4 years in young adulthood. Using semi-structured interviews it was found that on average the patients were in either inpatient or outpatient treatment for 30% of the entire period between first admission and follow-up. Across the five sites 70% recovered from the eating disorder and a similar rate showed good or fair psychosocial functioning and no other psychiatric disorder. However, the combination of these three criteria showed that at follow-up only every second former patient was a mentally healthy and psychosocially well functioning person. The univariate and joint consideration of a large list of predictors lead to the conclusion that individual prognosis of the course of adolescent eating disorders is a hazardous undertaking.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

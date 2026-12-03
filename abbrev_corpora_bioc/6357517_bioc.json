@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6357517",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6357517/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6357517",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "CCNU in combination chemotherapy for advanced histologically unfavorable non-Hodgkin's lymphoma.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 97,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "During a 3-year period 39 evaluable patients with stage III and IV non-Hodgkin's lymphomas and unfavorable histologies were treated with a unique chemotherapeutic regimen based on a modified CHOP combination to which was added the nitrosourea, CCNU. Complete response was observed in six of 15 (40%) patients with diffuse poorly differentiated lymphocytic lymphoma (DPDL), four of 11 (36%) with diffuse mixed histiocytic lymphocytic (DML), and seven of 13 (54%) with diffuse histiocytic lymphoma (DHL). Of the 17 patients who achieved complete response, nine (53%) have remained continuously disease-free for greater than 2.5 years (2.7-4.1 years) from the onset of therapy: four of six with DPDL, two of four with DML, and three of seven with DHL. Median survival was 18.9 months for all patients, 18.9 months for those with DPDL, 17.4 months for those with DML, and 9.7 months for those with DHL. The median survival has not been reached for patients who attained a complete response, and will exceed 3.3 years. Central nervous system relapse was observed in three patients. In general, toxicity was moderate and consisted primarily of leukopenia, nausea, vomiting, and neurotoxicity. There were no drug-related deaths. The addition of CCNU to a modified CHOP combination resulted in an effective, generally well-tolerated out-patient regimen. However, it did not appear to decrease the rate of CNS relapse or improve current treatment results observed with other adriamycin-containing regimens for similar patients.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

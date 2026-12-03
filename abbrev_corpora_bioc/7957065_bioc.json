@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7957065",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7957065/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "7957065",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Human DNA helicase II: a novel DNA unwinding enzyme identified as the Ku autoantigen. Human DNA helicase II (HDH II) is a novel ATP-dependent DNA unwinding enzyme, purified to apparent homogeneity from HeLa cells, which (i) unwinds exclusively DNA duplexes, (ii) prefers partially unwound substrates and (iii) proceeds in the 3' to 5' direction on the bound strand. HDH II is a heterodimer of 72 and 87 kDa polypeptides. It shows single-stranded DNA-dependent ATPase activity, as well as double-stranded DNA binding capacity. All these activities comigrate in gel filtration and glycerol gradients, giving a sedimentation coefficient of 7.4S and a Stokes radius of approximately 46 A, corresponding to a native molecular weight of 158 kDa. The antibodies raised in rabbit against either polypeptide can remove from the solution all the activities of HDH II. Photoaffinity labelling with [alpha-32P]ATP labelled both polypeptides. Microsequencing of the separate polypeptides of HDH II and cross-reaction with specific antibodies showed that this enzyme is identical to Ku, an autoantigen recognized by the sera of scleroderma and lupus erythematosus patients, which binds specifically to duplex DNA ends and is regulator of a DNA-dependent protein kinase. Recombinant HDH II/Ku protein expressed in and purified from Escherichia coli cells showed DNA binding and helicase activities indistinguishable from those of the isolated protein. The exclusively nuclear location of HDH II/Ku antigen, its highly specific affinity for double-stranded DNA, its abundance and its newly demonstrated ability to unwind exclusively DNA duplexes, point to an additional, if still unclear, role for this molecule in DNA metabolism.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

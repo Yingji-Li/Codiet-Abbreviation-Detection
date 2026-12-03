@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10617653",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10617653/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10617653",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Coregulator small nuclear RING finger protein (SNURF) enhances Sp1- and steroid receptor-mediated transcription by different mechanisms.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 137,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The small nuclear RING finger protein SNURF is not only a coactivator in steroid receptor-dependent transcription but also activates transcription from steroid-independent promoters. In this work, we show that SNURF, via the RING finger domain, enhances protein binding to Sp1 elements/GC boxes and interacts and cooperates with Sp1 in transcriptional activation. The activation of androgen receptor (AR) function requires regions other than the RING finger of SNURF, and SNURF does not influence binding of AR to cognate DNA elements. The zinc finger region (ZFR) together with the hinge region of AR are sufficient for contacting SNURF. The nuclear localization signal in the boundary between ZFR and the hinge region participates in the association of AR with SNURF, and a receptor mutant lacking the C-terminal part of the bipartite nuclear localization signal shows attenuated response to coexpressed SNURF. Some AR ZFR point mutations observed in patients with partial androgen insensitivity syndrome or male breast cancer impair the interaction of AR with SNURF and also render AR refractory to the transcription-activating effect of SNURF. Collectively, SNURF modulates the transcriptional activities of androgen receptor and Sp1 via different domains, and it may act as a functional link between steroid- and Sp1-regulated transcription.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

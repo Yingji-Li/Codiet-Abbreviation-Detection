@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10329405",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10329405/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10329405",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Full length cDNA cloning, promoter sequence, and genomic organization of the human adrenoleukodystrophy related (ALDR) gene functionally redundant to the gene responsible for X-linked adrenoleukodystrophy. X-linked adrenoleukodystrophy (X-ALD) is a functional defect of the ALD Protein (ALDP), an ABC half-transporter localized in the peroxisomal membrane. It is characterized by defective, very long chain fatty acid (VLCFA) beta-oxidation, resulting in progressive cerebral demyelination. Since individual mutations in the ALD gene may result in a variety of clinical phenotypes, the existence of modifying genetic factors has been proposed. The adrenoleukodystrophy related protein (ALDRP), a close homolog of ALDP, has been shown to complement the defect of VLCFA oxidation if transfected into X-ALD cells or chemically induced in ALDP-deficient mice. Chemical ALDRP induction holds a potential for a novel therapeutic strategy. We report here the exclusively peroxisomal localization of human ALDRP, the full length cDNA, the transcriptional start, and 2.4 kb of the putative promoter region DNA sequence. The human ALDR gene extends over 33 kb on chromosome 12q12 and consists of 10 exons. The gene structure is highly similar to the ALD gene, indicating a recent divergence from a common ancestor. The putative human promoter sequence contains a novel motif conserved in peroxisomal ABC transporters in the mouse. Our data will enable sequence analysis in X-ALD patients to determine a possible role of ALDRP as a modifier and provide tools for the study of therapeutic ALDRP induction.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

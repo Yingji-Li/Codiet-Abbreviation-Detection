@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12501741",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12501741/",
+    "dataset": "ALICE",
+    "journal": "Journal of nursing scholarship : an official publication of Sigma Theta Tau International Honor Society of Nursing",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12501741",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Lessons learned from testing the quality cost model of Advanced Practice Nursing (APN) transitional care.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 106,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "PURPOSE: To describe the development, testing, modification, and results of the Quality Cost Model of Advanced Practice Nurses (APNs) Transitional Care on patient outcomes and health care costs in the United States over 22 years, and to delineate what has been learned for nursing education, practice, and further research. ORGANIZING CONSTRUCT: The Quality Cost Model of APN Transitional Care. METHODS: Review of published results of seven randomized clinical trials with very low birth-weight (VLBW) infants; women with unplanned cesarean births, high risk pregnancies, and hysterectomy surgery; elders with cardiac medical and surgical diagnoses and common diagnostic related groups (DRGs); and women with high risk pregnancies in which half of physician prenatal care was substituted with APN care. Ongoing work with the model is linking the process of APN care with the outcomes and costs of care. FINDINGS: APN intervention has consistently resulted in improved patient outcomes and reduced health care costs across groups. Groups with APN providers were rehospitalized for less time at less cost, reflecting early detection and intervention. Optimal number and timing of postdischarge home visits and telephone contacts by the APNs and patterns of rehospitalizations and acute care visits varied by group. CONCLUSIONS: To keep people well over time, APNs must have depth of knowledge and excellent clinical and interpersonal skills that are the hallmark of specialist practice, an in-depth understanding of systems and how to work within them, and sufficient patient contact to effect positive outcomes at low cost.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

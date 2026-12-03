@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12516523",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12516523/",
+    "dataset": "ALICE",
+    "journal": "Progress in medicinal chemistry",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12516523",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Discovery of second generation quinazolinone non-nucleoside reverse transcriptase inhibitors of HIV-1.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 103,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "An intensive research effort to identify potent, viable drugs for the management of acquired immunodeficiency syndrome (AIDS) resulted in the development of SUSTIVA (efavirenz), the first non-nucleoside reverse transcriptase inhibitor (NNRTI) approved by the FDA as a preferred first-line therapy. The search for NNRTIs that possess a broader activity spectrum against mutant viral forms of human immunodeficiency syndrome type-I reverse transcriptase culminated in the discovery that trifluoromethyl-containing quinazolin-2(1H)-ones possess potent activity as non-nucleoside reverse transcriptase inhibitors (NNRTIs). This chapter reviews the discovery and structure activity relationships that resulted in the identification and subsequent preclinical and clinical development of four quinazolinone NNRTIs at the DuPont Pharmaceuticals Company.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

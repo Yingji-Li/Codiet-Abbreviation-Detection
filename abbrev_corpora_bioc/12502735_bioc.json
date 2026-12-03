@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12502735",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12502735/",
+    "dataset": "ALICE",
+    "journal": "Genes & development",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12502735",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Assembly of the SMRT-histone deacetylase 3 repression complex requires the TCP-1 ring complex.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 95,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The acetylation of histone tails is a primary determinant of gene activity. Histone deacetylase 3 (HDAC3) requires the nuclear receptor corepressor SMRT for HDAC enzyme activity. Here we report that HDAC3 interacts with SMRT only after priming by cellular chaperones including the TCP-1 ring complex (TRiC), which is required for proper folding of HDAC3 in an ATP-dependent process. SMRT displaces TRiC from HDAC3, yielding an active HDAC enzyme. The SMRT-HDAC3 repression complex thus joins the VHL-elongin BC tumor suppression complex and the cyclin E-Cdk2 cell cycle regulation complex as critical cellular machines requiring TRiC for proper assembly and function. The strict control of HDAC3 activity underscores the cellular imperative that histone deacetylation occur only in targeted regions of the genome.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

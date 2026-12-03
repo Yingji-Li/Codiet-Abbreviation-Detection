@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7951955",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7951955/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7951955",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Arthroscopic visualization of the tibial plafond during posterior malleolar fracture fixation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 95,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Fracture of the tibial plafond, such as in a trimalleolar fracture, with a large posterior tibial (posterior malleolus) fragment may require open reduction and internal fixation. Anatomic reduction of the articular surface can be ensured by visualizing the articular surface using an arthroscope during reduction. Four cases wherein this technique has proven effective are described.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

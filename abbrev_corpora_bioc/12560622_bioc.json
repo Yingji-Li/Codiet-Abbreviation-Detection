@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12560622",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12560622/",
+    "dataset": "ALICE",
+    "journal": "Medicina (Kaunas, Lithuania)",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12560622",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Thoracoscopy in management of spontaneous pneumothorax].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 58,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVES: To estimate possibilities of video-assisted thoracoscopy in surgical treatment of spontaneous pneumothorax. PATIENTS AND METHODS: A retrospective analysis of 209 clinical cases of spontaneous pneumothorax, which underwent urgent thoracoscopy, is presented. RESULTS: Eighty eight patients underwent coagulation of small bullos, twenty six - parietal pleura electroscarification, 12 - mechanical pleurodesis. Four patients underwent thoracoscopic parietal pleurectomy and wedge resection. The postoperative drainage time for spontaneous pneumothorax was 3-4 days. Hospital stay - 7 days. CONCLUSIONS: Modern video-assisted thoracoscopy diagnostics and surgical treatment are inseparable parts of management of spontaneous pneumothorax. Video-assisted thoracoscopy is a safe, simple, less traumatic and effective diagnostic and treatment procedure of patients with spontaneous pneumothorax.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10625552",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10625552/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10625552",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cardiac expression of the ventricle-specific homeobox gene Irx4 is modulated by Nkx2-5 and dHand. We report the isolation and characterization of the cDNAs encoded by the murine and human homeobox genes, Irx4 (Iroquois homeobox gene 4). Mouse and human Irx4 proteins are highly conserved (83%) and their 63-aa homeodomain is more than 93% identical to that of the Drosophila Iroquois patterning genes. Human IRX4 maps to chromosome 5p15.3, which is syntenic to murine chromosome 13. Irx4 transcripts are present in the developing central nervous system, skin, and vibrissae, but are predominantly expressed in the cardiac ventricles. In mice at embryonic day (E) 7.5, Irx4 transcripts are found in the chorion and at low levels in a discrete anterior domain of the cardiac primordia. During the formation of the linear heart tube and its subsequent looping (E8.0-8.5), Irx4 expression is restricted to the ventricular segment and is absent from both the posterior (eventual atrial) and the anterior (eventual outflow tract) segments of the heart. Throughout all subsequent stages in which the chambers of the heart become morphologically distinct (E8.5-11) and into adulthood, cardiac Irx4 expression is found exclusively in the ventricular myocardium. Irx4 gene expression was also assessed in embryos with aberrant cardiac development: mice lacking RXRalpha or MEF2c have normal Irx4 expression, but mice lacking the homeobox transcription factor Nkx2-5 (Csx) have markedly reduced levels of Irx4 transcripts. dHand-null embryos initiate Irx4 expression, but cannot maintain normal levels. These data indicate that the homeobox gene Irx4 is likely to be an important mediator of ventricular differentiation during cardiac development, which is downstream of Nkx2-5 and dHand.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

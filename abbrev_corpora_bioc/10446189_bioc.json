@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10446189",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10446189/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10446189",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Human heparanase. Purification, characterization, cloning, and expression. Heparan sulfate and heparan sulfate proteoglycans are present in the extracellular matrix as well as on the external cell surface. They bind various molecules such as growth factors and cytokines and modulate the biological functions of binding proteins. Heparan sulfate proteoglycans are also important structural components of the basement membrane. Heparanase is an endo-beta-D-glucuronidase capable of cleaving heparan sulfate and has been implicated in inflammation and tumor angiogenesis and metastasis. In this study, we report the purification of a human heparanase from an SV40-transformed embryonic fibroblast cell line WI38/VA13 by four sequential column chromatographies. The activity was measured by high speed gel permeation chromatography of the degradation products of fluorescein isothiocyanate-labeled heparan sulfate. The enzyme was purified to homogeneity, yielding a peptide with an apparent molecular mass of 50 kDa when analyzed by SDS-polyacrylamide gel electrophoresis. Using the amino acid sequences of the N-terminal and internal heparanase peptides, a cDNA coding for human heparanase was cloned. NIH3T3 and COS-7 cells stably transfected with pBK-CMV expression vectors containing the heparanase cDNA showed high heparanase activities. The homology search revealed that no homologous protein had been reported.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

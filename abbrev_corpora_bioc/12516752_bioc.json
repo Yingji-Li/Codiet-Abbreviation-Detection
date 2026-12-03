@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12516752",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12516752/",
+    "dataset": "ALICE",
+    "journal": "The Urologic clinics of North America",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12516752",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Genetic counseling in translocations.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 38,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Advances in the treatment of male infertility-specifically intracytoplasmic sperm injection have now resulted in greater recognition of the clinical significance of genetic translocations. This article focuses on the different types of translocations (Robertsonian, reciprocal) as well as on the prevalence and incidence of translocations in infertile and other populations. The authors contrast theoretical and empiric meiotic segregation patterns in the different clinical settings of traditional prenatal genetic diagnosis and preimplantation genetic diagnosis. In particular, the significance of a higher prevalence of unbalanced blastomeres is discussed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

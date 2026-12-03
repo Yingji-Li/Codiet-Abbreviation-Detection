@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8237526",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8237526/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8237526",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Inhibition of tumor cell growth by the action of high-energy sources]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 71,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In vitro comparison of the cytotoxic action of high-energy shockwave and megavoltage radiotherapy on tumoral cells. The inhibitory action these two therapeutic approaches have on cell viability is determined both singly and jointly, through life staining exclusion and nucleoside uptake tests. High energy shockwaves have a cytotoxic action significantly greater than low- and medium-energy levels of megavoltage radiation. The cytotoxic effect from megavoltage radiation is significantly greater than that resulting from high levels of high-energy shockwave as shown by the life staining exclusion tests. However, the nucleoside uptake test shows that cytotoxicity from either type of energy is no significantly different. When measuring the cumulative cytotoxic action of high energy shockwaves plus megavoltage radiation, the level of cytotoxicity is greater than the individual inhibitory actions on cell viability, but the degree of cytotoxicity induced cannot be comparable to that produced by higher energy levels from both sources separately.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

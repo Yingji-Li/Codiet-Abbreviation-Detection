@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1289838",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1289838/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1289838",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A simple and convenient method for acyclonucleoside synthesis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 63,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Introduction of acyclic chain for synthesis of acyclonucleoside derivatives was achieved in a simple and convenient way. Silylated pyrimidine or purine bases were treated with 1,3-dioxolane, trimethyl chlorosilane and metal iodide, such as KI and NaI, all together at room temperature. By this method, 2-thiopyrimidine derivatives were also obtained in good yield, using 2 molecular equivalents of 1,3-dioxolane.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

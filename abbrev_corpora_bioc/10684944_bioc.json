@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10684944",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10684944/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10684944",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning and characterisation of the Sry-related transcription factor gene Sox8. SOX proteins form a large family of transcription factors related by a DNA-binding domain known as the HMG box. Some 30 Sox genes have been identified in mammals and orthologues have been found in a wide range of other metazoans. Sox genes are highly conserved and are known to play important roles in embryonic development, including roles in gonadal, central nervous system, neural crest and skeletal development. Several SOX genes have been implicated in human congenital diseases. We report here the isolation of Sox8 and its characterisation in mice and humans. This gene has a remarkably similar primary structure and genomic organisation to the campomelic dysplasia gene SOX9 and the Waardenburg-Shah syndrome gene SOX10. SOX8 protein is able to bind to canonical SOX target DNA sequences and activate transcription in vitro through two separate trans -activation regions. Further, Sox8 is expressed in the central nervous system, limbs, kidneys, gonads and craniofacial structures during mouse embryo development. Sox8 maps to the t complex on mouse chromosome 17 and to human chromosome 16p13.3, a region associated with the microphthalmia-cataract syndrome CATM and the alpha-thalassemia/mental retardation syndrome ATR-16.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

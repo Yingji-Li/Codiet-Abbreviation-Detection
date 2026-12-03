@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12539772",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12539772/",
+    "dataset": "ALICE",
+    "journal": "Advances in space research : the official journal of the Committee on Space Research (COSPAR)",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12539772",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Solar particle event organ doses and dose equivalents for interplanetary crews: variations due to body size.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 109,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Proper assessments of spacecraft shielding requirements and concomitant estimates of risk to critical body organs of spacecraft crews from energetic space radiation require accurate, quantitative methods of characterizing the compositional changes in these radiation fields as they pass through the spacecraft and overlying tissue. When estimating astronaut radiation organ doses and dose equivalents it is customary to use the Computerized Anatomical Man (CAM) model of human geometry to account for body self-shielding. Usually, the distribution for the 50th percentile man (175 cm height; 70 kg mass) is used. Most male members of the U.S. astronaut corps are taller and nearly all have heights that deviate from the 175 cm mean. In this work, estimates of critical organ doses and dose equivalents for interplanetary crews exposed to an event similar to the October 1989 solar particle event are presented for male body sizes that vary from the 5th to the 95th percentiles. Overall the results suggest that calculations of organ dose and dose equivalent may vary by as much as approximately 15% as body size is varied from the 5th to the 95th percentile in the population used to derive the CAM model data.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

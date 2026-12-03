@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12506008",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12506008/",
+    "dataset": "ALICE",
+    "journal": "Development (Cambridge, England)",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12506008",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Separable roles of UFO during floral development revealed by conditional restoration of gene function.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 103,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The UNUSUAL FLORAL ORGANS (UFO) gene is required for several aspects of floral development in Arabidopsis including specification of organ identity in the second and third whorls and the proper pattern of primordium initiation in the inner three whorls. UFO is expressed in a dynamic pattern during the early phases of flower development. Here we dissect the role of UFO by ubiquitously expressing it in ufo loss-of-function flowers at different developmental stages and for various durations using an ethanol-inducible expression system. The previously known functions of UFO could be separated and related to its expression at specific stages of development. We show that a 24- to 48-hour period of UFO expression from floral stage 2, before any floral organs are visible, is sufficient to restore normal petal and stamen development. The earliest requirement for UFO is during stage 2, when the endogenous UFO gene is transiently expressed in the centre of the wild-type flower and is required to specify the initiation patterns of petal, stamen and carpel primordia. Petal and stamen identity is determined during stages 2 or 3, when UFO is normally expressed in the presumptive second and third whorl. Although endogenous UFO expression is absent from the stamen whorl from stage 4 onwards, stamen identity can be restored by UFO activation up to stage 6. We also observed floral phenotypes not observed in loss-of-function or constitutive gain-of-function backgrounds, revealing additional roles of UFO in outgrowth of petal primordia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

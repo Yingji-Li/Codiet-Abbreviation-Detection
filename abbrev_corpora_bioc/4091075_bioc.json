@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "4091075",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/4091075/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "4091075",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The influence of smoker status, smoking history, sex, and situational variables on smokers' self-efficacy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 107,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Recent work in smoking cessation has focused on cognitive factors related to relapse and maintenance. The present investigation utilized an established self-efficacy-based questionnaire to determine whether sex, length of smoking history, successful quitting attempts, and environmental events affected subjects' perceived confidence of resisting smoking urges. It was hypothesized that: (a) subjects with fewer years smoking would have higher self-efficacy than those smoking for longer periods; (b) reported self-efficacy would be lowest for those situations involving negative moods; and (c) successful quitters would report higher self-efficacy than unsuccessful quitters. The second and third hypotheses were strongly confirmed, and a nonsignificant tendency in the expected direction was found for the first hypothesis. The results were generally consistent with the self-efficacy and the Abstinence Violation Effect (AVE) models.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

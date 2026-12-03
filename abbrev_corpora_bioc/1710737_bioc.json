@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1710737",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1710737/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1710737",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The role of target word stress in auditory comprehension by aphasic listeners.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 79,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The present investigation was designed to determine the influence of stressed word prosody on auditory comprehension by listeners with aphasia. Paragraph-length narratives were computer-edited to yield two conditions. In one condition, both the target words and the surrounding context were prosodically neutral; in the second condition, target words were stressed and the surrounding contexts were prosodically neutral. The paragraph-length stimuli were presented to 10 aphasic listeners and their comprehension was tested. Analysis revealed that prosodic information carried only by stressed target words, within paragraph-length stimuli, did not provide significant comprehension benefits to aphasic listeners. The comprehension improvement typically observed when paragraph-length narratives are stressed is, therefore, most likely due to prosodic cues that precede stress-bearing target words.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

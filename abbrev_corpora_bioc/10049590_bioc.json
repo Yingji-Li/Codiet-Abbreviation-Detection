@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10049590",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10049590/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10049590",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning of the human homolog of conductin (AXIN2), a gene mapping to chromosome 17q23-q24. Conductin or Axil, an Axin homolog, plays an important role in the regulation of beta-catenin stability in the Wnt signaling pathway. To facilitate the molecular analysis of the human gene, we isolated the human homolog, AXIN2. The cDNA contains a 2529-bp open reading frame and encodes a putative protein of 843 amino acids. Compared with rat and mouse homologs, AXIN2 shows an overall 89% amino acid identity. Several functional domains in this protein are highly conserved including the GRS (95.9%), GSK-3beta (96.3%), Dsh (98%), and beta-catenin (89.9%) domains. Radiation hybrid mapping localized the AXIN2 gene to human chromosome 17q23-q24, a region that shows frequent loss of heterozygosity in breast cancer, neuroblastoma, and other tumors. Human AXIN2 is thus a very strong candidate involved in multiple tumor types.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

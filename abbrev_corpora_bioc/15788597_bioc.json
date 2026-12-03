@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15788597",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15788597/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15788597",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Micro-CT arthrography: a pilot study for the ex vivo visualization of the rat knee joint.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 90,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: In our study, we evaluated the potential of micro-CT for the assessment of the rat knee joint using ex vivo micro-CT arthrography. The aims of the study were to introduce the technique of micro-CT arthrography and to visualize the normal anatomy of the rat knee. The secondary aims were the quantification of retropatellar cartilage thickness and the analysis of microstructural cancellous bone parameters within the tibial epiphysis. CONCLUSION: Micro-CT arthrography is a novel technique for the indirect visualization of the distinct features and structural analysis of the rat knee joint. This technique represents an additional imaging and analysis tool in small-animal research.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

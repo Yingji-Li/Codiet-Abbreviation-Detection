@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15872278",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15872278/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15872278",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Interrelationship between polymorphisms of incA, fusogenic properties of Chlamydia trachomatis strains, and clinical manifestations in patients in The Netherlands.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 164,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "IncA variation among Dutch Chlamydia trachomatis isolates was investigated. Of 98 strains, two carried an incA with a premature stop codon, lacked IncA, and were nonfusogenic, while 96 contained an intact incA, expressed IncA, and were fusogenic. Among these 96 strains, nine IncA sequence types were found, of which the three most frequently encountered (88% of the strains) were randomly distributed among symptomatic and asymptomatic patients.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

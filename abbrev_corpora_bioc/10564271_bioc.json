@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10564271",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10564271/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10564271",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Mammalian transcription factor ATF6 is synthesized as a transmembrane protein and activated by proteolysis in response to endoplasmic reticulum stress. The unfolded protein response (UPR) controls the levels of molecular chaperones and enzymes involved in protein folding in the endoplasmic reticulum (ER). We recently isolated ATF6 as a candidate for mammalian UPR-specific transcription factor. We report here that ATF6 constitutively expressed as a 90-kDa protein (p90ATF6) is directly converted to a 50-kDa protein (p50ATF6) in ER-stressed cells. Furthermore, we showed that the most important consequence of this conversion was altered subcellular localization; p90ATF6 is embedded in the ER, whereas p50ATF6 is a nuclear protein. p90ATF6 is a type II transmembrane glycoprotein with a hydrophobic stretch in the middle of the molecule. Thus, the N-terminal half containing a basic leucine zipper motif is oriented facing the cytoplasm. Full-length ATF6 as well as its C-terminal deletion mutant carrying the transmembrane domain is localized in the ER when transfected. In contrast, mutant ATF6 representing the cytoplasmic region translocates into the nucleus and activates transcription of the endogenous GRP78/BiP gene. We propose that ER stress-induced proteolysis of membrane-bound p90ATF6 releases soluble p50ATF6, leading to induced transcription in the nucleus. Unlike yeast UPR, mammalian UPR appears to use a system similar to that reported for cholesterol homeostasis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

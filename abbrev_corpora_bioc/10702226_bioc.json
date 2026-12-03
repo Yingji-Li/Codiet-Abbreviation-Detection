@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10702226",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10702226/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10702226",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Molecular cloning and expression of mouse GD1alpha/GT1aalpha/GQ1balpha synthase (ST6GalNAc VI) gene. A novel member of the mouse CMP-NeuAc:beta-N-acetylgalactosaminide alpha2,6-sialyltransferase (ST6GalNAc) subfamily, designated ST6GalNAc VI, was identified by BLAST analysis of expressed sequence tags. The sequence of the cDNA clone of ST6GalNAc VI encoded a type II membrane protein with 43 amino acids composing the cytoplasmic domain, 21 amino acids composing the transmembrane region, and 269 amino acids composing the catalytic domain. The predicted amino acid sequence showed homology to the previously cloned ST6GalNAc III, IV, and V, with common amino acid sequences in sialyl motif L and S among these four enzymes. A fusion protein with protein A and extracts from L cells transfected with ST6GalNAc VI in an expression vector showed enzyme activity of alpha2,6-sialyltransferase for GM1b, GT1b, and GD1a but not toward glycoproteins. Thin layer chromatography-immunostaining revealed that the products were GD1alpha, GQ1balpha, and GT1aalpha. Northern blotting revealed that this gene was expressed in a wide range of mouse tissues such as colon, liver, heart, spleen, and brain. It is concluded that this enzyme is a novel sialyltransferase involved in the synthesis of alpha-series gangliosides in the nervous tissues and many other tissues.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

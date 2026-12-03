@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10506127",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10506127/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10506127",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The Rab5 effector EEA1 interacts directly with syntaxin-6. The fusion of transport vesicles with their cognate target membranes, an essential event in intracellular membrane trafficking, is regulated by SNARE proteins and Rab GTPases. Rab GTPases are thought to act prior to SNAREs in vesicle docking, but the exact biochemical relationship between the two classes of molecules is not known. We recently identified the early endosomal autoantigen EEA1 as an effector of Rab5 in endocytic membrane fusion. Here we demonstrate that EEA1 interacts directly and specifically with syntaxin-6, a SNARE implicated in trans-Golgi network to early endosome trafficking. The binding site for syntaxin-6 overlaps with that of Rab5-GTP at the C terminus of EEA1. Syntaxin-6 and EEA1 were found to colocalize extensively on early endosomes, although syntaxin-6 is present in the trans-Golgi network as well. Our results indicate that SNAREs can interact directly with Rab effectors, and suggest that EEA1 may participate in trans-Golgi network to endosome as well as in endocytic membrane traffic.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

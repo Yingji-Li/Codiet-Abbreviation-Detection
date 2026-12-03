@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6740571",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6740571/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6740571",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Fibronectin and coagulation factor XIII increases blood platelet adhesion to fibrin.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 85,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Fibronectin is covalently linked to fibrin during clot formation by coagulation factor XIII and has been suggested as a possible mediator of platelet adhesion to collagen. Fixed human platelets were found to adhere to fibrin. This adhesion was significantly increased when fibronectin was incorporated into the fibrin network, and was supported by factor XIII.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

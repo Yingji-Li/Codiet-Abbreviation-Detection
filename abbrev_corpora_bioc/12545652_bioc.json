@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12545652",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12545652/",
+    "dataset": "ALICE",
+    "journal": "Progres en urologie : journal de l'Association francaise d'urologie et de la Societe francaise d'urologie",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12545652",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Trans-urethral micro-wave thermotherapy of prostatic benign hypertrophy].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 75,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Transurethral microwave thermotherapy is designed to destroy non-malignant tissue by exposure to a cytotoxic temperature ranging from 45 degrees C to more than 70 degrees C. The combination of microwave-induced heat administered transurethrally and protection of the urethra by a cooling circuit allows delivery of sufficient power to induce coagulation of the periurethral prostatic tissues without any form of anaesthesia part from instillation of anaesthetic jelly into the urethra. Treatment takes only 30 minutes. Strict security limits (urethral temperature and rectal temperature) ensure a low complication rate. The therapeutic efficacy of thermotherapy is situated between that of drugs and endoscopic surgery. The effect is lasting. The development of a tailor-made treatment for each patient should increase the response rate of this technique.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

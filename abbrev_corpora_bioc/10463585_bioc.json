@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10463585",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10463585/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10463585",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification of a novel complex between human kallikrein 2 and protease inhibitor-6 in prostate cancer tissue. Human kallikrein (hK) 2 is an arginine-selective serine protease expressed predominantly in the prostate that has an 80% sequence identity with prostate-specific antigen. Expression of hK2 is elevated in the tumor epithelium compared to benign prostate tissue. We have purified, sequenced, and identified a novel hK2 complex in prostate tissue consisting of hK2 and a serine protease inhibitor known as protease inhibitor-6 (PI-6). This 64-kDa SDS-PAGE stable complex is elevated in the tumor and is approximately 10% of total hK2. No comparable complex of prostate-specific antigen was detected. PI-6, also known as cytoplasmic antiprotease, has been characterized as an intracellular inhibitor of trypsin and chymotrypsin-like proteases, which has high homology to plasminogen activator inhibitor 1 and 2. The physiological role of PI-6 in the prostate and its relationship to hK2 and prostate cancer are under investigation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

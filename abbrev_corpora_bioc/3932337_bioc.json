@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3932337",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3932337/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3932337",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Crystallization and preliminary x-ray investigation of purine-nucleoside phosphorylase from Escherichia coli.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 110,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Crystals of purine-nucleoside phosphorylase from Escherichia coli have been grown from solutions of ammonium sulfate. The crystals are hexagonal with space group P6(1)22 or P6(5)22; the axes are alpha = 106.5 A and c = 241.3 A. The crystals are moderately stable to x-rays and diffract beyond 3.0-A resolution. It appears that the molecule, which is a hexamer, utilizes the 2-fold symmetry of the space group, resulting in three subunits/asymmetric unit.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

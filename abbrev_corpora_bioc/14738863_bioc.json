@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "14738863",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/14738863/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "14738863",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The proteasome inhibitor, PS-341, causes cytokeratin aggresome formation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 74,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Mallory body (MB) experimental induction takes 10 weeks of drug ingestion. Therefore, it is difficult to study the dynamics and mechanisms involved in vivo. Consequently, an in vitro study was done using primary tissue culture of hepatocytes from drug-primed mice livers in which MBs had already formed. The hypothesis to be tested was that MBs are cytokeratin aggresomes, which form when hepatocytes have a defective ubiquitin-proteasome pathway by which turnover of cytokeratin proteins is prevented. To test this hypothesis, primary tissue cultures of the hepatocytes from normal and MB-forming livers were incubated with the proteasome inhibitor PS-341 and then the cytokeratin filaments and the filament connecting proteins, that is, beta-actin, and ZO1, were visualized by immunofluorescence microscopy. PS-341 caused detachment of the cytokeratins from the cell surface plasma membrane. The cytokeratin filaments retracted toward the nucleus and cytokeratin aggresomes formed. In human livers, MBs showed colocalization of cytokeratin-8 (CK-8) with ubiquitin but not with beta-actin or ZO1. Mouse hepatoma cell lines were studied using PS-341 to induce cytokeratin aggresome formation. In these cell lines, the cytokeratin filaments first retracted toward the nucleus then formed cytokeratin-ubiquitin aggresomes polarized at one side of the nucleus. At the same time, the cells became dissociated from each other, however. The results simulated MB formation. MBs differ from cytokeratin aggresomes both morphologically and in ultrastructure.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10318835",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10318835/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10318835",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning of a unique lipase from endothelial cells extends the lipase gene family. A new lipoprotein lipase-like gene has been cloned from endothelial cells through a subtraction methodology aimed at characterizing genes that are expressed with in vitro differentiation of this cell type. The conceptual endothelial cell-derived lipase protein contains 500 amino acids, including an 18-amino acid hydrophobic signal sequence, and is 44% identical to lipoprotein lipase and 41% identical to hepatic lipase. Comparison of primary sequence to that of lipoprotein and hepatic lipase reveals conservation of the serine, aspartic acid, and histidine catalytic residues as well as the 10 cysteine residues involved in disulfide bond formation. Expression was identified in cultured human umbilical vein endothelial cells, human coronary artery endothelial cells, and murine endothelial-like yolk sac cells by Northern blot. In addition, Northern blot and in situ hybridization analysis revealed expression of the endothelial-derived lipase in placenta, liver, lung, ovary, thyroid gland, and testis. A c-Myc-tagged protein secreted from transfected COS7 cells had phospholipase A1 activity but no triglyceride lipase activity. Its tissue-restricted pattern of expression and its ability to be expressed by endothelial cells, suggests that endothelial cell-derived lipase may have unique functions in lipoprotein metabolism and in vascular disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

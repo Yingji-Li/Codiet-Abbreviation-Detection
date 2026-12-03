@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12566291",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12566291/",
+    "dataset": "ALICE",
+    "journal": "Brain : a journal of neurology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12566291",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Inhibition of subliminally primed responses is mediated by the caudate and thalamus: evidence from functional MRI and Huntington's disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 140,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Masked prime tasks have shown that sensory information that has not been consciously perceived can nevertheless trigger the preactivation of a motor response. Automatic inhibitory control processes prevent such response tendencies from interfering with behaviour. The present study investigated the possibility that these inhibitory control processes are mediated by a cortico-striatal-pallidal-thalamic pathway by using a masked prime task with Huntington's disease patients (Experiment 1) and with healthy volunteers in a functional MRI (fMRI) study (Experiment 2). In the masked prime task, clearly visible left- or right-pointing target arrows are preceded by briefly presented and subsequently masked prime arrows. Participants respond quickly with a left or right key-press to each target. Trials are either compatible (prime and target pointing in the same direction) or incompatible (prime and target pointing in different directions). Prior behavioural and electrophysiological results show that automatic inhibition of the initially primed response tendency is reflected in a 'negative compatibility effect' (faster reaction times for incompatible trials than for compatible trials), and is shown to consist of three distinct processes (prime activation, response inhibition and response conflict) occurring within 300 ms. Experiment 1 tested the hypothesis that lesions of the striatum would interrupt automatic inhibitory control by studying early-stage Huntington's disease patients. Findings supported the hypothesis: there was a bimodal distribution for patients, with one-third (choreic) showing disinhibition, manifested as an absent negative compatibility effect, and two-thirds (non-choreic) showing excessive inhibition, manifested as a significantly greater negative compatibility effect than that in controls. Experiment 2 used fMRI and a region of interest (ROI) template-based method to further test the hypothesis that structures of the striatal-pallidal-thalamic pathway mediate one or more of the processes of automatic inhibitory control. Neither prime activation nor response conflict significantly engaged any ROIs, but the response inhibition process led to significant modulation of both the caudate and thalamus. Taken together, these experiments indicate a causal role for the caudate nucleus and thalamus in automatic inhibitory motor control, and the results are consistent with performance of the task requiring both direct and indirect striatal-pallidal-thalamic pathways. The finding that Huntington's disease patients with greater chorea were disinhibited is consistent with the theory that chorea arises from selective degeneration of striatal projections to the lateral globus pallidus, while the exaggerated inhibitory effect for patients with little or no chorea may be due to additional degeneration of projections to the medial globus pallidus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

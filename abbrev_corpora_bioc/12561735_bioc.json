@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12561735",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12561735/",
+    "dataset": "ALICE",
+    "journal": "Tsitologiia",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12561735",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[The hormone-sensitive adenylyl cyclase system of the ciliate Dileptus anser].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 79,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The hormone-sensitive adenylyl cyclase system (AC system) was found and characterized for unicellular eukaryotes--the ciliatae Dileptus anser. It has been first shown that hormones of higher eukaryotes--biogenic amines (adrenalin, isoproterenol and serotonin) and peptide glucagon--stimulate in dose-dependent manner the activity of adenylyl cyclase (AC) of D. anser. The enzymatic activity was stimulated also by guanine nucleotides--GTP and their non-hydrolysable analogue Gpp[NH]p. Stimulating effects of hormones and guanine nucleotides strongly depend on the level of AC basal activity, which is relatively easy to reach (1430 to 3900 pmol cAMP/min per 1 mg of protein). The sensitivity of D. anser AC system to hormones and guanine nucleotides shows the presence of receptor or receptor-related molecules, capable of interacting with the hormone and activating AC through heterotrimeric G-proteins, in ciliatae. On the base of obtained data, a conclusion is made about the similarity of the structural-functional organization of AC systems of D. anser and higher eukaryotes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

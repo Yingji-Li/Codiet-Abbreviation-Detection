@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "16569416",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/16569416/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "16569416",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Alternate structural conformations of Streptococcus pneumoniae hyaluronan lyase: insights into enzyme flexibility and underlying molecular mechanism of action.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 160,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Streptococcus pneumoniae hyaluronan lyase is a surface enzyme of this Gram-positive bacterium. The enzyme degrades several biologically important, information-rich linear polymeric glycans: hyaluronan, unsulfated chondroitin, and some chondroitin sulfates. This degradation facilitates spreading of bacteria throughout the host tissues and presumably provides energy and a carbon source for pneumococcal cells. Its beta-elimination catalytic mechanism is an acid/base process termed proton acceptance and donation leading to cleavage of beta-1,4 linkages of the substrates. The degradation of hyaluronan occurs in two stages, initial endolytic cuts are followed by processive exolytic cleavage of one disaccharide at a time. In contrast, the degradation of chondroitins is purely endolytic. Structural studies together with flexibility analyses of two streptococcal enzymes, from S.pneumoniae and Streptococcus agalactiae, allowed for insights into this enzyme's molecular mechanism. Here, two new X-ray crystal structures of the pneumococcal enzyme in novel conformations are reported. These new conformations, complemented by molecular dynamics simulation results, directly confirm the predicted domain motions presumed to facilitate the processive degradative process. One of these new structures resembles the S.agalactiae enzyme conformation, and provides evidence of a uniform mechanistic/dynamic behavior of this protein across different bacteria.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12549206",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12549206/",
+    "dataset": "ALICE",
+    "journal": "Shi yan sheng wu xue bao",
+    "year": "2001"
+  },
+  "documents": [
+    {
+      "id": "12549206",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[The study of a HPRT locus-specific transgenic method based on FLP recombinase mediated cassette exchange].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 108,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Exchange plasmid pF-HPRT-F3 and Flp expression plasmid pCMV-Flp were constructed and then introduced using electroporation system into F18 ES cell line, which have an exchange cassette F-Neo-F3 at HPRT locus. After HAT selection, HAT resistant clones were obtained. Then G418 sensitivity test and Southern blotting were carried out to screen RMCE recombinants. The results indicated that RMCE had taken place in three of 12 HAT resistant clones. The frequency is 25%. The result demonstrates that it is realizable to introduce transgene to HPRT locus by using Flp recombinase mediated cassette exchange reaction.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

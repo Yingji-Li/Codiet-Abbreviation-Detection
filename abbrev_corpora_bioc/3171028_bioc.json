@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3171028",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3171028/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3171028",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Severe illness in older patients: the association between depressive disorders and functional dependency during the recovery phase.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 132,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "An association between depression and physical dependency arising from a recent illness has been generally accepted. To clarify this relationship over time, 30 medical rehabilitation patients aged 54 to 94 years were assessed 1 week after admission and at discharge to quantify symptoms of depression, physical dependency, and cognitive functioning using the Hamilton Depression Scale (HAM-D), the Geriatric Depression Scale (GDS), the Barthel Index for physical function, and the Mini-Mental State Examination (MMSE). Significant depressive symptomatology was found by HAM-D in 25 patients on admission and 14 on discharge. No significant associations were present between either admission or discharge depression scores and all other variables. The HAM-D change score was significantly correlated with the Barthel change score (r = 0.57, P less than 0.001) and with the MMSE change score (r = 0.48, P = 0.01). All patients whose mood improved also improved in physical functioning, whereas 75% of those whose mood did not improve failed to make headway in physical functioning. This implies that it is not the degree of physical incapacity but rather the failure to regain prior abilities which is strongly associated with persisting depression following a catastrophic illness. Furthermore, characteristics found commonly in the group whose mood did not improve included physicians' failure to diagnose and treat depression or a setback from a significant medical or surgical complication.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1904837",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1904837/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1904837",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Detection of novel sequence heterogeneity and haplotypic diversity of HLA class II genes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 90,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Nucleic acid sequences of the second exons of HLA-DRB1, -DRB3/4/5, -DQB1, and -DQA1 genes were determined from 43 homozygous cell lines, representing each of the known class II haplotypes, and from 30 unrelated Caucasian subjects, comprising 60 haplotypes. This systematic sequence analysis was undertaken in order to a) determine the existence of sequence microheterogeneity among cell lines which type as identical by methods other than sequencing; b) determine whether direct sequencing of class II genes will identify the presence of more extensive sequence polymorphism at the population level than that identified with other typing methods; c) accurately determine the molecular composition of the known class II haplotypes; and d) study their evolutionary relatedness by maximum parsimony analysis. The identification of seven previously unidentified haplotypes carrying five new allelic amino acid sequences suggests that sequence microheterogeneity at the population level may be more frequent than previously thought. Maximum parsimony analysis of these haplotypes allowed their evolutionary classification and indicates that the higher mutation rate at DRB1 compared to DQB1 loci in most haplotypic groups is inversed in specific haplotype lineages. Furthermore, the extent and localization of gene conversions and point mutations at class II loci in the evolution of these haplotypes is significantly different at each locus. Identification of additional HLA class II molecular microheterogeneity suggests that direct sequence analysis of class II HLA genes can uncover new allelic sequences in the population and may represent a useful alternative to current typing methodologies to study the effects of sequence allelism in organ transplantation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

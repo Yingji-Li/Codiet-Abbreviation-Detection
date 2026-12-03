@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10617611",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10617611/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10617611",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Seven non-contiguous intracellular residues of the lutropin/choriogonadotropin receptor dictate the rate of agonist-induced internalization and its sensitivity to non-visual arrestins. The amino acid sequences of the human (h) and rat (r) lutropin/choriogonadotropin receptors (LHR) are 87% identical, but the rate of agonist-induced internalization of the hLHR is approximately 7 times faster than that of the rLHR. Chimeras of the hLHR and the rLHR showed that this rate is dictated by the serpentine domain and the cytoplasmic tail. Further mutational analysis identified seven residues, two adjacent residues in the second intracellular loop (Val/Gln in the rLHR and Ile/His in the hLHR), four non-contiguous residues in the third intracellular loop (Arg/Gln/Thr/Pro in the rLHR and Lys/Arg/Met/Thr in the hLHR), and one in the C-terminal tail (Leu in the rLHR and Phe in the hLHR), that are necessary and sufficient to impart the slow rate of internalization of the rLHR and the fast rate of internalization of the hLHR. The internalization of the rLHR and the hLHR display different sensitivities to the non-visual arrestins. Therefore, we also tested if the simultaneous exchange of these seven residues resulted in the exchange of this property. Since this was found to be the case, we propose that these seven residues identified here form a non-visual arrestin-binding site.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

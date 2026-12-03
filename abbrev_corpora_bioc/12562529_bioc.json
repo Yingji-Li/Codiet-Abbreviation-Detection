@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12562529",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12562529/",
+    "dataset": "ALICE",
+    "journal": "Journal of neurochemistry",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12562529",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Involvement of c-Jun N-terminal kinase in amyloid precursor protein-mediated neuronal cell death.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 98,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Amyloid precursor protein (APP), the precursor of Abeta, has been shown to function as a cell surface receptor that mediates neuronal cell death by anti-APP antibody. The c-Jun N-terminal kinase (JNK) can mediate various neurotoxic signals, including Abeta neurotoxicity. However, the relationship of APP-mediated neurotoxicity to JNK is not clear, partly because APP cytotoxicity is Abeta independent. Here we examined whether JNK is involved in APP-mediated neuronal cell death and found that: (i) neuronal cell death by antibody-bound APP was inhibited by dominant-negative JNK, JIP-1b and SP600125, the specific inhibitor of JNK, but not by SB203580 or PD98059; (ii) constitutively active (ca) JNK caused neuronal cell death and (iii) the pharmacological profile of caJNK-mediated cell death closely coincided with that of APP-mediated cell death. Pertussis toxin (PTX) suppressed APP-mediated cell death but not caJNK-induced cell death, which was suppressed by Humanin, a newly identified neuroprotective factor which inhibits APP-mediated cytotoxicity. In the presence of PTX, the PTX-resistant mutant of Galphao, but not that of Galphai, recovered the cytotoxic action of APP. These findings demonstrate that JNK is involved in APP-mediated neuronal cell death as a downstream signal transducer of Go.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

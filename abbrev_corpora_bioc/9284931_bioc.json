@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9284931",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9284931/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "9284931",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning and chromosome assignment to 1q32 of a human cDNA (RAB7L1) encoding a small GTP-binding protein, a member of the RAS superfamily. A full-length cDNA homologous to RAB7, a member of the RAB-related GTP-binding protein subfamily, was isolated from a human placenta cDNA library. This cDNA, designated RAB7L1, has an open reading frame of 609 nucleotides encoding 203 amino acids. Northern analysis showed that the mRNA is ubiquitously expressed in human tissues, although signal intensities were different among the various organs examined. This gene was located on chromosome band 1q32 by fluorescence in situ hybridization.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

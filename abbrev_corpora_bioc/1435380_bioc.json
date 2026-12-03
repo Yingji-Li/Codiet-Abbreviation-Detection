@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1435380",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1435380/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1435380",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Problem-based learning in distance education: a first exploration in continuing medical education.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 99,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The Wellcome Tropical Institute has assisted countries in the tropics to establish viable systems of continuing medical education, particularly for young doctors practising in rural areas. As part of this strategy the Institute has developed material for use in distance learning. The first attempt to apply the problem-based learning approach to written material for use by an individual learner in the absence of a tutor led to a trial in Ghana, Kenya and Pakistan to compare a conventionally designed module with a problem-based learning module on the same topic for their respective acceptability, effectiveness and efficiency. The design, implementation and results of these three comparative trials are presented.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

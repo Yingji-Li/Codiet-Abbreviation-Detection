@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12584949",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12584949/",
+    "dataset": "ALICE",
+    "journal": "Revue medicale de Bruxelles",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12584949",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Use of kohl and severe lead poisoning in Brussels].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The authors report the observation of lead poisoning in a young Moroccan woman, which was caused by prolonged use of a khol made of lead sulphide. Khol is a black eye make-up used since Ancient Egypt. Clinically, this poisoning presented with abdominal crampoid pain, encephalopathy (manifested as anxiety and irritability), a Burtonian gingival border and microcytic sideropenic anaemia. Emergency chelate treatment permitted to improve clinical state and to decrease blood levels (initial blood concentration: 490 micrograms/dl; concentration six weeks after treatment: 49 micrograms/dl). The interest of such a case is recognizing, in French speaking regions, of a public health problem, largely ignored, although real, considering the high lead concentrations found in a majority of kohls available in Brussels and this very old cultural practice among Muslim populations.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

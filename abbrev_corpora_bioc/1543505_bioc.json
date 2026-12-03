@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1543505",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1543505/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1543505",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Diversity among the beta subunits of heterotrimeric GTP-binding proteins: characterization of a novel beta-subunit cDNA.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 121,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Heterotrimeric guanine nucleotide binding proteins transduce signals from cell surface receptors to intracellular effectors. The alpha subunit is believed to confer receptor and effector specificity on the G protein. This role is reflected in the diversity of genes that encode these subunits. The beta and gamma subunits are thought to have a more passive role in G protein function; biochemical data suggests that beta-gamma dimers are shared among the alpha subunits. However, there is growing evidence for active participation of beta-gamma dimers in some G protein mediated signaling systems. To further investigate this role, we examined the diversity of the beta subunit family in mouse. Using the polymerase chain reaction, we uncovered a new member of this family, G beta 4, which is expressed at widely varying levels in a variety of tissues. The predicted amino acid sequence of G beta 4 is 79% to 89% identical to the three previously known beta subunits. The diversity of beta gene products may be an important corollary to the functional diversity of G proteins.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

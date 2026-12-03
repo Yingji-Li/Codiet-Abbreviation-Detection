@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9829638",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9829638/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9829638",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Saquinavir delays the emergence of zidovudine resistance in HIV-1 seropositive patients treated with combination therapy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 122,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "During a randomized double-blind study to assess the antiviral activity of saquinavir (SQV) alone or in combination with zidovudine (ZDV), the emergence of phenotypic resistance was evaluated in 44 patients treated with SQV (13 subjects), ZDV (14 subjects), and SQV plus ZDV (17 subjects). A significant (P< 0.05) lower CD4+ cell count and higher HIV RNA copy number at entry were found in six patients who developed resistant viral strain (3 to ZDV and 3 to SQV) during the first 4 months of treatment. After 1 year, drug-resistant strains (12 to ZDV and 14 to SQV) were isolated in 26 out of 37 patients. A significant higher number of patients treated with ZDV alone (10/13) harbored ZDV-resistant strains compared to patients treated by combination therapy (2/13); whereas more than 50% of patients had SQV-resistant strains aside from treatment. Early SQV-resistant strains were isolated in a limited number of patients treated with SQV alone (3/13). The rates of emergence of resistant strains during ZDV or SQV monotherapies are comparable. Combination therapy may delay the emergence of phenotypic resistance to either drugs in the short term and to ZDV, but not to SQV, at least after 1 year.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

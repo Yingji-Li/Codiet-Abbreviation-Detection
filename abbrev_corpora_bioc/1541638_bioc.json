@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1541638",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1541638/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1541638",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Intercellular space is affected by the polysialic acid content of NCAM.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 72,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We have previously proposed that polysialic acid (PSA), which is attached to NCAM on the cell surface, can serve to regulate a variety of cell-cell interactions. The present study provides evidence that hydrated PSA influences a sufficiently large volume at the cell surface to exert broad steric effects, and that the removal of PSA in fact causes a detectable change in intercellular space. Using F11 neuron/neuroblastoma hybrid cells as a model system, the measured density and size of PSA suggests that a substantial fraction of the space between two apposed cell surface membranes could be sterically influenced by the presence of PSA. Specific enzymatic removal of PSA, which is similar in magnitude to changes that occur in many tissues during normal development, caused about a 25% decrease in the distance between two apposed cells. By contrast, removal of both heparan sulfate and chondroitin sulfate from the cells had no effect on this parameter. It is proposed that such changes in membrane-membrane distance could serve to alter selectively the efficiency of encounter between complementary receptors on apposing cells, and explain at least in part the broad biological influences of PSA.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

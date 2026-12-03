@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12537148",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12537148/",
+    "dataset": "ALICE",
+    "journal": "The Australian journal of advanced nursing : a quarterly publication of the Royal Australian Nursing Federation",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12537148",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Predictors of influenza vaccination amongst Australian nurses.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 63,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The Centers for Disease Control and Prevention recommend that health care workers receive influenza immunisation annually. There is no available data on factors predicting influenza immunisation or nurses' acceptance of the need for immunisation in Australia. To determine the predictors of influenza immunisation amongst nurses in Australia, a cross sectional survey of nurses in a 200-bed hospital was conducted. 232 of the 290 questionnaires were returned. In a logistic regression model, nurses having had previous influenza vaccination, severity of influenza if contracted, and, knowledge that the vaccine does not lead to clinical signs of influenza, were the factors most predictive of intention of influenza vaccination in the immediate future. Influenza immunisation rates among nurses may be increased by strategies addressing misconceptions about influenza immunisation and reinforcing predictors of influenza immunisation through education programs targeted to nurses.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

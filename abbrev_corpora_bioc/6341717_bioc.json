@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6341717",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6341717/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6341717",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A method for the dissection of the embryonic cerebral cortex into individual layers. An application to biochemical studies of glycan metabolism.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 145,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A method is presented for the isolation of defined cerebral cortical layers from the prenatal rat brain. By this procedure cells at different stages of proliferation and/or differentiation can be obtained as relatively homogeneous populations. The principle of the proposed isolation procedure consists of freezing the isolated embryonic brain in a mould which flattens the two hemispheres. The different cortical layers are then isolated by carefully cutting serial cryostat sections. On embryonic day 16 (ED 16), 3 individual layers could be sampled from the cortex: the marginal zone, the zone of DNA synthesis and the mitotic region of the ventricular germinative zone. On ED 18 and ED 20, a further 3 layers could be isolated: the cortical plate, the sub-plate region, and the intermediate zone. As an example of an application of the isolation procedure for biochemical studies, maturation-dependent changes in the protein and Concanavalin A-binding glycoprotein patterns together with the activity of beta-N-acetylglucosaminidase in the different cortical layers of the embryonic brain are demonstrated at different stages of brain development.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

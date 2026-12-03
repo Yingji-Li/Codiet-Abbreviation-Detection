@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10788491",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10788491/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10788491",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Syntaxin 18, a SNAP receptor that functions in the endoplasmic reticulum, intermediate compartment, and cis-Golgi vesicle trafficking. Members of the syntaxin family are target-soluble N-ethylmaleimide-sensitive factor-attachment protein receptors involved in vesicle docking and/or fusion within the exocytic and endocytotic pathways. By using the yeast two-hybrid system, we have identified a novel member of the syntaxin family, syntaxin 18, that binds to alpha-soluble N-ethylmaleimide-sensitive factor-attachment protein. Subcellular fractionation and immunocytochemical analysis revealed that syntaxin 18 is principally located in the endoplasmic reticulum. We examined the effect of overexpression of FLAG-tagged syntaxin 18 and a mutant lacking the N-terminal 81 amino acid residues on protein transport and organelles in the early secretory pathway. Both expressed proteins localized to the endoplasmic reticulum, and the expressed FLAG-syntaxin 18 caused remarkable aggregation of endoplasmic reticulum membranes. Although expression of the FLAG-syntaxin 18 lacking the N-terminal region produced less effect on the morphology of the endoplasmic reticulum, dispersion of the endoplasmic reticulum-Golgi intermediate compartment and cis-Golgi was elicited. Moreover, overexpression of the FLAG-syntaxin 18 mutant inhibited protein export from the endoplasmic reticulum. These results taken together suggest that syntaxin 18 functions in transport between the endoplasmic reticulum and Golgi.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

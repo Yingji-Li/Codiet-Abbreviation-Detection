@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8182933",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8182933/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8182933",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Inactivation of tumor suppressor genes, p53 and Rb1, in plasma cell dyscrasias.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 80,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The role of loss or inactivation of the retinoblastoma (Rb1) and p53 tumor suppressor genes in the pathogenesis of various human malignancies has been well established, yet little is known regarding plasma cell dyscrasias. In the present study, the loss of Rb1 protein expression, and the presence of Rb1 gene rearrangements as well as the presence of p53 somatic mutations (exons 5 through 9) were investigated in a panel of plasma cell dyscrasias, including 15 monoclonal gammopathies of undetermined significance (MGUS), 63 multiple myelomas (MM), and 18 plasma cell leukemias (PCL). In the same panel of cases, we established the frequency of ras oncogene mutations, the main genetic lesion associated with MM. We report that loss of Rb1 protein and p53 mutations are detectable in 34.7 and 9.8% of MM and PCL primary cases; no lesion was found in MGUS. In advanced stage MM, and PCL cases, Rb1 and p53 inactivation, as well as ras mutations were detected. Our findings show that Rb1 and p53 inactivation are associated with aggressive plasma cell dyscrasias, suggesting a role for these lesions in tumor progression rather than initiation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

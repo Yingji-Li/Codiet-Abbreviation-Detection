@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12564556",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12564556/",
+    "dataset": "ALICE",
+    "journal": "Behavior research methods, instruments, & computers : a journal of the Psychonomic Society, Inc",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12564556",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Eye movements of large populations: II. Deriving regions of interest, coverage, and similarity using fixation maps.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 116,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The analysis of eye movement traces (i.e., the patterns of fixations in a search) is more complex than that of such parameters as mean fixation duration, and as a result, previous attempts have focused on a qualitative appraisal of the form of an eye movement trace. In this paper, the concept of the fixation map is introduced. Its application to the quantification of similarity of traces and the degree of coverage by fixations of a visual stimulus is discussed. The ability of fixation maps to aid in the understanding and communication of large numbers of eye movement traces is examined.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

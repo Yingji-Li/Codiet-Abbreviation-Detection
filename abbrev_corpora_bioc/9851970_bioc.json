@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9851970",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9851970/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9851970",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Transcription factor CREM coordinates the timing of hepatocyte proliferation in the regenerating liver",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 103,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The liver regenerates upon partial hepatectomy (PH) as terminally differentiated hepatocytes undergo a tremendous proliferative process. CREM gene expression is powerfully induced during liver regeneration. We show that cell proliferation is significantly reduced upon PH in CREM-/- mice. There is a reduction in DNA synthesis, in the number of mitosis and of phosphorylated histone H3-positive cells. The post-PH proliferation peak is delayed by 10 hr, indicating an altered hepatocyte cell cycle. Expression of cyclins A, B, D1, E, and cdc2, of c-fos and tyrosine aminotransferase is deregulated. CREM mutation results in delayed S-phase entry, impairing the synchronization of proliferation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

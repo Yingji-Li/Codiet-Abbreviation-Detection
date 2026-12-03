@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12536173",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12536173/",
+    "dataset": "ALICE",
+    "journal": "Annales de dermatologie et de venereologie",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12536173",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Positive photobiological investigation in Jessner's lymphocytic infiltration of the skin].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 92,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: Jessner's lymphocytic infiltration of the skin is a rare and benign disorder. Its clinical course is cyclic with remissions and exacerbations. In this disease, photosensitivity was previously noticed by authors and recently demonstrated. We report four new cases with positive photobiological investigation. CASE REPORTS: Four patients (2 males, 2 females), with a mean age 36 years were seen with erythematous papules or discoid plaques on face, arms and upper trunk. The onset of disease occurred after sun exposure in summer. Skin biopsies showed perivascular lymphocytic infiltration in the dermis. All patients relapsed cyclically with incomplete healing during winter. Photobiological investigation elicited skin lesions in a broad spectrum of UV: UVB (2 cases), UVA (1 case), UVA and UVB (1 case). In all patients treatment with oral antimalarials and external photoprotection was effective. DISCUSSION: Our data suggest that photosensitivity history in patients with Jessner's lymphocytic infiltration of the skin should be searched for, and confirmed by provocative phototesting. This relevant event could guide the therapeutic strategy because antimalarials were effective for the Jessner's lymphocytic infiltration cases with photosensitivity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

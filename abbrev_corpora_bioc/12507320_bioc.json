@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12507320",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12507320/",
+    "dataset": "ALICE",
+    "journal": "Medical & biological engineering & computing",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12507320",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Inhibition of TNF-alpha induced cell death in human umbilical vein endothelial cells and Jurkat cells by protocatechuic acid.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 126,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The Chinese herb radix Salviae miltiorrhizae (RSM) is used in traditional Chinese medicine as a treatment for cardiovascular and cerebrovascular diseases. Several components of the plant extract from salvia mitorrhiza bunge have been determined previously, one of which is protocatechuic acid (PAC). It has been found, in the study, that PAC inhibited TNF-alpha-induced cell death of human umbilical vein endothelial cells (HUVECs) and Jurkat cells in a concentration of 100 microM when applied 2 h prior to TNF-alpha exposure. Molecular studies revealed that PAC activated NF-kappaB with a maximum effect after 30 min of treatment. Inhibition of NF-kappaB action by MG132 and NF-kappaB inhibitory peptide suppressed the cell-protective effect of PAC. Further, degradation of IkBalpha occurred in response to PAC treatment. The results provide evidence that activation of NF-kappaB plays an important role in mediating the cell-protecting effect of PAC on HUVECs and Jurkat cells. Further studies are required to test whether PAC, a component of radix salviae miltiorrhizae, could be useful in preventing in vivo cell death resulting from cardiovascular or cerebrovascular diseases.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

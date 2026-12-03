@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1250070",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1250070/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1250070",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Monocarboxylic acids from oxidation of acyclic isoprenoid alkanes by Mycobacterium fortuitum.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 94,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Mycobacterium fortuitum utilizes certain stereoisometric mixtures of individual multimethyl branched alkanes as sole carbon source, including 2,6(R), 10(S), 14(RS)-tetramethylhexadecane; 2.6(R), 10(S), 14(RS)-tetramethylheptadecane; 2,6(RS), 10(RS)-trimethyltetradecane, and 2,6(R), 10(S)-trimethylpentadecane. Products of oxidation isolated from the bacterial lipids were acids derived predominantly from oxidation of the isopropyl terminus of each alkane, except in the case of 2,6(RS), 10(RS)-trimethyltetradecane. With the latter, acids from oxidation at either terminus were detected in comparable proportions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

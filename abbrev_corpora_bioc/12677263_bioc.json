@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12677263",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12677263/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12677263",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The Beginnings of Drug Therapy: Ancient Mesopotamian Medicine.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 63,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "As civilizations developed and human and domesticated animal population density increased, protozoan, bacterial and viral disease-causing organisms had an expanded field for their propagation. This increase was particularly rapid and occurred at a very early date in Mesopotamia. Many closely related civilizations developed in Mesopotamia, including the Sumerians. Even in the early Sumerian civilization, medicine had developed considerably. Much of our knowledge of their medical practices comes from cuneiform clay tablets, many of which are prescriptions for medicine. (c) 2002 Prous Science. All rights reserved.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

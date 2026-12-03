@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "116569",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/116569/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "116569",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Cardiac tamponade caused by caval catheter--a radiological demonstration of an unusual complication.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 101,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "An adult male developed shock some hours after the start of intravenous alimentation. The caval catheter, which had been inserted through the right subclavian vein, was later radiographically demonstrated to be in the pericardial sac. We reviewed the literature on this and other complications of caval catheters. From this information and our own experience we offer some suggestions for prevention and management of some of the complications of caval catheters.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

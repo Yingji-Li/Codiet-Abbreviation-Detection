@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12561203",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12561203/",
+    "dataset": "ALICE",
+    "journal": "Sheng wu gong cheng xue bao = Chinese journal of biotechnology",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12561203",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Characterization of inductive synthesis of levoglucosan kinase by a combined strategy of enzymological and fast atom bombardment mass spectrometric analysis].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 160,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Levoglucosan is the main product derived from pyrolysis of cellulose. A mutant Aspergillus niger CBX-209 could grow on levoglucosan well fermenting it into citric acid with a yield comparable to that on glucose. Levoglucosan hydrolase was absent by measuring glucose formation with the glucose oxidase and peroxidase coupling system. Cell extracts were partly purified by ammonium sulfate fractionation and ion-exchange chromatograph. Direct formation of glucose 6-phosphate from levoglucosan in the presence of ATP and MgCl2 was observed when it was reacted with partly purified enzyme by a combined strategy of enzymological and fast atom bombardment mass spectrometric analysis. These data showed that the mutant used a novel enzyme, levoglucosan kinase, to convert levoglucosan into glucose 6-phosphate. Levoglucosan kinase was an inductive enzyme.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

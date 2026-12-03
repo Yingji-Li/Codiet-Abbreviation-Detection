@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10352175",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10352175/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10352175",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "hPop4: a new protein subunit of the human RNase MRP and RNase P ribonucleoprotein complexes. RNase MRP is a ribonucleoprotein particle involved in the processing of pre-rRNA. The RNase MRP particle is structurally highly related to the RNase P particle, which is involved in pre-tRNA processing. Their RNA components fold into a similar secondary structure and they share several protein subunits. We have identified and characterised human and mouse cDNAs that encode proteins homologous to yPop4p, a protein subunit of both the yeast RNase MRP and RNase P complexes. The human Pop4 cDNA encodes a highly basic protein of 220 amino acids. Transfection experiments with epitope-tagged hPop4 protein indicated that hPop4 is localised in the nucleus and accumulates in the nucleolus. Immunoprecipitation assays using extracts from transfected cells expressing epitope-tagged hPop4 revealed that this protein is associated with both the human RNase MRP and RNase P particles. Polyclonal rabbit antibodies raised against recombinant hPop4 recognised a 30 kDa protein in total HeLa cell extracts and specifically co-immunoprecipitated the RNA components of the RNase MRP and RNase P complexes. Finally we showed that anti-hPop4 immunoprecipitates possess RNase P enzymatic activity. Taken together, these data show that we have identified a protein that represents the human counterpart of the yeast Pop4p protein.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

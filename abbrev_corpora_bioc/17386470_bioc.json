@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "17386470",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/17386470/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "17386470",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Headspace solid-phase microextraction of phthalic acid esters from vegetable oil employing solvent based matrix modification.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 126,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A new solvent-free analytical procedure based on headspace solid-phase microextraction (SPME) coupled to gas chromatography employing an electron capture detector (GC/ECD) or alternatively a mass spectrometric detector (GC/MSD) has been developed for the determination of phthalic acid esters (dimethyl-[DMP], diethyl-[DEP], di-n-butyl-[DnBP], butylbenzyl-[BBP], di-2-ethylhexyl-[DEHP] and di-n-octyl [DnOP] phthalate) in vegetable oils. Four different fiber coatings were evaluated, among them polydimethylsiloxane with a thickness of 100 microm appeared to be the best choice for allowing extraction of the whole group of analytes. Various solvents were tested as sample matrix modification agents with the aim to facilitate the transfer of esters with low vapour pressure (DEHP and DnOP) from oil matrix into the headspace. The addition of methanol resulted in optimal set-up applicable for all phthalate esters. Temperature control and the way of sample stirring were recognized as critical points of the whole procedure. Primarily, because shaking rather than stirring of the sample is carried out using a CombiPal multipurpose sampler, the automation of the SPME method employing this instrument was found to be not fully suitable for efficient stripping of phthalates from the oil matrix into the sample headspace. Nevertheless, the optimized manual SPME method, encompassing GC/ECD or GC/MSD for the separation and detection of target analytes, offers a unique solution and showed acceptable performance characteristics: linear response in the range of 0.5-2 mg kg(-1) and repeatability expressed as R.S.D. between 14 and 23% at the spiking level of 2 mg kg(-1).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

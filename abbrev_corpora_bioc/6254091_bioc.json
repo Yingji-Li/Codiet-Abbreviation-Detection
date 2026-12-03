@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6254091",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6254091/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6254091",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Similar luteinizing hormone-releasing hormone binding sites in rat anterior pituitary and ovary.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 97,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "To study the luteinizing hormone-releasing hormone (LH-RH; luliberin) receptors in the rat anterior pituitary gland and ovary, 125I-labeled [D-Ser(TBU)6des-Gly-NH2(10)]LH-RH ethylamide was used as a labeled ligand. The binding characteristics were assessed by Scatchard analysis of labeled ligand binding and by potency displacement with unlabeled peptides. Similar Kd values, ranging from 0.1 to 0.3 nM, were found for the labeled and unlabeled peptides in both tissues. A similar order of potency was observed between the finding affinity of 15 peptides in anterior pituitary and ovarian homogenates and their biological activity on luteinizing hormone release in rat anterior pituitary cells in culture. These data demonstrate that the LH-RH receptors present in the rat ovary have a specificity similar to that of the anterior pituitary LH-RH receptor controlling secretion of luteinizing hormone and follicle-stimulating hormone. Moreover, the binding affinities of the LH-RH agonists and antagonists can account, at least up to a large extent, for their relative biological potencies. Although there definitely are specific LH-RH receptors in the ovary which may play a role in the antifertility effects observed after administration of LH-RH agonists, the possible physiological significance of these ovarian receptors is still unknown and of great biological interest.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

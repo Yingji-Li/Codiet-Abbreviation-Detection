@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9872314",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9872314/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9872314",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Mice lacking melanin-concentrating hormone are hypophagic and lean",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 67,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Feeding is influenced by hypothalamic neuropeptides that promote (orexigenic peptides) or inhibit feeding. Of these, neuropeptide Y (NPY) in the arcuate nucleus and melanin-concentrating hormone (MCH) and orexins/hypocretins in the lateral hypothalamus have received attention because their expression is increased during fasting and because they promote feeding when administered centrally. Surprisingly, absence of the orexigenic neuropeptide NPY fails to alter feeding or body weight in normal mice. As deficiency of a single component of the pathway that limits food intake (such as leptin or receptors for melanocortin-4) causes obesity, it has been suggested that orexigenic signals are more redundant than those limiting food intake. To define further the physiological role of MCH and to test the redundancy of orexigenic signals, we generated mice carrying a targeted deletion of the MCH gene. MCH-deficient mice have reduced body weight and leanness due to hypophagia (reduced feeding) and an inappropriately increased metabolic rate, despite their reduced amounts of both leptin and arcuate nucleus pro-opiomelanocortin messenger RNA. Our results show that MCH is a critical regulator of feeding and energy balance which acts downstream of leptin and the melanocortin system, and that deletion of a gene encoding a single orexigenic peptide can result in leanness.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

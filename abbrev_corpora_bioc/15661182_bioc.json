@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15661182",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15661182/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15661182",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Long-term potentiation of synaptic transmission at the mossy fiber-granule cell relay of cerebellum.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 101,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In the last decade, the physiology of cerebellar neurons and synapses has been extended to a considerable extent. We have found that the mossy fiber-granule cell relay can generate a complex form of long-term potentiation (mf-GrC LTP) following high-frequency mf discharge. Induction. Mf-GrC LTP depends on NMDA and mGlu receptor activation, intracellular Ca(2+) increase, PKC activation, and NO production. The preventative action of intracellular agents (BAPTA, PKC-inhibitors) and of membrane hyperpolarization, and the correlated increase in intracellular Ca(2+) observed using fluorescent dyes, indicate that induction occurs postsynaptically. Expression. Expression includes three components: (a) an increase of synaptic currents, (b) an increase of intrinsic excitability in GrC, and (c) an increase of intrinsic excitability in mf terminals. Based on quantal analysis, the EPSC increase is mostly explained by enhanced neurotransmitter release. NO is a candidate retrograde neurotransmitter which could determine both presynaptic current changes and LTP. NO cascade blockers inhibit both presynaptic current changes and LTP. The increase in intrinsic excitability involves a raise in apparent input resistance in the subthreshold region and a spike threshold reduction. Together with other forms of cerebellar plasticity, mf-GrC LTP opens new hypothesis on how the cerebellum processes incoming information.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

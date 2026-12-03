@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12579850",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12579850/",
+    "dataset": "ALICE",
+    "journal": "Yao xue xue bao = Acta pharmaceutica Sinica",
+    "year": "2001"
+  },
+  "documents": [
+    {
+      "id": "12579850",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Effect of ginsenoside Rg1 on learning and memory impairment induced by beta-amyloid peptide(25-35) and its mechanism of action].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 130,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "AIM: To study the effect of ginsenoside Rg1 on the learning and memory impairment in mice induced by aggregated beta-AP(25-35). METHODS: Mice were administered Rg1(5, 10 mg.kg-1, i.p.) for 10 d and control mice received daily i.p. injections of saline after the intracerebroventricular injection of aggregated beta-AP(25-35). After the final treatment, passive avoidance and performance in the Morris water maze (MWM) were assessed. and the activity of cortical and hippocampal ChAT and AchE were detected after the final behavior test. RESULTS: Ginsenoside Rg1 (5, 10 mg.kg-1, i.p.) significantly ameliorated the learning and memory impairment induced by beta-AP(25-35). Rg1 (5, 10 mg.kg-1) decreased the latencies and swim distances of mice to reach a hidden platform and improved the corresponding changes in search strategies occurred in the Morris water maze, and Rg1 (10 mg.kg-1, i.p.), increased step-through latencies also. Biochemical analysis showed that Rg1 (5, 10 mg.kg-1, i.p.), prevented the cortical and hippocampal ChAT activity decline induced by beta-AP(25-35), and showed inhibition of the activity of AchE, although beta-AP(25-35) showed no effect on the cortical and hippocampal AchE activity. CONCLUSION: These data showed that ginsenoside Rg1 significantly improved the learning and memory impairment induced by beta-AP(25-35), and this effect could be attributed to its inhibition of AchE and increase of ChAT activity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

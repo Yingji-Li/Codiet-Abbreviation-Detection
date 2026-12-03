@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12559474",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12559474/",
+    "dataset": "ALICE",
+    "journal": "The Journal of nutritional biochemistry",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12559474",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Oxidized lipid depresses canine growth, immune function, and bone formation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 77,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Dietary oxidized lipids can increase oxidative stress and potentially contribute to a variety of disease syndromes. This research describes the first use of a canine model to assess the effects of dietary oxidized lipids on growth, antioxidant status, and some immune functions. Three groups of eight, two-month old coon-hound puppies were pair fed diets for 16 weeks. The control diet contained <50 ppm aldehydes, and two additional diets contained thermally oxidized lipids targeted to contain 100 ppm aldehydes (medium-oxidation) and 500 ppm aldehydes (high-oxidation). Dogs fed the high-oxidation diet weighed less than those from the medium-oxidation (P < 0.05) and control groups (P < 0.001) at the end of the study. Oxidized lipids reduced serum vitamin E levels, total body fat content, and bone appositional rate. At different time points of the study, peripheral blood neutrophils and monocytes from dogs fed the HO diet had reduced oxidative burst capacity and produced less superoxide and hydrogen peroxide when stimulated with phorbol esters compared to the control group. Lymphocyte blastogenesis in response to concanavalin A was suppressed by dietary oxidized lipid. This study indicates that dietary oxidized lipids negatively affect the growth, antioxidant status, and some immune functions of dogs. Importantly, some effects are evident at 100 ppm aldehydes in the diet, which is a moderate level of oxidation. The rapid growth and weight gain of the dog during the first 6 months of life may also provide a better model for assessing the risks of dietary oxidized lipid in children and adolescents than previously used rodent models.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

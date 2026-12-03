@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2442873",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2442873/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2442873",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "False positive beta-human chorionic gonadotropin in testicular cancer.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 71,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Persistent elevations in serum markers after chemotherapy for germ cell testicular carcinoma indicate residual disease. We report on a patient with advanced seminoma with choriocarcinoma who had elevated serum beta-human chorionic gonadotropin (beta-HCG) and residual masses on computerized tomography scan after chemotherapy. Wedge liver resection and retroperitoneal node dissection yielded only necrotic tissue which assayed and immunoperoxidase stained positively for beta-HCG. Serum beta-HCG fell to undetectable levels postoperatively, and the patient remains disease-free after three years. Phagocytosis of necrotic tumor apparently released entrapped beta-HCG resulting in a false positive tumor marker.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

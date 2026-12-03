@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12529741",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12529741/",
+    "dataset": "ALICE",
+    "journal": "Thrombosis and haemostasis",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12529741",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Thrombin-induced hyperactivity of platelets of young stroke patients: involvement of thrombin receptors in the subject-dependent variability in Ca2+ signal generation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 168,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Activated platelets are implicated in the development of premature arterial vascular diseases, in particular ischemic stroke. Since elevated cytosolic [Ca(2+)](i) is an integrative marker of platelet activation, we determined the generation of Ca(2+) signal in stimulated platelets from 26 young patients recuperating from stroke, 20 patients with symptomatic peripheral arterial disease, and 56 healthy volunteers. Even in the presence of aspirin, the platelets from various individuals showed highly different thrombin-induced Ca(2+) responses. On average, the thrombin-induced Ca(2+) response was increased for platelets from either patient group in comparison to the controls (P <0.04). Relatively more stroke patients had high-responsive platelets (27%, 7/26) than patients with peripheral arterial disease (10%, 2/20) or healthy subjects (4%, 2/56). The average prothrombinase activities of platelets from patients and controls were similar, but 3 out of 6 patients with increased thrombin-induced Ca(2+) responses also exhibited high prothrombinase activity. In a follow-up study, the subject-dependent thrombin-induced Ca(2+) response was found to correlate strongly with the platelet response to protease-activated receptor 1 (PAR1) agonist (r = 0.91), but was not linked to the Pl(A1/2) polymorphism. It is concluded that a significant part of young patients with stroke have platelets with hyperactivity toward thrombin, which is not normalised by aspirin treatment. Furthermore, the subject-dependent variation in thrombin-induced signalling is likely to involve PAR1-mediated platelet activation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

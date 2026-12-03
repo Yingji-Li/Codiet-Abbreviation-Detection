@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12597980",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12597980/",
+    "dataset": "ALICE",
+    "journal": "Urology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12597980",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Prostate adenocarcinoma presenting with inguinal lymphadenopathy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 66,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The lymphatic spread of prostate adenocarcinoma most often involves the iliac, obturator, and hypogastric nodes. Inguinal lymphadenopathy is very rare during the early stages of this disease, especially in the absence of pelvic lymphadenopathy or other metastases. We present a case of prostate adenocarcinoma with inguinal node involvement during the initial presentation, emphasizing the importance of a complete physical examination and the consideration of other concurrent diseases.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

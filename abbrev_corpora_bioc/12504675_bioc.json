@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12504675",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12504675/",
+    "dataset": "ALICE",
+    "journal": "Current opinion in structural biology",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12504675",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Burning fat: the structural basis of fatty acid beta-oxidation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 64,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Recent advances in the structural biology of the enzymes involved in fatty acid oxidation have revealed their catalytic mechanisms and modes of substrate binding. Although these enzymes all use coenzyme A (CoA) thioesters as substrates, they share no common polypeptide folding topology or CoA-binding motif. Each family adopts an entirely unique protein fold. Their mode of binding the CoA thioester is similar in that the fatty-acyl moiety is buried inside the protein and the nucleotide portion is mainly exposed to solvent; however, the conformations of the enzyme-bound CoA ligands vary considerably. Furthermore, a comparison of these structures suggests a structural basis for the broad substrate chain length specificity that is a unique feature of these enzymes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

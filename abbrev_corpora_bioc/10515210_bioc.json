@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10515210",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10515210/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10515210",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "An easy and reliable procedure of microdissection technique for the analysis of chromosomal breakpoints and marker chromosomes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 128,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Microdissection in combination with reverse painting fluorescence in-situ hybridization (FISH) is a very effective method to identify breakpoints and rearrangements of derived chromosomes and reveal the chromosomal origin of marker chromosomes. We describe an influorescence in-situ hybridizationnovation that allows a convenient, fast and safe isolation of microdissected fragments as currently available protocols. The microdissected chromosomes are harvested in a collection drop located in a movable micropipette adjusted to a second micromanipulator under microscopic observation. We used this technique to analyze several cytogenetic aberrations. In order to evaluate the efficiency of our microdissection procedure, we compared the results obtained with microdissection probes made from only one fragment with those obtained with more than six microdissected fragments. In all cases, the single-fragment microdissections were sufficient to provide probes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12505426",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12505426/",
+    "dataset": "ALICE",
+    "journal": "Neurobiology of disease",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12505426",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Caspase-9 activation and caspase cleavage of tau in the Alzheimer's disease brain.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 83,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Accumulating evidence supports a role for the activation of proteolytic enzymes, caspases, in the Alzheimer's disease (AD) brain. Neurons committed to apoptosis may do so through a mitochondrial pathway employing caspase-9 or through an alternative, receptor-mediated pathway involving caspase-8. Considering the role of mitochondrial dysfunction in AD, we examined the possible activation of caspase-9 in the AD brain using an antibody that recognizes the active fragments of caspase-9, but not the full-length proform of the enzyme. In vivo immunohistochemical analysis demonstrated little caspase-9 activation in the majority of hippocampal brain sections from control brains. However, labeling of neurons as well as dystrophic neurites within plaque regions was observed in all AD hippocampal brain sections examined. In addition, active caspase-9 was colocalized with active caspase-8 and the accumulation of caspase-3-cleavage products of fodrin. The activation of caspase-9 was also observed in neurons positive for oxidative damage to DNA/RNA. A quantitative analysis indicates that as the number of neurons containing neurofibrillary tangles (NFTs) increases, the extent of caspase-9 activation decreases, supporting the idea that caspase-9 activation may precede NFT formation. In addition, a site-directed caspase-cleavage antibody was designed to the amino-terminal caspase-3 consensus cleavage site located in tau, and shown to be an effective marker for caspase-cleaved fragments of tau in vitro. Analysis with this antibody using age-matched control or AD brain sections demonstrated no staining in control brains while widespread labeling of NFTs, neuropil threads, and dystrophic neurites was observed in AD sections. Taken together, these results demonstrate the activation of caspases and cleavage of tau in the AD brain, events which may precede and lead to the formation of NFTs.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

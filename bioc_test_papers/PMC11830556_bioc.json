@@ -1,0 +1,1581 @@
+{
+  "source": "Auto-CORPus (XML)",
+  "date": "20261102",
+  "key": "autocorpus_fulltext.key",
+  "infons": {
+    "pmcid": "PMC11830556",
+    "pmid": "39395412",
+    "doi": "10.1016/j.medj.2024.09.006",
+    "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11830556/",
+    "journal": "Med (New York, N.Y.)",
+    "pub_type": "Article",
+    "license": "This file is available for text mining. It may also be used consistent with the principles of fair use under the copyright law."
+  },
+  "documents": [
+    {
+      "id": "PMC11830556",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Identification of distinct stool metabolites in women with endometriosis for non-invasive diagnosis and potential for microbiota-based therapies",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 145,
+          "infons": {
+            "section_title_1": "Keywords",
+            "iao_name_1": "keywords section",
+            "iao_id_1": "IAO:0000630"
+          },
+          "text": "Endometriosis; Fecal metabolome; Gut microbiome; Female reproductive health",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 221,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Background",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Endometriosis, a poorly studied gynecological condition, is characterized by the presence of ectopic endometrial lesions resulting in pelvic pain, inflammation, and infertility. These associated symptoms contribute to a significant burden, often exacerbated by delayed diagnosis. Current diagnostic methods involve invasive procedures, and existing treatments provide no cure.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 598,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Methods",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Microbiome-metabolome signatures in stool samples from individuals with and without endometriosis were determined using unbiased metabolomics and 16S bacteria sequencing. Functional studies for selected microbiota-derived metabolites were conducted in vitro using patient-derived cells and in vivo by employing murine and human xenograft pre-clinical disease models.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 965,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Findings",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We discovered a unique bacteria-derived metabolite signature intricately linked to endometriosis. The altered fecal metabolite profile exhibits a strong correlation with that observed in inflammatory bowel disease (IBD), revealing intriguing connections between these two conditions. Notably, we validated 4-hydroxyindole, a gut bacteria-derived metabolite that is lower in stool samples of endometriosis. Extensive in vivo studies found that 4-hydroxyindole suppressed the initiation and progression of endometriosis, -associated inflammation and hyperalgesia in heterologous mouse and in pre-clinical models of the disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 1591,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Conclusions",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Our findings are the first to provide a distinct stool metabolite signature in women with endometriosis, which could serve as stool-based non-invasive diagnostics. Further, the gut microbiota-derived 4-hydroxyindole pose as a therapeutic candidate for ameliorating endometriosis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 1872,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "eTOC blurb",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Talwar et al. utilized stool samples from women with endometriosis and healthy women and identified distinct microbiota-metabolite correlations that can be used for non-invasive diagnosis. They identify the gut microbiota-derived 4-hydroxyindole as a promising therapeutic that inhibits the growth of mouse and human (xenograft) endometriotic lesions and reduces disease-associated pain.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 2260,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Endometriosis is a chronic inflammatory disorder that afflicts up to 198 million women worldwide and is characterized by the growth of endometrium outside the uterus in the form of inflamed lesions that cause severe pain1. The gynecological pathology is a major health concern that substantially affects the quality of life of women, and in serious cases, renders them infertile1. Its diagnosis is achieved through invasive procedures such as exploratory laparoscopy while surgical removal of lesions for its treatment has an immediate effect on post-treatment conceptions1. Albeit the disease is not neoplastic, the symptoms recur in up to 75% of cases2. Therefore, the need to rethink the diagnosis and management of endometriosis is acknowledged.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 3010,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "The origin of endometriosis is most widely attributed to the flow of menstrual blood in a retrograde manner that deposits the endometrial remnants into the peritoneal cavity where they adhere and start to grow into what are known as the endometriotic lesions3. Central to the progression of these lesions is heightened inflammation resulting from macrophage infiltration and increased secretion of pro-inflammatory cytokines4. While retrograde menstruation is a common phenomenon in reproductive age women, the disease originates only in some women, indicating a role for peritoneal environment. Interestingly, the gut microbiota is recognized as one of the key determinants shaping the peritoneal environment.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 3721,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "The human gut hosts an intricate bacterial community closely linked to various host physiologies, including immunological processes5. These commensal bacteria convert otherwise indigestible nutrients in the diet into biologically active metabolites. Numerous gut bacterial metabolites play pivotal roles in host metabolic homeostasis and inflammation6,7. While gut microbiota composition remains relatively stable throughout life, changes in gut microbiota are correlated with the onset of several diseases, such as inflammatory bowel disease (IBD), metabolic disorders (e.g., obesity, non-alcoholic fatty liver disease, and diabetes), and neurological diseases8-10. Additionally, metabolites and pro-inflammatory molecules produced by gut bacteria linked to inflammatory and cardiovascular disorders11. Therefore, it is plausible that metabolites derived from the gut and its microbiota may influence the development of endometriosis. Presumably, the 'leaky gut' phenotype associated with a dysbiotic microbiome exacerbates inflammation in endometriotic lesions, promoting their growth. In fact, we previously found that antibiotic treatment with metronidazole inhibits the progression of endometriosis in murine models12. Subsequent reports also identified altered gut microbiota profiles in women with endometriosis13-16. Several studies linking gut microbiota to endometriosis highlighted the altered (dysbiosis) microbial profiles during the disease progression13-16. However, we found a causal role for gut microbiota in endometriosis revealing that the disease fails to progress in the absence of gut microbes12 and that the gut microbiota-derived short-chain fatty acid (SCFA), butyrate, protects against endometriosis17. However, these studies are from murine models of endometriosis and translational relevance of these studies remains elusive.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 5576,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "In this report, we identified a distinctive bacteria-derived metabolite signature in stool samples from women with endometriosis, which correlated with signature of IBD, a significant comorbidity associated with endometriosis. We also found that bacteria-derived metabolites, 4-hydroxyindole is lower in stool samples of women with endometriosis and revealed its inhibitory effects on endometriosis disease progression.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 5996,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Women with endometriosis have a distinct signature of stool metabolites",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "While recent advancements have identified altered gut microbiota profiles, there are significant variations in the reported perturbations of these profiles13-15,18. Since fecal metabolites can be considered a functional readout of the gut microbiota, exploring these metabolites provides a robust and reliable reflection of alterations in the gut microbiota. Therefore, we aimed to identify specific bacteria-derived metabolites in women with endometriosis. Toward this, we collected stool samples from women with and without endometriosis. The clinical cohort consisted of 18 women with clinically confirmed endometriosis (EMS) and 31 control subjects (Table 1). By performing a high throughput unbiased metabolomics workflow on these stool samples (Figure 1A), we identified 371 distinct metabolites belonging to different classes of compounds (Supplementary Figure S1A). Upon statistical filtering, we uncovered a subset of 61 metabolites that differentiated the two cohorts (Figure 1B-C; Supplementary Table S1). Among these metabolites, 50 were reduced in abundance (and 11 increased) in EMS than in healthy subjects. Based on the variable importance in the projection (VIP)-scores of orthogonal Projections to Latent Structures Discriminant Analysis (oPLS-DA), we identified 22 stool metabolites that are distinct in women with endometriosis (Figure 1D).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 7357,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Women with endometriosis have a distinct signature of stool metabolites",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "Subsequently, we also identified putative fecal biomarkers for their potential as non-invasive diagnostic biomarkers in EMS. We built Receiver Operating Characteristic (ROC) curves to characterize the discriminating powers of VIP-selected gut metabolites (n=22) during EMS and found 12 metabolites with an area under the curve (AUC) >0.8 and p<0.005 (Figure 1E; Supplementary Table S2). These biomarkers include linoleic acid, 2'-deoxyadenosine, N-formyl-L-methionine, adenine, cytosine and adenosine, among others (Figure 1E). We next analyzed the perturbed metabolic functions and found that the metabolism of purines is highly impacted in EMS (Figure 1F) which is also observed in IBD. This distinct stool metabolite-derived association between endometriosis and IBD is intriguing as the latter is widely reported as one of the closely associated comorbidities in women with endometriosis. Therefore, we further confirmed this with a disease-based enrichment analysis where we queried the altered metabolite sets in EMS and found that the perturbed molecular functions in EMS closely mirror those reported in the unclassified IBD and its common manifestations: Ulcerative colitis (UC) and Crohnâs disease (CD) (Figure 1G). Together, through these analyses, we unveiled a distinct stool metabolite signature of endometriosis, which is correlated well with the other comorbidities as well.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 8748,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Microbiota-derived fecal 4-hydroxyindole (4HI) is lower in women with endometriosis",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "Our goal was to dissect the origin of these metabolites and characterize the microbiota derived metabolites that are altered in endometriosis. Therefore, we additionally determined the gut microbiota profiles of EMS and healthy subjects. Compared with control subjects, we noticed a reduced alpha-diversity of gut microbiota in the EMS gut based on Inverse Simpson index (Figure 2A; Adj. p=0.047). The beta-diversity measures of unweighted UniFrac distance revealed that the gut microbiota in EMS deviated significantly (Figure 2B; p=0.043). Taxonomic comparisons of relative bacterial abundance revealed that the gut microbiome composition in EMS differs in a manner of ways from healthy controls. Populations of Ruminococcus, Faecalibacterium, Alistipes and Roseburia were significantly decreased in EMS (Figure 2C); whereas Erysipelatoclostridium, Streptococcus, Lacticaseibacillus, Actinomyces and Tyzzerella were increased (Mann-Whitney; p<0.05; Figure 2C; Supplementary Table S3).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 9735,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Microbiota-derived fecal 4-hydroxyindole (4HI) is lower in women with endometriosis",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "Subsequently, using a combination of biological and statistical correlations between metabolome and microbiota, we identified metabolites that significantly correlated with the microbiota species across samples (Figure 2D). Parallelly, we performed origin analysis and determined metabolites that were derived from gut microbiota. Combining these analyses, we identified 9 metabolites of microbiota origin in the EMS that displayed high correlations with the bacterial species. Of these, three metabolites were significantly altered in EMS subjects- 4-hydroxyindole (4HI), 4-indolecarbaldehyde (I4CAld) and ferulic acid (Figure 2D). Since, ferulic acid is primarily sourced from plants in the diet19, we focused on other two compounds that belonged to the class of indoles (4HI & I4CAId) that were significantly reduced in the EMS (Figure 2E). Indoles are a class of compounds largely derived from bacteria in the gut that can be produced and/or converted into other indole derivatives by different bacterial groups within the gut (Supplementary Figure S1B). Although several indole derivatives were detected in unbiased platform, many of these were not altered significantly in EMS (Supplementary Figure S1C). By comparing the correlations direction, we found that the abundance of 4HI correlated positively with populations of Faecalibacterium, Lachnospiraceae and Peptoniphilus while it displayed a negative correlation with Dorea (Figure 2D). On the other hand, I4CAld displayed positive correlation with Bacteroides and Parabacteroides (Figure 2D). Using quantitative PCR, we further confirmed high abundance of Dorea in EMS that corresponded to its negative correlation with reduced 4HI (Figure 2F). Similarly, we confirmed the reduced abundance of Bacteroides in EMS which correlated with its positive correlation with reduced I4CAld in EMS (Figure 2F). To confirm the significant reduction of 4HI and I4CAld, we performed LC-MS validation using fresh stool samples for these two compounds along with an additional metabolite- nicotinic acid, which was unaltered in the unbiased profiling (Figure 2G). While the reduction of I4CAld could not be validated, 4HI was again confirmed to be significantly reduced in stool from EMS compared to healthy controls and nicotinic acid remain unchanged in both the groups (Figure 2G). These findings demonstrate that the bacteria-derived indole metabolite, 4HI is reduced in women with endometriosis possibly due to altered gut microbiota.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 12220,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "4-hydroxyindole (4HI) suppresses the initiation and progression of endometriosis and associated inflammation and hyperalgesia",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "The reduced levels of 4HI suggest a potential protective effect of this bacteria-derived metabolite in endometriosis. To elucidate its functional relevance, we explored the impact of exogenous 4HI on the progression of endometriosis. Endometrial fragments from adult donor mice were injected into the peritoneal space of recipient mice for disease induction, and the metabolites were orally administered daily for subsequent 14 days (Figure 3A). In all in vivo assessments, we included an additional group of recipients receiving the parent compound, indole, to ensure that any observed effects were specifically attributable to 4HI and not to indole itself or its other derivatives. After 14 days of treatment, although there was no significant reduction in the number of lesions in both 4HI- and indole-fed mice, the lesions from 4HI-fed mice exhibited a notable decrease in both mass and volume (Figure 3B). In contrast, indole resulted in a non-significant reduction in the mass and volume of the lesions (Figure 3B). Furthermore, mice in the vehicle group developed typical endometriotic lesions with thick epithelia, well-formed stroma, and endometrial glands (Figure 3C). Lesions from 4HI-fed mice, however, displayed thinner epithelia and stroma and had fewer endometrial glands (Figure 3C).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 13520,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "4-hydroxyindole (4HI) suppresses the initiation and progression of endometriosis and associated inflammation and hyperalgesia",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "Additionally, fewer proliferative (Ki-67-positive) cells were observed in lesions treated with either 4HI or indole (Figure 3C). Reduced positive staining for macrophages (F4/80-positive cells) further confirmed that lesions from 4HI- or indole-treated mice exhibited reduced infiltration by macrophages (Figure 3C). Flow cytometric analysis of peritoneal lavages using the gating strategy (as shown in Supplementary Figure S2), we identified a reduction in both M1-like and M2-like macrophages upon treatment with 4HI or indole, in the peritoneum compared to vehicle-treated mice (Figure 3D). While 4HI reduced M1-like (pro-inflammatory) macrophages by a greater extent than indole; indole showed more pronounced inhibitory impact on M2-like (anti-inflammatory) macrophages. This was consistent with the higher degree of inhibitory effect of 4HI on lesion progression and macrophage infiltration into lesion (Figure 3C) than indole. Finally, we measured the impact of 4HI on endometriosis-associated hyperalgesia as chronic pain is one of the clinical hallmarks of endometriosis. After 14 days of induction, lesion-bearing animals withdrew from lighter stimuli compared to sham mice (Figure 3E). On the other hand, 4HI-treated mice withdrew their hind paws similarly to sham mice by day 14 (Figure 3E). Based on these results, we also studied the impact of 4HI solely on the initiation of endometriotic lesions by treating the mice with the metabolite prior to the induction of endometriosis (Supplementary Figure S3A). We noticed a significant reduction in lesions number and sizes that similarly lacked the typical morphology of endometriotic lesions by day 14 (Supplementary Figure S3B-C). The macrophages derived from peritoneal lavages showed reduced levels of both M1-like and M2-like macrophages as evidenced from reduced expression of functional marker genes for both M1-like (NF-kB and IL-6) and M2-like (Arg1) macrophages (Supplementary Figure S3D). These data indicate that 4HI reduces the progression of lesions, inflammation, and associated pain in murine endometriosis models.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 15612,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "4HI regresses the established lesions in murine and pre-clinical models of the disease",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "Given the ability of 4HI to inhibit lesion progression, we speculated whether 4HI could also induce regression in well-developed endometriotic lesions. For this, we employed a similar 14-day treatment strategy, however, mice were treated with metabolites after the lesions are fully developed and inflammation is at its peak mimicking severe disease state (Figure 4A) [12]. As expected, vehicle treated mice had well-developed lesions and 4HI treatment after lesion development resulted in significantly smaller lesions compared to the vehicle-treated group (Figure 4B). A marked reduction in lesion numbers, masses, and sizes noted with 4HI treatment, demonstrating a more substantial effect than indole on lesion volumes, although both treatments exhibited similar outcomes (Figure 4B). Histologically, lesions from 4HI- and indole-treated mice lacked typical control-like structures, displaying fewer glands and thinner epithelia (Supplementary Figure S4A). Importantly, 4HI exerted a much stronger inhibitory effect on lesion growth compared to indole. The stroma of lesions from 4HI-fed mice was extensively reduced compared to the lesions from indole-fed mice that had denser stromal compartments (Supplementary Figure S4A). Proliferative (Ki-67+) cells and macrophages (F4/80+) were also less abundant in lesions from metabolite-treated mice compared to the vehicle group (Supplementary Figure S4A).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 17019,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "4HI regresses the established lesions in murine and pre-clinical models of the disease",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "Based on our findings in murine model, we characterized the translational relevance of 4HI in endometriosis. To test this, we first examined the impact of 4HI on the viability of immortalized human endometriotic epithelial cells expressing luciferase (iHEECs/Luc). Treatment with 4HI resulted in reduced cell viability at lower dose (~250Î¼M) and indole could affect cell growth only at higher dose (1mM) (Figure 4C). At cellular level, we examined the changes in the expression of genes implicated in endometriosis in these cells upon treatment with 4HI (Supplementary Figure S4B). 4HI notably reduced the expression of IGF1, NF-ÎÎ², TGF-Î²1 and GATA3 that augment endometriosis (Supplementary Figure S4B). In contrast, other genes such as GREB1, CCND1 and GATA6 remained unchanged or altered modestly (Supplementary Figure S4B).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 17847,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "4HI regresses the established lesions in murine and pre-clinical models of the disease",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "Next, we evaluated in vivo efficacy of 4HI in a pre-clinical xenotransplant model of the disease using human derived endometriotic cells. In this model, iHEECs/Luc and immortalized human endometrial stromal cells expressing luciferase (iHESCs/Luc) were injected into the peritoneal space of immunocompromised mice (Figure 4D). Upon 14 days, we confirmed lesions establishment using bioluminescent imaging and mice were treated either with vehicle or 4HI or indole for the next 14 days. Following treatments, vehicle treated mice had robust bioluminescent signal, indicating that the lesions progressed well. However, 4HI treatment markedly regressed the well-formed lesions as evident from low intensity of bioluminescent signal (Figure 4D). Measures of the extracted lesions on day 28 further confirmed the regression of lesions with 4HI treatment, in terms of lesion numbers, volume, and masses compared to vehicle-treated mice (Figure 4D). Like murine studies, we noticed that the indole had much lesser impact on the lesionsâ volume compared to 4HI. Both 4HI and indole treatments produced regressed lesions lacking typical structures (Figure 4E). However, stromal compartments in 4HI-fed mice derived lesions are much less dense than indole-fed mice lesions (Figure 4E). This was accompanied by fewer proliferative (Ki-67+) cells and macrophages (F4/80+) compared to the controls, with a more pronounced reduction in 4HI-fed mice lesions (Figure 4E). Together, these results indicate that the microbiota-derived metabolite- 4HI regresses the well-developed lesions in both mouse model of the disease and in the mice xenotransplanted with human endometriotic cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 19517,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Endometriosis is a debilitating health condition that adversely impacts the quality of women. Unfortunately, there is no cure for this disease and there is significant latency to diagnose the disease. The endometriosis-associated inflammation is an important risk factor for chronic pain that affects 65% of the patients20,21. The gut microbiome governs the inflammatory milieu by regulating the integrity of gut barrier. As the gut microbiome likely plays a role in gut-brain axis22, there is a significant interest to find specific bacteria or their produced metabolites that can be leveraged to combat the disease with chronic pain and inflammation. In this study, we identified a distinct signature of stool metabolites in women with endometriosis that are clearly perturbed during the disease. Several of these altered metabolites impact systemic inflammation. Importantly, a majority of the perturbed metabolites in endometriosis are also perturbed in IBD, including, 4-dodecylbenzenesulfonic acid23, piperine, and niacinamide24-31. Additionally, several altered metabolic pathways in endometriosis such as metabolism of purines, linoleic acid, taurine and hypotaurine are also perturbed in IBD32-36. This is interesting because while endometriosis has several associated comorbidities such as systemic lupus erythematosus, multiple sclerosis, atopic diseases, and neurological disorders37, the condition is most commonly misdiagnosed as IBD. Women with endometriosis have a two- to three-fold increased risk of having IBS38 and a significant overlap is seen in the symptoms of two diseases- chronic low-grade inflammation, dysbiosis, pain receptors stimulation, and leaky gut39. We also reveal 12 metabolites identified as putative confounding biomarkers for preclinical diagnosis of endometriosis in women. These markers are also linked with inflammation, and some are also perturbed in IBD. For example, fMet acts as a neutrophil attractant and mediates several autoinflammatory conditions40. Thus, our findings provide evidence that the progression of endometriosis mimics that of IBD and we posit that gut bacteria links the onset of these two diseases. This is intriguing, as endometriosis only develops in a fraction of women that experience retrograde menstruation, a theory well described for its origin3. Therefore, these findings further explain the role of perturbed gut microbiota in the onset of the disease. It is conceivable that the gut microbiota of women with endometriosis may be altered, especially considering the potential influence of pre-existing inflammatory gut disorders. On the contrary, endometriosis associated peritoneal inflammation alters gut microbiota, which could accentuate inflammatory gut disorders. Currently, our limited ability to non-invasively diagnose the disease severely delays the effective treatment plans2. Thus, the metabolite markers identified in this study could provide options for cost-effective and non-invasive prognosis of endometriosis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 22521,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "While fecal metabolites can unveil the composition of the intestinal microbiota, conducting an integrated analysis of both the metabolome and microbiome within the same cohort is essential for obtaining concrete functional outcomes. Indeed, by combining metabolite and microbiota profiles, we correlated 9 microbiota derived metabolites in endometriosis with bacterial species and identified three that were significantly altered during disease. Of these, we validated 4HI using LC-MS, thus making 4HI a unique bacteria-derived metabolite that is downregulated in women with endometriosis. Unlike other indole derivates, which are generated by bacteria from dietary sources, we have limited knowledge of the bacterial species that produce 4HI in human gut. However, we found a strong correlation of 4HI with bacterial species in endometriosis patients such as Faecalibacterium, Lachnospiracae spp. and Dorea. A strong positive correlation of 4HI with Faecalibacterium and Lachnospiracae and their downregulation in endometriosis suggests that these bacteria might help in increased 4HI production although other bacteria could also generate this metabolite. Remarkably, 4HI exhibits a robust negative correlation with the commensal bacterium Dorea formicigenerans. Interestingly, Dorea, a member of the commensal bacteria community, has been associated with dysbiosis in several diseases41,42. Therefore, studying the specific functions of Dorea, under normal and dysbiotic states would help in understanding its role in endometriosis, which is of our immediate interest.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 24093,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Despite recent advancements, effective treatments for endometriosis remain elusive, and existing strategies do not offer a cure. While the FDA has recently approved MyfembreeÂ® to manage moderate to severe endometriosis pain in premenopausal women, it does not address the underlying drivers of disease onset and progression. Ongoing clinical trials that aim to treat endometriosis ignore the potential impact of these compounds on the normal endometrium that raises serious concerns. This is crucial as endometriosis predominantly affects women of reproductive age, many of whom aspire to conceive. Consequently, there is a pressing need for innovative therapies that not only target disease progression but also preserve the fertility of women with endometriosis. Our findings highlight 4HI as a gut microbiome-derived metabolite that is abundant in healthy gut and that has the potential to prevent the progression of the disease. We observed that 4HI not only inhibits the formation of lesions but also induces significant regression of fully developed lesions in vivo as observed from the lesion analysis upon 14 and 28 days of disease induction, respectively. Importantly, 4HI also remarkably prevented lesion formation upon pre-treatment prior to disease induction in mice. To note, the disease establishes through the pro-inflammatory macrophages that populate the peritoneal cavity within the first 14 days after donor endometrial implantation4,43. These pro-inflammatory macrophages are produced to mediate acute inflammation for establishment of the disease. While after 14 days, the macrophage phenotype switches to anti-inflammatory that contribute to tissue remodeling for furthering the disease4,43. Interestingly, 4HI demonstrated the ability to prevent the infiltration of M1-like pro-inflammatory macrophages while a lesser reduction was observed for M2-like macrophages that can mediate immunosuppression and neuroangiogenesis44. Alternatively, a lesser reduction of these immunosuppressive M2-like macrophages in 4HI group might also reflect an overall decrease in the inflammation, and thus their requirement for immunosuppression. Of translational significance, 4HI severely affected the viability of endometriotic cells derived from women with endometriosis. In cultures, 4HI significantly reduced the expression of genes that augment endometriosis through proliferative and inflammatory signaling such as IGF1, NF-ÎÎ², TGF-Î²1 and GATA345-50. While other genes implicated in disease progression remained unchanged, such as GREB1 and CCND150. On the contrary, although GATA6 expression which activates estrogen synthesis and promotes endometriosis was reduced at first but increased at later time point51. This suggests that 4HI acts through distinct molecular pathways that need to be further elucidated.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 26919,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "In the pre-clinical model of mice xenotransplanted with human derived endometriotic cells, 4HI induced lesion regression, confirming its clinical relevance in endometriosis. Considering that 4HI produced naturally in humans by bacteria under homeostasis and could be well tolerated. Thus, 4HI presents itself as an attractive therapeutic target for women with endometriosis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 27294,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Collectively, of clinical relevance, we found a distinct stool metabolite signature in women with endometriosis, which could pave the way for stool-based non-invasive diagnostic testing. Importantly, we found a striking correlation between the gut metabolome of endometriosis with that of IBD, a comorbidity that the disease is most misdiagnosed for. Therefore, the biomarkers identified in this work provide a novel diagnostic metabolomics paradigm that could improve the prediction of disease burden and associated comorbidities. Specifically, these fecal biomarkers, could be utilized in non-invasive stool-based diagnostic tests, like CologuardÂ® for colon cancer.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 27962,
+          "infons": {
+            "section_title_1": "Discussion",
+            "section_title_2": "Limitations of Study",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "This work addressed the hypothesis that gut microbiota dysbiosis plays a pivotal role in endometriosis in affected women and that it does this, in part, by way of the produced metabolites. Hence, we utilized an untargeted metabolomics approach to uncover the global profiles of gut metabolites in patients and healthy subjects. Participants from different ethnicities and ages were included in this study. However, this is a gut microbiome-based study and is subjected to differences in the individual microbiota profiles due to several factors such as host genetics, lifestyle, diet, hormonal status, and other environmental factors. The metabolic capabilities of the host also vary with these factors. The key exclusion criteria included pregnancy, and any other gynecological pathologies for the patientsâ cohort. However, information of participantsâ socioeconomic status was not collected. Therefore, a more comprehensive view of these profiles would come from larger size of the cohorts. Our findings suggest that underlying mechanisms that help progress the disease might be similar as in the inflammatory bowel disease. Simultaneous comparisons of IBD patients and endometriosis patients will comprehensively address the overlaps between the two pathologies. We intend to address this limitation in the future work. The patient-derived endometriotic cell lines used in this study were immortalized and the tests have not been performed with primary endometriotic cells. We used the athymic nude mice model to study the metabolitesâ effect on growth of xenotransplanted human derived endometriotic cells in vivo. Nude mice exhibit higher activity of natural killer (NK) cells that may prevent ectopic implantation resulting in varying transplantation outcomes, although complete absence of NK cells has also been postulated as a contributing factor for disease initiation and progression52.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29860,
+          "infons": {
+            "section_title_1": "STAR Methods",
+            "section_title_2": "Resource availability",
+            "section_title_3": "Lead contact",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "Further inquiries and requests should be directed to the lead contact: Dr. Ramakrishna Kommagani (Ramakrishna.Kommagani@bcm.edu).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29990,
+          "infons": {
+            "section_title_1": "STAR Methods",
+            "section_title_2": "Resource availability",
+            "section_title_3": "Materials availability",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "This study did not generate new unique reagents.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 30039,
+          "infons": {
+            "section_title_1": "STAR Methods",
+            "section_title_2": "Resource availability",
+            "section_title_3": "Data and code availability",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "This study did not generate or report the original code.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 30096,
+          "infons": {
+            "section_title_1": "STAR Methods",
+            "section_title_2": "Resource availability",
+            "section_title_3": "Data and code availability",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "The 16Sv4 sequence data generated in this study is available on NCBI under BioProject PRJNA1145097. The metabolomics data generated in this study is deposited in National Metabolomics Data Repository (NMDR, ID 5155).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 30313,
+          "infons": {
+            "section_title_1": "STAR Methods",
+            "section_title_2": "Resource availability",
+            "section_title_3": "Data and code availability",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "Any additional information required to reanalyze the data reported in this paper is available from the lead contact upon request.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 30443,
+          "infons": {
+            "section_title_1": "STAR Methods",
+            "section_title_2": "Experimental models and Study Participant Details",
+            "section_title_3": "Human",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "Stool samples from confirmed endometriosis patients and control healthy subjects were collected at Washington University in St. Louis upon informed consent. The protocol was approved by the Institutional Review Board (IRB) [ID #: 201612127]. Additional stool samples from healthy subjects were also provided by Biobank Core of the Digestive Disease Research Core Center (DDRCC) at Washington University in St. Louis under pay-per-service mode. Patients with confirmed disease-stage level diagnosis was the key inclusion criterion for patient enrolment. The key exclusion criteria included pregnancy for both cohorts, and any other gynecological pathologies for the patientsâ cohort. Participantsâ information on age and race was self-reported at the time of enrollment, however, information on socioeconomic status was not collected. The characteristics of subjects enrolled in the study are summarized in Table 1. The stool samples were homogenized to permit efficient recovery of microbial and metabolite components and aliquoted for use before storage at â80 Â°C.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 31509,
+          "infons": {
+            "section_title_1": "STAR Methods",
+            "section_title_2": "Experimental models and Study Participant Details",
+            "section_title_3": "Animals",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "All animal studies were approved by the Institutional Animal Care and Use Committee (IACUC) of Baylor College of Medicine, Houston, TX, USA. Eight to eleven-weeks old C57BL/6 mice (Taconic Biosciences Inc.) and athymic nude mice (#088NU/NU, Charles River) were used for heterologous mouse and human xenograft disease models, respectively. All animals were maintained in standard 12-h light/dark conditions and provided ad libitum access to food and water. Animals were handled according to an approved IACUC protocol number [AN-8890].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 32044,
+          "infons": {
+            "section_title_1": "STAR Methods",
+            "section_title_2": "Experimental models and Study Participant Details",
+            "section_title_3": "Cell Lines",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "Immortalized Human Endometriotic Epithelial Cells expressing Luciferase (iHEECs/Luc) and Immortalized Human Endometrial Stromal Cells/Luciferase (iHESCs/Luc) cells (generously provided by Dr. Sang Jun Han from Baylor College of Medicine, were maintained in DMEM/F12 containing 10% FBS, 100 U/ml penicillin, 100 mg/ml streptomycin, and 2.5 mg/ml amphotericin- B in humidified condition with 5% CO2 and 95% air at 37Â°C, as described previously53. The iHEECs/Luc cells are derived from an ovarian endometrioma lesion as described previously54. The medium was changed every other day.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 32625,
+          "infons": {
+            "section_title_1": "STAR Methods",
+            "section_title_2": "Method details",
+            "section_title_3": "Unbiased metabolome profiling and data analyses",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "For all analyses, a 100 mg aliquot of fecal sample was mixed with 1000 Î¼L of ice-cold 50/50 methanol/acetonitrile (v/v), homogenized, and centrifuged. The 700 Î¼L of the homogenized sample was spiked with a standard internal mix containing representative standards for all metabolic classes. The samples were vortexed for 5 minutes and kept at â20Â°C for 10 minutes. Samples were then centrifuged for 10 minutes at 4Â°C and 15,000 rpm. Twenty microliters (20 Î¼L) of each supernatant were pooled and separated in aliquots for quality controls (QC). Samples were then further twice aliquoted and evaporated until dryness using a GeneVac EZ-2 Plus SpeedVac (Ipswich, United Kingdom). For HILIC separation, aliquoted samples were reconstituted in 100 Î¼L acetonitrile/water (50/50; v/v), while for reversed-phase separation, samples were reconstituted in 100 Î¼L of methanol/water (20/80; v/v).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 33511,
+          "infons": {
+            "section_title_1": "STAR Methods",
+            "section_title_2": "Method details",
+            "section_title_3": "Unbiased metabolome profiling and data analyses",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "Separation was performed on a Thermo Scientific Vanquish Duo UHPLC. A Waters ACQUITY HSS T3 column (1.8 Î¼m, 2.1 mm x 150 mm) was used for reversed phase separation and a Waters ACQUITY BEH amide column (1.7 Î¼m, 2.1 mm x 150 mm) was used for HILIC separation. For reversed phase the gradient was from 99% mobile phase A (0.1% formic acid in H2O) to 95% mobile phase B (0.1% formic acid in methanol) over 16 minutes. For HILIC separation the gradient was the same with solvent A: 0.1% formic acid, 10 mM ammonium formate, 90% acetonitrile, 10% H2O, and solvent B: 0.1% formic acid, 10 mM ammonium formate, 50% acetonitrile, 50% H2O. Both columns were run at 45 Â°C with a flow rate of 300 Î¼L/min with an injection volume of 1 Î¼L. Thermo Scientific Orbitrap Exploris 480 was used for data collection with a spray voltage of 3500 V for positive mode (reverse phase separation) and 2500 V for negative mode (HILIC separation) using the H-ESI source. Vaporizer temperature and ion transfer tube were both 350Â°C. Compounds were fragmented using data-dependent MS/MS with HCD collision energies of 20, 40, and 80%.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 34617,
+          "infons": {
+            "section_title_1": "STAR Methods",
+            "section_title_2": "Method details",
+            "section_title_3": "Unbiased metabolome profiling and data analyses",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "The peak area of each metabolite was log2 transformed and normalized by an isotopically spiked internal standard for each method. The differential metabolites were determined using a threshold of 1 log fold change (FC) and p-values of t-test following the Benjamini-Hochberg method with less than 0.25 false discovery rate (FDR). Classification of total metabolites, and quantitative metabolite set enrichment analysis (qMSEA) of pathways and disease signatures in altered metabolites were conducted in MetaboAnalyst v5.055 using log-transformed peak area as data input to compute based on KEGG and 44 a priori defined sets of disease associated metabolites reported in human feces. For the latter, metabolite sets that contained at least two compounds were used. Heatmaps were generated using pheatmap package in R (R Development Core Team). The area under curve (AUC) of ROC curves as well as sensitivity and specificity values were calculated to determine the diagnostic effectiveness of important metabolites using MetaboAnalyst 5.055.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 35657,
+          "infons": {
+            "section_title_1": "STAR Methods",
+            "section_title_2": "Method details",
+            "section_title_3": "Microbiota profiling",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "Total DNA was isolated using QiAmp PowerFecal Pro DNA kit and V4 region of the 16S rRNA gene sequence were amplified for sequencing using Illumina platform. Demultiplexed read pairs were subjected to an initial quality filtering using bbduk.sh in BBMap, version 38.82 (sourceforge.net/projects/bbmap/), removing Illumina adapters, PhiX reads and reads with a Phred quality score <15 and length <100 bp after trimming. Quality controlled reads were then merged using bbmerge using following merge parameters: maxstrict=t, qtrim=t, trimq=15. Merged reads were further filtered via VSEARCH56, using max error rate=0.05, min length=252, max length=254, deblur length limit=252. All reads were then combined into a single FASTA file for further processing using UPARSE57. Abundances were recovered by mapping the demultiplexed reads to the representative sequences file, creating a Feature table in biom format and removing the chimeric reads. The generated representative sequences were mapped against an optimized version of the latest SILVA database 138.158 containing only sequences from the V4 region of the 16S rRNA gene to determine taxonomies using the usearch70 âusearch_globalâ function and specifying the identity threshold to 97%59. Phylogeny information contained in the biom file was generated by aligning the centroid sequences with MAFFT60 and creating a tree via FastTree61. The biom file was summarized, recording the number of reads per sample, and merged with a file that is generated for the overall read statistics, to produce a final summary file with read statistics and taxonomy information. Alpha diversity was calculated based on Inverse Simpson indices.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 37334,
+          "infons": {
+            "section_title_1": "STAR Methods",
+            "section_title_2": "Method details",
+            "section_title_3": "Integrative analysis of metabolome-microbiome",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "Metabolites-microbiota correlation analysis and origin analysis was performed using MetOrigin62 to identify metabolites of microbial origin. The data was normalized based on microbial relative abundances (percentage) and log-transformed metabolites. Correlation between microbiota and metabolite features was computed based on Spearman coefficients (p-value<0.05). For validation studies, selected bacterial taxa that correlated with the two compounds were quantified using real-time quantitative PCR using group-specific primers by normalizing with universal bacterial primers63-65 (Supplementary Table S4).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 37943,
+          "infons": {
+            "section_title_1": "STAR Methods",
+            "section_title_2": "Method details",
+            "section_title_3": "LC-MS validation assay",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "For validation of the selected metabolites, the sample extraction, binary gradient, solvents, and LC columns were the same as described for unbiased metabolomics. The injection volume was 10 Î¼L. The data were acquired via multiple reaction monitoring (MRM) with positive and negative electrospray ionization (ESI) mode using a 6495C Triple Quadrupole mass spectrometry through Agilent Mass Hunter Software. Identified peaks and retention time were carefully reviewed using Agilent Mass Hunter Quantitative Analysis Software (Agilent Technologies, Santa Clara, CA). Pooled quality control samples were monitored for the overall quality of the extraction and mass spectrometry analyses. The relative peak area was log2 transform, followed by internal standard normalization for each method. The differentially expressed analysis was applied with the Benjamini-Hochberg method for false discovery rate (FDR<0.25) correction accounting for multiple comparisons.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 38901,
+          "infons": {
+            "section_title_1": "STAR Methods",
+            "section_title_2": "Method details",
+            "section_title_3": "Cell viability assays and qRT-PCR",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "Cell viability at different concentrations of metabolites was determined on the iHEECs/Luc cells by performing the MTT assay (Promega, #G401A) according to the manufacturer's instructions. For this, cells were plated in 96-well plates. After 24 h, cells were treated with vehicle (DMSO) or 0 Î¼M, 50 Î¼M, 100 Î¼M, 250 Î¼M, or 500 Î¼M or 1 mM concentrations of metabolites for 0h, 24h, 48h and 72h and relative cell viability was determined by the MTT assay. In all cases, 15 Î¼l of MTS (dye solution) reagent was added to each well and incubated for another 2h. After addition of 100 Î¼l of solubilization solution, absorbance was measured at 570 nm with 630 nm as a reference wavelength in a 96-well plate reader. The experiments were performed three times each with three technical replicates. In vitro assays to study the effect of 4HI on gene expression changes in iHEECs/Luc cells were performed using real time-quantitative PCR from RNA derived from cells treated with 4HI for 0h, 3h and 6h compared with untreated (DMSO) controls in duplicates. The relative gene expression was measured using 18S rRNA gene as reference and normalized using measures of untreated controls at corresponding time points. The statistical significance of each time point compared with the 0h expression of each gene target was determined using studentâs t-test.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 40242,
+          "infons": {
+            "section_title_1": "STAR Methods",
+            "section_title_2": "Method details",
+            "section_title_3": "Induction of endometriosis in mice and metabolite treatments",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "Donor mice were subcutaneously injected with estradiol benzoate (3 Î¼g/mouse or 100 Î¼g/kg) on day â766,67. On day 0, donor mice were euthanized (one donor mouse for every two recipients), and uteri were removed, placed in a petri dish containing warm saline, and cut longitudinally68,69. Endometrial tissue from each uterine horn was mechanically disrupted with micro-scissors to produce suspensions in which the maximal diameter of any piece of endometrial tissue was less than 1 mm70. The suspension was intraperitoneally injected71 into recipient mice (0.4 ml/mouse) with a 1-ml syringe and a 25 ga needle72. Following induction, the recipient mice were orally gavaged with metabolites 4-HI, I4CAld or indole starting either from Day 1 through Day 14 or from Day 14 through Day 28 to study the effect of each of these metabolites on establishment of endometriotic lesions and their progression, respectively. Each metabolite was gavaged at 15 mg/Kg concentration and a total gavage volume of 200 Î¼l was used per mouse. Upon 14 or 28 days, mice were sacrificed for harvesting body fluids and endometriotic lesions. For collecting peritoneal lavages, the mice were first injected intraperitoneally with 5 ml of peritoneal macrophage (PM) isolation media (1X PBS supplemented with 3% Fetal Bovine Serum) to flush immune cells into the peritoneal space. The mice were then euthanized by cervical dislocation and the abdominal cavity was immediately opened to collect as much peritoneal lavage using a 1ml syringe. The endometriotic lesions were carefully located and excised, trimmed of excess fat and then measured for weights and volumes, and processed for histology and immunofluorescence66,67. To study the effect of 4HI on initiation of endometriosis, mice were pre-treated with metabolite 7 days prior to disease induction. The mice were then sacrificed upon 14 days from induction and lesions were examined as detailed above.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 42173,
+          "infons": {
+            "section_title_1": "STAR Methods",
+            "section_title_2": "Method details",
+            "section_title_3": "Induction of human ectopic lesion and in vivo analysis",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "This model of endometriosis was generated in athymic nude mice (#088NU/NU, Charles River) as described previously53. Briefly, 2 d before the day of transplantation, mice were ovariectomized, and a sterile 60-d release pellet containing 0.36 mg of 17-Î² estradiol (Innovative Research of America) was implanted. On the day of transplantation, iHESCs/Luc and iHEECs/Luc cells were trypsinized with 0.05% trypsin-EDTA, and 2 Ã 106 iHESCs/Luc and 2 Ã 106 iHEECs/Luc cells were combined in 10 ml of DMEM/F12, pelleted, washed, resuspended in 100 Î¼l of DMEM/F12, and mixed with 100 Î¼l of Matrigel (BD Biosciences). The cell suspension/matrigel mixture (200 Î¼l) was intraperitoneally injected into the mice on the midventral line just caudal to the umbilicus. The mice were administered either vehicle or metabolites 4HI, I4CAld, or Indole at 15 mg/kg concentration using oral gavage starting from D14 through D28. Bioluminescence images of each mouse were collected with an in vivo image analysis system at Mouse Phenotyping Core at Baylor College of Medicine at D0, D14 and D28 upon injection with D-Luciferin (Sigma, #L2916). Mice were then euthanized on Day 28 and endometriotic lesions were collected, measured, and processed for histology and immunofluorescence.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 43434,
+          "infons": {
+            "section_title_1": "STAR Methods",
+            "section_title_2": "Method details",
+            "section_title_3": "H&E staining and immunofluorescence",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "Endometriotic lesions were fixed in 4% paraformaldehyde, processed, and embedded in paraffin. These tissues were then sectioned at 0.5 Î¼ thickness, deparaffinized and were stained with hematoxylin and eosin as described previously73. For immunofluorescence, tissue sections (n=5 per group) were deparaffinized, rehydrated, and boiled for antigen retrieval as described previously73,74. Sections were blocked with PBS containing 2.5% goat-serum (Vector Laboratories) for 1 h, then incubated overnight in primary antibodies against Ki67 (1:100, Abcam, ab16667), F4/80 (1:100, ThermoFisher Scientific, #53-4801-82) and CD31 (1:100, CST, #77699S). After washing with PBS, sections were incubated with Alexa Fluor 488-conjugated secondary antibodies (Life Technologies) for 1 h at room temperature and mounted with ProLong Gold Antifade Mountant with DAPI (Thermo Scientific #P36962).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 44314,
+          "infons": {
+            "section_title_1": "STAR Methods",
+            "section_title_2": "Method details",
+            "section_title_3": "FACS analysis",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "The peritoneal lavages were collected from endometriotic mice treated with metabolites from day 1 through day 14 before euthanasia by injecting 1ml sterile PBS into the peritoneal space. Red blood cells were removed by incubating with RBC lysis buffer (ThermoFisher Scientific #J62150.AK) for 5 minutes on ice and filtered through 40Î¼M filters. All the cells of respective groups were pooled together, blocked with 0.25Î¼g anti-CD16/CD32 (clone 93 eBioscience) for 30 minutes and then stained with an antibody from a panel of conjugated-antibodies- anti-CD16/CD32, anti-CD45, anti-CD11b, anti-MHCII, anti-CD206, anti-Ly6G, anti-Ly6c as described in the Key Resources Table. Super bright complete staining buffer (eBioscience #SB-4401-75) was included when required. Ultra-compensation beads were used as single stain controls along with unstained controls to validate the gating strategies. Samples were analyzed using an Aurora with Flowjo v9software (Flowjo v.9). Analysis was performed in single live cells using a forward scatter versus negative for live/dead cell (Near-IR dead cell stain). For peritoneal populations absolute counts were analyzed by the total absorption of cells/volume. Final volume for cytofluorimetric analysis performed was 350Î¼l.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 45571,
+          "infons": {
+            "section_title_1": "STAR Methods",
+            "section_title_2": "Method details",
+            "section_title_3": "Macrophage isolation and qRT-PCR",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "Peritoneal macrophages were cultured from the peritoneal lavages after RBC removal using RBC lysis buffer. The cells were cultivated in RPMI medium (ThermoFisher Scientific #11875135) supplemented with 10% FBS, 1% Penicillin and Streptomycin. After 6h, cells were washed with PBS and replenished with fresh RPMI medium. After 24h, cells were lysed with RNA Lysis buffer to extract RNA. RT-qPCR was performed for M1-like and M2-like macrophage gene markers using 18S rRNA as the reference gene.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 46065,
+          "infons": {
+            "section_title_1": "STAR Methods",
+            "section_title_2": "Method details",
+            "section_title_3": "Von Frey Tests",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "Von Frey test as a non-invasive technique to determine mechanical pain sensation in mice was carried out at Baylor College of Medicine Intellectual and Developmental Disabilities Research Center. Animals were placed on a wire mesh platform in a transparent Plexiglas chamber and allowed to habituate for 1 hour, with dim lighting (150 Lux) and 60 dB background white noise. A series of stiff filaments ranging from 0.02 to 8 grams (Stoelting Co., Wood Dale, IL, USA) were applied through the wire mesh onto the plantar surface of both hind paws in ascending order starting with the finest fiber. Each mouse was subjected to 2 trials on each paw and the average hind paw withdrawal response was calculated. The tester was blind to the treatment information.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 46822,
+          "infons": {
+            "section_title_1": "STAR Methods",
+            "section_title_2": "Quantification and statistical analyses",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "For unbiased metabolomics, the peak area of each metabolite was log2 transformed and normalized by an isotopically spiked internal standard for each method. The differential metabolites were determined using p-values of t-test following the Benjamini-Hochberg method with less than 0.25 false discovery rate (FDR). To select metabolites that highly contributed to the clear separation behaviors of healthy and EMS groups, the variable importance in the projection (VIP)-scores of orthogonal Projections to Latent Structures Discriminant Analysis (oPLS-DA) statistical approach were calculated. The VIP quantitatively estimates the importance of each variable in the projection for its discriminatory power. Metabolites with a VIP score of >1 were considered important features driving the alterations. Significance of the altered microbial taxa abundance was determined using Mann-Whitney statistic (p<0.05). Measures of correlation between pairs of metabolite and bacterial genera were determined using Spearman coefficients and p-value thresholds of <0.05 were considered significant. In experiments with two groups, a two-tailed paired t-test was employed while ANOVA by nonparametric alternatives was used for multiple comparisons to analyze data from in vivo experiments. P<0.05 was considered significant. All data are presented as mean Â± SE. For quantitative estimation of Ki67 and F4/80 staining positive cells, we randomly imaged five regions in the stained lesions sections from each group and counted the total cells and positively stained cells using ImageJ75. Counting was performed by three researchers blinded to the groups and expressed as percentages of Ki67 and F4/80 -staining positive cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 48534,
+          "infons": {
+            "section_title_1": "Acknowledgements",
+            "iao_name_1": "acknowledgements section",
+            "iao_id_1": "IAO:0000324"
+          },
+          "text": "This work was funded, in part, by National Institutes of Health/National Institute of Child Health and Human Development (grants R01HD102680, R01HD104813) and a Research Scholar Grant from the American Cancer Society to RK. The metabolomics core was supported by the CPRIT Core Facility Support Award RP210227 âProteomic and Metabolomic Core Facility,â NCI Cancer Center Support Grant P30CA125123, NIH/NCI R01CA220297, NIH/NCI R01CA216426 intramural funds from the Dan L. Duncan Cancer Center (DLDCC). The Baylor College of Medicine Intellectual and Developmental Disabilities Research Center supported by funding from NICHD (P50HD103555). The Mouse Phenotyping Core at Baylor College of Medicine is supported with funding from the NIH (U54 HG006348). The graphical abstract was created with BioRender.com (License number: OA275XNJR3). We thank Dr. Pooja Popli, and Dr. Sangappa B. Chadchan, Department of Pathology & Immunology, Baylor College of Medicine, Houston, TX for technical assistance and for assisting with manuscript editing.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 49572,
+          "infons": {
+            "section_title_1": "Footnotes",
+            "iao_name_1": "footnote section",
+            "iao_id_1": "IAO:0000325"
+          },
+          "text": "This is a PDF file of an unedited manuscript that has been accepted for publication. As a service to our customers we are providing this early version of the manuscript. The manuscript will undergo copyediting, typesetting, and review of the resulting proof before it is published in its final form. Please note that during the production process errors may be discovered which could affect the content, and all legal disclaimers that apply to the journal pertain.Declaration of interestsThe authors declare no competing interests.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 50104,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "1. Chapron C, Marcellin L, Borghese B, and Santulli P ( 2019 ). Rethinking mechanisms, diagnosis and management of endometriosis. Nat Rev Endocrinol 15, 666 â 682. 10.1038/s41574-019-0245-z. 31488888",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 50311,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "2. Giudice LC ( 2010 ). Clinical practice. Endometriosis. N Engl J Med 362, 2389 â 2398. 10.1056/NEJMcp1000274. 20573927 PMC3108065",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 50447,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "3. Burney RO, and Giudice LC ( 2012 ). Pathogenesis and pathophysiology of endometriosis. Fertil Steril 98, 511 â 519. 10.1016/j.fertnstert.2012.06.029. 22819144 PMC3836682",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 50625,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "4. Johan MZ, Ingman WV, Robertson SA, and Hull ML ( 2019 ). Macrophages infiltrating endometriosis-like lesions exhibit progressive phenotype changes in a heterologous mouse model. J Reprod Immunol 132, 1 â 8. 10.1016/j.jri.2019.01.002. 30772629",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 50878,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "5. Forbes JD, Van Domselaar G, and Bernstein CN ( 2016 ). The Gut Microbiota in Immune-Mediated Inflammatory Diseases. Front Microbiol 7, 1081. 10.3389/fmicb.2016.01081. 27462309 PMC4939298",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 51074,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "6. Li Z, Quan G, Jiang X, Yang Y, Ding X, Zhang D, Wang X, Hardwidge PR, Ren W, and Zhu G ( 2018 ). Effects of Metabolites Derived From Gut Microbiota and Hosts on Pathogens. Front Cell Infect Microbiol 8, 314. 10.3389/fcimb.2018.00314. 30276161 PMC6152485",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 51344,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "7. Kho ZY, and Lal SK ( 2018 ). The Human Gut Microbiome - A Potential Controller of Wellness and Disease. Front Microbiol 9, 1835. 10.3389/fmicb.2018.01835. 30154767 PMC6102370",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 51527,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "8. Zhang YJ, Li S, Gan RY, Zhou T, Xu DP, and Li HB ( 2015 ). Impacts of gut bacteria on human health and diseases. Int J Mol Sci 16, 7493 â 7519. 10.3390/ijms16047493. 25849657 PMC4425030",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 51725,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "9. Liang D, Leung RK, Guan W, and Au WW ( 2018 ). Involvement of gut microbiome in human health and disease: brief overview, knowledge gaps and research opportunities. Gut Pathog 10, 3. 10.1186/s13099-018-0230-4. 29416567 PMC5785832",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 51965,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "10. Shreiner AB, Kao JY, and Young VB ( 2015 ). The gut microbiome in health and in disease. Curr Opin Gastroenterol 31, 69 â 75. 10.1097/MOG.0000000000000139. 25394236 PMC4290017",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 52151,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "11. Brial F, Le Lay A, Dumas ME, and Gauguier D ( 2018 ). Implication of gut microbiota metabolites in cardiovascular and metabolic diseases. Cell Mol Life Sci 75, 3977 â 3990. 10.1007/s00018-018-2901-1. 30101405 PMC6182343",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 52382,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "12. Chadchan SB, Cheng M, Parnell LA, Yin Y, Schriefer A, Mysorekar IU, and Kommagani R ( 2019 ). Antibiotic therapy with metronidazole reduces endometriosis disease progression in mice: a potential role for gut microbiota. Hum Reprod 34, 1106 â 1116. 10.1093/humrep/dez041. 31037294 PMC6554192",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 52687,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "13. Shan J, Ni Z, Cheng W, Zhou L, Zhai D, Sun S, and Yu C ( 2021 ). Gut microbiota imbalance and its correlations with hormone and inflammatory factors in patients with stage 3/4 endometriosis. Arch Gynecol Obstet 304, 1363 â 1373. 10.1007/s00404-021-06057-z. 33839907",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 52967,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "14. Ata B, Yildiz S, Turkgeldi E, Brocal VP, Dinleyici EC, Moya A, and Urman B ( 2019 ). The Endobiota Study: Comparison of Vaginal, Cervical and Gut Microbiota Between Women with Stage 3/4 Endometriosis and Healthy Controls. Sci Rep 9, 2204. 10.1038/s41598-019-39700-6. 30778155 PMC6379373",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53268,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "15. Svensson A, Brunkwall L, Roth B, Orho-Melander M, and Ohlsson B ( 2021 ). Associations Between Endometriosis and Gut Microbiota. Reprod Sci 28, 2367 â 2377. 10.1007/s43032-021-00506-5. 33660232 PMC8289757",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53485,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "16. Huang L, Liu B, Liu Z, Feng W, Liu M, Wang Y, Peng D, Fu X, Zhu H, Cui Z, ( 2021 ). Gut Microbiota Exceeds Cervical Microbiota for Early Diagnosis of Endometriosis. Front Cell Infect Microbiol 11, 788836. 10.3389/fcimb.2021.788836. 34950610 PMC8688745",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53755,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "17. Chadchan SB, Popli P, Ambati CR, Tycksen E, Han SJ, Bulun SE, Putluri N, Biest SW, and Kommagani R ( 2021 ). Gut microbiota-derived short-chain fatty acids protect against the progression of endometriosis. Life Sci Alliance 4. 10.26508/lsa.202101224. PMC8500332 34593556",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 54041,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "18. Ni Z, Ding J, Zhao Q, Cheng W, Yu J, Zhou L, Sun S, and Yu C ( 2021 ). Alpha-linolenic acid regulates the gut microbiota and the inflammatory environment in a mouse model of endometriosis. Am J Reprod Immunol 86, e13471. 10.1111/aji.13471. 34022075",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 54305,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "19. Tang Q, Shang F, Wang X, Yang Y, Chen G, Chen Y, Zhang J, and Xu X ( 2014 ). Combination use of ferulic acid, ligustrazine and tetrahydropalmatine inhibits the growth of ectopic endometrial tissue: a multi-target therapy for endometriosis rats. J Ethnopharmacol 151, 1218 â 1225. 10.1016/j.jep.2013.12.047. 24389027",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 54636,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "20. McKinnon BD, Bertschi D, Bersinger NA, and Mueller MD ( 2015 ). Inflammation and nerve fiber interaction in endometriotic pain. Trends Endocrinol Metab 26, 1 â 10. 10.1016/j.tem.2014.10.003. 25465987",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 54847,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "21. Nnoaham KE, Hummelshoj L, Webster P, d'Hooghe T, de Cicco Nardone F, de Cicco Nardone C, Jenkinson C, Kennedy SH, Zondervan KT, and World Endometriosis Research Foundation Global Study of Women's Health, c. ( 2011 ). Impact of endometriosis on quality of life and work productivity: a multicenter study across ten countries. Fertil Steril 96, 366 â 373 e368. 10.1016/j.fertnstert.2011.05.090. 21718982 PMC3679489",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 55278,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "22. Salliss ME, Farland LV, Mahnert ND, and Herbst-Kralovetz MM ( 2021 ). The role of gut and genital microbiota and the estrobolome in endometriosis, infertility and chronic pelvic pain. Hum Reprod Update 28, 92 â 131. 10.1093/humupd/dmab035. 34718567",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 55538,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "23. Franzosa EA, Sirota-Madi A, Avila-Pacheco J, Fornelos N, Haiser HJ, Reinker S, Vatanen T, Hall AB, Mallick H, McIver LJ, ( 2019 ). Gut microbiome structure and metabolic activity in inflammatory bowel disease. Nat Microbiol 4, 293 â 305. 10.1038/s41564-018-0306-4. 30531976 PMC6342642",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 55841,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "24. Hu D, Wang Y, Chen Z, Ma Z, You Q, Zhang X, Liang Q, Tan H, Xiao C, Tang X, and Gao Y ( 2015 ). The protective effect of piperine on dextran sulfate sodium induced inflammatory bowel disease and its relation with pregnane X receptor activation. J Ethnopharmacol 169, 109 â 123. 10.1016/j.jep.2015.04.006. 25907981",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 56173,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "25. Guo G, Shi F, Zhu J, Shao Y, Gong W, Zhou G, Wu H, She J, and Shi W ( 2020 ). Piperine, a functional food alkaloid, exhibits inhibitory potential against TNBS-induced colitis via the inhibition of IkappaB-alpha/NF-kappaB and induces tight junction protein (claudin-1, occludin, and ZO-1) signaling pathway in experimental mice. Hum Exp Toxicol 39, 477 â 491. 10.1177/0960327119892042. 31835924",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 56583,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "26. Li J, Kong D, Wang Q, Wu W, Tang Y, Bai T, Guo L, Wei L, Zhang Q, Yu Y, ( 2017 ). Niacin ameliorates ulcerative colitis via prostaglandin D(2)-mediated D prostanoid receptor 1 activation. EMBO Mol Med 9, 571 â 588. 10.15252/emmm.201606987. 28341703 PMC5412792",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 56861,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "27. Bassaganya-Riera J, Reynolds K, Martino-Catt S, Cui Y, Hennighausen L, Gonzalez F, Rohrer J, Benninghoff AU, and Hontecillas R ( 2004 ). Activation of PPAR gamma and delta by conjugated linoleic acid mediates protection from experimental inflammatory bowel disease. Gastroenterology 127, 777 â 791. 10.1053/j.gastro.2004.06.049. 15362034",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 57215,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "28. Butz DE, Li G, Huebner SM, and Cook ME ( 2007 ). A mechanistic approach to understanding conjugated linoleic acid's role in inflammation using murine models of rheumatoid arthritis. Am J Physiol Regul Integr Comp Physiol 293, R669 â 676. 10.1152/ajpregu.00005.2007. 17553852",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 57501,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "29. Szczuko M, Kikut J, Komorniak N, Bilicki J, Celewicz Z, and Zietek M ( 2020 ). The Role of Arachidonic and Linoleic Acid Derivatives in Pathological Pregnancies and the Human Reproduction Process. Int J Mol Sci 21. 10.3390/ijms21249628. PMC7766587 33348841",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 57770,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "30. Dal Ben D, Antonioli L, Lambertucci C, Fornai M, Blandizzi C, and Volpini R ( 2018 ). Purinergic Ligands as Potential Therapeutic Tools for the Treatment of Inflammation-Related Intestinal Diseases. Front Pharmacol 9, 212. 10.3389/fphar.2018.00212. 29593540 PMC5861216",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 58052,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "31. Antonioli L, Fornai M, Pellegrini C, Bertani L, Nemeth ZH, and Blandizzi C ( 2020 ). Inflammatory Bowel Diseases: It's Time for the Adenosine System. Front Immunol 11, 1310. 10.3389/fimmu.2020.01310. 32849492 PMC7403190",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 58285,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "32. Investigators, I.B.D.i.E.S., Tjonneland A, Overvad K, Bergmann MM, Nagel G, Linseisen J, Hallmans G, Palmqvist R, Sjodin H, Hagglund G, ( 2009 ). Linoleic acid, a dietary n-6 polyunsaturated fatty acid, and the aetiology of ulcerative colitis: a nested case-control study within a European prospective cohort study. Gut 58, 1606 â 1611. 10.1136/gut.2008.169078. 19628674",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 58674,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "33. Son M, Ko JI, Kim WB, Kang HK, and Kim BK ( 1998 ). Taurine can ameliorate inflammatory bowel disease in rats. Adv Exp Med Biol 442, 291 â 298. 10.1007/978-1-4899-0117-0_37. 9635044",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 58868,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "34. Walker A, and Schmitt-Kopplin P ( 2021 ). The role of fecal sulfur metabolome in inflammatory bowel diseases. Int J Med Microbiol 311, 151513. 10.1016/j.ijmm.2021.151513. 34147944",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 59057,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "35. Crittenden S, Cheyne A, Adams A, Forster T, Robb CT, Felton J, Ho GT, Ruckerl D, Rossi AG, Anderton SM, ( 2018 ). Purine metabolism controls innate lymphoid cell function and protects against intestinal injury. Immunol Cell Biol 96, 1049 â 1059. 10.1111/imcb.12167. 29758102 PMC6248310",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 59361,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "36. Sido B, Hack V, Hochlehnert A, Lipps H, Herfarth C, and Droge W ( 1998 ). Impairment of intestinal glutathione synthesis in patients with inflammatory bowel disease. Gut 42, 485 â 492. 10.1136/gut.42.4.485. 9616308 PMC1727080",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 59600,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "37. Talwar C, Singh V, and Kommagani R ( 2022 ). The gut microbiota: a double-edged sword in endometriosisdagger. Biol Reprod 107, 881 â 901. 10.1093/biolre/ioac147. 35878972 PMC9562115",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 59792,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "38. Saidi K, Sharma S, and Ohlsson B ( 2020 ). A systematic review and meta-analysis of the associations between endometriosis and irritable bowel syndrome. Eur J Obstet Gynecol Reprod Biol 246, 99 â 105. 10.1016/j.ejogrb.2020.01.031. 32004880",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 60042,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "39. Vigano D, Zara F, and Usai P ( 2018 ). Irritable bowel syndrome and endometriosis: New insights for old diseases. Dig Liver Dis 50, 213 â 219. 10.1016/j.dld.2017.12.017. 29396128",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 60231,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "40. Kuley R, Stultz RD, Duvvuri B, Wang T, Fritzler MJ, Hesselstrand R, Nelson JL, and Lood C ( 2021 ). N-Formyl Methionine Peptide-Mediated Neutrophil Activation in Systemic Sclerosis. Front Immunol 12, 785275. 10.3389/fimmu.2021.785275. 35069556 PMC8766990",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 60501,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "41. Rajilic-Stojanovic M, Biagi E, Heilig HG, Kajander K, Kekkonen RA, Tims S, and de Vos WM ( 2011 ). Global and deep molecular analysis of microbiota signatures in fecal samples from patients with irritable bowel syndrome. Gastroenterology 141, 1792 â 1801. 10.1053/j.gastro.2011.07.043. 21820992",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 60810,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "42. Leclercq S, Matamoros S, Cani PD, Neyrinck AM, Jamar F, Starkel P, Windey K, Tremaroli V, Backhed F, Verbeke K, ( 2014 ). Intestinal permeability, gut-bacterial dysbiosis, and behavioral markers of alcohol-dependence severity. Proc Natl Acad Sci U S A 111, E4485 â 4493. 10.1073/pnas.1415174111. 25288760 PMC4210345",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 61144,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "43. Hogg C, Horne AW, and Greaves E ( 2020 ). Endometriosis-Associated Macrophages: Origin, Phenotype, and Function. Front Endocrinol (Lausanne) 11, 7. 10.3389/fendo.2020.00007. 32038499 PMC6989423",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 61348,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "44. Wu J, Xie H, Yao S, and Liang Y ( 2017 ). Macrophage and nerve interaction in endometriosis. J Neuroinflammation 14, 53. 10.1186/s12974-017-0828-3. 28288663 PMC5351283",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 61527,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "45. Forster R, Sarginson A, Velichkova A, Hogg C, Dorning A, Horne AW, Saunders PTK, and Greaves E ( 2019 ). Macrophage-derived insulin-like growth factor-1 is a key neurotrophic and nerve-sensitizing factor in pain associated with endometriosis. FASEB J 33, 11210 â 11222. 10.1096/fj.201900797R. 31291762 PMC6766660",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 61855,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "46. Heidari S, Kolahdouz-Mohammadi R, Khodaverdi S, Tajik N, and Delbandi AA ( 2021 ). Expression levels of MCP-1, HGF, and IGF-1 in endometriotic patients compared with non-endometriotic controls. BMC Womens Health 21, 422. 10.1186/s12905-021-01560-6. 34930225 PMC8686524",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 62136,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "47. Zdrojkowski L, Jasinski T, Ferreira-Dias G, Pawlinski B, and Domino M ( 2023 ). The Role of NF-kappaB in Endometrial Diseases in Humans and Animals: A Review. Int J Mol Sci 24. 10.3390/ijms24032901. PMC9917883 36769226",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 62366,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "48. Soni UK, Chadchan SB, Kumar V, Ubba V, Khan MTA, Vinod BSV, Konwar R, Bora HK, Rath SK, Sharma S, and Jha RK ( 2019 ). A high level of TGF-B1 promotes endometriosis development via cell migration, adhesiveness, colonization, and invasivenessdagger. Biol Reprod 100, 917 â 938. 10.1093/biolre/ioy242. 30423016",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 62693,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "49. Chen P, Wang DB, and Liang YM ( 2016 ). Evaluation of estrogen in endometriosis patients: Regulation of GATA-3 in endometrial cells and effects on Th2 cytokines. J Obstet Gynaecol Res 42, 669 â 677. 10.1111/jog.12957. 26890586",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 62930,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "50. Chadchan SB, Popli P, Liao Z, Andreas E, Dias M, Wang T, Gunderson SJ, Jimenez PT, Lanza DG, Lanz RB, ( 2024 ). A GREB1-steroid receptor feedforward mechanism governs differential GREB1 action in endometrial function and endometriosis. Nat Commun 15, 1947. 10.1038/s41467-024-46180-4. 38431630 PMC10908778",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 63254,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "51. Bernardi LA, Dyson MT, Tokunaga H, Sison C, Oral M, Robins JC, and Bulun SE ( 2019 ). The Essential Role of GATA6 in the Activation of Estrogen Synthesis in Endometriosis. Reprod Sci 26, 60 â 69. 10.1177/1933719118756751. 29402198 PMC6344952",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 63510,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "52. Somigliana E, Vigano P, and Vignali M ( 1999 ). Endometriosis and unexplained recurrent spontaneous abortion: pathological states resulting from aberrant modulation of natural killer cell function? Hum Reprod Update 5, 40 â 51. 10.1093/humupd/5.1.40. 10333368",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 63779,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "53. Han SJ, Jung SY, Wu SP, Hawkins SM, Park MJ, Kyo S, Qin J, Lydon JP, Tsai SY, Tsai MJ, ( 2015 ). Estrogen Receptor beta Modulates Apoptosis Complexes and the Inflammasome to Drive the Pathogenesis of Endometriosis. Cell 163, 960 â 974. 10.1016/j.cell.2015.10.034. 26544941 PMC4640214",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 64081,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "54. Bono Y, Kyo S, Takakura M, Maida Y, Mizumoto Y, Nakamura M, Nomura K, Kiyono T, and Inoue M ( 2012 ). Creation of immortalised epithelial cells from ovarian endometrioma. Br J Cancer 106, 1205 â 1213. 10.1038/bjc.2012.26. 22353808 PMC3304406",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 64339,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "55. Pang Z, Chong J, Zhou G, de Lima Morais DA, Chang L, Barrette M, Gauthier C, Jacques PE, Li S, and Xia J ( 2021 ). MetaboAnalyst 5.0: narrowing the gap between raw spectra and functional insights. Nucleic Acids Res 49, W388 â W396. 10.1093/nar/gkab382. 34019663 PMC8265181",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 64629,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "56. Rognes T, Flouri T, Nichols B, Quince C, and Mahe F ( 2016 ). VSEARCH: a versatile open source tool for metagenomics. PeerJ 4, e2584. 10.7717/peerj.2584. 27781170 PMC5075697",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 64815,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "57. Edgar RC ( 2013 ). UPARSE: highly accurate OTU sequences from microbial amplicon reads. Nat Methods 10, 996 â 998. 10.1038/nmeth.2604. 23955772",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 64967,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "58. Quast C, Pruesse E, Yilmaz P, Gerken J, Schweer T, Yarza P, Peplies J, and Glockner FO ( 2013 ). The SILVA ribosomal RNA gene database project: improved data processing and web-based tools. Nucleic Acids Res 41, D590 â 596. 10.1093/nar/gks1219. 23193283 PMC3531112",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 65247,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "59. Edgar RC ( 2010 ). Search and clustering orders of magnitude faster than BLAST. Bioinformatics 26, 2460 â 2461. 10.1093/bioinformatics/btq461. 20709691",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 65407,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "60. Katoh K, and Standley DM ( 2013 ). MAFFT multiple sequence alignment software version 7: improvements in performance and usability. Mol Biol Evol 30, 772 â 780. 10.1093/molbev/mst010. 23329690 PMC3603318",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 65620,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "61. Price MN, Dehal PS, and Arkin AP ( 2009 ). FastTree: computing large minimum evolution trees with profiles instead of a distance matrix. Mol Biol Evol 26, 1641 â 1650. 10.1093/molbev/msp077. 19377059 PMC2693737",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 65841,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "62. Yu G, Xu C, Zhang D, Ju F, and Ni Y ( 2022 ). MetOrigin: Discriminating the origins of microbial metabolites for integrative analysis of the gut microbiome and metabolome. Imeta 1, e10. 10.1002/imt2.10. 38867728 PMC10989983",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 66077,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "63. Nomura T, Ohkusa T, Okayasu I, Yoshida T, Sakamoto M, Hayashi H, Benno Y, Hirai S, Hojo M, Kobayashi O, ( 2005 ). Mucosa-associated bacteria in ulcerative colitis before and after antibiotic combination therapy. Aliment Pharmacol Ther 21, 1017 â 1027. 10.1111/j.1365-2036.2005.02428.x. 15813838",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 66390,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "64. Walker AW, Martin JC, Scott P, Parkhill J, Flint HJ, and Scott KP ( 2015 ). 16S rRNA gene-based profiling of the human infant gut microbiota is strongly influenced by sample processing and PCR primer choice. Microbiome 3, 26. 10.1186/s40168-015-0087-4. 26120470 PMC4482049",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 66676,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "65. Hermann-Bank ML, Skovgaard K, Stockmarr A, Larsen N, and Molbak L ( 2013 ). The Gut Microbiotassay: a high-throughput qPCR approach combinable with next generation sequencing to study gut microbial diversity. BMC Genomics 14, 788. 10.1186/1471-2164-14-788. 24225361 PMC3879714",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 66965,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "66. Yuan M, Li D, Zhang Z, Sun H, An M, and Wang G ( 2018 ). Endometriosis induces gut microbiota alterations in mice. Hum Reprod 33, 607 â 616. 10.1093/humrep/dex372. 29462324",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 67151,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "67. Bacci M, Capobianco A, Monno A, Cottone L, Di Puppo F, Camisa B, Mariani M, Brignole C, Ponzoni M, Ferrari S, ( 2009 ). Macrophages are alternatively activated in patients with endometriosis and required for growth and vascularization of lesions in a mouse model of disease. Am J Pathol 175, 547 â 556. 10.2353/ajpath.2009.081011. 19574425 PMC2716955",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 67520,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "68. Long Q, Liu X, and Guo SW ( 2016 ). Surgery accelerates the development of endometriosis in mice. Am J Obstet Gynecol 215, 320 e321 â 320 e315. 10.1016/j.ajog.2016.02.055. 26945602",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 67711,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "69. Somigliana E, Vigano P, Filardo P, Candiani M, Vignali M, and Panina-Bordignon P ( 2001 ). Use of knockout transgenic mice in the study of endometriosis: insights from mice lacking beta(2)-microglobulin and interleukin-12p40. Fertil Steril 75, 203 â 206. 10.1016/s0015-0282(00)01659-9. 11163839",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 68019,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "70. Chadchan SB, Naik SK, Popli P, Talwar C, Putluri S, Ambati CR, Lint MA, Kau AL, Stallings CL, and Kommagani R ( 2023 ). Gut microbiota and microbiota-derived metabolites promotes endometriosis. Cell Death Discov 9, 28. 10.1038/s41420-023-01309-0. 36693853 PMC9873805",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 68303,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "71. Somigliana E, Vigano P, Rossi G, Carinelli S, Vignali M, and Panina-Bordignon P ( 1999 ). Endometrial ability to implant in ectopic sites can be prevented by interleukin-12 in a murine model of endometriosis. Hum Reprod 14, 2944 â 2950. 10.1093/humrep/14.12.2944. 10601076",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 68589,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "72. Yuan M, Li D, An M, Li Q, Zhang L, and Wang G ( 2017 ). Rediscovering peritoneal macrophages in a murine endometriosis model. Hum Reprod 32, 94 â 102. 10.1093/humrep/dew274. 27816922",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 68785,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "73. Kommagani R, Szwarc MM, Vasquez YM, Peavey MC, Mazur EC, Gibbons WE, Lanz RB, DeMayo FJ, and Lydon JP ( 2016 ). The Promyelocytic Leukemia Zinc Finger Transcription Factor Is Critical for Human Endometrial Stromal Cell Decidualization. PLoS Genet 12, e1005937. 10.1371/journal.pgen.1005937. 27035670 PMC4817989",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 69112,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "74. Popli P, Tang S, Chadchan SB, Talwar C, Rucker EB 3rd, Guan X, Monsivais D, Lydon JP, Stallings CL, Moley KH, and Kommagani R ( 2023 ). Beclin-1-dependent autophagy, but not apoptosis, is critical for stem-cell-mediated endometrial programming and the establishment of pregnancy. Dev Cell 58, 885 â 897 e884. 10.1016/j.devcel.2023.03.013. 37040770 PMC10289806",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 69490,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "75. Schneider CA, Rasband WS, and Eliceiri KW ( 2012 ). NIH Image to ImageJ: 25 years of image analysis. Nat Methods 9, 671 â 675. 10.1038/nmeth.2089. 22930834 PMC5554542",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

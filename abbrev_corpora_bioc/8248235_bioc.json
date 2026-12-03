@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8248235",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8248235/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "8248235",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A human mitochondrial ATP-dependent protease that is highly homologous to bacterial Lon protease. We have cloned a human ATP-dependent protease that is highly homologous to members of the bacterial Lon protease family. The cloned gene encodes a protein of 963 amino acids with a calculated molecular mass of 106 kDa, slightly higher than that observed by Western blotting the protein from human tissues and cell lines (100 kDa). A single species of mRNA was found for this Lon protease in all human tissues examined. The protease is encoded in the nucleus, and the amino-terminal portion of the protein sequence contains a potential mitochondrial targeting presequence. Immunofluorescence microscopy suggested a predominantly mitochondrial localization for the Lon protease in cultured human cells. A truncated LON gene, in which translation was initiated at Met118 of the coding sequence, was expressed in Escherichia coli and produced a protease that degraded alpha-casein in vitro in an ATP-dependent manner and had other properties similar to E. coli Lon protease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

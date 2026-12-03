@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12541664",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12541664/",
+    "dataset": "ALICE",
+    "journal": "Se pu = Chinese journal of chromatography",
+    "year": "2001"
+  },
+  "documents": [
+    {
+      "id": "12541664",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Separation and determination of ephedrine alkaloids and 2,3,5,6-tetramethyl pyrazine in Ephedra herba by HPLC].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 113,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A sensitive and reliable high performance liquid chromatographic method(HPLC) has been developed for the first time for the simultaneous determination of the active ingredients of ephedrine alkaloids and 2,3,5,6-tetramethyl pyrazine (TMP) in Ephedra herba crude drug and two Chinese traditional medicines (Xiao-er qingfeiwan and Lu-si kewan). The HPLC assay was performed on a reversed phase C18 column (Nova-Pak C18, 3.9 mm i.d. x 150 mm) by using methanol-0.02 mol/L KH2PO4-acetic acid-triethyl amine (4:96:0.2:0.01, V/V) as mobile phase for the ephedrine alkaloids analysis and methanol-H2O-acetic acid (35:65:0.5, V/V) as mobile phase for TMP analysis. Regression equations revealed the linear relationships (correlation coefficients: 0.991-0.998) between the peak area of each constituent (E, PE, NE, NPE, TMP) and its concentration. The detection limits for E, PE, NE, NPE and TMP were 0.4 mg/L, 0.1 mg/L, 0.03 mg/L, 0.02 mg/L and 0.03 mg/L, respectively, and the recoveries ranged between 92%-103%. The contents of E, PE, NE, NPE, TMP in Ephedra herba, traditional medicine Xiao-er qingfeiwan and Lu-si kewan were determined respectively. The relative standard deviations (RSD) of the contents ranged between 1.1%-3%.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

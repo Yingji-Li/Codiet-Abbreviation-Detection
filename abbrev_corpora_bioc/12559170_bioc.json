@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12559170",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12559170/",
+    "dataset": "ALICE",
+    "journal": "Cancer cell",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12559170",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Human papillomavirus, it's genes...and cancer vaccines.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 56,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Genital human papillomavirus (HPV) infection is causally linked to the development of cervical cancer, a leading cause of cancer-related mortality in women worldwide. Recent studies demonstrate the effectiveness of virus-like particle-based vaccines to induce neutralizing antibodies against HPV and prevent cervical intraepithelial neoplasia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

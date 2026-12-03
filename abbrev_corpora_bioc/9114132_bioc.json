@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9114132",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9114132/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9114132",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Human immunodeficiency virus (HIV) RNA in plasma as the preferred target for therapy in patients with HIV infection: a critique.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 129,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The measurement of human immunodeficiency virus (HIV) RNA copies in plasma establishes the prognosis for HIV-infected patients and provides a rapid method of assessing the efficacy of a new antiretroviral agent. However, whether or not periodic measurement of plasma HIV RNA will aid physicians in the long-term treatment of infected patients remains to be proven. Dr. Fessel has reviewed the available literature and suggests that the enthusiasm for this technique of managing HIV infection may be premature. Dr. Fessel emphasizes that solid evidence is needed to prove that prolonged suppression of plasma levels of HIV RNA reflects suppression of viral replication in the lymphoreticular tissue and prevents selection of resistant HIV variants. With such evidence, the usefulness of the plasma HIV RNA assay in the treatment of HIV-infected patients will be more firmly established.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

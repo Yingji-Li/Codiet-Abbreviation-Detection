@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10524622",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10524622/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10524622",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Commitment to the B-lymphoid lineage depends on the transcription factor Pax5. The Pax5 gene encoding the B-cell-specific activator protein (BSAP) is expressed within the haematopoietic system exclusively in the B-lymphoid lineage, where it is required in vivo for progression beyond the pro-B-cell stage. However, Pax5 is not essential for in vitro propagation of pro-B cells in the presence of interleukin-7 and stromal cells. Here we show that pro-B cells lacking Pax5 are also incapable of in vitro B-cell differentiation unless Pax5 expression is restored by retroviral transduction. Pax5-/- pro-B cells are not restricted in their lineage fate, as stimulation with appropriate cytokines induces them to differentiate into functional macrophages, osteoclasts, dendritic cells, granulocytes and natural killer cells. As expected for a clonogenic haematopoietic progenitor with lymphomyeloid developmental potential, the Pax5-/- pro-B cell expresses genes of different lineage-affiliated programmes, and restoration of Pax5 activity represses this lineage-promiscuous transcription. Pax5 therefore plays an essential role in B-lineage commitment by suppressing alternative lineage choices.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

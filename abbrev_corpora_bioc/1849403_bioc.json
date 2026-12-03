@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1849403",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1849403/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1849403",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Retinoic acid induces liver/bone/kidney-type alkaline phosphatase gene expression in F9 teratocarcinoma cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 111,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "All-trans retinoic acid (RA) induces alkaline phosphatase (ALP) activity by 3-8-fold in murine F9 teratocarcinoma cells, in parallel with their differentiation towards primitive endoderm. The elevation of ALP activity is associated with increases in the amounts of liver/bone/kidney-type ALP protein and the respective transcript. These effects of RA are due to activation of ALP gene transcription rather than to an increase in the half-life of the mRNA. Induction of ALP mRNA does not require de novo protein synthesis, since it is not blocked by treatment with cycloheximide. Dibutyryl cyclic AMP, which is known to induce further differentiation of F9 cells from the primitive to the parietal endoderm, blocks the induction of ALP mRNA by RA.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

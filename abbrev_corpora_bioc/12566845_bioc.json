@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12566845",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12566845/",
+    "dataset": "ALICE",
+    "journal": "Pediatric neurosurgery",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12566845",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Congenital thoracic cord segmental amyelia: a rare manifestation of segmental spinal dysgenesis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 97,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Segmental spinal dysgenesis (SSD) is a rare congenital abnormality in which a segment of the spine and spinal cord fails to develop properly. We report a case of a 4-year-old female child who was born prematurely with a permanent neurological deficit in the lower limbs and sphincter incontinence. Radiological investigations revealed segmental agenesis of the thoracic spinal cord (D8-D11 vertebral levels) with an associated vertebral bony anomaly. The pathogenesis of this rare form of SSD syndrome is discussed and the relevant literature is briefly reviewed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

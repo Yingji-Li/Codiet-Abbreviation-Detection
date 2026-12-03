@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8896233",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8896233/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8896233",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Phylogenetically conserved epitopes of leukocyte antigens.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 59,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The occurrence of conserved epitopes in the immune system was investigated on the leukocytes of cattle, river buffalo, sheep, camel, swine and humans by indirect immunofluorescence and flow cytometry. The distribution of the most conservative epitopes on leukocyte sub-populations suggests that the expression pattern of the proteins is similar. Western blotting experiments indicate that the recognized antigens are structural homologues.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

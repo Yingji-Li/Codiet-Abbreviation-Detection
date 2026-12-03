@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10749568",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10749568/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10749568",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Pharmacological chaperones rescue cell-surface expression and function of misfolded V2 vasopressin receptor mutants. Over 150 mutations within the coding sequence of the V2 vasopressin receptor (V2R) gene are known to cause nephrogenic diabetes insipidus (NDI). A large number of these mutant receptors fail to fold properly and therefore are not routed to the cell surface. Here we show that selective, nonpeptidic V2R antagonists dramatically increase cell-surface expression and rescue the function of 8 mutant NDI-V2Rs by promoting their proper folding and maturation. A cell-impermeant V2R antagonist could not mimic these effects and was unable to block the rescue mediated by a permeant agent, indicating that the nonpeptidic antagonists act intracellularly, presumably by binding to and stabilizing partially folded mutants. In addition to opening new therapeutic avenues for NDI patients, these data demonstrate that by binding to newly synthesized mutant receptors, small ligands can act as pharmacological chaperones, promoting the proper folding and maturation of receptors and their targeting to the cell surface.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2992660",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2992660/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2992660",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Autoradiographic localization of beta-adrenoceptor subtypes in guinea-pig kidney.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 82,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The distribution of beta-adrenoceptor subtypes in slide-mounted sections of guinea-pig kidney has been examined by the technique of in vitro labelling combined with autoradiography. Binding of (-)-[125I]-cyanopindolol (Cyp) to kidney sections equilibrated and dissociated slowly, was saturable and stereoselective with respect to the isomers of propranolol and pindolol. These characteristics were appropriate for binding to beta-adrenoceptors. Delineation of beta-adrenoceptor subtypes was achieved by use of betaxolol (beta 1-adrenoceptors) and ICI 118,551 (beta 2-adrenoceptors) and computer assisted curve fitting techniques. Both beta 1- and beta 2-adrenoceptors were present in the proportions 1:2. 3H-Ultrofilm images of (-)-[125I]-Cyp binding to guinea-pig kidney sections showed localized patches of binding in the cortex and concentrated binding in the outer stripe of the medulla. Cortical receptors were of the beta 1 subtype and those associated with the outer stripe of the medulla were of the beta 2-adrenoceptor subtype. beta 1-Adrenoceptors were concentrated over glomeruli and beta 2-adrenoceptors over the straight portion of the proximal tubule.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

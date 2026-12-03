@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12565709",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12565709/",
+    "dataset": "ALICE",
+    "journal": "The international journal of biochemistry & cell biology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12565709",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Purification and some properties of cathepsin H from rabbit skeletal muscle.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 77,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Rabbit muscle cathepsin H classified as an aminoendopeptidase was purified and its properties were investigated to clarify its contribution to the proteolysis of postmortem muscle. The purification was performed by ammonium sulfate fractionation and successive chromatographies on Sephadex G-75, phosphocelluose, DEAE-Sephadex A-50 and Sephadex G-100. The purified enzyme gave a single protein band on SDS-PAGE. Its molecular mass was found to be 28 kDa by gel permeation and 30 kDa by SDS-PAGE. The optimum pHs for alpha-N-benzoyl-DL-arginine-beta-naphthylamide (BANA)- and L-leucine-beta-naphthylamide (Leu-NA)-hydrolyzing activities were 6.6 and 7.0, respectively. This enzyme was almost stable in the range of pH 4-5 and up to 50 degrees C at pH 5.0. The Km values of BANA- and Leu-NA-hydrolyzing activities were 0.367 and 0.203 mM, respectively. The enzyme was inhibited by monoiodoacetic acid, antipain, leupeptin, TLCK and TPCK, but was not affected by pepstatin, bestatin, puromycin, PMSF or trypsin inhibitor. This enzyme strongly acted on Arg-, Lys-, Met-, Ala-, Ser- and Leu-NAs, weakly acted on Val- and Glu-NAs, and hardly acted on Pro- and Gly-NAs. The amount of cathepsin H in muscle was estimated to be less than one-fourth of the sum of the amount of aminopeptidases C and H by the Leu-NA-hydrolyzing activity on the chromatography. This enzyme degraded myosin heavy chain, actin, tropomyosin and troponin I clearly at pH 4.0, while it slightly degraded troponin I at pH 5.0-5.6. Therefore, the contribution of cathepsin H to the proteolysis of postmortem muscle is presumed to be relatively small.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

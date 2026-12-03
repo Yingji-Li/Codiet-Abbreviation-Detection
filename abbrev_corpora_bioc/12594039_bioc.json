@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12594039",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12594039/",
+    "dataset": "ALICE",
+    "journal": "Gene",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12594039",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The genomic organization of mouse resistin reveals major differences from the human resistin: functional implications.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 119,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The resistin gene is a potential candidate for the etiology of insulin resistance and type 2 diabetes and has been implicated as the molecular link between type 2 diabetes and obesity. Unlike the mouse resistin, expression of the human resistin appears to be regulated differently. We report comparative analyses of the mouse and human genomic fragments encoding the resistin gene. At the amino acid level the two proteins exhibit 59% identity. While at the mRNA level the human resistin shows 64.4% sequence identity with its mouse counterpart, the mouse resistin genomic sequence displays only 46.7% sequence identity with the human resistin and is almost three times bigger than the human resistin. The intronic sequences per se displayed the least identities (28.7%), however the intron boundaries were highly conserved between human and mouse. The mouse resistin carries a very large intron in the 3' UTR, which has a number of regulatory sequences possibly involved in differential gene expression. Of particular significance is the presence of a PPAR/RXR heterodimer binding site within intron X (IntX-PPRE) which may possibly confer TZD responsiveness. Oligonucleotides carrying the authentic PPAR/RXR binding element (Aco-PPRE) as well as IntX-PPRE specifically bound factors (PPAR/RXR heterodimers) present in differentiated 3T3-L1 adipocyte cells in an electrophoretic mobility shift assay. IntX-PPRE oligonucleotide modulated the expression of the luciferase reporter gene in transient transfection assays using 3T3-L1 cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

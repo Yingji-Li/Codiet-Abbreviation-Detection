@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12504853",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12504853/",
+    "dataset": "ALICE",
+    "journal": "Genomics",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12504853",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A novel muscle-specific enhancer identified within the deletion overlap region of two XLDC patients lacking muscle exon 1 of the human dystrophin gene.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 152,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Previous studies point to the involvement of several discrete transcriptional enhancers in the modulation of dystrophin gene expression in skeletal and cardiac muscle. Analysis of deletion breakpoints in two X-linked dilated cardiomyopathy patients with mutations that remove muscle exon 1 identified a 3.2-kb deletion overlap region (XLDC3.2) between -1199 and +2057 bp predicted to contain regulatory elements essential for dystrophin gene expression in cardiac muscle. A novel-sequence-based search strategy was used to identify a 543-bp region downstream of muscle exon 1 rich in cardiac-specific transcriptional elements. Designated dystrophin muscle enhancer 2 (DME2), this candidate enhancer was seen to function in a position- and orientation-independent manner in muscle cell lines but not in fibroblasts. As only modest activity was observed in primary neonatal rat cardiomyocytes, DME2 is thought to play a role in dystrophin gene regulation at later stages of cardiac muscle development.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

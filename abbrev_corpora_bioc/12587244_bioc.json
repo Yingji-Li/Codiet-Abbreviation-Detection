@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12587244",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12587244/",
+    "dataset": "ALICE",
+    "journal": "Otolaryngologic clinics of North America",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12587244",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The molecular biology of laryngeal cancer.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 43,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Novel techniques have led to the discovery of many genes and gene products important in the development of HNSC and laryngeal cancer. Tumor suppressive genes and oncogenes have been identified, and many of their roles have been elucidated in a genetic progression model. As these molecular pathways become better understood, the information obtained will increasingly be used to guide patient therapy. Specifically, advances will probably be made in (1) molecular characterization of steps leading to laryngeal cancer; (2) molecular screening, staging, and surveillance; (3) molecularly based therapy, including gene transfer and small molecule therapy directed at specific molecular pathways involved in neoplasia; and (4) characterization of patients who are at high risk for laryngeal cancer. In the final analysis, however, smoking cessation for those at risk for head and neck cancer would have greater effect than all these efforts combined.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12518328",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12518328/",
+    "dataset": "ALICE",
+    "journal": "The Prostate",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12518328",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Mechanistic investigation of the adrenergic induction of ventral prostate hyperplasia in mice.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 95,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: The norepinephrine (NE) analog phenylephrine has previously been shown to induce atypical prostate hyperplasia in rats. The objective of the present study was to provide further insight into the mechanism of phenylephrine-induced prostate growth. METHODS: Adult male C57/BL6 mice were given daily subcutaneous injection of phenylephrine, isoproterenol, or phenylephrine in combination with BMY7378, cyclazosin, RS100329, or yohimbine, and the effects on ventral prostate histology, and proliferative and apoptotic indices determined. Phenylephrine was also administered in combination with testosterone in castrated mice. RESULTS: Atypical prostatic hyperplasia characterized by piling up and/or papillary infolding of epithelial cells with concomitant stromal smooth muscle hyperplasia was seen in adult mice given subcutaneous injection of phenylephrine daily for 26 days. Phenylephrine induced hyperplasia was more severe proximally and was associated with significantly reduced rates of apoptosis (but no change in cell proliferation) in both stromal and epithelial compartments. Only the alpha(1A)-adrenoceptor selective subtype antagonist RS100329 abrogated the phenylephrine-induced hyperplasia. Using selective antibodies, the alpha(1A-1)-adrenoceptor subtype was predominantly localized to the stromal compartments of the mouse and rat ventral prostates. The effects of phenylephrine were mediated independent of testicular androgens. CONCLUSIONS: Prostatic hyperplasia in mice occurs as a consequence of subchronic administration of the sympathomimetic phenylephrine. Response to phenylephrine is mediated by the alpha(1A)-adrenoceptor, which predominates in the stroma of the rodent ventral prostate. Conceivably, therefore, phenylephrine could directly modulate prostate stromal growth, and indirectly modulate epithelial growth in a paracrine fashion. We cannot, however, rule out the contribution of other indirect effects such as hypoxia/reperfusion or effects on intermediary metabolism.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

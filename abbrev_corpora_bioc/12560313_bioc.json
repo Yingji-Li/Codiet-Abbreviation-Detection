@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12560313",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12560313/",
+    "dataset": "ALICE",
+    "journal": "Canadian journal of anaesthesia = Journal canadien d'anesthesie",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12560313",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Laryngeal nerve identification during thyroid surgery -- feasibility of a novel approach.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 90,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "PURPOSE: Recurrent laryngeal nerve damage remains one of the most devastating complications of thyroid surgery. However, nerve identification is not always easy, and a reliable method to locate nerves intraoperatively is needed. METHODS: Thirty consecutive patients were anesthetized for elective thyroid surgery using a standard technique. Indications for surgery covered a broad spectrum of conditions. In the technique described, the airway is secured with a micro laryngeal tube, and a laryngeal mask airway is inserted through which a fibreoptic scope is inserted to view the larynx. Movement of the arytenoids in response to nerve stimulation can be viewed at any time on a television monitor. The airway is secure throughout the procedure and nerve identification is continuously available. RESULTS: In our study 30 patients were anesthetized and nerve stimulation used in all of them to identify both superior and recurrent laryngeal nerve. None of them developed intraoperative complications. One patient had temporary postoperative recurrent laryngeal nerve damage, which was not attributable to use of this method. CONCLUSION: On the basis of our results so far, the method described is feasible and provides a safe method of nerve location during surgery. Laryngeal nerve stimulation is likely to become an integral part of thyroid surgery.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

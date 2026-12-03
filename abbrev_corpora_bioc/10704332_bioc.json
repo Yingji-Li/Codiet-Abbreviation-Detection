@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10704332",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10704332/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10704332",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Detection of an RNA-dependent RNA polymerase in mitochondria from a mitovirus-infected isolate of the Dutch Elm disease fungus, Ophiostoma novo-ulmi.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 150,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "RNA-dependent RNA polymerase (RdRp) activity has been detected in mitochondria from an isolate of Ophiostoma novo-ulmi infected with O. novo-ulmi mitovirus 6 (OnuMV6). The reaction products corresponded to the double-stranded and single-stranded forms of OnuMV6 RNA. Western blot analysis using antibodies raised against a conserved RdRp region has detected a protein of ca. 80 kDa in OnuMV6-infected mitochondria, close to the predicted size of the OnuMV6 RdRp. No RdRp activity or protein was detected in mitochondria from an uninfected O. novo-ulmi isolate. This is the first detection of a virus RdRp in fungal mitochondria and the results are consistent with the use of UGA tryptophan codons in its synthesis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

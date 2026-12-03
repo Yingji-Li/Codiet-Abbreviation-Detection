@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12521143",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12521143/",
+    "dataset": "ALICE",
+    "journal": "Ecotoxicology (London, England)",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12521143",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Assimilation efficiency and toxicokinetics of 14C-lindane in the terrestrial isopod Porcellionides pruinosus: the role of isopods in degradation of persistent soil pollutants.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 176,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "An achievable way to evaluate the bioavailability of a certain toxic in the environment is to measure the concentration inside soil organisms. Non-target saprotrophic organisms like isopods are often exposed to agrochemicals or other kind of persistent chemicals. In this study the isopod Porcellionides pruinosus was exposed to a constant concentration of Lindane (gamma-HCH) via food. Using toxicokinetic models the bioaccumulation and fate of the pesticide by isopods was assessed and compared with previous studies, where an unexpected decrease in gamma-HCH concentration was observed. Animal body burdens showed higher values, and a lower assimilation rate constant, although the elimination rate constant was twice the value previously observed. It was also observed that a significant amount of gamma-HCH had an unknown fate. To discover its possible destiny, a factorial experiment was carried out using two types of CO2 traps and contaminated leaves in the presence and absence of isopods. It was concluded that isopod activity might have been responsible for a more rapid biotransformation of gamma-HCH in leaves, since the amount of the pesticide is reduced in their presence.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

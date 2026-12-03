@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11370530",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11370530/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11370530",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Histology and tumor biology of microinvasive cervix carcinoma]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 64,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Microinvasive squamous cell carcinomas account for up to 21% of cervical carcinomas. In this early tumor stage characterized by a maximum depth of 5 mm and a horizontal growth up to 7 mm even an increase in tumor size of only a few millimeters leads to a worse prognosis. Therefore a morphology-based therapy is needed that requires additional prognostically relevant markers. Depth of invasion and capillary-lymphatic space invasion are the most important prognostic parameters. Detection of invasion-associated proteases might be helpful in searching for additional diagnostic and prognostic markers which are necessary for an optimal staging-related therapy. In future studies specific concerns must be addressed to microinvasive adenocarcinomas to ensure a correct staging and an optimal therapy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

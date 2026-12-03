@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12521727",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12521727/",
+    "dataset": "ALICE",
+    "journal": "Journal of obstetrics and gynaecology : the journal of the Institute of Obstetrics and Gynaecology",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12521727",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Pregnancy outcomes following treatment of cancer.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 50,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "While still rare, cancer has the reputation of being life-threatening in all its forms. Coupled with the survival of cancer comes a growing expectation from the patients that their life should be relatively unaffected. Among the side effects, there is frequently an effect on fertility. In particular, the treatment of the young with anti-cancer therapy raises questions about the patient's ability to achieve normal reproductive function and delivery following treatment. Between 1987 and 1998 we identified 40 women who conceived or delivered a fetus following treatment for cancer. They had undergone a combination of therapies including surgery, chemotherapy and radiotherapy. Four had elected to be sterilised after completion of their family. It did not appear from the data collected that the therapy used for treatment of some cancers has had an adverse effect on delivery outcomes, expected weight of the fetus or the gestation of the pregnancy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

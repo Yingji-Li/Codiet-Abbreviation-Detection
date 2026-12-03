@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9061515",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9061515/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9061515",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Altered patterns of subchondral bone mineralization in Kienbock's disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 75,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The pattern of subchondral bone density, which is supposed to reflect the long-term distribution of stress, was investigated in both wrist joints of nine healthy young subjects and seven patients suffering from Kienbock's disease by means of CT osteoabsorptiometry. Two density maxima were found on the distal articular surface of the radius in the healthy subjects, corresponding to the position of the scaphoid and the lunate. Our relative quantitative results showed three different physiological types of stress indicated by the predominantly monocentric density maxima either on the scaphoid or the lunate surface of the radius and the symmetrical distribution of the mineralization. In Kienbock's disease no type of mineralization predominated. In the progressive stages the lunate density maximum was absent. The overall mineralization was generally less than in controls. Changes in the pattern of mineralization were also found on the contralateral side.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

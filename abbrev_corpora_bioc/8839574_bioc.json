@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8839574",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8839574/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8839574",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The potential impact of cancer survivors on Native American cancer prevention and treatment.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 93,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cancer has recently become a major health problem for American Indians and Alaska Natives. Surveillance, Epidemiology, and End Results data showed that Native American survival rates at 1, 3, and 5 years from cancer diagnosis are the poorest of any minority population studied. The causes for this finding are multifactorial and include a lack of awareness of cancer risks and symptoms, fatalism, and lack of access to screening services. Cancer survivors in native communities can be invaluable resources to educate others, raise cancer awareness, and most importantly prove that cancer is not always fatal.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

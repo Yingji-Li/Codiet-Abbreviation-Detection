@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1579856",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1579856/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1579856",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The influence of I-E on the generation of autoantibody and specific suppression in rat erythrocyte-immunized mice.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 115,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A proportion of the antibodies produced by mice in response to the injection of rat erythrocytes (RRBC) cross-react with autologous red cells. When spleen cells from mice so immunized are transferred to naive syngeneic recipients, the recipient mice produce high anti-RRBC antibody titres but little or no autoantibody. This phenomenon has been attributed to the action of suppressor T cells. To date, the only mouse strain which consistently fails to demonstrate specific suppression of the autoantibody response is the SJL, which lacks the I-E molecules suggested to be important in the generation of suppressor T cells. The results presented here show that some, but not all, I-E negative strains of mice are capable of exhibiting transferable suppression of RRBC-induced antibodies.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10517637",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10517637/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10517637",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Polycystin-L is a calcium-regulated cation channel permeable to calcium ions. Polycystic kidney diseases are genetic disorders in which the renal parenchyma is progressively replaced by fluid-filled cysts. Two members of the polycystin family (polycystin-1 and -2) are mutated in autosomal dominant polycystic kidney disease (ADPKD), and polycystin-L is deleted in mice with renal and retinal defects. Polycystins are membrane proteins that share significant sequence homology, especially polycystin-2 and -L (50% identity and 71% similarity). The functions of the polycystins remain unknown. Here we show that polycystin-L is a calcium-modulated nonselective cation channel that is permeable to sodium, potassium and calcium ions. Patch-clamp experiments revealed single-channel activity with a unitary conductance of 137 pS. Channel activity was substantially increased when either the extracellular or intracellular calcium-ion concentration was raised, indicating that polycystin-L may act as a transducer of calcium-mediated signalling in vivo. Its large single-channel conductance and regulation by calcium ions distinguish it from other structurally related cation channels.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

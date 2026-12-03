@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8113710",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8113710/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8113710",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Death following colchicine poisoning.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 38,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A 45-year-old male was admitted to hospital after 2 to 3 days of vomiting, nausea, and diarrhea following an apparent overdose of colchicine tables. During hospitalization his white blood cell count fell dramatically. At death, 33 h following initial hospitalization, pleural effusion with bilateral bronchopneumonia was evident, together with numerous bacterial colonies and marked hypocellularity of bone marrow and reduced megakaryocytes, erythroid, and myeloid cells. The most striking histological findings were numerous metaphasic mitotic figures in gastric and small bowel epithelia. Colchicine was detected, confirmed by high pressure liquid chromatography with photodiode array detection, and quantitated in antemortem plasma collected 3.3 h following hospitalization and in postmortem blood and bile. Colchicine was not detected in liver, vitreous humor, or stomach contents.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

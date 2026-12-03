@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12529919",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12529919/",
+    "dataset": "ALICE",
+    "journal": "AIHA journal : a journal for the science of occupational and environmental health and safety",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12529919",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Should the threshold limit value for power frequency (60 Hz) magnetic fields be changed? Perceptions among scientists and other risk experts.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 142,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Over the past few years several studies have raised questions about childhood cancer and exposure to electric and magnetic fields (EMFs). Reports by the National Academy of Sciences and the National Cancer Institute concluded that there is no clear, convincing evidence that exposure to electric power lines and electric power appliances is a threat to human health, whereas the National Institute of Environmental Health Sciences concluded that there is weak evidence that EMF exposure may be a leukemia hazard. Based on the conflicting agency reports on EMF, what do experts in the field of bioelectromagnetics believe regarding the effectiveness of the American Conference of Governmental Industrial Hygienists (ACGIH) guidelines? Surveys were sent to 163 participants at the 1997 annual Department of Energy Contractors meeting on Electric and Magnetic Fields. Approximately one-half (49%, n = 81) of the participants returned the survey. Utility workers demonstrated greater levels of agreement with the current TLV standard in comparison to government, university, and other private sector workers. Utility workers were less likely to perceive that ACGIH guidelines should be changed to be made more strict. In addition, workers who had worked at their present job for 10 years or more indicated less agreement with the acceptability of ACGIH guidelines to protect workers' health. The scientists and other risk experts in this study illustrate the importance of how type of industry may influence perceptions of TLV effectiveness.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

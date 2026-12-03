@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7876093",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7876093/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "7876093",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification of a protein with homology to hsp90 that binds the type 1 tumor necrosis factor receptor. The yeast-based two hybrid has been used to identify a novel protein that binds to the intracellular domain of the type 1 receptor for tumor necrosis factor (TNFR-1IC). The TNF receptor-associated protein, TRAP-1, shows strong homology to members of the 90-kDa family of heat shock proteins. After in vitro transcription/translation and 35S labeling, TRAP-1 was precipitated using a fusion protein consisting of glutathione S-transferase and TNFR-1IC, showing that the two proteins directly interact. The ability of deletion mutants of TNFR-1 to interact with TRAP-1 was tested using the two hybrid system. This showed that the amino acid sequences that mediate binding are diffusely distributed outside of the domain in the C terminus of TNFR-1IC that signals cytotoxicity. The 2.4-kilobase TRAP-1 mRNA was variably expressed in skeletal muscle, liver, heart, brain, kidney, pancreas, lung, and placenta. TRAP-1 mRNA was also detected in each of eight different transformed cell lines. Identification of TRAP-1 may be an important step toward defining how TNFR-1, which does not contain protein tyrosine kinase activity, transmits its message to signal transduction pathways.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

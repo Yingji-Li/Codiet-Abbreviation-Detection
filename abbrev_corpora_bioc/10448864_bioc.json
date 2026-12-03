@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10448864",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10448864/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10448864",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Myosin-V is a processive actin-based motor. Class-V myosins, one of 15 known classes of actin-based molecular motors, have been implicated in several forms of organelle transport, perhaps working with microtubule-based motors such as kinesin. Such movements may require a motor with mechanochemical properties distinct from those of myosin-II, which operates in large ensembles to drive high-speed motility as in muscle contraction. Based on its function and biochemistry, it has been suggested that myosin-V may be a processive motor like kinesin. Processivity means that the motor undergoes multiple catalytic cycles and coupled mechanical advances for each diffusional encounter with its track. This allows single motors to support movement of an organelle along its track. Here we provide direct evidence that myosin-V is indeed a processive actin-based motor that can move in large steps approximating the 36-nm pseudo-repeat of the actin filament.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

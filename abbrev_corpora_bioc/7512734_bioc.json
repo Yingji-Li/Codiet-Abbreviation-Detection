@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7512734",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7512734/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "7512734",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "C3G, a guanine nucleotide-releasing protein expressed ubiquitously, binds to the Src homology 3 domains of CRK and GRB2/ASH proteins. CRK protein, together with GRB2/ASH and Nck proteins, belongs to the adaptor-type Src homology (SH)2-containing molecules, which transduce signals from tyrosine kinases. Here another guanine nucleotide-releasing protein (GNRP), C3G, has been identified as a CRK SH3-binding protein. The nucleotide sequence of a 4.1-kb C3G cDNA contains a 3.2-kb open reading frame encoding a 121-kDa protein, and antibodies against C3G have been shown to detect a protein of 130-140 kDa. The carboxyl terminus of C3G has a peptide sequence homologous to GNRPs for Ras, and the expression of this carboxyl terminus region suppresses the loss of CDC25 function in the yeast Saccharomyces cerevisiae. The C3G protein expressed in Escherichia coli binds to CRK and GRB2/ASH proteins. Mutational analysis of C3G assigns the SH3 binding region to a 50-amino acid region containing a proline-rich sequence. The mRNAs of both the C3G and CRK proteins are expressed ubiquitously in human adult and fetal tissues. The results of these studies suggest that the complex of CRK and C3G, or GRB2/ASH and C3G, may transduce the signals from tyrosine kinases to Ras in a number of different tissues.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

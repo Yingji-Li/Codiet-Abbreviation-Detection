@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12575327",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12575327/",
+    "dataset": "ALICE",
+    "journal": "Hunan yi ke da xue xue bao = Hunan yike daxue xuebao = Bulletin of Hunan Medical University",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12575327",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Primary characterization and sequence analysis of anti-colorectal cancer phage fusion antibodies].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 100,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: To identify 5 phage fusion antibodies against colorectal cancer from in vitro immunized phage library and analyze their sequences. METHODS: Cell ELISA, immunohistochemistry, DNA sequencing and computer analysis were employed. RESULTS: Five clones of phage antibodies were tested by cell ELISA, and all of them reacted to human colorectal cancer cell lines, human embryo kidney endothelial cell line and some tumor cell lines, but not to mouse-original cell lines. They also reacted weakly to human hepatic cell lines. The binding specificity of the phage antibodies for colorectal cancer cells was confirmed by immunohistochemistry with cultured cells and colorectal carcinoma and colon tissue sections. They reacted to colorectal carcinoma cell lines, human embryo kidney endothelial cell lines and nasopharyngeal carcinoma cell lines. CH273 reacted specifically to colorectal cancer cells in human colorectal carcinoma sections but not to any of the cells in human colon sections. The 5 clones were further analyzed after their DNA sequencing. The sequences of CH723, CH209 and CHA12 were identical. The lengths of CH273, CH205 and CH723 were 732 bp, 366 bp and 723 bp, respectively. The VDJ regions of CH273, CH205 and CH723 belonged to VH3-30-D1-26-JH3-linker-V1-13-JL2, VH1-46-D6-13-JH3 and VH3-30-D1-26-JH3-linker-L2-J kappa 2, respectively. CONCLUSIONS: Phage antibodies binding to colorectal tissues and cells are confirmed, on which human anti-tumor ScFv and VH fragments may be further developed and applied to clinical therapy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

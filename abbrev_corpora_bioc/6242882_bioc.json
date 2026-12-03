@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6242882",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6242882/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6242882",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Ly-m11: the H-3 region of mouse chromosome 2 controls a new surface alloantigen.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 81,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Spleen cells from an SJL mouse immunized with B10.S spleen cells were fused with the nonsecretor myeloma line NS.1. One established hybrid cell line continuously secreted antibody that recognized a new antigenic specificity, tentatively called \"Ly-m11.\" This newly found antigen is detectable on nearly 100 percent of spleen and lymph-node cells, 70 percent of bone-marrow cells, and 20 percent of thymus cells by direct cytotoxicity assays, and on the cells derived from kidney and liver. Strains that are Ly-m11 (+) include C57BL/6, C57BL/10J, B10.S, C57BR/cdJ, C57L/J, and C57BL/KsJ. Other mouse strains so far tested are Ly-m11 (-). The strain distribution pattern distinguished Ly-m11 from any known murine lymphocyte alloantigens, but it follows the H-3 alpha haplotype which is defined by skin transplantation. Linkage tests of nine congenic strains of H-3 and/or H-13/alpha loci and five recombinant inbred lines including CXB, BXH, AKXL, SWXL, and BXD revealed no recombinations between H-3 and Ly-m11 loci on chromosome 2. This newly discovered Ly-m11 alloantigen could itself constitute a minor histocompatibility antigen detectable by serological means.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

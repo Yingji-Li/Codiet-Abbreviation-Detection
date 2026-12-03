@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1217291",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1217291/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1217291",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Reflection of evolutionary trends in the recovery pattern of the electrical activity in the human brain after unilateral electroshock]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 136,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "After unilateral electroshocks the following stages of the recovery of EEG may be defferentiated in man: residual seizure activity, flat EEG, low-amplitude polyform arrhythmia, monoform delta-rhythm, synchronized teta- and alpha-rhythms. It is assumed that changes of these stages reflect the migration of EEG pacemakers within the system of hierarchically interrelated brain structures, which provide for various forms of regulation of the electrical activity of the cortex. It was shown that in each of the hemispheres, pacemakers operate relatively independently and that electrical stimulation of the dominant (left) hemisphere affects brain activity to a greater extent than stimulation of nondominant (right) hemisphere. The ascending influences of desynchronizing systems of the brain stem are less lateral as compared to the ascending pathways of hypothalamic and thalamic structures.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

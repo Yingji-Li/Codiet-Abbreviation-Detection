@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9392074",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9392074/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9392074",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The homeodomain protein Pho2p binds at an A/T-rich segment flanking the binding site of the basic-helix-loop-helix protein Pho4p in the yeast PHO promoters.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 157,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Transcription of the genomic PHO5, PHO81 and PHO84 genes of the PHO regulon requires Pho4p and Pho2p activity, whereas transcription of PHO8 is directed by Pho4p alone. Pho4p binds to two 9-bp motifs, 5'-GCACGTGGG-3' (type 1. e.g. UASp2 of PHO5 and site D of PHO84) and 5'-GCACGTTTT-3' (type 2, e.g. UASp1 of PHO5 and site E of PHO84) in the PHO promoter. Experiments were performed to evaluate the ability of these 9-bp motifs to function as upstream activation sites (UASs) by insertion of various 36-bp fragments bearing the 9-bp motif in a CYC1-lacZ fusion gene. No expression of the lacZ gene was detected with the 36-bp fragment bearing UASp2 of PHO5, whereas similar 36-bp fragments bearing UASp1 of PHO5 and sites D and E of PHO84 showed UAS activity in response to Pi concentration in the medium and to the pho2 mutation. The Pho2p-responsive UASs are flanked by one or two copies of an A/T-rich segment, whereas UASp2 is not. Gel retardation and competition experiments performed using a T7-Pho2p-His chimeric protein showed that Pho2p binds to the 36-bp fragments bearing A/T-rich segment(s) but not appreciably to the 36-bp fragments not bearing such segment(s). Thus, the A/T segments flanking the PHO UASs are Pho2p binding sites and play an important role in PHO regulation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

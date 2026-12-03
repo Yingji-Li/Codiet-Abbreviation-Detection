@@ -1,0 +1,1035 @@
+{
+  "source": "Auto-CORPus (XML)",
+  "date": "20261102",
+  "key": "autocorpus_fulltext.key",
+  "infons": {
+    "pmcid": "PMC11055268",
+    "pmid": "38678176",
+    "doi": "10.1186/s12872-024-03872-5",
+    "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11055268/",
+    "journal": "BMC Cardiovascular Disorders",
+    "pub_type": "Research",
+    "year": "2024",
+    "license": "Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated in a credit line to the data."
+  },
+  "documents": [
+    {
+      "id": "PMC11055268",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The relationship between serum manganese concentration with all-cause and cause-specific mortality: a retrospective and population-based cross-sectional study",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 159,
+          "infons": {
+            "section_title_1": "Keywords",
+            "iao_name_1": "keywords section",
+            "iao_id_1": "IAO:0000630"
+          },
+          "text": "All-cause mortality; Cardiovascular disease mortality; Cancer-related mortality; Exposure; Manganese; Risk assessment",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 277,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Background",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The study aimed to explore the association between manganese concentration and all-cause, cardiovascular disease (CVD)-related, and cancer-related mortality in the general population of the United States.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 482,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Methods",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We integrated the data from the National Health and Nutrition Examination Survey from 2011 to 2018. A total of 9,207 subjects were selected based on the inclusion and exclusion criteria. The relationship between manganese concentration and all-cause, CVD-related, and cancer-related mortality was analyzed by constructing a Cox proportional hazard regression model and a restricted cubic spline (RCS) plot. Additionally, subgroup analyses stratified by age, sex, race/ethnicity, hypertension, diabetes mellitus (DM), chronic heart disease, chronic heart failure, angina pectoris, heart attack, stroke, and BMI were further performed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 1116,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Results",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In the full adjusted model, compared with the lowest quartile, the adjusted hazard ratios with 95% confidence intervals (CIs) for all-cause, CVD-related, and cancer-related mortality across manganese quartiles were (1.11 (0.87,1.41), 0.96 (0.74, 1.23), and 1.23 (0.96, 1.59); P-value for trend =0.041), (0.86 (0.54, 1.37), 0.87 (0.55, 1.40), and 1.07 (0.67, 1.72); P-value for trend =0.906), and (1.45 (0.92, 2.29), 1.14 (0.70, 1.88), and 1.26 (0.75, 2.11); P-value for trend =0.526), respectively. The RCS curve shown a U-shaped association between manganese concentration and all-cause mortality and CVD-related mortality (P-value for nonlinear <0.05). However, there was an increase and then a decrease in the link between manganese concentration and cancer-related mortality (P-value for nonlinear <0.05). Manganese exposure was positively correlated with sex (correlation coefficient, r =0.19, P-value <0.001) and negatively correlated with age (correlation coefficient, r =-0.11, P-value <0.001) and serum creatinine (correlation coefficient, r =-0.12, P-value <0.001), respectively.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 2206,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Conclusions",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Our findings suggest that elevated serum manganese concentrations are associated with all-cause and CVD-related mortality in the U.S. population and that maintenance of serum manganese between 8.67-9.23 Âµg/L may promote public health.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 2441,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "According to the global death statistics from the World Health Organization (WHO), cardiovascular diseases (CVD) account for more than 30% of all deaths worldwide [1]. Meanwhile, cancer also has the highest mortality rate in the world. In 2012, a total of 8.2 million cancer-related deaths were reported worldwide [2]. In addition to the use of tobacco, the consumption of alcohol, an unhealthy diet, and a lack of physical activity, environmental pollution is strongly associated with the prevalence of CVD and cancer [3].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 2965,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "As a result of their toxicity, long-term chronic exposures to heavy metals are a threat to human health [4]. The relationship between exposure to heavy metals and CVD-related and cancer-related diseases has been reported in some studies [5â7]. Manganese is an essential trace element that is involved in lipid metabolism and carbohydrate synthesis [8]. It serves as a regulator for the growth and reproduction of the body and the formation of tissues [9]. Manganese exists in a variety of oxidation states in the environment and is a cofactor for a variety of enzymes, and divalent manganese easily replaces Zn (II), Fe (II), and Co (II) in the metal active site of enzymes while often retaining its biological function [10]. The main sources of human ingestion of manganese are food and drinking water. Environmental exposure, including skin contact and air pollution, are the secondary routes. At the appropriate concentration, manganese acts as an antioxidant and is necessary for the synthesis of superoxide dismutase [11]. When the manganese concentration in the environment is more than 50 ng/m3, it is considered toxic exposure, which will endanger human health [12]. The 5th Chinese National Nutrition and Health Survey (2010â2012), exploring the correlation between manganese and metabolic syndrome (Mets), has found that higher manganese intake is associated with a reduced risk of Mets in men but an increased risk in women [13]. Shengjue Xiao et al. revealed that manganese levels are negatively correlated with the prevalence of CVD in a nation-wide study of older U.S. adults [8]. In addition, Maya Spaur and his team found that higher blood manganese was positively associated with liver steatosis [14]. Even though manganese is listed as a toxic heavy metal, its role as an antioxidant to benefit the heart cannot be overlooked [15]. Additionally, inadequate dietary manganese intake has been linked to adverse health effects such as diabetes, metabolic syndrome, and cancer [16]. It is therefore of great importance to find an appropriate manganese concentration in order to reduce all-cause, CVD, and cancer-related mortality. According to existing research, the association between manganese and all-cause, CVD-related, and cancer-related mortality in adults has not been fully examined. The National Health and Nutrition Examination Survey (NHANES) is a nationally representative study of the U.S. population. The NHANES uses a dynamic, multi-stage probability sampling design to obtain detailed information about the health and nutrition of the U.S. population. It has the advantages of a large sample size and good generalizability to U.S. populations. Thus, the purpose of this study was to investigate the relationship between serum manganese concentration and all-cause, CVD-related, and cancer-related mortality by integrating NHANES data from 2011 to 2018 and to provide guidance for clinical decision-making.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 5902,
+          "infons": {
+            "section_title_1": "Material and methods",
+            "section_title_2": "Study population",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "The cross-sectional NHANES database is a survey of the non-institutionalized general U.S. population that uses a dynamic, multistage probability sampling design to provide multitudinous information about the nutrition and health of the U.S. general population [17]. To investigate the correlation between manganese exposure and all-cause, CVD-related, and cancer-related mortality, we used data from the NHANES from 2011 to 2018. Among the 42,841 subjects in the total sample admitted, a total of 5,104 subjects with missing data on manganese were removed. Furthermore, we excluded subjects who missed data on all-cause, CVD-related, and cancer-related mortality (n =26749). To ensure the reliability of the results, missing covariates were also removed (n =6885). Ultimately, there were 9207 subjects that were included in our analysis. The detailed survey design, methodology, and data can be acquired on the NHANES website (https://www.cdc.gov/nchs/nhanes/).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 6864,
+          "infons": {
+            "section_title_1": "Material and methods",
+            "section_title_2": "Manganese measurements",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "A blood sample was taken from subjects after they had been verified to be free of background contamination. Whole blood samples are processed, stored, and shipped to the National Center for Environmental Health, and Centers for Disease Control and Prevention, Atlanta, GA for analysis. Whole blood samples were analyzed for manganese content using mass spectrometry. The lower limit of detection and higher limit of detection for manganese in this study were 2.21 Î¼g/L and 65.5 ug/L, respectively. A normal manganese level in human blood is between 4 and 15 Î¼g/L [12]. Information regarding the experimental details can be found at https://wwwn.cdc.gov/nchs/data/nhanes/2015-2016/labmethods/PBCD_I_met.pdf.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 7571,
+          "infons": {
+            "section_title_1": "Material and methods",
+            "section_title_2": "Covariates",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "The following covariates were taken into account in the analysis: age, sex (man/women), race/ethnicity (Mexican American, other Hispanic American, non-Hispanic black, non-Hispanic white, and other races), education level (less than high school/high school/more than high school), family poverty-income ratio (PIR), marital status (have a partner, no partner and unmarried), the complication of hypertension, diabetes mellitus (DM), chronic heart failure (CHF), chronic heart disease (CHD), angina pectoris, heart attack, and stroke, mean energy intake, body mass index (BMI), waist circumference, smoker (never, former, and now), alcohol user (never, former, mild, moderate, and heavy), physical activity (PA; never, moderate, both, and vigorous), systolic blood pressure (SBP), and diastolic blood pressure (DBP). In addition, laboratory tests provided information on hemoglobin (Hb), glucose, high-density lipoprotein cholesterol (HDL-C), total cholesterol (TC), triglyceride (TG), blood urea nitrogen (BUN), uric acid (UA), and serum creatinine (Scr). Details of the NHANES procedures can be found at https://wwwn.cdc.gov/nchs/nhanes/Default.aspx.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 8722,
+          "infons": {
+            "section_title_1": "Material and methods",
+            "section_title_2": "All-cause, CVD-related, and cancer-related mortality",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "All-cause mortality was the primary outcome and was defined as mortality due to any cause during follow-up. Follow-up commenced on the baseline examination date. CVD and cancer-related mortality were considered the secondary and third outcomes, respectively. CVD mortality included death due to diseases of heart (I00-I09, I11, I13, I20-I51) and cerebrovascular diseases (I60-I69). Cancer-related mortality included death due to malignant neoplasms (C00-C97). The National Center for Health Statistics provides a detailed explanation of the linkage method and analytic guidelines on the data linkage webpage.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 9331,
+          "infons": {
+            "section_title_1": "Material and methods",
+            "section_title_2": "Statistical analysis",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633",
+            "iao_name_2": "methods section",
+            "iao_id_2": "IAO:0000317"
+          },
+          "text": "R version 3.6.4 (R Foundation for Statistical Computing, Vienna, Austria) and SPSS version 22.0 (SPSS Inc., Chicago, IL, USA) were used to perform the statistical analyses. The P-value < 0.05 was considered statistically significant. Based on the NHANES sample weights, all estimates were calculated. The continuous variables were described by using the means Â± standard deviation (SD), and the categorical variables were expressed as numbers (percentage, %). The differences between different groups were calculated using weighted Studentâs t-test (continuous variables) or weighted chi-square test (categorical variables). Pearsonâs correlation coefficients were calculated between manganese exposure and sociodemographic and cardiovascular outcomes. Due to its skewed distribution, manganese concentration was transformed using the log2 transformation. The association between manganese quartile and mortality (all-cause, CVD-related, and cancer-related) was studied using the Cox proportional hazard regression model. Firstly, model 1 was adjusted for age and sex. In model 2, we further adjusted for other potential confounders, including age, sex, education level, race/ethnicity, material status, family PIR, smoker, alcohol user, the complication of hypertension, and DM. Based on Model 2, the full adjustment was made for SBP, DBP, BMI, waist circumference, PA, mean energy intake, hemoglobin, fast glucose, BUN, UA, Scr, TC, TG, and HDL-C (Model 3). In the study, to detect multicollinearity, the variance inflation factor (VlF) analysis is applied to evaluate all the candidate variables [18]. VIF values are variance inflation factors that measure the severity of multicollinearity. It is generally believed that the VIF value is greater than 10, and there is a multicollinearity problem. Finally, subgroup analyses for the associations of manganese with all-cause, CVD-related, and cancer-related mortality were conducted based on age, sex, race/ethnicity, hypertension, DM, CHD, CHF, angina pectoris, heart attack, stroke, and BMI [19].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 11382,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Baseline characteristics",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "Table 1 displayed the weighted demographic and medical characteristics of participants by quartile of blood manganese concentration. Our study involved a total of 9,207 subjects. The subjects were categorized according to the manganese quartile (Q1: 1.570â7.415 Î¼g/L; Q2: 7.416â9.230 Î¼g/L; Q3: 9.231â11.555 Î¼g/L; and Q4: 11.556â57.770 Î¼g/L). All-cause, CVD-related, and cancer-related mortality were found to be present in 5.5%, 1.6%, and 1.4% of the study population, respectively. Age, race/ethnicity, sex, smoking status, family PIR, alcohol status, BMI, mean energy intake, waist circumference, SBP, Hb, BUN, UA and Scr differed significantly across quartiles of manganese (P-value <0.05). ",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 12077,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Correlation between manganese concentrations and sociodemographic and cardiovascular outcomes",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "The correlation heatmap of manganese and covariates revealed that manganese was positively associated with sex (correlation coefficient, r = 0.19, P <0.001) and negatively associated with age (correlation coefficient, r =-0.11, P <0.001), and Scr (correlation coefficient, r = -0.12, P <0.001), respectively (Fig. 1).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 12395,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Association of manganese with all-cause, CVD-related and cancer-related mortality",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "The VIF values of age, sex, race/ethnicity, education level, family PIR, marital status, the complication of hypertension and DM, SBP, DBP, BMI, waist circumference, PA, mean energy intake, Hb, fast glucose, BUN, UA, Scr, TC, TG, and HDL-C were 1.431, 1.449, 1.322, 1.142, 1.095, 1.165, 1.235, 1.199, 1.284, 1.652, 1.164, 1.261, 1.227, 1.210, 2.678, 2.716, 1.014, 1.284, 1.145, 1.236, 1.619, 1.209, 1.448, 1.212, 1.275, and 1.363, respectively. In the fully adjusted model, compared with the first quartile of manganese exposure (Q1), the HRs (95% CIs) for all-cause and CVD-related mortality across the manganese quartiles were 1.11 (0.87, 1.41), 0.96 (0.74, 1.23), and 1.23 (0.96, 1.59), as well as 0.86 (0.54, 1.37), 0.87 (0.55, 1.40), and 1.07 (0.67, 1.72), respectively (Tables 2, and 3). Compared with subjects in Q1, the fully adjusted HRs (95% CIs) of cancer-related mortality were 1.493 (0.948, 2.351), 1.122 (0.686, 1.835), and 1.275 (0.757, 2.149) (Table 4). The restricted cubic spline (RCS) curve is shown in Figs. 2A and B, representing the U-curve relationship between manganese and all-cause and CVD-related mortality (P for nonlinearity <0.05). As serum manganese concentrations increased, the risk of all-cause mortality initially decreased significantly. The risk of all-cause mortality was lowest when serum manganese concentrations reached 7.47 Âµg/L, then the curve showed an upward trend. Meanwhile, when the concentration of serum manganese was <9.01 Âµg/L, CVD-mortality and serum manganese was a negative association. When the concentration of serum manganese was >9.01 Âµg/L, CVD-mortality and serum manganese was a positive association. There was also a nonlinear relationship between manganese and cancer-related mortality (Fig. 2C). When the serum manganese concentration increased, cancer-related mortality initially increased and then decreased. ",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 14271,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Subgroups analysis for the associations of manganese with all-cause, CVD-related, and cancer-related mortality",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "Subgroup analyses for the associations of manganese with all-cause, CVD-related, and cancer-related mortality were conducted based on age, sex, race/ethnicity, hypertension, DM, CHD, CHF, angina pectoris, heart attack, stroke, and BMI (Tables 5, 6, and 7). ",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 14529,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Manganese is both a toxic and an essential trace element for human health and development. The present study examined the NHANES database and found that serum manganese concentration had a U-shaped association with all-cause, CVD-related, and cancer-related mortality in the American population. Monitoring and maintaining manganese concentrations at the low point of a U-shaped curve may help reduce all-cause, and CVD-related mortality.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 14968,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Firstly, in our study, we found that there was the U-shaped relationship between manganese exposure and all-cause, CVD-related mortality in the American population. Manganese is toxic in low concentrations for several reasons. Manganese is an essential element that is involved in the synthesis and activation of many enzymes and in the regulation of the metabolism of glucose and lipids in humans. Judy L Aschner et al. found that manganese deficiency caused a number of detrimental effects, such as impaired growth, poor bone formation and skeletal defects, reduced fertility and birth defects, abnormal glucose tolerance, and altered lipid and carbohydrate metabolism in both animals and humans [20]. In addition, manganese deficiency is also associated with adverse metabolic and neuropsychiatric effects [21]. Previous studies only examined the association between manganese levels and all-cause mortality in the Chinese population and CVD-related mortality in the Japanese population [19, 22]. As a result of differences in selected observation endpoints, sample heterogeneity, sample size, and measurement equipment error, results differ. However, our study found that when manganese concentrations are maintained within a certain range (5.22â9.23 Î¼g/L for all-cause mortality; 8.67â9.23 Î¼g/L for CVD-related mortality), all-cause and CVD-related mortality decrease as manganese concentrations increase. Serum manganese concentrations in the range of 1.57â7.48 Î¼g/L cause all-cause mortality to decrease as manganese concentrations increase. In addition, CVD-related mortality decreases as manganese concentrations increase, when serum manganese concentrations were between 1.57 and 9.03 Î¼g/L. Researchers from China conducted a large-scale prospective clinical study involving 6,115 subjects to examine the association between 23 metal elements and all-cause mortality. Among them, manganese was found to be negatively correlated with all-cause mortality [22]. However, manganese exposure can be toxic to the human body, manifesting primarily in the nervous and cardiovascular systems. Zheng et al. found that manganese concentrations greater than >30 ÂµM inhibit the contraction of the myocardium in different species, including rats, guinea pigs, dogs, conscious dogs, and rabbits [23]. This is consistent with the results of the U-shaped curve between manganese and CVD-related mortality we found. Additionally, Geir et al. have also demonstrated that manganese exposure adversely affects children's neurodevelopment when children ingest manganese in the drinking water at or above a level of 0.241 mg/L [24]. In a study based on a prospective cohort in Japan with a median follow-up of 16.5 years, 782 participants aged 40â79 years were found to have a lower cardiovascular-related mortality rate when their dietary manganese intake was increased (median from 3.0 mg/day to 10.0 mg/day in men; from 2.7 mg/day to 9.2 mg/day in women) [19]. Analysis of independent cardiovascular adverse events, including CHD, angina pectoris, heart attack, and stroke all revealed patterns commensurate with the general frequency of CVD. Cebi et al. recruited 30 CHD patients and 20 healthy controls and analyzed their plasma manganese content, and found no significant difference in plasma manganese concentration between the two groups [25]. We believed that this may be caused by the limited sample size. Heart attack is sometimes classified as acute myocardial infarction. Nowicki et al. assessed the relationship between the concentration of heavy metals (copper, zinc, manganese, cobalt, and iron) and the incidence of myocardial infarction by collecting the blood of patients with myocardial infarction (n=74) and the control population without myocardial infarction (n=72) and measuring the concentration of heavy metals in the blood [26]. They observed that manganese had the biggest area under the curve and had the strongest predictive value, with a substantial rise in the incidence of myocardial infarction related to higher manganese content. This is consistent with our result that the frequency of independent cardiovascular events rose dramatically after reaching the tipping threshold for blood manganese levels. In conclusion, due to its essential role in biological processes, a deficiency of Mn can lead to impaired biological functions, while an excess of this element is likely to be toxic [27].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 19382,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Manganese can replace other metals in part of the enzyme action, without affecting its activity. Therefore, based on the interaction between metals, we considered that excessive manganese exposure plays a dominant role in the pathogenesis [10]. A stroke is a rapid, localized loss of neurological function caused by an infarction or bleeding in the brain, retina, or spinal cord. Weng et al. discovered in a case-control study that exposure to manganese was independently linked with the risk of stroke in the single-metal mode [28]. Secondly, we also revealed that when the serum manganese concentration increased, cancer-related mortality initially increased and then decreased. To date, evidence for a link between manganese and cancer has been scant, and conclusions have been inconsistent [29]. Li Z et al. revealed that manganese is significantly associated with incident cancer in the upper two quartiles. In addition, incidences of lung cancer showed a similar positive association [30]. Zhang Q et al. found a positive association between water manganese levels and cancer incidence, while Assem FL revealed a negative association between manganese levels (in tissue or serum) and hepatocellular carcinoma. These conflicting results may be a reflection of methodological variations (case-control and cohort studies) and differences in samples (water, serum, and plasma) [31, 32]. Finally, a significant U-curve association between manganese and all-cause mortality was also found among subjects who were female, with hypertension, and without DM. Female sex hormones, including estrogen and progesterone, and other physiological changes have an impact on the blood manganese concentration in women, which may have an impact on the preventive effect of manganese on CVD [33]. Additionally, manganese intake was inversely associated with CVD-related mortality in postmenopausal women [34]. In postmenopausal women, follicle-stimulating hormones regulate lipid metabolism and increase serum sex hormone-binding globulin levels, which protect against atherosclerotic CVD and its cardiometabolic risk factors [35]. Chen H and his team found that serum manganese concentration and diabetes have a U-shaped association in a Chinese population with hypertension [36]. This is consistent with our findings. Additionally, Shan Z et al. also revealed a similar U-shaped association between plasma manganese and DM in a case-control study conducted in the Chinese population [37]. Despite nonsignificant results, Wang X and his colleague conducted a cross-sectional study in Tianjin and found a U-shaped relationship between plasma manganese and DM [38].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 22034,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "There are several limitations to the study. To begin with, all of the included 9207 samples were drawn from the NHANES database. There were a sufficient number of subjects. However, manganese was largely derived from diet, and there were great differences in diet composition. Further prospective studies are required to determine whether the conclusions can be applied to the Chinese population and other international populations. Furthermore, as a cross-sectional study, recall and self-reporting bias might occur. Nevertheless, given these limitations, the need for more well-designed, multiple-centered trials in the future is critical to validating our findings.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 22703,
+          "infons": {
+            "section_title_1": "Conclusion",
+            "iao_name_1": "conclusion section",
+            "iao_id_1": "IAO:0000615"
+          },
+          "text": "In summary, our results reveal that manganese and all-cause and CVD-related mortality were associated in a U-shaped relationship in the U.S. general population. Moderate intake of manganese can reduce all-cause mortality and CVD-related mortality. Further research is needed on the potential mechanism between manganese exposure and all-cause, and CVD-related mortality.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 23074,
+          "infons": {
+            "section_title_1": "Acknowledgments",
+            "iao_name_1": "acknowledgements section",
+            "iao_id_1": "IAO:0000324"
+          },
+          "text": "The authors thank the staff and the subjects of the NHANES study for their valuable contributions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 23173,
+          "infons": {
+            "section_title_1": "Footnotes",
+            "iao_name_1": "footnote section",
+            "iao_id_1": "IAO:0000325"
+          },
+          "text": "Publisherâs NoteSpringer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.Jianyun Ou, Yunfei Sun, and Jie Tong contributed equally to this work.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 23378,
+          "infons": {
+            "section_title_1": "Authorsâ contributions",
+            "iao_name_1": "author contributions section",
+            "iao_id_1": "IAO:0000323"
+          },
+          "text": "Jianyun Ou and Yunfei Sun contributed to hypothesis development and manuscript preparation. Jie Tong contributed to the study design. Jianyun Ou and Weihong Tang undertook data analyses. Jianyun Ou, Yunfei Sun, and Jie Tong made great contributions to literature search, charts modifications, and the full-text format adjustments. Genshan Ma drafted and revised the manuscript. All authors approved the final draft of the manuscript for publication.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 23828,
+          "infons": {
+            "section_title_1": "Funding",
+            "iao_name_1": "funding source declaration section",
+            "iao_id_1": "IAO:0000623"
+          },
+          "text": "This work was supported by the Jiangsu Provincial Key Medical Discipline (Laboratory); (Project name: Cardiology; Grant number: ZDXK202207; Project leader: Genshan Ma).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 23997,
+          "infons": {
+            "section_title_1": "Availability of data and materials",
+            "iao_name_1": "materials section",
+            "iao_id_1": "IAO:0000633"
+          },
+          "text": "The survey data are publicly available on the internet for data users and researchers throughout the world (www.cdc.gov/nchs/nhanes/).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 24132,
+          "infons": {
+            "section_title_1": "Ethics approval and consent to participate",
+            "iao_name_1": "ethical approval section",
+            "iao_id_1": "IAO:0000620"
+          },
+          "text": "All NHANES participants provided written informed consent and the National Center for Health Statistics obtained institutional review board approval prior to data collection. Because NHANES data are de-identified and publicly available, the analysis presented here was exempt from IRB review.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 24425,
+          "infons": {
+            "section_title_1": "Consent for publication",
+            "iao_name_1": "consent section",
+            "iao_id_1": "IAO:0000618"
+          },
+          "text": "Not applicable.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 24441,
+          "infons": {
+            "section_title_1": "Competing interests",
+            "iao_name_1": "conflict of interest section",
+            "iao_id_1": "IAO:0000616"
+          },
+          "text": "The authors declare no competing interests.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 24485,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Science.",
+            "year": "2017",
+            "volume": "356",
+            "doi": "10.1126/science.aam5894",
+            "pmid": "28596337"
+          },
+          "text": "1. E Tzahor, KD Poss, Cardiac regeneration strategies: Staying young at heart, Science., 2017;356",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 24583,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Cureus.",
+            "year": "2020",
+            "volume": "12",
+            "doi": "10.7759/cureus.8962",
+            "pmid": "32766005"
+          },
+          "text": "2. MM Almehmadi, Association Between Random Glucose Level and Leukocytes Count in Female Cancer Patients, Cureus., 2020;12",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 24706,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Environ Res",
+            "year": "2019",
+            "volume": "168",
+            "doi": "10.1016/j.envres.2018.10.022",
+            "pmid": "30388496"
+          },
+          "text": "3. CM Bulka, VW Persky, ML Daviglus, RA Durazo-Arvizu, M Argos, Multiple metal exposures and metabolic syndrome: A cross-sectional analysis of the National Health and Nutrition Examination Survey 2011â2014, Environ Res, 2019;168",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 24935,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Lancet.",
+            "year": "2019",
+            "volume": "394",
+            "doi": "10.1016/S0140-6736(19)30427-1",
+            "pmid": "31248666"
+          },
+          "text": "4. M Zhou, H Wang, X Zeng, P Yin, J Zhu, W Chen Et al., Mortality, morbidity, and risk factors in China and its provinces, 1990â2017: a systematic analysis for the Global Burden of Disease Study 2017, Lancet., 2019;394",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 25154,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Mol Nutr & Food Res",
+            "year": "2014",
+            "volume": "58",
+            "doi": "10.1002/mnfr.201400036",
+            "pmid": "24888568"
+          },
+          "text": "5. A Gudjoncik, C Guenancia, M Zeller, Y Cottin, C Vergely, L Rochette, Iron, oxidative stress, and redox signaling in the cardiovascular system, Mol Nutr & Food Res, 2014;58",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 25329,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Ann Intern Med.",
+            "year": "2014",
+            "volume": "160",
+            "doi": "10.7326/L14-5009-4",
+            "pmid": "24798533"
+          },
+          "text": "6. MJ Bolland, A Grey, IR Reid, Vitamin and mineral supplements in the primary prevention of cardiovascular disease and cancer, Ann Intern Med., 2014;160",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 25483,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "BMC Cancer.",
+            "year": "2021",
+            "volume": "21",
+            "doi": "10.1186/s12885-021-08148-1",
+            "pmid": "33858386"
+          },
+          "text": "7. B Kiani, F Hashemi Amin, N Bagheri, R Bergquist, AA Mohammadi, M Yousefi Et al., Association between heavy metals and colon cancer: an ecological study based on geographical information systems in North-Eastern Iran, BMC Cancer., 2021;21",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 25724,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Journal of environmental science and health Part A, Toxic/hazardous substances & environmental engineering.",
+            "year": "2021",
+            "volume": "56",
+            "doi": "10.1080/10934529.2021.1973823",
+            "pmid": "34474652"
+          },
+          "text": "8. S Xiao, Y Zhou, T Liu, Y Hu, Q Wu, Q Pan Et al., The association between manganese exposure with cardiovascular disease in older adults: NHANES 2011â2018, Journal of environmental science and health Part A, Toxic/hazardous substances & environmental engineering., 2021;56",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 25999,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "9. Erikson KM, Aschner M. Manganese: Its Role in Disease and Health. Metal ions in life sciences. 2019;19. 10.1515/9783110527872-016 30855111",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 26141,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Chemico-biological interactions.",
+            "year": "2022",
+            "volume": "367",
+            "doi": "10.1016/j.cbi.2022.110173",
+            "pmid": "36152810"
+          },
+          "text": "10. K Jomova, M Makova, SY Alomar, SH Alwasel, E Nepovimova, K Kuca Et al., Essential metals in health and disease, Chemico-biological interactions., 2022;367",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 26300,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Oxid Med Cell Longev.",
+            "year": "2018",
+            "volume": "2018",
+            "doi": "10.1155/2018/7580707",
+            "pmid": "29849912"
+          },
+          "text": "11. L Li, X Yang, The Essential Element Manganese, Oxidative Stress, and Metabolic Diseases: Links and Interactions, Oxid Med Cell Longev., 2018;2018",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 26450,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "12. Williams M Todd GD Roney N Crawford J Coles C McClure PR Agency for toxic substances and disease registry (ATSDR) toxicological profiles. Toxicological profile for manganese 2012 Atlanta Agency for Toxic Substances and Disease Registry (US) 24049862",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 26704,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "The British journal of nutrition.",
+            "year": "2016",
+            "volume": "116",
+            "doi": "10.1017/S0007114516002580",
+            "pmid": "27385039"
+          },
+          "text": "13. B Zhou, X Su, D Su, F Zeng, MH Wang, L Huang Et al., Dietary intake of manganese and the risk of the metabolic syndrome in a Chinese population, The British journal of nutrition., 2016;116",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 26897,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Environmental research.",
+            "year": "2022",
+            "volume": "213",
+            "doi": "10.1016/j.envres.2022.113647",
+            "pmid": "35691383"
+          },
+          "text": "14. M Spaur, AE Nigra, TR Sanchez, A Navas-Acien, M Lazo, HC Wu, Association of blood manganese, selenium with steatosis, fibrosis in the National Health and Nutrition Examination Survey, 2017â18, Environmental research., 2022;213",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 27128,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Met Ions Life Sci",
+            "year": "2013",
+            "volume": "13",
+            "doi": "10.1007/978-94-007-7500-8_7",
+            "pmid": "24470093"
+          },
+          "text": "15. DS Avila, RL Puntel, M Aschner, Manganese in health and disease, Met Ions Life Sci, 2013;13",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 27224,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "J Trace Elem Med Biol",
+            "year": "2016",
+            "volume": "38",
+            "doi": "10.1016/j.jtemb.2016.05.004",
+            "pmid": "27264059"
+          },
+          "text": "16. JH Freeland-Graves, TY Mousa, S Kim, International variability in diet and requirements of manganese: Causes and consequences, J Trace Elem Med Biol, 2016;38",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 27386,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Vital Health Stat 2",
+            "year": "2012",
+            "volume": "155",
+            "pmid": "22788053"
+          },
+          "text": "17. LR Curtin, LK Mohadjer, SM Dohrmann, JM Montaquila, D Kruszan-Moran, LB Mirel Et al., The National Health and Nutrition Examination Survey: Sample Design, 1999â2006, Vital Health Stat 2, 2012;155",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 27586,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "J Transp Geogr",
+            "year": "2021",
+            "volume": "95",
+            "doi": "10.1016/j.jtrangeo.2021.103135"
+          },
+          "text": "18. Y Liao, Ride-sourcing compared to its public-transit alternative using big trip data, J Transp Geogr, 2021;95",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 27700,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "J Atheroscler Thromb.",
+            "year": "2022",
+            "volume": "29",
+            "doi": "10.5551/jat.63195",
+            "pmid": "35082202"
+          },
+          "text": "19. O Meishuo, ES Eshak, I Muraki, R Cui, K Shirai, H Iso Et al., Association between Dietary Manganese Intake and Mortality from Cardiovascular Disease in Japanese Population: The Japan Collaborative Cohort Study, J Atheroscler Thromb., 2022;29",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 27946,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Mol Aspects Med",
+            "year": "2005",
+            "volume": "26",
+            "doi": "10.1016/j.mam.2005.07.003",
+            "pmid": "16099026"
+          },
+          "text": "20. JL Aschner, M Aschner, Nutritional aspects of manganese homeostasis, Mol Aspects Med, 2005;26",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 28044,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Neurotoxicology.",
+            "year": "1999",
+            "volume": "20",
+            "pmid": "10385884"
+          },
+          "text": "21. JL Greger, Nutrition versus toxicology of manganese in humans: evaluation of potential biomarkers, Neurotoxicology., 1999;20",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 28173,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Environ Int",
+            "year": "2021",
+            "volume": "157",
+            "doi": "10.1016/j.envint.2021.106808",
+            "pmid": "34365319"
+          },
+          "text": "22. L Shi, Y Yuan, Y Xiao, P Long, W Li, Y Yu Et al., Associations of plasma metal concentrations with the risks of all-cause and cardiovascular disease mortality in Chinese adults, Environ Int, 2021;157",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 28377,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Cardiovasc Toxicol.",
+            "year": "2005",
+            "volume": "5",
+            "doi": "10.1385/CT:5:4:345",
+            "pmid": "16382172"
+          },
+          "text": "23. Y Jiang, W Zheng, Cardiovascular toxicities upon manganese exposure, Cardiovasc Toxicol., 2005;5",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 28478,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Environ Res",
+            "year": "2017",
+            "volume": "155",
+            "doi": "10.1016/j.envres.2017.03.003",
+            "pmid": "28282629"
+          },
+          "text": "24. G BjÃ¸rklund, MS Chartrand, J Aaseth, Manganese exposure and neurotoxic effects in children, Environ Res, 2017;155",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 28596,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Int J Med Sci.",
+            "year": "2011",
+            "volume": "8",
+            "doi": "10.7150/ijms.8.456",
+            "pmid": "21850195"
+          },
+          "text": "25. A Cebi, Y Kaya, H Gungor, H Demir, IH Yoruk, N Soylemez Et al., Trace elements, heavy metals and vitamin levels in patients with coronary artery disease, Int J Med Sci., 2011;8",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 28777,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Cardiol Res Pract",
+            "year": "2021",
+            "volume": "2021",
+            "doi": "10.1155/2021/9546358",
+            "pmid": "33604084"
+          },
+          "text": "26. GJ Nowicki, B Ålusarska, A Prystupa, E Blicharska, A Adamczuk, T Czernecki Et al., Assessment of Concentrations of Heavy Metals in Postmyocardial Infarction Patients and Patients Free from Cardiovascular Event, Cardiol Res Pract, 2021;2021",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29021,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "27. Nordberg GF Fowler BA Nordberg M Nordberg GF Fowler BA Nordberg M Chapter 1 - Toxicology of Metals: Overview, Definitions, Concepts, and Trends Handbook on the Toxicology of Metals 2015 4 San Diego Academic Press 1 12",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29243,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Environ Int",
+            "year": "2019",
+            "volume": "125",
+            "doi": "10.1016/j.envint.2018.12.037",
+            "pmid": "30716572"
+          },
+          "text": "28. Y Wen, S Huang, Y Zhang, H Zhang, L Zhou, D Li Et al., Associations of multiple plasma metals with the risk of ischemic stroke: A case-control study, Environ Int, 2019;125",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29419,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Medicine (Baltimore).",
+            "year": "2019",
+            "volume": "98",
+            "doi": "10.1097/MD.0000000000016748",
+            "pmid": "31393389"
+          },
+          "text": "29. XB Chen, YH Wei, XK Chen, J Zhong, YB Zou, JY Nie, Manganese levels and hepatocellular carcinoma: A systematic review and meta-analysis based on Asian cohort, Medicine (Baltimore)., 2019;98",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29613,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Sci Total Environ",
+            "year": "2021",
+            "volume": "758",
+            "doi": "10.1016/j.scitotenv.2020.143616",
+            "pmid": "33218808"
+          },
+          "text": "30. Z Li, T Long, R Wang, Y Feng, H Hu, Y Xu Et al., Plasma metals and cancer incidence in patients with type 2 diabetes, Sci Total Environ, 2021;758",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29763,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Biomed Res Int.",
+            "year": "2014",
+            "volume": "2014",
+            "doi": "10.1155/2014/645056",
+            "pmid": "25530966"
+          },
+          "text": "31. Q Zhang, E Pan, L Liu, W Hu, Y He, Q Xu Et al., Study on the relationship between manganese concentrations in rural drinking water and incidence and mortality caused by cancer in Huai'an city, Biomed Res Int., 2014;2014",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29987,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "J Toxicol Environ Health B Crit Rev",
+            "year": "2011",
+            "volume": "14",
+            "doi": "10.1080/10937404.2011.615111",
+            "pmid": "22008092"
+          },
+          "text": "32. FL Assem, P Holmes, LS Levy, The mutagenicity and carcinogenicity of inorganic manganese compounds: a synthesis of the evidence, J Toxicol Environ Health B Crit Rev, 2011;14",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 30165,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Expert Opin Pharmacother.",
+            "year": "2003",
+            "volume": "4",
+            "doi": "10.1517/14656566.4.5.667",
+            "pmid": "12739992"
+          },
+          "text": "33. NS Khan, S Malhotra, Effect of hormone replacement therapy on cardiovascular disease: current opinion, Expert Opin Pharmacother., 2003;4",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 30306,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "J Steroid Biochem Mol Biol.",
+            "year": "1995",
+            "volume": "53",
+            "doi": "10.1016/0960-0760(95)00102-6",
+            "pmid": "7626511"
+          },
+          "text": "34. M Pugeat, P Moulin, P Cousin, S Fimbel, MH Nicolas, JC Crave Et al., Interrelations between sex hormone-binding globulin (SHBG), plasma lipoproteins and cardiovascular risk, J Steroid Biochem Mol Biol., 1995;53",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 30521,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Endocrine.",
+            "year": "2017",
+            "volume": "56",
+            "doi": "10.1007/s12020-017-1272-y",
+            "pmid": "28260206"
+          },
+          "text": "35. N Wang, K Zhang, B Han, Q Li, Y Chen, C Zhu Et al., Follicle stimulating hormone, its novel association with sex hormone binding globulin in men and postmenopausal women, Endocrine., 2017;56",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 30716,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "J Clin Hypertens (Greenwich).",
+            "year": "2022",
+            "volume": "24",
+            "doi": "10.1111/jch.14520",
+            "pmid": "35748116"
+          },
+          "text": "36. H Chen, Z Cui, W Lu, P Wang, J Wang, Z Zhou Et al., Association between serum manganese levels and diabetes in Chinese adults with hypertension, J Clin Hypertens (Greenwich)., 2022;24",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 30904,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Environ Health Perspec",
+            "year": "2016",
+            "volume": "124",
+            "doi": "10.1289/EHP176",
+            "pmid": "27258818"
+          },
+          "text": "37. Z Shan, S Chen, T Sun, C Luo, Y Guo, X Yu Et al., U-Shaped Association between Plasma Manganese Levels and Type 2 Diabetes, Environ Health Perspec, 2016;124",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 31065,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320",
+            "journal": "Nutrients",
+            "year": "2016",
+            "volume": "8",
+            "doi": "10.3390/nu8080497",
+            "pmid": "27529280"
+          },
+          "text": "38. X Wang, M Zhang, H Chang, M Zhang, W Liu Et al., Associations of Serum Manganese Levels with Prediabetes and Diabetes among â¥60-Year-Old Chinese Adults: A Population-Based Cross-Sectional Analysis, Nutrients, 2016;8",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

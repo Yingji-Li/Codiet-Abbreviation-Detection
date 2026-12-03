@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10376602",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10376602/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10376602",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Regulation of endothelium-derived nitric oxide production by the protein kinase Akt. Endothelial nitric oxide synthase (eNOS) is the nitric oxide synthase isoform responsible for maintaining systemic blood pressure, vascular remodelling and angiogenesis. eNOS is phosphorylated in response to various forms of cellular stimulation, but the role of phosphorylation in the regulation of nitric oxide (NO) production and the kinase(s) responsible are not known. Here we show that the serine/threonine protein kinase Akt (protein kinase B) can directly phosphorylate eNOS on serine 1179 and activate the enzyme, leading to NO production, whereas mutant eNOS (S1179A) is resistant to phosphorylation and activation by Akt. Moreover, using adenovirus-mediated gene transfer, activated Akt increases basal NO release from endothelial cells, and activation-deficient Akt attenuates NO production stimulated by vascular endothelial growth factor. Thus, eNOS is a newly described Akt substrate linking signal transduction by Akt to the release of the gaseous second messenger NO.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

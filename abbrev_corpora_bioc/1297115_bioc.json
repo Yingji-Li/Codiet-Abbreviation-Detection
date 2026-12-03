@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1297115",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1297115/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1297115",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Structure-activity relationship studies of CNS agents. Part VII. The effect of the imidazole fragment in 2-substituted 1-[3-(4-aryl-1-piperazinyl)propyl]imidazoles on their interaction modes with 5-HT1A and 5-HT2 receptors.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 224,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The synthesis and the 5-HT1A and 5-HT2 receptor affinity of 2-substituted 1-[3-(4-aryl-1-piperazinyl)propyl]-imidazoles (1-8) has been described. It has been shown that both the N-3 imidazole atom and the N-1 piperazine one should be considered as possible protonation centers under physiological conditions. It has been found that the folded conformations of 1-8 exist predominantly in solution. Moreover, three different modes of interaction of the analyzed compounds with 5-HT1A and 5-HT2 receptor sites have been proposed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

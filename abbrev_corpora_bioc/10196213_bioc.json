@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10196213",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10196213/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10196213",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Role of arrestins in endocytosis and signaling of alpha2-adrenergic receptor subtypes. We investigated the role of arrestins in the trafficking of human alpha2-adrenergic receptors (alpha2-ARs) and the effect of receptor trafficking on p42/p44 MAP kinase activation. alpha2-ARs expressed in COS-1 cells demonstrated a modest level of agonist-mediated internalization, with alpha2c > alpha2b > alpha2a. However, upon coexpression of arrestin-2 (beta-arrestin-1) or arrestin-3 (beta-arrestin-2), internalization of the alpha2b AR was dramatically enhanced and redistribution of receptors to clathrin coated vesicles and endosomes was observed. Internalization of the alpha2c AR was selectively promoted by coexpression of arrestin-3, while alpha2a AR internalization was only slightly stimulated by coexpression of either arrestin. Coexpression of GRK2 had no effect on the internalization of any alpha2-AR subtype, either in the presence or absence of arrestins. Internalization of the alpha2b and alpha2c ARs was inhibited by coexpression of dominant negative dynamin-K44A. However, alpha2-AR-mediated activation of either endogenous or cotransfected p42/p44 mitogen-activated protein (MAP) kinase was not affected by either dynamin-K44A or arrestin-3. Moreover, activation of p42/p44 MAP kinase by endogenous epidermal growth factor, lysophosphatidic acid, and beta2-adrenergic receptors was also unaltered by dynamin-K44A. In summary, our data suggest that internalization of the alpha2b, alpha2c, and to a lesser extent alpha2a ARs, is both arrestin- and dynamin-dependent. However, endocytosis does not appear to be required for alpha2-adrenergic, epidermal growth factor, lysophosphatidic acid, or beta2-adrenergic receptor-mediated p42/p44 MAP kinase activation in COS-1 cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

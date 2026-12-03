@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6639285",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6639285/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6639285",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Echographic diagnosis of a cachexia-inducing diencephalic tumor]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 66,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In a 2 month-old girl presenting with severe cachexia, ultrasonography of the brain through the fontanella showed a diencephalic tumor. Ultrasonographic pictures were compared with those obtained with CT scan. This report emphasizes the value of ultrasonography in such a syndrome with little neurologic symptoms.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

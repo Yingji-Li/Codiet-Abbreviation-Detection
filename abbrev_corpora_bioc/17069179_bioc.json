@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "17069179",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/17069179/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "17069179",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Dermally adhered soil: 1. Amount and particle-size distribution.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 65,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The risk associated with the dermal absorption of chemicals from contaminated soil is, in part, a function of particle size distribution, as determined by either dry or wet sieving techniques. For the soils tested, the adhered soil fractions were shown to be independent of organic matter content and soil origin. Soil moisture content becomes a factor only for very moist soils. Results show that the adhered fractions of dry or moderately moist soils with wide distributions of particle sizes generally consist of particles of diameters <63 microm. Consequently, dermal absorption experiments using larger size fractions may be of limited relevance to actual situations of soil exposure.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

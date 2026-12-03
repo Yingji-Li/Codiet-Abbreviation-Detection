@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2456299",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2456299/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2456299",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Discrimination of determinant specificity of two encephalomyocarditis virus neutralizing monoclonal antibodies by competition, mixed neutralization and anti-idiotypic antibodies.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 179,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "To investigate the epitope(s) on encephalomyocarditis virus (EMCV) involved in neutralization, two neutralizing monoclonal antibodies (MAs) (MA UM 21.1 and MA UM 21.2) were tested in a competition binding assay (CBA), a mixed neutralization test and an enzyme immunoassay (EIA) with specificity for the detection of idiotypes on MAs. With a CBA in cell culture, using EMCV infected L cell monolayers as binding antigen, strong homologous competition was observed between unlabelled MAs and horse radish peroxidase (HRPO-) labelled MAs but considerable heterologous competition did also occur, especially between the unlabelled MA UM 21.1 and HRPO-labelled MA UM 21.2. In the mixed neutralization test (50% plaque reduction) preincubation with slightly neutralizing or nonneutralizing doses of MA UM 21.2 had no diminishing effect on the neutralizing capacity of MA UM 21.1, the PRT50 value remains in all cases -10log titre of 5.8. Furthermore rabbit polyclonal antibodies against the idiotypes of MAs UM 21.1 and UM 21.2 did not cross react in the EIA. In conclusion both MAs recognize different viral determinants as indicated by the results obtained with a CBA, a mixed neutralization test and an EIA for detection of idiotypes on MAs.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12548945",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12548945/",
+    "dataset": "ALICE",
+    "journal": "Wei sheng wu xue bao = Acta microbiologica Sinica",
+    "year": "2000"
+  },
+  "documents": [
+    {
+      "id": "12548945",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Continuous ethanol fermentation using tapioca starch by immobilized yeast cell without carrier].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 98,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A widespread interest has been noted in continuous power ethanol fermentation utilizing systems with immobilized yeast cell through self-flocculating. We studied continuous ethanol fermentation by a naturally flocculent strain of Schizosaccharomyces pombe and the performance of two-stage continuous ethanol fermentation system using suspended-bioreactors(total effective volume 1.5 L) has been established: the high biomass levels achieved allow efficient ethanol conversion(72.7 g/L, average), residual glucose(3.74 g/L) and high productivity(9.7 g/L.h) for 150 g/L glucose concentration in feed(tapioca syrup) with average 90% total conversion of substrate. The system was run steadily during a month research.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12563723",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12563723/",
+    "dataset": "ALICE",
+    "journal": "Zhongguo ji sheng chong xue yu ji sheng chong bing za zhi = Chinese journal of parasitology & parasitic diseases",
+    "year": "1999"
+  },
+  "documents": [
+    {
+      "id": "12563723",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Effects of IFN-gamma gene-modified hepatocytes on TGF-beta 1 and its receptor in mice infected with Schistosoma japonicum].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 125,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "AIM: To explore the anti-schistosomal hepatic fibrosis effect and the changes in transforming growth factor-beta 1 (TGF-beta 1) and its receptors (TGF-beta RII) in S. japonicum infected mice after intrasplenic transplantation of gamma-interferon (IFN-gamma) gene-modified hepatocytes. METHODS: At 16 wk after infection with cercariae of Schistosoma japonicum, the mice were intrasplenically transplantated with murine hepatocytes which had been transfected with IFN-gamma gene-combinant adenovirus vector. ELISA, immunohistochemical and dot blot techniques were used to observe the dynamic changes in IFN-gamma, TGF-beta 1, TGF-beta RII and type I, III collagen. RESULTS: The intrasplenic transplantation of IFN-gamma gene modified hepatocytes effectively expressed IFN-gamma and obviously reduced the production and deposition of type I, III collagen as well as TGF-beta 1 and TGF-beta RII. CONCLUSION: IFN-gamma gene transplantation has anti-hepatic fibrosis efficacy in Schistosoma japonicum-infected mice, being related to its role of decreasing the expression of TGF-beta 1 and TGF-beta RII.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

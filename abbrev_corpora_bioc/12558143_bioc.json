@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12558143",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12558143/",
+    "dataset": "ALICE",
+    "journal": "Shock (Augusta, Ga.)",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12558143",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Transcription factors C/EBP-alpha and HNF-1alpha are associated with decreased expression of liver-specific genes in sepsis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 125,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Previous studies have demonstrated sepsis-specific changes in the transcription of key hepatic genes. However, the role of hepatic transcription factors in sepsis-associated organ dysfunction has not been well established. We hypothesize that the binding activities of C/EBPalpha and beta, HNF-1alpha, and HNF-3 transiently decrease during mild sepsis but persistently decrease after fulminant sepsis, and that the decrease in this binding activity correlates in time and severity with previously described decreases in the transcription of key hepatic genes. Male C57/BL6 mice had nonlethal sepsis induced by cecal ligation and single puncture (CLP) and fulminant sepsis via cecal ligation and double puncture (2CLP). Sham-operated and unoperated animals served as controls. Transcription factor binding activity was assessed with electrophoretic mobility shift assays. C/EBP-a and HNF-1alpha binding activity decreased transiently after CLP and persistently after 2CLP. Binding activity of both C/EBP-beta and HNF-3 were unchanged. The decrease in C/EBP-a and HNF-1alpha binding activities correlated in time and magnitude with the decreased hepatic gene transcription previously observed in sepsis. Furthermore, the loss of activity after 2CLP correlated in time with outcome. Sepsis decreases DNA binding activities of C/EBPalpha and HNF-1alpha, two key hepatocyte transcription factors, in a time course consistent with down-regulation of their target hepatic genes. Therefore, alterations in transcription factor binding are likely important in the transcriptional modulation that is characteristic of hepatic dysfunction in sepsis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "14520489",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/14520489/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "14520489",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Wave intensity analysis from the common carotid artery: a new noninvasive index of cerebral vasomotor tone.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 108,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cerebral vasomotor tone is difficult to assess in patients. Wave intensity analysis has been applied to resolve complex upstream and downstream events within the vascular system. We hypothesized that the backward-traveling wave measured in the common carotid artery was caused by reflection from the cerebrovascular \"beach\", and that the magnitude of this reflected wave would be altered by changes in cerebral vasomotor tone. We measured common carotid arterial diameter and velocity of flow to calculate wave intensity in ten healthy male volunteers (age mean 31 +/- 3 years). Applying a rebreathing technique, we were able to increase the inspired carbon dioxide concentration to a mean of 5.9% +/- 1.7% and to compare baseline wave intensity readings to those recorded during hypercapnia. The magnitude of the reflected wave decreased significantly after CO(2) rebreathing, from -43.0 +/- 27.1 to -25.0 +/- 16.9 mmHg m s(-2), P = 0.02. This reduction in negative wave reflections in mid-systole during hypercapnia remained significant when it was analyzed as the reflection coefficient (the magnitude of the reflected wave normalized for the magnitude of the initiating forward wave, which fell from -2.8 +/- 1.5 to -1.6 +/- 1.4 ms (P = 0.01). Carotid wave reflection was significantly decreased during cerebral vasodilatation induced by increased arterial pCO(2). Wave intensity may provide a simple noninvasive means of assessing changes in cerebral vasomotor tone in vivo.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

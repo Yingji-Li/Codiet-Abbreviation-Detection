@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2039807",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2039807/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2039807",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Protein expression in relation to the cell cycle of exponentially growing human prostatic epithelial cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 108,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This report concerns the study of the relationship between protein expression and the cell cycle in exponentially proliferating benign and malignant human prostate epithelial cells in short-term cultures. Multiparameter flow cytometric measurements were performed to correlate the expression of prostate-specific acid phosphatase, epithelial membrane antigen and epitectin with cell cycle progression. The expression of the three proteins was heterogeneous in G1 cells. The early post-mitotic cells exhibited the lowest levels when compared with late G1 cells, wherein the expression was many times greater. There was no further increase as the cells progressed through S and G2 + M. These findings, corroborating prior observations in other systems, suggest the possibility that the levels of the proteins studied increase during the G1 phase of the cell cycle and drop during or immediately after cytokinesis. As an alternate explanation, the heterogeneity of protein expression characteristic of G1 cells may be due, at least in part, to an asymmetric apportionment of cell constituents at mitosis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

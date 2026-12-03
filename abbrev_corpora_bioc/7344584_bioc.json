@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7344584",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7344584/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7344584",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Congenital Lobar emphysema.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 28,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Congenital lobar emphysema is a rare but important clinical entity which may come to the paediatrician as an acute respiratory emergency. This is defined as a post-natal over-distension of one or more lobes of a histologically normal lung. To the best of our knowledge, this condition has not been reported in Indian Medical Literature to-date. Not that the actual incidence of Congenital Lobar Emphysema has changed materially but increased clinical awareness of the possibility of the diagnosis and the widespread use of roentgenography in infants has clearly resulted in frequent recognition of this condition. The plain x-ray study is so characteristic that an immediate diagnosis can be made for further line of management.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

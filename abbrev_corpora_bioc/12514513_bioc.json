@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12514513",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12514513/",
+    "dataset": "ALICE",
+    "journal": "Annales de dermatologie et de venereologie",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12514513",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Dermatology in private practice in France in 2000].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 53,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVES: Data regarding French dermatological practice are scarce. Our objective was to identify the skin disorders most commonly diagnosed by office-based dermatologists. We also documented the severity of these skin disorders, as reflected by the repercussions on patient's everyday life, and the way physicians managed patients. DESIGN: We carried out a one-day survey of visits to a randomly selected sample of 900 French office-based dermatologists. The randomization was stratified according to the five French different dialing area codes. RESULTS: Office-based dermatologists saw 6411 patients with 7839 skin disorders during the survey. The daily number of visits to French dermatologists was estimated at 47 000 and the annual number between 12 and 14 millions. Office-based dermatologists mostly managed warts, acne, nevus, dermatitis, malignancies and pre-malignancies, fungal infection and psoriasis. Repercussions on patients'everyday life were assessed by physicians as important or very important in 28 p. 100 of cases. Half of the patients received topical treatment, 20.5 p. 100 a systemic drug and 40 p. 100 a minor surgical procedure (including cryotherapy). CONCLUSION: Although dermatologists frequently see benign skin disorders such as warts or nevus, more severe diseases represent an important part of their activity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

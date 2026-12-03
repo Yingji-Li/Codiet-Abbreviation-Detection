@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8755601",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8755601/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "8755601",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "kappa opioid receptors in human microglia downregulate human immunodeficiency virus 1 expression. Microglial cells, the resident macrophages of the brain, play an important role in the neuropathogenesis of human immunodeficiency virus type 1 (HIV-1), and recent studies suggest that opioid peptides regulate the function of macrophages from somatic tissues. We report herein the presence of kappa opioid receptors (KORs) in human fetal microglia and inhibition of HIV-1 expression in acutely infected microglial cell cultures treated with KOR ligands. Using reverse transcriptase-polymerase chain reaction and sequencing analyses, we found that mRNA for the KOR was constitutively expressed in microglia and determined that the nucleotide sequence of the open reading frame was identical to that of the human brain KOR gene. The expression of KOR in microglial cells was confirmed by membrane binding of [3H]U69,593, a kappa-selective ligand, and by indirect immunofluorescence. Treatment of microglial cell cultures with U50,488 or U69,593 resulted in a dose-dependent inhibition of expression of the monocytotropic HIV-1 SF162 strain. This antiviral effect of the kappa ligands was blocked by the specific KOR antagonist, nor-binaltrophimine. These findings suggest that kappa opioid agonists have immunomodulatory activity in the brain, and that these compounds could have potential in the treatment of HIV-1-associated encephalopathy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

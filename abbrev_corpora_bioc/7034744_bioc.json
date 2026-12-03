@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7034744",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7034744/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7034744",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[The cybernetic circuit of the regulation of antibody formation]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 65,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The current theory concerning the formation of antibodies is no more sustainable against the recent view on the formation of complex structures, that involves, together with a random variability, also an ordered variability derived from information interactions. This paper aims at showing that the formation of antibodies requires the existence of a complex sensor which can be excited by the presence of antigenic structures of any shape. The stimulation of this sensor originates both a mass type feedback and a form type feedback; the latter consisting in the activation of a conformational genetic variability that turns into a form variability of the immunoglobulinic active site. This site can thus take a form capable to react with the antigen. The reaction with the antigen acts back negatively upon the sensor and causes the permanent acquisition in repertory of the active form for the subsequent disappearance of the form variability in the immunoglobulinic active site.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

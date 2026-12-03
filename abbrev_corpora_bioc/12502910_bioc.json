@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12502910",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12502910/",
+    "dataset": "ALICE",
+    "journal": "The American journal of geriatric cardiology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12502910",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Outcomes of treating hypertension in the elderly: a short commentary on current issues.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 88,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Because treating hypertension in the elderly so effectively reduces major cardiovascular events, it is vital to diagnose this very common condition early. Much of the hypertension that occurs with aging results from stiffening of the major capacitance arteries, typically marked by high systolic and low diastolic blood pressures. Pulse pressure, derived by subtracting diastolic from systolic values, is a useful index of stiffness, but new noninvasive techniques for measurement of arterial compliance have shown that blood pressures cannot reliably predict the state of the arteries in older people. The Systolic Hypertension in the Elderly Program (SHEP) and the Systolic Hypertension in Europe (Syst-Eur) trial demonstrated that treating hypertension in the elderly with diuretics or calcium channel blockers reduces strokes and cardiac events; these results are also clearly evident in high-risk groups like diabetics. Further analysis of Syst-Eur has suggested that a calcium channel blocker reduces new-onset dementia, while follow-up data from SHEP indicate that a diuretic provides survival and stroke benefits in obese or overweight elderly hypertensives, but not in the lean. In general, comparisons of antihypertensive agents, including diuretics, beta blockers, angiotensin-converting enzyme inhibitors, and calcium channel blockers have found similar clinical end point effects. But recently, the Losartan Intervention For End Point Reduction in Hypertension (LIFE) study, performed in patients (average age, 67) with left ventricular hypertrophy and predominant systolic hypertension, showed that the angiotensin receptor blocker losartan was significantly more effective than the beta blocker atenolol in reducing such key outcomes as strokes and new-onset diabetes. Even so, careful but effective control of blood pressure in elderly patients, including those over age 80, still remains a critical factor in preventing major cardiovascular events.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

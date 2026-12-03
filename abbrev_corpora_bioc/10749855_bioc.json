@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10749855",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10749855/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10749855",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning and expression of the human N-acetylneuraminic acid phosphate synthase gene with 2-keto-3-deoxy-D-glycero- D-galacto-nononic acid biosynthetic ability. Sialic acids participate in many important biological recognition events, yet eukaryotic sialic acid biosynthetic genes are not well characterized. In this study, we have identified a novel human gene based on homology to the Escherichia coli sialic acid synthase gene (neuB). The human gene is ubiquitously expressed and encodes a 40-kDa enzyme. The gene partially restores sialic acid synthase activity in a neuB-negative mutant of E. coli and results in N-acetylneuraminic acid (Neu5Ac) and 2-keto-3-deoxy-D-glycero-D-galacto-nononic acid (KDN) production in insect cells upon recombinant baculovirus infection. In vitro the human enzyme uses N-acetylmannosamine 6-phosphate and mannose 6-phosphate as substrates to generate phosphorylated forms of Neu5Ac and KDN, respectively, but exhibits much higher activity toward the Neu5Ac phosphate product.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

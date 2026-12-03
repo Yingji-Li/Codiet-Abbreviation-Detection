@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8657885",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8657885/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8657885",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Titanium aneurysm clips and their advantages in diagnostic imaging]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 69,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Aneurysms clips made of a titanium alloy (TiAl6V4) were used in clinical practice for the first time. The design of the clips is identical to the routinely used Yasargil series. In 30 patients, 38 symptomatic and asymptomatic aneurysms were fixed with 45 clips. Metallurgical advantages of the new alloy are better biocompatibility, less magnetic susceptibility, and lower X-ray density. The postoperative imaging results are superior to the conventionally used alloys with respect to artifact reduction in computed tomography, angiography, and magnetic resonance imaging. With a follow-up period of 7 months, a statement on biocompatibility cannot yet be given.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

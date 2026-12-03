@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12572101",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12572101/",
+    "dataset": "ALICE",
+    "journal": "Nederlands tijdschrift voor tandheelkunde",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12572101",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Guidelines for endocarditis prevention revised by the Netherlands Heart Foundation].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 86,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The risk of endocarditis developing as the consequence of a bacteremia caused by a health care procedure in a patient with a predisposing heart disease is small. The administration of antibiotics before such a procedure is thought to reduce this risk still further. However, the protective effect of this preventive measure has never been demonstrated in a prospective randomized study. With certainty it can be said though, that it is not 100% efficacious and reports on prophylaxis failure have appeared ever since the introduction of this preventive measure. The revised guidelines are as far as possible based on published data. Where data are lacking, experts opinion was followed. The guidelines are not exhaustive and do not cover each and every circumstance in which prophylaxis could be warrantable. The purpose of the guidelines is to give the clinician something to go by in the most frequently occurring health care procedures. Not everyone will agree with the choices made by the commission in areas where data are lacking. In these areas, local directives may differ from the published directives. For a made to order advice on prophylaxis one should turn to an expert on endocarditis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

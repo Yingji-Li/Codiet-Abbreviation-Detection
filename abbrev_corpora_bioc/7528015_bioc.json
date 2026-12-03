@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7528015",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7528015/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7528015",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Nitric oxide synthase activity is elevated in brain microvessels in Alzheimer's disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 89,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The cerebral microcirculation undergoes specific biochemical changes in Alzheimer's disease. In this study, we have compared the nitric oxide synthase (NOS) activity of brain microvessels isolated from Alzheimer and control brains. L-[3H]-citrulline, the stable co-product generated with nitric oxide (NO) from L-[3H]-arginine, was measured as an indicator of NOS activity. The results indicated a significant increase in NOS activity in microvessels isolated from Alzheimer brains. In addition, using antibodies to both the endothelial and inducible NOS isoforms, we demonstrated a significant increase in enzyme level in Alzheimer-derived vessels. Elevated vascular production of NO, a potentially neurotoxic mediator in the CNS, may contribute to the susceptibility of neurons to injury and cell death in Alzheimer's disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

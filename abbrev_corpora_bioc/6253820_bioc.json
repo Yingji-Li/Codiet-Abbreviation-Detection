@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6253820",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6253820/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6253820",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Met-enkephalin-Arg6-Phe7, present in high amounts in brain of rat, cattle and man, is an opioid agonist.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 105,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The enkephalins Met-enkephalin and Leu-enkephalin were first isolated from porcine brain by Hughes and co-workers. We have recently isolated from bovine adrenals another enkephalin with the structure Tyr-Gly-Gly-Phe-Met-Arg-Phe, or Met-enkephalin-Arg6-Phe7 (ref. 2). We report here that this new heptapeptide is found in human, rat and bovine striatum in concentrations comparable with or greater than that of Leu-enkephalin. This molecule should not be considered as a mere precursor of Met-enkephalin. A pharmacological study indicates that this naturally occurring enkephalin has similar properties to the two enkephalins characterized earlier.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

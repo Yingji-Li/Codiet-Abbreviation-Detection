@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12226231",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12226231/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12226231",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Cholinephosphotransferase and Diacylglycerol Acyltransferase (Substrate Specificities at a Key Branch Point in Seed Lipid Metabolism).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 135,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Many oilseed plants accumulate triacylglycerols that contain unusual fatty acyl structures rather than the common 16- and 18-carbon fatty acids found in membrane lipids of these plants. In vitro experiments demonstrate that triacylglycerols are synthesized via diacylglycerols in microsomal preparations and that this same sub-cellular fraction is the site for the synthesis of phosphatidylcholine, which in seeds is synthesized from diacylglycerol by CDP-choline: diacylglycerol cholinephosphotransferase. In microsomes from Cuphea lanceolata, a plant that accumulates fatty acids with 10 carbons and no double bonds (10:0) in its oil, the diacylglycerol acyltransferase exhibited 4-fold higher activity with 10:0/10:0 molecular species of diacylglycerol than with molecular species containing 18-carbon fatty acids. In castor bean (Ricinus communis), which accumulates oil containing ricinoleic acid, diricinoleoyldiacylglycerol was the favored substrate for triacylglycerol synthesis. In contrast to these modest specificities of the diacylglycerol acyltransferases, the cholinephosphotransferases from these plants and from safflower (Carthamus tinctorius) and rapeseed (Brassica napus) showed little or no specificity across a range of different diacylglycerol substrates. Consideration of these results and other data suggests that the targeting of unusual fatty acids to triacylglycerol synthesis and their exclusion from membrane lipids are not achieved on the basis of the diacylglycerol substrate specificities of the enzymes involved and may instead require the spatial separation of two different diacylglycerol pools.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

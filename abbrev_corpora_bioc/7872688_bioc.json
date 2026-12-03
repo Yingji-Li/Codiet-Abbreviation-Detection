@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7872688",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7872688/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7872688",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Multidrug resistance phenotype evaluation by immunofluorescence and functional tests: comparison of two monoclonal antibodies and three fluorescent dyes in three cells lines.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 175,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Various agents have been shown to enhance drug sensitivity of multidrug resistant (MDR) cells and are thus of interest when the MDR phenotype is identified. Detection of MDR cells is of importance and can be carried out either by immunofluorescence with monoclonal antibodies or by functional tests using fluorescent dyes uptake. MDR has been analysed by flow cytometry on three sensitive and resistant cell lines, with MRK16 and C219 monoclonal antibodies directed against P-glycoprotein (P-gp) and with rhodamine 123, Hoechst 33342 and daunorubicin. Resistant cells were revealed by MRK16 and C219 but the results obtained with MRK16 gave higher both percentages of fluorescent cells and mean fluorescence. Fluorescence intensity observed with daunorubicin was lower than with rhodamine 123. With Hoechst 33342, mean fluorescence was quite identical on sensitive and on resistant cells. It was concluded that MRK16 and rhodamine 123 were well adapted to detect P-gp and evaluate its functional ability.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

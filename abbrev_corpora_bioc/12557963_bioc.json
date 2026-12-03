@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12557963",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12557963/",
+    "dataset": "ALICE",
+    "journal": "Indian journal of pediatrics",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12557963",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Hypertension in children.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 26,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Abstract. Hypertension is a major public health issue in industrialized nations, affecting approximately 20% of adults. Hypertension often begins in childhood, and children with hypertension are very likely to be seen with this disorder as adults. The close associations of hypertension with atherosclerosis, coronary and cerebrovascular disease, diabetes and end-stage renal disease make it a major contributor to the most common causes of morbidity and mortality in adult population. (1) According to many studies performed in adult populations, the effective treatment of hypertension reduces the risk of coronary heart disease, stroke, renal disease and congestive heart failure. (2)",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

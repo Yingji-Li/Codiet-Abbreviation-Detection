@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10671487",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10671487/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10671487",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "GLUTX1, a novel mammalian glucose transporter expressed in the central nervous system and insulin-sensitive tissues. Based on homology with GLUT1-5, we have isolated a cDNA for a novel glucose transporter, GLUTX1. This cDNA encodes a protein of 478 amino acids that shows between 29 and 32% identity with rat GLUT1-5 and 32-36% identity with plant and bacterial hexose transporters. Unlike GLUT1-5, GLUTX1 has a short extracellular loop between transmembrane domain (TM) 1 and TM2 and a long extracellular loop between TM9 and TM10 that contains the only N-glycosylation site. When expressed in Xenopus oocytes, GLUTX1 showed strong transport activity only after suppression of a dileucine internalization motif present in the amino-terminal region. Transport activity was inhibited by cytochalasin B and partly competed by D-fructose and D-galactose. The Michaelis-Menten constant for glucose was approximately 2 mM. When translated in reticulocytes lysates, GLUTX1 migrates as a 35-kDa protein that becomes glycosylated in the presence of microsomal membranes. Western blot analysis of GLUTX1 transiently expressed in HEK293T cells revealed a diffuse band with a molecular mass of 37-50 kDa that could be converted to a approximately 35-kDa polypeptide following enzymatic deglycosylation. Immunofluorescence microscopy detection of GLUTX1 transfected into HEK293T cells showed an intracellular staining. Mutation of the dileucine internalization motif induced expression of GLUTX1 at the cell surface. GLUTX1 mRNA was detected in testis, hypothalamus, cerebellum, brainstem, hippocampus, and adrenal gland. We hypothesize that, in a similar fashion to GLUT4, in vivo cell surface expression of GLUTX1 may be inducible by a hormonal or other stimulus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "17657690",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/17657690/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "17657690",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Acute retinal necrosis]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 25,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Acute retinal necrosis (ARN) is a rare entity caused by Herpes viruses. An immunocompromised background and the complications of ARN mostly lead to a poor visual outcome. Confirmation of the early diagnosis through polymerase chain reaction and antibody detection from aqueous or vitreous taps is recommended to improve the medical management and prevent disease progression with an increased risk of complications. Favourable outcomes are possible by means of combined antiviral systemic and intravitreal strategies with Acyclovir, Foscarnet and Ganciclovir. We report on the relevant literature recommendations and our own experience.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

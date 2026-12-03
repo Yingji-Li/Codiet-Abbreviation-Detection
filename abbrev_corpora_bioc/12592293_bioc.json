@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12592293",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12592293/",
+    "dataset": "ALICE",
+    "journal": "The Journal of allergy and clinical immunology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12592293",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "2. Cytokines and chemokines.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cytokines and chemokines are redundant secreted proteins with growth, differentiation, and activation functions that regulate and determine the nature of immune responses and control immune cell trafficking and the cellular arrangement of immune organs. Which cytokines are produced in response to an immune insult determines initially whether an immune response develops and subsequently whether that response is cytotoxic, humoral, cell-mediated, or allergic. A cascade of responses can be seen in response to cytokines, and often several cytokines are required to synergize to express optimal function. An additional confounding variable in dissecting cytokine function is that each cytokine may have a completely different function, depending on the cellular source, target, and, most important, specific phase of the immune response during which it is presented. Numerous cytokines have both proinflammatory and anti-inflammatory potential; which activity is observed depends on the immune cells present and their state of responsiveness to the cytokine. For this chapter, cytokines are grouped according to those that are mononuclear phagocytic-derived or T-lymphocytic-derived; that mediate cytotoxic (antiviral and anticancer), humoral, cell-mediated, or allergic immunity; and that are immunosuppressive. The biology of chemokines are then reviewed, grouped by family.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

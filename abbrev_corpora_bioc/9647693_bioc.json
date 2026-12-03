@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9647693",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9647693/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "9647693",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Atrophin-1, the DRPLA gene product, interacts with two families of WW domain-containing proteins. Atrophin-1 contains a polyglutamine repeat, expansion of which is responsible for dentatorubral and pallidoluysian atrophy (DRPLA). The normal function of atrophin-1 is unknown. We have identified five atrophin-1 interacting proteins (AIPs) which bind to atrophin-1 in the vicinity of the polyglutamine tract using the yeast two-hybrid system. Four of the interactions were confirmed using in vitro binding assays. All five interactors contained multiple WW domains. Two are novel. The AIPs can be divided into two distinct classes. AIP1 and AIP3/WWP3 are MAGUK-like multidomain proteins containing a number of protein-protein interaction modules, namely a guanylate kinase-like region, two WW domains, and multiple PDZ domains. AIP2/WWP2, AIP4, and AIP5/WWP1 are highly homologous, each having four WW domains and a HECT domain characteristic of ubiquitin ligases. These interactors are similar to recently isolated huntingtin-interacting proteins, suggesting possible commonality of function between two proteins responsible for very similar diseases.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

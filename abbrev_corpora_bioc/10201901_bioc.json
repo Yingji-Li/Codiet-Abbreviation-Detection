@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10201901",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10201901/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10201901",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Chemokine receptor responses on T cells are achieved through regulation of both receptor expression and signaling. To address the issues of redundancy and specificity of chemokines and their receptors in lymphocyte biology, we investigated the expression of CC chemokine receptors CCR1, CCR2, CCR3, CCR5, CXCR3, and CXCR4 and responses to their ligands on memory and naive, CD4 and CD8 human T cells, both freshly isolated and after short term activation in vitro. Activation through CD3 for 3 days had the most dramatic effects on the expression of CXCR3, which was up-regulated and functional on all T cell populations including naive CD4 cells. In contrast, the effects of short term activation on expression of other chemokine receptors was modest, and expression of CCR2, CCR3, and CCR5 on CD4 cells was restricted to memory subsets. In general, patterns of chemotaxis in the resting cells and calcium responses in the activated cells corresponded to the patterns of receptor expression among T cell subsets. In contrast, the pattern of calcium signaling among subsets of freshly isolated cells did not show a simple correlation with receptor expression, so the propensity to produce a global rise in the intracellular calcium concentration differed among the various receptors within a given T cell subset and for an individual receptor depending on the cell where it was expressed. Our data suggest that individual chemokine receptors and their ligands function on T cells at different stages of T cell activation/differentiation, with CXCR3 of particular importance on newly activated cells, and demonstrate T cell subset-specific and activation state-specific responses to chemokines that are achieved by regulating receptor signaling as well as receptor expression.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

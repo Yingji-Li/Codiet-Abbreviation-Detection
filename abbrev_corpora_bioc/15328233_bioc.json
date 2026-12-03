@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15328233",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15328233/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15328233",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A meta-analysis examining the relationship among dietary factors, dry matter intake, and milk and milk protein yield in dairy cows.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 132,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This meta-analysis was undertaken to determine the impact of dietary components on dry matter intake (DMI), milk yield (MY), and milk protein yield (MPY) in Holstein dairy cows. Diets (n=846) from 256 feeding trials published in Volumes 73 through 83 of the Journal of Dairy Science were evaluated for nutrient composition using 2 diet evaluation models: CPM Dairy (a computer program based on the principles of the Cornell Net Carbohydrate and Protein System) and NRC (2001). Data were analyzed with and without the effect of stage of lactation as a dummy variable (<100 d in milk or > or =100 d in milk). A mixed model regression analysis was used to completely investigate the potential relationships among composition variables and DMI, MY, and MPY. Protein and carbohydrate fractions were the main components within the DMI models, and DMI played a dominant role in estimating MY and MPY. Inclusion of stage of lactation substantially improved the MY models but did not affect model fits or residual structure for DMI and MPY.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9624006",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9624006/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "9624006",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Role of Mxi1 in ageing organ systems and the regulation of normal and neoplastic growth. Mxi1 belongs to the Mad (Mxi1) family of proteins, which function as potent antagonists of Myc oncoproteins. This antagonism relates partly to their ability to compete with Myc for the protein Max and for consensus DNA binding sites and to recruit transcriptional co-repressors. Mad(Mxi1) proteins have been suggested to be essential in cellular growth control and/or in the induction and maintenance of the differentiated state. Consistent with these roles, mxi1 may be the tumour-suppressor gene that resides at region 24-26 of the long arm of chromosome 10. This region is a cancer hotspot, and mutations here may be involved in several cancers, including prostate adenocarcinoma. Here we show that mice lacking Mxi1 exhibit progressive, multisystem abnormalities. These mice also show increased susceptibility to tumorigenesis either following carcinogen treatment or when also deficient in Ink4a. This cancer-prone phenotype may correlate with the enhanced ability of several mxi1-deficient cell types, including prostatic epithelium, to proliferate. Our results show that Mxi1 is involved in the homeostasis of differentiated organ systems, acts as a tumour suppressor in vivo, and engages the Myc network in a functionally relevant manner.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

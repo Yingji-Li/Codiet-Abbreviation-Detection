@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12512955",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12512955/",
+    "dataset": "ALICE",
+    "journal": "Neurochemical research",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12512955",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Differential effects of three inhibitors of glycosphingolipid biosynthesis on neuronal differentiation of embryonal carcinoma stem cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 138,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Gangliosides have been implicated in having important roles in neural development. It has been shown that disruption of ganglioside biosynthesis inhibits neurite outgrowth. However, many contradictory results have been reported. The inconsistency of these reports may result from the differential use of neuronal cell lines and inhibitors for ganglioside biosynthesis. In order to clarify the inconsistency in these studies, we utilized an in vitro neuronal differentiation model using an embryonic caricinoma (EC) stem cell line to elucidate the relationship between ganglioside expression and neural development. These cells were exposed to three different inhibitors of glucosylceramide synthase, the first enzyme committed for the biosynthesis of most of the brain gangliosides. All three inhibitors, D-threo-1-phenyl-2-decanoylamino-3-morphlino-1-propanol (D-PDMP), D-threo-1-phenyl-2-palmitoylamino-3-pyrrolidino-1-propanol (D-PPPP), and N-butydeoxynojirimycin (NB-DNJ) can inhibit greater than 90% of ganglioside biosynthesis at certain concentrations, respectively. D-PDMP significantly slowed down cellular proliferation in undifferentiated P19 EC cells, inhibited neurite outgrowth, and eventually caused cell death in differentiated cells. However, no retardation in cell growth, neuronal differentiation, and neurite outgrowth was observed in cultures treated with D-PPPP or NB-DNJ despite the depletion of gangliosides. These results indicate that the effect of D-PDMP on cellular proliferation, neurite outgrowth, and survival of differentiated cells is independent of the inhibition of ganglioside biosynthesis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

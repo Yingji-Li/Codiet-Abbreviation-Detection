@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12581470",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12581470/",
+    "dataset": "ALICE",
+    "journal": "Public health nutrition",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12581470",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Complex correlation structure in consumption rates of major food groups: implications for the assessment of radiation exposure.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 128,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: An extensive dataset on individual food consumption was analysed in order to study all pairwise correlations between the consumption rates of 11 major food groups. Additionally, the project aimed to examine and quantify the accuracy of a recently proposed estimator of total food consumption to be used for the estimation of radiation exposure by food. Such an inquiry seems justified, because the proposed estimator implicitly presumes an essentially positive correlation structure in food consumption rates. DESIGN: Statistical analysis using representative data gathered in Germany in a nation-wide food consumption survey. SETTING: Germany. SUBJECTS: Individuals aged between 4 and 94 years namely 10,901 males and 12,308 females. RESULTS: The consumption rates of 11 major food categories showed several significantly positive, but also a number of significantly negative, correlations. Negative associations between cereal and potato products persisted consistently over all age groups, independent of sex. Other significantly negative correlations were limited to certain age groups. Reflecting these negative correlations, a subsequent analysis of relative ranks of consumption revealed that no person in the sample had the highest consumption rates in all food groups simultaneously. Based on representative samples, overestimations of 34 to 53% were obtained if--as recently suggested in the context of radiation exposure prediction--the 95th percentiles of total food consumption were determined as sums of the corresponding percentiles of the food groups. CONCLUSIONS: The complex correlation structure of food group consumption rates, as identified in this study, bears important implications for various health-related issues. Ignoring them could lead to overly conservative estimations of radiation exposure due to food ingestion or to confounding effects in epidemiological studies on nutritional risk factors of diseases. The results also indicate that a distinction into different dietary patterns might be useful in characterising different consumption habits.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12594810",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12594810/",
+    "dataset": "ALICE",
+    "journal": "International journal of cancer",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12594810",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "In vitro and in vivo antitumor activity of liposomal Fenretinide targeted to human neuroblastoma.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 98,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Neuroblastoma (NB) is the most common extracranial solid tumor of childhood. In advanced disease stages, prognosis is poor and treatments have limited efficacy, thus novel strategies are warranted. The synthetic retinoid Fenretinide (HPR) induces apoptosis in NB and melanoma cell lines. We reported an in vitro potentiation of HPR effects on melanoma cells when the drug is incorporated into GD2-targeted immunoliposomes (anti-GD2-SIL-HPR). We investigated the antitumor activity of anti-GD2-SIL-HPR against NB cells, both in vitro and in vivo. Anti-GD2-SIL showed specific, competitive binding to and uptake by, various NB cell lines. In in vitro cytotoxicity studies, NB cells, incubated with 30 microM HPR entrapped in anti-GD2-immunoliposomes, showed a significant reduction in cellular growth compared to free HPR, HPR entrapped in Ab-free liposomes or anti-GD2 empty liposomes. In an in vivo NB metastatic model, we demonstrated that anti-GD2-SIL-HPR completely inhibited the development of macroscopic and microscopic metastases in comparison to controls. Similar, but significantly less potent, antitumor effect was observed also in mice treated with anti-GD2 immunoliposomes without HPR (anti-GD2-SIL-blank) or anti-GD2 MAb alone (p = 0.0297 and p = 0.0294, respectively, vs. anti-GD2-SIL-HPR). Moreover, our results clearly demonstrated that although anti-GD2 MAb had a strong antitumor effect in this in vivo NB model, 100% curability was obtained only after treatment with anti-GD2-SIL-HPR (p < 0.0001). Anti-GD2 liposomal HPR should receive clinical evaluation as adjuvant therapy of neuroblastoma.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

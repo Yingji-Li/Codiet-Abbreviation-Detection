@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12545881",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12545881/",
+    "dataset": "ALICE",
+    "journal": "Sheng li ke xue jin zhan [Progress in physiology]",
+    "year": "2001"
+  },
+  "documents": [
+    {
+      "id": "12545881",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Effect of BSAP/Pax-5 on the development, proliferation and differentiation of B lymphocyte cell].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 99,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BSAP, a B cell lineage-specific activator protein, is a nucleus transcription factor and is encoded by the Pax-5 gene. It is a critical modulator of B cell development, proliferation and differentiation. BSAP also influences B cell immunoglobulin secretion at later stages of B cell differentiation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

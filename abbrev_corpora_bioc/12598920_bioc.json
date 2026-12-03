@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12598920",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12598920/",
+    "dataset": "ALICE",
+    "journal": "International journal of surgical pathology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12598920",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Pulmonary hyalinizing granuloma associated with Aspergillus infection.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 71,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A 38-year-old immunocompetent man with occupational exposure to Aspergillus presented with dyspnea, pleuritic chest pain, and hemoptysis. Chest roentgenograms and computed tomography scans demonstrated multiple pulmonary nodules bilaterally. An initial set of bronchial washing cultures grew Aspergillus fumigatus, serologic testing showed an elevated anti-Aspergillus titer, and immunodiffusion testing was positive for antibody against A. fumigatus and A. niger. There was no microbiologic or serologic evidence of infection by other pathogens, and no clinical or laboratory evidence of autoimmune disease. An open lung biopsy was diagnostic of pulmonary hyalinizing granuloma. This novel association with Aspergillus infection not only expands the spectrum of pathogens linked to pulmonary hyalinizing granuloma but also documents a new pattern of lung disease that can be caused by Aspergillus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

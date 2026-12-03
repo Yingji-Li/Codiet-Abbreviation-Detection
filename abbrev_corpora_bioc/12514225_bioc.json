@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12514225",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12514225/",
+    "dataset": "ALICE",
+    "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12514225",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The C264Y missense mutation in the extracellular domain of L1 impairs protein trafficking in vitro and in vivo.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 112,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The neural cell adhesion molecule L1, a member of the immunoglobulin superfamily, performs important functions in the developing and adult nervous system and is implicated in neuronal migration and survival, elongation, fasciculation and pathfinding of axons, and synaptic plasticity. This view is in line with the fact that mutations in the L1 gene result in severe neurological syndromes in humans. Patients with missense mutations in the extracellular domain of L1 often develop severe phenotypes. Here, we characterized in vitro and in vivo the missense mutation C264Y, which is located in the extracellular domain of L1 and causes a severe phenotype in humans. Transfection studies in vitro demonstrate that L1 carrying this missense mutation is not expressed at the cell surface but instead is located intracellularly, most likely within the endoplasmic reticulum. Lack of cell surface expression of L1 with a C264Y mutation was confirmed in a transgenic mouse line expressing the C264Y mutation under the control of the L1 promoter in an L1-deficient background. Analysis of these transgenic mice indicates that they represent functional null mutants, phenotypically indistinguishable from L1-deficient mice. These observations corroborate the view that impaired cell surface expression of mutated variants of L1 is a potential explanation for the high number of severe pathogenic mutations identified within the human L1 gene.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

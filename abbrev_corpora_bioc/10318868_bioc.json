@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10318868",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10318868/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10318868",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Up-regulation of nuclear and mitochondrial genes in the skeletal muscle of mice lacking the heart/muscle isoform of the adenine nucleotide translocator. Mice deficient in the heart/muscle specific isoform of the adenine nucleotide translocator (ANT1) exhibit many of the hallmarks of human oxidative phosphorylation (OXPHOS) disease, including a dramatic proliferation of skeletal muscle mitochondria. Because many of the genes necessary for mitochondrial biosynthesis, OXPHOS function, and response to OXPHOS disease might be expected to be up-regulated in the Ant1(-/-) mouse, we used differential display reverse transcription-polymerase chain reaction techniques in an effort to identify these genes. 17 genes were identified as up-regulated in Ant1-deficient mice, and they fall into four categories: 1) nuclear and mitochondrial genes encoding OXPHOS components, 2) mitochondrial tRNA and rRNA genes, 3) genes involved in intermediary metabolism, and 4) an eclectic group of other genes. Among the latter genes, we identified the gene encoding anti-apoptotic Mcl-1, the Skd3 gene, and the WS-3 gene, which were previously unknown to be related to mitochondrial function. These results indicate that identification of genes up-regulated in the skeletal muscle of the Ant1-deficient mouse provides a novel method for identifying mammalian genes required for mitochondrial biogenesis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10588729",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10588729/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10588729",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "CTACK, a skin-associated chemokine that preferentially attracts skin-homing memory T cells. In contrast to naive lymphocytes, memory/effector lymphocytes can access nonlymphoid effector sites and display restricted, often tissue-selective, migration behavior. The cutaneous lymphocyte-associated antigen (CLA) defines a subset of circulating memory T cells that selectively localize in cutaneous sites mediated in part by the interaction of CLA with its vascular ligand E-selectin. Here, we report the identification and characterization of a CC chemokine, cutaneous T cell-attracting chemokine (CTACK). Both human and mouse CTACK are detected only in skin by Southern and Northern blot analyses. Specifically, CTACK message is found in the mouse epidermis and in human keratinocytes, and anti-CTACK mAbs predominantly stain the epithelium. Finally, CTACK selectively attracts CLA(+) memory T cells. Taken together, these results suggest an important role for CTACK in recruitment of CLA(+) T cells to cutaneous sites. CTACK is predominantly expressed in the skin and selectively attracts a tissue-specific subpopulation of memory lymphocytes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

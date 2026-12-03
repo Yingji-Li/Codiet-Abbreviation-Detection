@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12530470",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12530470/",
+    "dataset": "ALICE",
+    "journal": "Pharmacology & toxicology",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12530470",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The involvement of P-glycoprotein in berberine absorption.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 59,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Berberine is an important ingredient in a number of traditional Chinese medicines but has been shown to have poor bioavailability in the dog. The aim of this study was to use the P-glycoprotein (P-glycoprotein) inhibitors cyclosporin A, verapamil and the monoclonal antibody C219 in in vivo and in vitro models of intestinal absorption to determine the role of P-glycoprotein in berberine absorption. In the rat recirculating perfusion model, berberine absorption was improved 6-times by P-glycoprotein inhibitors. In the rat everted intestinal sac model, berberine serosal-to-mucosal transport was significantly decreased by cyclosporin A. In Ussing-type chambers, the rate of serosal-to-mucosal transport across rat ileum was 3-times greater than in the reverse direction and was significantly decreased by cyclosporin A. In Caco-2 cells, berberine uptake was significantly increased by P-glycoprotein inhibitors and by monoclonal antibody C219. P-glycoprotein appears to contribute to the poor intestinal absorption of berberine which suggests P-glycoprotein inhibitors could be of therapeutic value by improving its bioavailability.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

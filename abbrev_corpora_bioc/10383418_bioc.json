@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10383418",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10383418/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10383418",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Characterization of DP103, a novel DEAD box protein that binds to the Epstein-Barr virus nuclear proteins EBNA2 and EBNA3C. The Epstein-Barr virus-encoded nuclear antigens EBNA2 and EBNA3C both interact with the cellular transcription factor RBP-Jkappa and modulate the expression of several shared target genes, suggesting a tight cooperation in latently infected cells. In a survey for additional cellular factors that bind to EBNA2 as well as EBNA3C, we have isolated and characterized DP103, a novel human member of the DEAD box family of putative ATP-dependent RNA helicases. The interaction with DP103 is mediated by amino acids (aa) 121-213 of EBNA2 and aa 534-778 of EBNA3C, regions that are not involved in binding of the viral proteins to RBP-Jkappa. The DP103-cDNA encodes a protein of 824 aa that harbors all of the common DEAD box motifs. Monoclonal antibodies raised against DP103 detect a protein of 103 kDa in mammalian cells that resides in high molecular weight complexes in vivo. We have detected an ATPase activity intrinsic to or closely associated with DP103. By subcellular fractionation, we find DP103 in both a soluble nuclear fraction as well as in the insoluble skeletal fraction. Whereas the protein and its mRNA are uniformly expressed in all tested cell lines, we observed differential expression of the mRNA in normal human tissues.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

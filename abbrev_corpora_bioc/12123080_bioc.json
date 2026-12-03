@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12123080",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12123080/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12123080",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The formation of a cyclic diacetal of methyl alpha-D-mannopyranoside with a 16-membered macrocyclic loop.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 106,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The X-ray structure of a diacetal with a 16-membered macrocyclic loop, which was obtained as a product of the condensation of methyl alpha-D-mannopyranoside and 1,4-bis(2-formylphenoxy)butane is presented together with polymeric compounds resulting from polycondensation; a similar polymer was formed in the reaction of methyl 2,3:4,6-di-O-salicylidene-alpha-D-mannopyranoside with 1,4-dibromobutane.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

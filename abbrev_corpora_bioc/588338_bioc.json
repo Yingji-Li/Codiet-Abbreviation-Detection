@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "588338",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/588338/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "588338",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Coronary arteriovenous fistula. Considerations on differential diagnosis]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 75,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Review is made of the literature of coronary arteriovenous fistula, since its first description up to 1975; we mention the most important points treated by each author. Two cases are studied clinically, by entheterization and coronariography. We take into consideration the differential diagnosis with patent ductus arteriosus, ventricular septal defect with aortic insufficiency, and rupture of congenital aneurysm sinus of valsalva to right cavities. The result of these studies is that, if an atypical continous murmur for an arterial duct is present, we may suspect a coronary fistula as a first possibility, since an aneurysm of valsalva's sinus is a rare entity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

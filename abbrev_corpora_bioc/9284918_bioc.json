@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9284918",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9284918/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "9284918",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "cDNA cloning, expression and chromosome mapping of the human STAT4 gene: both STAT4 and STAT1 genes are mapped to 2q32.2-->q32.3. Studies of transcriptional activation by interferons and a variety of cytokines have led to the identification of a family of proteins that serve as signal transducers and activators of transcription (STAT). STAT4 is phosphorylated following interleukin (IL)-12 stimulation and is essential for IL-12 signal transduction. The human STAT4 cDNA was cloned, and both STAT4 and STAT1 genes were mapped to human chromosome bands 2q32.2-->q32.3 by fluorescence in situ hybridization. These results suggest that STAT4 and STAT1 may have arisen via a tandem gene duplication. However, human STAT1 is expressed ubiquitously, whereas human STAT4 is expressed in several tissues including spleen, heart, brain, peripheral blood cells, and testis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9231999",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9231999/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9231999",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Concentrations of selected contaminants in cabin air of airbus aircrafts.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 74,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The concentrations of selected air quality parameters in aircraft cabins were investigated including particle numbers in cabin air compared to fresh air and recirculation air, the microbiological contamination and the concentration of volatile organic compounds (VOC). The Airbus types A310 of Swissair and A340 of Lufthansa were used for measurements. The particles were found to be mainly emitted by the passengers, especially by smokers. Depending on recirculation filter efficiency the recirculation air contained a lower or equal amount of particles compared to the fresh air, whereas the amount of bacteria exceeded reported concentrations within other indoor spaces. The detected species were mainly non-pathogenic, with droplet infection over short distances identified as the only health risk. The concentration of volatile organic compounds (VOC) were well below threshold values. Ethanol was identified as the compound with the highest amount in cabin air. Further organics were emitted by the passengers--as metabolic products or by smoking--and on ground as engine exhaust (bad airport air quality). Cleaning agents may be the source of further compounds.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

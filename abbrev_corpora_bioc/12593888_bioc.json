@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12593888",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12593888/",
+    "dataset": "ALICE",
+    "journal": "European journal of obstetrics, gynecology, and reproductive biology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12593888",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Electronic searching of the literature for systematic reviews of screening and diagnostic tests for preterm birth.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 115,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: Published systematic reviews on prediction of preterm birth have tended to focus on a limited number of tests and their search strategies have often been relatively simple. Evaluation of all available tests in a systemic review will require a broad search strategy. AIM: To describe a case study of electronic searching for a systematic review of accuracy studies evaluating all tests for predicting preterm birth. METHODS: The search strategy, developed to capture literatures concerning all the tests en-masse consisted of formulation of an appropriate combination of search terms, pilot searches to refine the search term combination, selection of relevant databases, and citation retrieval from the refined searches for selection of potentially relevant papers. Electronic searches were carried out on general bibliographic databases (Biosis, Embase, Medline, Pascal and Scisearch), specialised databases (Database of Abstracts of Reviews of Effectiveness, Medion, National Research Register, Cochrane Controlled Trial Register and Cochrane Database of Systematic Reviews). RESULTS: A total of 30076 citations were identified. Of these 8855 (29%) citations were duplications either within a database or across databases. Of the remaining 21221 citations, 3333 were considered potentially relevant to the review after assessment by two reviewers. These citations covered 19 different tests for predicting preterm birth. CONCLUSIONS: This case study suggests that with use of a concerted effort to organise and manage the electronic searching it is feasible to undertake broad searches for systematic reviews with multiple questions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

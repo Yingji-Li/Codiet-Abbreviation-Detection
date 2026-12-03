@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12508342",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12508342/",
+    "dataset": "ALICE",
+    "journal": "World journal of gastroenterology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12508342",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Gene expression profiles at different stages of human esophageal squamous cell carcinoma.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 90,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "AIM: To characterize the gene expression profiles in different stages of carcinogenesis of esophageal epithelium. METHODS: A microarray containing 588 cancer related genes was employed to study the gene expression profile at different stages of esophageal squamous cell carcinoma including basal cell hyperplasia, high-grade dysplasia, carcinoma in situ, early and late cancer. Principle component analysis was performed to search the genes which were important in carcinogenesis. RESULTS: More than 100 genes were up or down regulated in esophageal epithelial cells during the stages of basal cell hyperplasia, high-grade dysplasia, carcinoma in situ, early and late cancer. Principle component analysis identified a set of genes which may play important roles in the tumor development. Comparison of expression profiles between these stages showed that some genes, such as P160ROCK, JNK2, were activated and may play an important role in early stages of carcinogenesis. CONCLUSION: These findings provided an esophageal cancer-specific and stage-specific expression profiles, showing that complex alterations of gene expression underlie the development of malignant phenotype of esophageal cancer cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

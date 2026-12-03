@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1003597",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1003597/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1003597",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Para-sphincteric infiltrations (authors transl)]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 50,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The aut horsdescribe the technique and the first results of para-sphincteric anaesthetic infiltrations of the striate sphincter of the urethra in paraplegics. These infiltrations may decrease, or even cause to disappear altogether, dysuria as long as the striate sphincter is alone responsible and that the straite sphincter muscle is not the process of fibrosis. In certain special cases, this simple technique may have a durable effect which makes it possible to avoid definitive procedures such as endoscopic or surgical section.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

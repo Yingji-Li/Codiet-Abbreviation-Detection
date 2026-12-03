@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9291446",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9291446/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9291446",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "What can we expect from prophylactic implantable defibrillators?",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 65,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Death due to ventricular tachyarrhythmia (VT) remains an important public health problem; patients with prior myocardial infarction (MI) constitute the largest identifiable population for prophylactic interventions. Targeting of progressively higher-risk subgroups of post-MI survivors carries inevitable tradeoffs with respect to the global impact of interventions on overall mortality. Therapy with aspirin, beta blockers, and angiotensin-converting enzyme (ACE) inhibitors comprise the benchmark against which all additional interventions, including implantable defibrillators, must be measured. Initial enthusiasm for empiric amiodarone therapy has been tempered by the limited benefit demonstrated in recent randomized trials. Trials of other class III antiarrhythmic drugs, including both d,l-sotalol and d-sotalol, have also failed to demonstrate survival benefit. The Multicenter Automatic Defibrillator Implantation Trial (MADIT) demonstrated significantly improved survival associated with defibrillators in a small subgroup of post-MI survivors with a high short-term risk of death. The ultimate number and optimal criteria for selection of patients who may benefit from prophylactic defibrillator therapy after MI will undergo continued evolution as new data from current and ongoing trials become available.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

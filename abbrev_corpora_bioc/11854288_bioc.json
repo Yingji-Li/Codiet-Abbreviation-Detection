@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11854288",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11854288/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "11854288",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The telomeric poly(ADP-ribose) polymerase, tankyrase 1, contains multiple binding sites for telomeric repeat binding factor 1 (TRF1) and a novel acceptor, 182-kDa tankyrase-binding protein (TAB182). Tankyrase 1, a human telomeric poly(ADP-ribose) polymerase, was originally identified through its interaction with TRF1, a negative regulator of telomere length. Tankyrase 1 ADP-ribosylates TRF1 in vitro, and its overexpression induces telomere elongation in human cancer cells. In addition to its telomeric localization, tankyrase 1 resides at multiple subcellular sites, suggesting additional functions for this protein. Here we identify TAB182, a novel tankyrase 1-binding protein of 182 kDa. TAB182 displays a complex pattern of subcellular localization. TAB182 localizes to the nucleus in a heterochromatic staining pattern and to the cytoplasm, where it co-stains with the cortical actin network. TAB182 coimmunoprecipitates with tankyrase 1 from human cells and serves as an acceptor of poly(ADP-ribosyl)ation by tankyrase 1 in vitro. Like TRF1, TAB182 binds to the ankyrin domain (comprising 24 ankyrin repeats) of tankyrase 1. Surprisingly, dissection of this domain reveals multiple discrete and overlapping binding sites for TRF1 and TAB182. Thus, we demonstrate five well conserved ankyrin repeat clusters in tankyrase 1. Although each of the five ankyrin repeat clusters independently binds to TRF1, only three of the five bind toTAB182. These findings suggest that tankyrase 1 may act as a scaffold for large molecular mass complexes made up of multiple binding proteins. We discuss potential roles for tankyrase 1-mediated higher order complexes at telomeres and at other subcellular sites.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

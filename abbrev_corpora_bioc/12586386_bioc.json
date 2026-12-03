@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12586386",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12586386/",
+    "dataset": "ALICE",
+    "journal": "Biochimica et biophysica acta",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12586386",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Calnexin co-expression and the use of weaker promoters increase the expression of correctly assembled Shaker potassium channel in insect cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 144,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Voltage-gated potassium channels control the membrane potential of excitable cells. To understand their function, knowledge of their structure is essential. However, these channels are scarce in natural sources, and overexpression is necessary to generate material for structural studies. We have compared functional expression of the Drosophila Shaker H4 potassium channel in stable insect cell lines and in baculovirus-infected insect cells, using three different baculovirus promoters. Stable insect cell lines expressed correctly assembled channel, which was glycosylated and found predominantly at, or close to, the cell surface. In comparison, the majority of baculovirus-overexpressed Shaker was intracellular and incorrectly assembled. The proportion of functional Shaker increased, however, if the weaker basic protein promoter was used rather than the stronger p10 or polyhedrin promoters. In addition, co-expression of the molecular chaperone, calnexin, increased the quantity of correctly assembled channel protein, suggesting that calnexin can be used to increase the efficiency of channel expression in insect cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

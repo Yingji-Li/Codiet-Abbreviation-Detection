@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11212420",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11212420/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11212420",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A validated calibration method for hydrogen peroxide vapour sensors.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 69,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A method of calibrating hydrogen peroxide vapour sensors is described which is based on the well-defined saturated vapour pressures of hydrogen peroxide over its aqueous solutions at fixed temperatures. The calibration technique was developed for use with amperometric gas sensors but could be applied to other sensor types. The method can be used over the entire range of vapour pressures that are likely to be of practical interest in the context of isolator sterilisation and has been reliably validated by quantitative volumetric analysis. The method depends not only on the well understood underlying principles but also on the solution of practical problems associated with ensuring full saturation of the carrier gas stream and, simultaneously, the elimination of aerosol droplets which might otherwise interfere with the calibration.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

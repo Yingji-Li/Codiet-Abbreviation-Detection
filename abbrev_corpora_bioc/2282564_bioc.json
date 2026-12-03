@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2282564",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2282564/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2282564",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Bone changes in hyperthyroidism--a preliminary study.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 54,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Thyrotoxicosis may cause osteopenia and lead to increased risk of fractures. From July 1988 to March 1989, 88 hyperthyroid patients and 65 age, sex matched normal controls were enrolled for lumbar spine bone mineral density (BMD) study. Significantly lower BMD values can be found in premenopausal hyperthyroid women (1.233 gm/cm2 vs 1.317 gm/cm2, p less than p less than 0.05). In the group of thyrotoxicosis, no linear correlation can be found between BMD and the degree of hyperthyroidism (N = 84, r = 0.01 and N = 74, r = 0.054 as comparing BMD to T4 and T3, respectively). After treatment with antithyroid drugs (ATD) for 3 months, BMD did not change significantly (1.258 gm/cm2 vs 1.242 gm/cm2, p = 0.02) in the hyperthyroid patients. Therefore, premenopausal hyperthyroid women have lower BMD than premenopausal euthyroid women. The treatment of hyperthyroidism after 3 months' course did not increase lumbar spine BMD.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

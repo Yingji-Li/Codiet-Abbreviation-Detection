@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3490028",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3490028/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3490028",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Infusion of autologous alloactivated lymphocytes in melanoma patients: toxicity and immunologic monitoring.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 108,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Previous work has shown that infusion of autologous helper-enriched, alloactivated lymphocytes in melanoma patients may induce, in addition to other mild signs of toxicity, a transient but sharp elevation of blood pressure. To avoid such a disturbing symptom, the in vitro protocol of peripheral blood lymphocyte activation has been modified. In the present study we show that such a modification has led to a lower toxicity of autologous lymphocyte infusion in 4 melanoma patients; in particular, hypertension was no longer observed. In addition, an immunologic monitoring was carried out in these patients. In 1 of 4 patients the treatment enhanced the in vitro cytotoxic activity of peripheral blood lymphocytes against autologous tumor cells. Other parameters such as NK activity and T4/T8 ratio did not show significant trends. The possible implications of these findings for clinical trials of adoptive immunotherapy with lymphocytes are discussed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

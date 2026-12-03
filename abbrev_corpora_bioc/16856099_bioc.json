@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "16856099",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/16856099/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "16856099",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Antiepileptic drugs for the primary and secondary prevention of seizures after intracranial venous thrombosis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 111,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: Intracranial venous thrombosis (ICVT) commonly presents with seizures in the acute period, and some patients may develop recurrent seizures in the long term. The prophylactic use of antiepileptic drugs (AEDs) for the management of post-ICVT seizures is controversial and there is currently no consensus on the optimal management of post-ICVT seizures. OBJECTIVES: To assess the effects of AEDs for the primary and secondary prevention of seizures related to ICVT. (1) Do AEDs reduce the likelihood of seizures in patients who have had an ICVT but have not had a seizure? (2) Do AEDs reduce the likelihood of further seizures in patients who have had an ICVT and at least one seizure? SEARCH STRATEGY: We aimed to identify relevant studies in the Cochrane Epilepsy Group and Cochrane Stroke Group Trials Registers. We also undertook specialised searches of the Cochrane Central Register of Controlled Trials (CENTRAL) and MEDLINE, and checked the reference lists of articles retrieved from the searches. SELECTION CRITERIA: We considered all randomised and quasi-randomised controlled trials in which patients were assigned to a treatment group (that is, receiving at least one AED) or control group (receiving placebo or no drug). DATA COLLECTION AND ANALYSIS: Both review authors independently screened and assessed the methodological quality of the studies. If studies had been included, then one review author would have extracted the data and the other would have checked the extracted data. MAIN RESULTS: No relevant studies were found. AUTHORS' CONCLUSIONS: There is no evidence to support or refute the use of antiepileptic drugs for the primary or secondary prevention of seizures related to intracranial venous thrombosis. Well-designed randomised controlled trials are urgently needed to inform practice.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

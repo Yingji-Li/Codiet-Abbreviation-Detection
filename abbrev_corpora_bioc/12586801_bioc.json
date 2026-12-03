@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12586801",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12586801/",
+    "dataset": "ALICE",
+    "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12586801",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Phase II trial of temozolomide in patients with progressive low-grade glioma.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 78,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "PURPOSE: Temozolomide (Temodar; Schering-Plough Corp, Kenilworth, NJ) is an imidazole tetrazinone that undergoes chemical conversion to the active methylating agent 5-(3-methyltriazen-1yl)imidazole-4-carboximide under physiologic conditions. Previous studies have confirmed activity of Temodar in the treatment of progressive and newly diagnosed malignant gliomas. We have extended these results, and now we report results of a phase II trial of Temodar for patients with progressive, low-grade glioma. PATIENTS AND METHODS: Temodar was administered orally once a day for five consecutive days (in a fasting state) at a starting dose of 200 mg/m(2)/d. Treatment cycles were repeated every 28 days following the first daily dose of Temodar. Response criteria used a combination of magnetic resonance imaging and physical examination to evaluate activity. RESULTS: Forty-six patients with low-grade glioma have been treated to date. The objective response rate was 61% (24% complete response and 37% partial response), with an additional 35% of patients having stable disease. Median progression-free survival (PFS) was 22 months (95% confidence interval [CI], 15 to infinity months) with a 6-month PFS of 98% (95% CI, 94% to 100%) and a 12-month PFS of 76% (95% CI, 63% to 92%). Toxicity observed during the study was limited to only six patients. Three patients experienced grade 3 neutropenia, with a duration greater than 3 weeks in one patient, and two patients experienced grade 3 thrombocytopenia. One patient experienced > or = grade 4 toxicity, with intracerebral hemorrhage, neutropenia, thrombocytopenia, sepsis, and death. CONCLUSION: Initial results indicate that Temodar may be active in the treatment of low-grade glioma, and thus, further evaluation of this agent in the treatment of these tumors is warranted.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

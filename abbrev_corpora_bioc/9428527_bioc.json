@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9428527",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9428527/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9428527",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A differential response of two putative mammalian circadian regulators, mper1 and mper2, to light",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 98,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A mouse gene, mper1, having all the properties expected of a circadian clock gene, was reported recently. This gene is expressed in a circadian pattern in the suprachiasmatic nucleus (SCN). mper1 maintains this pattern of circadian expression in constant darkness and can be entrained to a new light/dark cycle. Here we report the isolation of a second mammalian gene, mper2, which also has these properties and greater homology to Drosophila period. Expression of mper1 and mper2 is overlapping but asynchronous by 4 hr. mper1, unlike period and mper2, is expressed rapidly after exposure to light at CT22. It appears that mper1 is the pacemaker component which responds to light and thus mediates photic entrainment.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

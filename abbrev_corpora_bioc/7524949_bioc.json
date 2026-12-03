@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7524949",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7524949/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7524949",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Use of capillary electrophoresis-isoelectric focusing for the determination of bovine hemoglobin variants.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 107,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A capillary electrophoretic technique was developed to monitor patterns of hemoglobin production in young calves subjected to multiple phlebotomies. The method is similar to one previously described for the determination of human hemoglobin variants in whole blood using isoelectric focusing. After a single collection of one-half the circulating blood volume, there were obvious alterations in hemoglobin chain variants. HbA levels diminished as blood loss increased with minimum values corresponding to maximum blood loss. HbF levels did not appear to be affected. Also visible during the regenerative process were atypical overlapping peaks preceding the normal hemoglobin peaks. At the conclusion of the 18-day study, most of the electropherograms had returned to initial states. These changes were found to be a sensitive indicator of accelerated erythropoiesis in contrast to the standard technique of total hemoglobin determination by colorimetric means.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12565914",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12565914/",
+    "dataset": "ALICE",
+    "journal": "Neuromuscular disorders : NMD",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12565914",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Childhood chronic inflammatory demyelinating polyneuropathy with central nervous system demyelination resembling multiple sclerosis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 133,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Central nervous system demyelination has been described in adults but not in children with chronic inflammatory demyelinating polyneuropathy. We describe a patient with clinical and electrophysiological features consistent with chronic inflammatory demyelinating polyneuropathy who presented at age 5 with an intramedullary spinal cord tumor-like lesion and at age 8, represented with cerebral and spinal demyelinating lesions. Her clinical course and magnetic resonance imaging features were atypical for multiphasic disseminated encephalomyelitis and indistinguishable from multiple sclerosis. To our knowledge, this association has not been previously described in the English literature in childhood.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

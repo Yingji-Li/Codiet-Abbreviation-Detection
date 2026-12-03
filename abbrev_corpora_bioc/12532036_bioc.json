@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12532036",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12532036/",
+    "dataset": "ALICE",
+    "journal": "Journal of genetics",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12532036",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "William Bateson: a biologist ahead of his time.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 48,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "William Bateson coined the term genetics and, more than anybody else, championed the principles of heredity discovered by Gregor Mendel. Nevertheless, his reputation is soured by the positions he took about the discontinuities in inheritance that might precede formation of a new species and by his reluctance to accept, in its full-blooded form, the view of chromosomes as the controllers of individual development. Growing evidence suggests that both of these positions have been vindicated. New species are now thought to arise as the result of genetic interactions, chromosomal rearrangements, or both, that render hybrids less viable or sterile. Chromosomes are the sites of genes but genes move between chromosomes much more readily than had been previously believed and chromosomes are not causal in individual development. Development, like speciation, requires an understanding of the interactions between genes and the interplay between the individual and its environment.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

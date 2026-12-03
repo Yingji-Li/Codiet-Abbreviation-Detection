@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12603351",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12603351/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12603351",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Membrane-bound and releasable nucleotidase activities: differences in canine mesenteric artery and vein.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 105,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "1. At least two enzymatic activities are proposed to degrade the extracellular ATP: (i) ubiquitously expressed membrane-bound enzymes (ecto-nucleotidases); and (ii) soluble (releasable) nucleotidases that are released during stimulation of sympathetic nerves and break down neuronal ATP. No quantitative data have placed the magnitude of these nucleotidase activities into a physiological perspective of neurovascular control. 2. We studied comparatively the membrane-bound and releasable nucleotidase activities in canine isolated inferior mesenteric arteries and veins using 1,N6-etheno(epsilon)-nucleotides (i.e. epsilon-ATP, epsilon-ADP, epsilon-AMP and epsilon-adenosine) as exogenous substrates. The enzymatic activities were estimated by measuring the disappearance of the epsilon-substrate and appearance of epsilon-products by means of HPLC-fluorescence detection during either stimulation of sympathetic perivascular nerves (releasable activity) or in the absence of nerve stimulation (ecto-nucleotidase activity). 3. Incubation of vascular segments with 50 nmol/L epsilon-ATP for 60 min resulted in a decrease of the epsilon-ATP substrate by 63.5 +/- 4.6 and 91.2 +/- 6.2% in the artery and vein, respectively. In contrast, the decrease of the epsilon-ATP during electrical field stimulation (EFS; 16 Hz, 0.3 msec, 2 min) was 39.8 +/- 4.2% in the artery and 13.1 +/- 7.3% in the vein. Therefore, the mesenteric arteries demonstrate a greater releasable ATPase activity and a weaker ecto-ATPase activity than mesenteric veins. 4. The degradation of epsilon-ADP and epsilon-AMP was similar in both blood vessels under either experimental protocol. The epsilon-adenosine was not significantly degraded in the absence or presence of EFS. 5. These data implicate a differential removal of extracellular ATP as a potential mechanism of serving resistance and capacitance in the splanchnic circulation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

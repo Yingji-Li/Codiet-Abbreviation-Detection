@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12585194",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12585194/",
+    "dataset": "ALICE",
+    "journal": "Zhongguo Zhong xi yi jie he za zhi Zhongguo Zhongxiyi jiehe zazhi = Chinese journal of integrated traditional and Western medicine",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12585194",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Study on induction of ginsenosides on HL-60 cell apoptosis].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 62,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: To observe whether the Ginsenosides (GS) could induce HL-60 cell line apoptosis from promyelocytic leukemia. METHODS: HL-60 cells were treated with GS of various concentration to observe the effect of GS on cell morphological change, the DNA content change by flow cytometry, DNA ladder by electrophoresis, and apoptosis rate by Annexin V-FITC test of the cells. RESULTS: GS could inhibit the growth of HL-60 cells and induce cell apoptosis in a certain scope of dose and reacting time. CONCLUSION: GS could specifically induce apoptosis in HL-60 cells, which provides an experimental basis for treatment of leukemia with GS as an supplemntary agent of chemotherapy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10383454",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10383454/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10383454",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "IRAK-M is a novel member of the Pelle/interleukin-1 receptor-associated kinase (IRAK) family. The interleukin-1 receptor-associated kinase (IRAK) was first described as a signal transducer for interleukin-1 (IL-1) and has later been implicated in signal transduction of other members of the Toll/IL-1 receptor family. We now report the identification and characterization of a novel IRAK-like molecule. In contrast to the ubiquitously expressed IRAK and IRAK-2, this new IRAK-like molecule is found mainly in cells of monomyeloic origin and is, therefore, designated IRAK-M. Although IRAK-M and IRAK-2 exhibit only a negligible autophosphorylation activity, they can reconstitute the IL-1 response in a 293 mutant cell line lacking IRAK. In addition, we show for the first time that members of the IRAK family are indispensable elements of lipopolysaccharide signal transduction. The discovery of IRAK-M adds another level of complexity to our understanding of signaling by members of the Toll/IL-1 receptor family.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

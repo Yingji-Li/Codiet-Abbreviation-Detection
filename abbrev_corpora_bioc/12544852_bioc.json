@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12544852",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12544852/",
+    "dataset": "ALICE",
+    "journal": "Current opinion in neurology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12544852",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Migrainous vertigo: development of a pathogenetic model and structured diagnostic interview.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 93,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "PURPOSE OF REVIEW: Vestibular symptoms occur frequently in patients with migraine. This review refines recently proposed diagnostic criteria for migraine-related vestibular symptoms, and develops a pathophysiological model for the interface between migraine and the vestibular system. RECENT FINDINGS: The epidemiological link between migraine and vestibular symptoms and signs suggests shared pathogenetic mechanisms. Links between the vestibular nuclei, the trigeminal system, and thalamocortical processing centers provide the basis for the development of a pathophysiological model of migraine-related vertigo. During the last year, several studies have increased understanding of the relationship between migraine and vestibular symptoms. A study of motion sickness and allodynia in migraine patients supports the importance of central mechanisms of sensitization for migraine-related vestibular symptoms. A study has demonstrated effective treatment of vertigo with migraine therapy. The identification of migrainous vertigo, however, is hampered by a lack of standardized assessment criteria for both clinical and research practices. The application of published criteria for the diagnosis of migrainous vertigo allows the development of a standardized, structured assessment interview. SUMMARY: An understanding of the relationship between migraine and the vestibular system increases knowledge of the pathogenesis of both migraine and vertigo. In addition, studies have identified successful treatment, with standard migraine therapies, of vestibular symptoms in patients with both migraine and vertigo. The use of a standardized assessment tool to identify this unique population of patients will help future studies to test both the pathological model and effective treatment options.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10878360",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10878360/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10878360",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Repression of IL-2 promoter activity by the novel basic leucine zipper p21SNFT protein. IL-2 is the major autocrine and paracrine growth factor produced by T cells upon T cell stimulation. The inducible expression of IL-2 is highly regulated by multiple transcription factors, particularly AP-1, which coordinately activate the promoter. Described here is the ability of the novel basic leucine zipper protein p21SNFT to repress AP-1 activity and IL-2 transcription. A detailed analysis of the repression by p21SNFT repression on the IL-2 promoter distal NF-AT/AP-1 site demonstrates that it can bind DNA with NF-AT and Jun, strongly suggesting that it represses NF-AT/AP-1 activity by competing with Fos proteins for Jun dimerization. The importance of this repression is that p21SNFT inhibits the trans-activation potential of protein complexes that contain Jun, thereby demonstrating an additional level of control for the highly regulated, ubiquitous AP-1 transcription factor and the IL-2 gene.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

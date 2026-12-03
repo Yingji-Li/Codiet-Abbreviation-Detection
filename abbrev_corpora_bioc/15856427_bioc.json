@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15856427",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15856427/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15856427",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Outpatient treatment of low-risk neutropenic fever in cancer patients using oral moxifloxacin.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 95,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: Oral-based antibiotic therapy is the standard of care in the management of cancer patients with low-risk neutropenic fever. Nevertheless, to the authors' knowledge, the best antibiotic regimen and the feasibility of ambulatory treatment have not been clearly defined. METHODS: The authors evaluated the efficacy and safety of moxifloxacin as outpatient treatment in cancer patients with febrile neutropenia who were selected according to the recently proposed Multinational Association for Supportive Care in Cancer (MASCC) risk assessment model. Moxifloxacin was given at a dose of 400 mg orally once daily. RESULTS: Fifty-four patients with solid and hematologic malignancies, the majority of whom (84%) had advanced disease, were included in the current study. The median neutrophil count at the time of study entry was 340/mm3 (range, 20-950/mm3) and the median duration of neutropenia was 4 days (range, 3-14 days). Of 55 neutropenic episodes, 50 (91%) had a successful outcome with a median time to defervescence of 2 days (range, 1-5 days). A multivariate analysis indicated that severe neutropenia (an absolute neutrophil count of < 100 mm3) was the only independent factor associated with treatment failure (P < 0.04). Moxifloxacin was found to be well tolerated and there were no infectious deaths reported. CONCLUSIONS: The results of the current study demonstrated that moxifloxacin was a highly effective and safe regimen in the outpatient treatment of cancer patients with febrile neutropenia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12589003",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12589003/",
+    "dataset": "ALICE",
+    "journal": "Science (New York, N.Y.)",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12589003",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Spread of HTLV-I between lymphocytes by virus-induced polarization of the cytoskeleton.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 88,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cell contact is required for efficient transmission of human T cell leukemia virus- type 1 (HTLV-I) between cells and between individuals, because naturally infected lymphocytes produce virtually no cell-free infectious HTLV-I particles. However, the mechanism of cell-to-cell spread of HTLV-I is not understood. We show here that cell contact rapidly induces polarization of the cytoskeleton of the infected cell to the cell-cell junction. HTLV-I core (Gag protein) complexes and the HTLV-I genome accumulate at the cell-cell junction and are then transferred to the uninfected cell. Other lymphotropic viruses, such as HIV-1, may similarly subvert normal T cell physiology to allow efficient propagation between cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

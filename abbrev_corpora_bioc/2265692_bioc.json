@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2265692",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2265692/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "2265692",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Sequence identity between human pancreatic cholesterol esterase and bile salt-stimulated milk lipase. Three overlapping cDNA clones covering the entire primary sequence of the bile salt stimulated lipase in human milk were isolated from a human breast lambda gt10 cDNA library by screening with the rat pancreatic cholesterol esterase cDNA. Nucleotide sequencing of the cDNA showed that the human milk lipase mRNA encodes a 748-residue protein, including a 23-residue signal peptide. The human milk lipase cDNA is highly homologous to rat pancreatic cholesterol esterase, suggesting that the milk lipase may be identical to the cholesterol esterase in human pancreas. This conclusion was confirmed by isolation and sequencing of the cDNA for human pancreatic cholesterol esterase. Analysis of the sequence for the human cholesterol esterase/milk lipase revealed similarities to other serine esterases in three distinct regions of the protein. These domains may represent the active site triads of these proteins.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

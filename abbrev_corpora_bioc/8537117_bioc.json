@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8537117",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8537117/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "8537117",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Isolation and characterization of cDNA clones for Humly9: the human homologue of mouse Ly9. Ly9 is a mouse cell membrane antigen found on all lymphocytes and coded for by a gene that maps to chromosome 1. We previously described the isolation and characterization of a full-length cDNA clone for mouse Ly9. Using cross-species hybridization we isolated cDNA clones encoding the human homologue Humly9. Analysis of the predicted protein sequence suggests that the extra-cellular portion of the Humly9 molecules is composed of four Ig-like domains: a V domain (V) without disulphide bonds and a truncated C2 domain (tC2) with two disulphide bonds, a second V domain without disulphide bonds and a second tC2 with two disulphide bonds, i.e., as V-tC2-V-tC2. The gene encoding Humly9 was mapped to chromosome 1 by analysis of human/hamster hybrids, and more specifically to the 1q22 region by in situ hybridization. The protein sequence data support the view that Humly9 belongs to the immunoglobulin-superfamily subgroup which includes CD48, CD2, and LFA-3.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

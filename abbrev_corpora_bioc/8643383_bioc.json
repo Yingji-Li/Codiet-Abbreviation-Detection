@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8643383",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8643383/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8643383",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The isolation of U1 RNA-binding antibody fragments from autoimmune human-derived bacteriophage display libraries.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 114,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Almost seventy percent of systemic lupus erythematosus (SLE) patients produce autoantibodies specific for U1 RNA, the RNA component of the U1snRNP complex involved in pre-mRNA splicing. Human anti-U1 RNA antibodies from SLE patients provide an ideal model for studying protein-RNA interactions. In addition, a more in depth look at the mechanism by which an antibody interacts with U1 RNA will lend insight into immune disregulation and may have therapeutic potential in the treatment of autoimmune disease. The possibility of cloning an anti-U1 RNA antibody has been investigated using \"phage Fab display,\" a method involving the display of Fab fragments on the outer surface of filamentous phage. Human Fab cDNA libraries were constructed using total RNA collected from leukophoresed anti-U1 RNA antibody-positive SLE patient sera. The resulting Fab genes were subcloned into a phagemid expression vector which produced phage displaying Fab fragments in E.coli1. Libraries were enriched for U1 RNA-binding clones after several rounds of affinity selection against purified, in vitro transcribed U1 RNA. Putative U1 RNA-binding clones were identified by colony lift and the corresponding Fab genes were expressed and purified from E.coli for binding studies. Results demonstrate that RNA-binding Fab can be isolated from combinatorial phage display libraries.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12528380",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12528380/",
+    "dataset": "ALICE",
+    "journal": "Zhurnal vysshei nervnoi deiatelnosti imeni I P Pavlova",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12528380",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Influence of neurotensin on behavior of rats with lesions in serotonergic neurons].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 85,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "After serotonergic lesion by administration of 5,7-dihydroxytryptamine into the dorsalis raphe nucleus, effects of neurotensin microinjections into the caudate nucleus and substantia nigra on rat behavior were compared. Serotonergic lesions resulted in motivated excitement of rats manifested as an increase in the number of intersignal motor reactions during realization and, particularly, extinction of thirst conditioned reflex. Neurotensin microinjections into the caudate nucleus facilitated extinction of the conditioned reflex both in operated and control rats, but such microinjection into the substantia nigra facilitated this process only in operated animals. Neurotensin did not change conditioned reflex realization in both groups of animals but decreased emotional excitement of rats in the \"open field\". The behavioral effects of neurotensin in operated rats are connected with normalization of motivational and emotional states of animals and may be explained by recovery of interaction between the dopamine- and serotonergic systems. It is suggested that the mechanisms of this normalizing effects of neurotensin at the levels of the caudate nucleus and substantia nigra are different and are associated preferentially with its action either on dopamine- or serotonergic structures.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

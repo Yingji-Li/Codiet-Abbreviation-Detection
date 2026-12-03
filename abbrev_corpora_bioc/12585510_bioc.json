@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12585510",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12585510/",
+    "dataset": "ALICE",
+    "journal": "Psychological reports",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12585510",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Relations of the Arabic Type A behavior scale with measures of optimism and pessimism.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 87,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This study investigated the relation of Type A behavior dimensions and measures of optimism and pessimism. The sample of 322 undergraduate students were 80 men and 242 women at Kuwait University. Analysis showed that five dimensions of Type A behavior, accuracy and persistence, speed and time pressure, desire for promotion, seriousness and organization, and workaholism were positively correlated with optimism, while aggression was negatively correlated with optimism and positively correlated with pessimism. The multiple regression analysis indicated that speed and time pressure and desire for promotion contributed significantly to the prediction of optimism, while aggression predicted pessimism more than any other dimension of Type A behavior.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

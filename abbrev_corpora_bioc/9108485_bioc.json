@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9108485",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9108485/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "9108485",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Osteoprotegerin: a novel secreted protein involved in the regulation of bone density. A novel secreted glycoprotein that regulates bone resorption has been identified. The protein, termed Osteoprotegerin (OPG), is a novel member of the TNF receptor superfamily. In vivo, hepatic expression of OPG in transgenic mice results in a profound yet nonlethal osteopetrosis, coincident with a decrease in later stages of osteoclast differentiation. These same effects are observed upon administration of recombinant OPG into normal mice. In vitro, osteoclast differentiation from precursor cells is blocked in a dose-dependent manner by recombinant OPG. Furthermore, OPG blocks ovariectomy-associated bone loss in rats. These data show that OPG can act as a soluble factor in the regulation of bone mass and imply a utility for OPG in the treatment of osteoporosis associated with increased osteoclast activity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

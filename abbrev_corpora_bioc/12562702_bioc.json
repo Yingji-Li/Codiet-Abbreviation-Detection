@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12562702",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12562702/",
+    "dataset": "ALICE",
+    "journal": "The Journal of antimicrobial chemotherapy",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12562702",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Antimicrobial-induced release of endotoxin from Pseudomonas aeruginosa: comparison of in vitro and animal models.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 114,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This study was designed to compare the amount of lipopolysaccharide (LPS) induced following exposure to doripenem, imipenem/cilastatin, meropenem and ceftazidime in an in vitro computerized-simulation system (simulating the drug concentration pattern in human plasma after administration of a drug), with that induced by exposure to a drug at a constant concentration. When Pseudomonas aeruginosa was exposed to the test drugs at constant concentrations of 0.1 x, 1 x and 10 x MIC, differential relative induction of LPS was observed as follows: ceftazidime > meropenem, doripenem > imipenem/cilastatin. In the computerized-simulation system, however, the amount of LPS induced by treatment with ceftazidime (1 g) was similar to that by doripenem (250 mg), imipenem/cilastatin (500 mg) and meropenem (500 mg). In a rat model of P. aeruginosa bacteraemia, rates of eradication of bacteria from the blood were similar for carbapenems and ceftazidime except for 1 h post-administration of ceftazidime. Serum LPS levels induced by treatment with doripenem (30 mg/kg), imipenem/cilastatin (30 mg/kg), meropenem/cilastatin (30 mg/kg) and ceftazidime (50 mg/kg) were almost the same at 3 h after administration of each drug. Data obtained from computerized-simulation systems might be more applicable than those obtained from organisms exposed to constant drug concentrations for estimating the amount of LPS in the plasma of human patients infected with Gram-negative bacteria.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

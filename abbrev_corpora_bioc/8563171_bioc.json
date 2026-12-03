@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8563171",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8563171/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "8563171",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A human ubiquitin conjugating enzyme, L-UBC, maps in the Alzheimer's disease locus on chromosome 14q24.3. We have identified a novel ubiquitin conjugating enzyme gene, L-UBC, which maps to human Chromosome (Chr) 14q24.3. This is also the location of the major early onset familial Alzheimer's disease gene (FAD3). L-UBC encodes a protein that demonstrates homology to the yeast ubiquitin conjugating enzyme, UBC-4, and human UbcH5. Their functions are to ubiquitinate specific proteins targeted for degradation. The protein also exhibits very strong homology to a rabbit protein, E2-F1, which mediates p53 degradation driven by papilloma virus E6 protein in vitro. The accumulation of specific proteins that have undergone aberrant processing in neurofibrillary tangles and amyloid plaques is the classic pathological feature in brains of Alzheimer's disease patients. Abnormal ubiquitination has previously been suggested to play a role in the etiology of Alzheimer's disease. This gene therefore represents a plausible candidate gene for FAD3.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

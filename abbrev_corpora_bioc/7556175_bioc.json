@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7556175",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7556175/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "7556175",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Molecular cloning and functional expression of the gene encoding the human proteinase-activated receptor 2. We previously reported the molecular cloning of a mouse guanosine-nucleotide-binding-protein-coupled receptor similar to the thrombin receptor. Since the physiological agonist was unknown, the receptor was named proteinase-activated receptor 2. We describe here the cloning and functional expression of the gene encoding the corresponding human receptor. The gene is divided into two exons separated by about 14 kb intronic DNA. The deduced protein sequence is 397 amino acids long and 83% identical to the mouse receptor sequence. Within the extracellular amino terminus, the residues predicted to form the tethered agonist ligand differ between the two receptors; of the first six residues only four are conserved. At positions five and six, a lysine residue and a valine residue, respectively, have replaced arginine and leucine residues found in the mouse sequence. When the human receptor is expressed in Chinese hamster ovary cells, it can be activated by low nanomolar concentrations of the serine proteinase trypsin and by peptides made from the receptor sequence. Northern-blot analysis of receptor expression showed that the receptor transcript is widely expressed in human tissues with especially high levels in pancreas, liver, kidney, small intestine and colon. Moderate expression was detected in many organs but none in brain or skeletal muscle. By fluorescence in situ hybridization, the human proteinase-activated receptor 2 gene was mapped to chromosomal region 5q13, where, previously, the related thrombin receptor gene has been located.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

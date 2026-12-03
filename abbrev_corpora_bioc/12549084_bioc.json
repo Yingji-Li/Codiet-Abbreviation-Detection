@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12549084",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12549084/",
+    "dataset": "ALICE",
+    "journal": "Wei sheng wu xue bao = Acta microbiologica Sinica",
+    "year": "2001"
+  },
+  "documents": [
+    {
+      "id": "12549084",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Transcriptional activator PlcR regulate the expression of multiple genes in Bacillus cereus].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 95,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Food-poisoning and some diseases of human can be caused by potential pathogenic factors including phospholipases of c-type, hemolysins, enterotoxins, emetic toxin and others from Bacillus cereus which is an opportunistic pathegon. Generally, the expression of pathogenic genes is completed by a co-regulation in many bacteria. The isolation of a mutant, displaying significant reducing expression of lecithinase and general proteolytic activities, from a transposon-induced bank of B. cereus type strain ATCC14579T were described. Sequencing data revealed that a gene with high homology to transcriptional activator (plcR) of B. thuringiensis was inactivated by insertion in this mutant. The results suggest that plcR regulates the expression of multiple genes in B. cereus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

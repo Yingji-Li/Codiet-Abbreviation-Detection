@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1698571",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1698571/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1698571",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The mechanism of positive inotropy induced by adenosine triphosphate in rat heart.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 83,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "When applied extracellularly in the micromolar range, ATP and related compounds induced a positive inotropy in the rat papillary muscle. This was also true in the rat auricle after pertussis toxin treatment. Then, in both tissues, ATP further increased the contraction after a maximal beta-adrenergic stimulation. The increase in contractile force could be related to the increase in the calcium current. The L-type calcium current was measured by whole-cell patch-clamp recording in single cells isolated from the rat ventricle after the sodium and potassium currents were inhibited by tetrodotoxin and cesium, respectively. When added alone, 10 microM ATP increased the calcium current by 60%. Adenosine 5'-O-(3-thiotriphosphate) was also able to increase calcium current. Adenosine was much less effective, and GTP, UTP, CTP, and ITP were without effect. A similar increase in calcium current was observed when ATP was added in addition to a maximal stimulation by a beta-adrenergic agonist or after internal perfusion with cyclic AMP. However, this increase was preceded by a transient decrease whose origin could not be attributed to a P1-purinergic agonistic effect of ATP. The transient decrease was not elicited by adenosine or in a magnesium-free HEPES solution and was not suppressed after pertussis toxin treatment. This effect appeared related to the variations in the holding current also observed upon ATP application. Together with vasodilation, ATP and adenine compounds induced positive inotropy. The latter effect could be attributed in part to the increase in calcium current and was independent of cyclic AMP. Both effects are complementary with the beta-adrenergic stimulation and can help healthy cells to compensate the failing zone from which ATP could be released.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

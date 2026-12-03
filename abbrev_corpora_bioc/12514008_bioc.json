@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12514008",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12514008/",
+    "dataset": "ALICE",
+    "journal": "Applied and environmental microbiology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12514008",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Fluorigenic substrates for the protease activities of botulinum neurotoxins, serotypes A, B, and F.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 100,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The seven botulinum neurotoxins (BoNTs) are zinc metalloproteases that cleave neuronal proteins involved in neurotransmitter release and are among the most toxic natural products known. High-throughput BoNT assays are needed for use in antibotulinum drug discovery and to characterize BoNT protease activities. Compared to other proteases, BoNTs exhibit unusually stringent substrate requirements with respect to amino acid sequences and polypeptide lengths. Nonetheless, we have devised a strategy for development of fluorigenic BoNT protease assays, based on earlier structure-function studies, that has proven successful for three of the seven serotypes: A, B, and F. In synthetic peptide substrates, the P(1) and P(3)' residues were substituted with 2,4-dinitrophenyl-lysine and S-(N-[4-methyl-7-dimethylamino-coumarin-3-yl]-carboxamidomethyl)-cysteine, respectively. By monitoring the BoNT-catalyzed increase in fluorescence over time, initial hydrolysis rates could be obtained in 1 to 2 min when BoNT concentrations were 60 ng/ml (about 1 nM) or higher. Each BoNT cleaved its fluorigenic substrate at the same location as in the neuronal target protein, and kinetic constants indicated that the substrates were selective and efficient. The fluorigenic assay for BoNT B was used to characterize a new competitive inhibitor of BoNT B protease activity with a K(i) value of 4 micro M. In addition to real-time activity measurements, toxin concentration determinations, and kinetic studies, the BoNT substrates described herein may be directly incorporated into automated high-throughput assay systems to screen large numbers of compounds for potential antibotulinum drugs.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

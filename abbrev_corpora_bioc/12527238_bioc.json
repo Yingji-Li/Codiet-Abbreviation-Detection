@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12527238",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12527238/",
+    "dataset": "ALICE",
+    "journal": "Journal of environmental radioactivity",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12527238",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Natural radionuclides in bottled water in Austria.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 51,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Concentration levels of 226Ra, 222Rn and 210Pb were analyzed in domestic bottled waters commercially available in Austria. Concentrations up to 0.23 Bq/l, with a geometric mean of 0.041 Bq/l were found for 226Ra. Concentrations for 222Rn ranged from <0.12-18 Bq/l, the geometric mean being 0.54 Bq/l. Lead-210 was analyzed in selected samples, the concentrations ranging from <2 to 34 mBq/l, with a geometric mean of 4.7 mBq/l. Ingestion doses resulting from consumption of these waters were calculated for the geometric mean and the maximum concentrations of the three radionuclides. The effective dose equivalents for different age groups of the population due to the intake of 226Ra range from 0.001 to 0.22 mSv/y and of 210Pb from 0.0003 to 0.05 mSv/y. Ingestion doses from 222Rn are low compared to those from 226Ra and 210Pb, ranging from 0.0001 to 0.011 mSv/y for adults and children, respectively. The doses are compared to the total ingestion dose from dietary intake of natural radionuclides on an annual basis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

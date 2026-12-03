@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12549101",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12549101/",
+    "dataset": "ALICE",
+    "journal": "Shi yan sheng wu xue bao",
+    "year": "2001"
+  },
+  "documents": [
+    {
+      "id": "12549101",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Mitochondrial permeability transition pore regulates the apoptosis in MGC-803 induced by the extract of glycyrrhiza uralensis Fisch].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 135,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In our previous studies, we have discovered that the extract of glycyrrhiza uralensis Fisch (EGUF) can induce obvious apoptosis in gastric cancer cell Line MGC-803. Here, further investigation was carried on about the time-lapse changes of mitochondria transmembrane potential, intracellular free calcium ions, DNA electrophoresis, plasma membrane permeability and chromatin condensation during the apoptotic process of MGC-803 induced by EGUF and the influences of MPT-specific inhibitor Cyclosporin A(CsA) on these changes. Enhancement of plasma membrane permeability with PI staining, increase of intracellular free calcium ion and decrease of mitochondria transmembrane potential are early events in apoptotic cascades, prior to the appearances of apoptotic peak, chromatin condensation and DNA ladder. CsA significantly inhibited enhancement of plasma membrane permeability, change of intracellular free calcium ions and decrease of mitochondria transmembrane potential, also greatly delayed the progress of apoptosis. Thus, our results suggest that calcium and CsA-sensitive MPT is involved in the apoptosis of MGC-803 induced by EGUF.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

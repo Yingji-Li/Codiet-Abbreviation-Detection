@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12589279",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12589279/",
+    "dataset": "ALICE",
+    "journal": "The Journal of prosthetic dentistry",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12589279",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The use of distraction osteogenesis to treat hemifacial microsomia: a clinical report.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 87,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Distraction osteogenesis is a method of forming bone through osteotomy and sequential stretching of the healing callus. This process is accomplished with the aid of a distraction device, which is secured with screws placed directly into bone for a predetermined length of time. This clinical report describes the use of distraction osteogenesis to treat mandibular asymmetry in a patient with Goldenhar's syndrome, a form of hemifacial microsomia. After treatment, the patient had a more rounded facial contour and corrected occlusal plane.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

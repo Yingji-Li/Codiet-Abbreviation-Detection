@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10052454",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10052454/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10052454",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "CLIP-170 highlights growing microtubule ends in vivo. A chimera with the green fluorescent protein (GFP) has been constructed to visualize the dynamic properties of the endosome-microtubule linker protein CLIP170 (GFP-CLIP170). GFP-CLIP170 binds in stretches along a subset of microtubule ends. These fluorescent stretches appear to move with the growing tips of microtubules at 0.15-0.4 microm/s, comparable to microtubule elongation in vivo. Analysis of speckles along dynamic GFP-CLIP170 stretches suggests that CLIP170 treadmills on growing microtubule ends, rather than being continuously transported toward these ends. Drugs affecting microtubule dynamics rapidly inhibit movement of GFP-CLIP170 dashes. We propose that GFP-CLIP170 highlights growing microtubule ends by specifically recognizing the structure of a segment of newly polymerized tubulin.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

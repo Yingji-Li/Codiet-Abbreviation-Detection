@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "16116436",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/16116436/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "16116436",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Translation elongation factor 1A is essential for regulation of the actin cytoskeleton and cell morphology.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 108,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The binding of eukaryotic translation elongation factor 1A (eEF1A) to actin is a noncanonical function that may link two distinct cellular processes, cytoskeleton organization and gene expression. Using the yeast Saccharomyces cerevisiae, we have established an in vivo assay that directly identifies specific regions and residues of eEF1A responsible for actin interactions and bundling. Using a unique genetic screen, we isolated a series of eEF1A mutants with reduced actin bundling activity. These mutations alter actin cytoskeleton organization but not translation, indicating that these are separate functions of eEF1A. This demonstrates for the first time a direct consequence of eEF1A on cytoskeletal organization in vivo and the physiological significance of this interaction.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

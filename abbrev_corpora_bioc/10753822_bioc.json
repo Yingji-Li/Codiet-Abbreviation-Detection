@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10753822",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10753822/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10753822",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Neutrophil polarity and locomotion are associated with surface redistribution of leukosialin (CD43), an antiadhesive membrane molecule. This study analyzed the behavior of an antiadhesive membrane molecule, CD43, in neutrophil polarization and locomotion. CD43 cross-linking by antibodies induced neutrophil locomotion, with CD43 molecules clustered at the uropod of polarized neutrophils. In contrast, CD11b/CD18 cross-linking by antibodies did not affect either cell polarization or locomotion. Stimulation of suspended or adherent neutrophils with chemotactic peptide results in cell polarization and locomotion and a concomitant redistribution of CD43 to the uropod. This process is entirely reversible. The study also investigated which actin-binding protein could be involved in CD43 lateral redistribution. alpha-Actinin and moesin are preferentially adsorbed on Sepharose beads bearing a recombinant CD43 intracellular domain. Analysis by immunofluorescence confocal microscopy shows a codistribution of moesin during CD43 lateral redistribution. By contrast, alpha-actinin is located at the leading edge, an area devoid of CD43. These results shed new light on the role of CD43 membrane redistribution, which appears to be directly related to neutrophil polarity and locomotion. (Blood. 2000;95:2462-2470)",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

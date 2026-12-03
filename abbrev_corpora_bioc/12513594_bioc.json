@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12513594",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12513594/",
+    "dataset": "ALICE",
+    "journal": "Physical review. E, Statistical, nonlinear, and soft matter physics",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12513594",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Anticonvection with an inclined temperature gradient.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 54,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Anticonvection, caused by external heating from above in the presence of heat sources (or sinks) homogeneously distributed on the interface, is investigated in the presence of an imposed horizontal temperature gradient. Numerical finite-difference simulations of the finite-amplitude convective regimes have been performed for the two-layer system of fluids. The interface is assumed to be flat. We discuss different scenarios of transition between multicell regimes characteristic of a vertical temperature gradient, and unicell structures induced by horizontal gradients. The coexistence of these two regimes in sufficiently long cavities has been obtained. Regular oscillations are also predicted in other situations.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

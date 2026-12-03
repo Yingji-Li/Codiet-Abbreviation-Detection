@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12564340",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12564340/",
+    "dataset": "ALICE",
+    "journal": "Health physics",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12564340",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Cost-benefit of final radiological survey versus radioactive waste disposal.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 77,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A significant portion of the cost for D&D is related to low-level waste disposal, decontamination, and final radiological survey. For that reason, a careful cost-benefit analysis must be performed weighing the cost of decontaminating and radiologically surveying the building media for release against the cost of disposing of the material as radioactive waste. This cost-benefit analysis visibly came into play at the Rocky Flats Environmental Technology Site during the recent D&D of two facilities.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

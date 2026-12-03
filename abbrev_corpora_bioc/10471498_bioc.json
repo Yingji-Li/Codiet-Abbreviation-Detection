@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10471498",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10471498/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10471498",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Non-type I cystinuria caused by mutations in SLC7A9, encoding a subunit (bo,+AT) of rBAT. International Cystinuria Consortium. Cystinuria (MIM 220100) is a common recessive disorder of renal reabsorption of cystine and dibasic amino acids. Mutations in SLC3A1, encoding rBAT, cause cystinuria type I (ref. 1), but not other types of cystinuria (ref. 2). A gene whose mutation causes non-type I cystinuria has been mapped by linkage analysis to 19q12-13.1 (Refs 3,4). We have identified a new transcript, encoding a protein (bo, +AT, for bo,+ amino acid transporter) belonging to a family of light subunits of amino acid transporters, expressed in kidney, liver, small intestine and placenta, and localized its gene (SLC7A9) to the non-type I cystinuria 19q locus. Co-transfection of bo,+AT and rBAT brings the latter to the plasma membrane, and results in the uptake of L-arginine in COS cells. We have found SLC7A9 mutations in Libyan-Jews, North American, Italian and Spanish non-type I cystinuria patients. The Libyan Jewish patients are homozygous for a founder missense mutation (V170M) that abolishes b o,+AT amino-acid uptake activity when co-transfected with rBAT in COS cells. We identified four missense mutations (G105R, A182T, G195R and G295R) and two frameshift (520insT and 596delTG) mutations in other patients. Our data establish that mutations in SLC7A9 cause non-type I cystinuria, and suggest that bo,+AT is the light subunit of rBAT.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

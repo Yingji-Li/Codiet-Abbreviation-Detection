@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9864442",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9864442/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9864442",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Effect of hydrophobization of basic pancreatic proteinase inhibitor on the inhibition of bovine trypsin and human leukocyte elastase.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 134,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The effect of modification of basic pancreatic trypsin inhibitor (BPTI) by derivatives of fatty acids (oleic, stearic) on the inhibition of bovine trypsin and human leukocyte elastase (HLE) was studied. Kinetic constants of interaction with trypsin and inhibition constants of both enzymes were determined. Hydrophobization of BPTI had virtually no effect on its high affinity for trypsin. The coupling of cis-unsaturated oleoyl radicals to the inhibitor molecule significantly increased the efficiency of HLE inhibition, whereas the coupling of saturated stearoyl radicals completely canceled the anti-elastase activity and in some cases promoted the substrate hydrolysis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

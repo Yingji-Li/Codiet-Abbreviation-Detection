@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12501806",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12501806/",
+    "dataset": "ALICE",
+    "journal": "Methods of information in medicine",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12501806",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Patient acceptance of educational voice messages: a review of controlled clinical studies.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 91,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVES: The objective of this study was to evaluate controlled evidence on the impact of automated computer-based telephone messaging technology upon health outcomes, cost savings and acceptance by patients, caregivers and care providers. METHODS: Systematic searches of electronic databases were conducted to find controlled clinical studies of automated phone messaging used in patient care. Studies were selected based on the three criteria: 1) randomized controlled trials or controlled trials; 2) patients receiving health care related education, information, advice or reminder for a specific action to be taken in their home setting; and 3) use of automated computer-based phone technology to deliver the messages. Information abstracted from studies included information about the institution, persons targeted, intervention and its effect on health outcomes, costs and acceptance by patients and caregivers. RESULTS: A total of nineteen studies were identified for review. Sixteen studies were randomized controlled trials and three were controlled studies with no randomization. Studies were placed in two categories, preventive care education and chronic care studies. Preventive care education studies covered childhood immunizations, medication compliance, influenza vaccinations, tuberculosis and health prevention activities and chronic care studies were related to cholesterol, diabetes, hypertension and congestive heart failure. More than 80% of studies showed significant impact upon measurable health outcomes. CONCLUSIONS: Controlled evidence substantiates the efficacy of automated telephone communication in improving the quality of care. Educational voice messages are acceptable in patients and represent an important opportunity to enhance telemedicine and telehealth applications.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

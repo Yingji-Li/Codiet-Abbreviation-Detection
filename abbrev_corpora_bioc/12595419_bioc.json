@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12595419",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12595419/",
+    "dataset": "ALICE",
+    "journal": "Infection and immunity",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12595419",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Identification of genetic loci required for capsular expression in Vibrio vulnificus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 86,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Transposon mutagenesis of an encapsulated, virulent strain of Vibrio vulnificus 1003(O) led to the identification of four genetic regions that are essential to capsular polysaccharide (CPS) expression and virulence. Of the four regions, three are believed to be part of a capsule gene locus comprised of biosynthesis, polymerization, and transport genes clustered on a single chromosomal fragment. Genes indicating a Wzy-dependent system of polymerization and transmembrane export are present, suggesting that the CPS of V. vulnificus is lipid linked. The fourth region, while it contains a gene essential for CPS expression, is characteristic of an integron-gene cassette region, similar to the super integron of V. cholerae. It is not believed to be part of a CPS gene locus and is located in a region of the chromosome separate from the putative CPS loci. It is comprised of open reading frames (ORFs) carrying genes of unknown function surrounded by direct repeats. This region also contains IS492, an insertion sequence located numerous times throughout a region of the genome, demonstrating a restriction fragment length polymorphism among an encapsulated and nonencapsulated morphotype of V. vulnificus. Collectively, 22 ORFs were recognized: 13 capsule synthesis genes, 4 insertion sequences, 1 truncated biosynthesis gene, and 4 genes of unknown function. This study has led to the identification of previously unrecognized genetic loci that may help to increase the understanding of capsular genetics and antigenic diversity among V. vulnificus strains.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

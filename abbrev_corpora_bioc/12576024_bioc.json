@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12576024",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12576024/",
+    "dataset": "ALICE",
+    "journal": "Journal of structural biology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12576024",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Crystallization and preliminary X-ray diffraction analysis of monoprenylated Rab7 GTPase in complex with Rab escort protein 1.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 127,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Posttranslational geranylgeranylation of Rab GTPases is catalyzed by Rab geranylgeranyltransferase (RabGGTase), which consists of a catalytic alpha/beta heterodimer and an accessory Rab escort protein (REP). REP functions as a molecular chaperone that presents Rab proteins to the RabGGTase and after prenylation delivers them to their target membrane. Mutations in the REP-1 gene in humans lead to an X-chromosome-linked defect known as choroideremia, a progressive disease that inevitably culminates in complete blindness. Here we report in vitro assembly, purification, and crystallization of the monoprenylated Rab7GDP:REP-1 complex. X-Ray diffraction data for the REP-1:Rab7 complex were collected to 2.2-A resolution at the ESRF. The crystals belong to the orthorhombic space group P2(1)2(1)2 with unit-cell parameters a=64.3A, b=105.3A, c=132.6A. Preliminary structural analysis revealed the presence of one complex in the asymmetric unit. To understand the conformational changes in Rab protein on complex formation we also crystallized the GDP-bound form of Rab7 that diffracted to at least 1.8A on the in-house X-ray source.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10625658",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10625658/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10625658",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Both PCE-1/RX and OTX/CRX interactions are necessary for photoreceptor-specific gene expression. RX, a homeodomain-containing protein essential for proper eye development (Mathers, P. H. Grinberg, A., Mahon, K. A., and Jamrich, M. (1997) Nature 387, 603-607), binds to the photoreceptor conserved element-1 (PCE-1/Ret 1) in the photoreceptor cell-specific arrestin promoter and stimulates gene expression. RX is found in many retinal cell types including photoreceptor cells. Another homeodomain-containing protein, CRX, which binds to the OTX element to stimulate promoter activity, is found exclusively in photoreceptor cells (Chen, S., Wang, Q. L., Nie, Z., Sun, H., Lennon, G., Copeland, N. G., Gillbert, D. J. Jenkins, N. A., and Zack, D. J. (1997) Neuron 19, 1017-1030; Furukawa, T., Morrow, E. M., and Cepko, C. L. (1997) Cell 91, 531-541). Binding assay and cell culture studies indicate that both PCE-1 and OTX elements and at least two different regulatory factors RX and CRX are necessary for high level, photoreceptor cell-restricted gene expression. Thus, photoreceptor specificity can be achieved by multiple promoter elements interacting with a combination of both photoreceptor-specific regulatory factors and factors present in closely related cell lineages.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

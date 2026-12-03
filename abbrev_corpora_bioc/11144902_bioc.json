@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11144902",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11144902/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11144902",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Diagnosis of prostatic intraepithelial neoplasia: Prostate Working Group/consensus report.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 91,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "High-grade prostatic intraepithelial neoplasia (PIN) is the most likely precursor of prostatic carcinoma. PIN has a high predictive value as a marker for carcinoma, and its identification in biopsy specimens warrants repeat biopsy for concurrent or subsequent carcinoma. The only methods of detection are biopsy and transurethral resection; PIN does not significantly elevate serum PSA concentration or its derivatives, nor does it induce a palpable mass, and cannot be detected by ultrasound. Androgen deprivation therapy decreases the prevalence and extent of PIN, suggesting that this form of treatment may play a role in chemoprevention. Radiation therapy is also associated with a decreased incidence of PIN.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

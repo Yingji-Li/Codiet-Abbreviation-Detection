@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12538147",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12538147/",
+    "dataset": "ALICE",
+    "journal": "The heart surgery forum",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12538147",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Mitral valve aneurysm associated with aortic valve endocarditis and regurgitation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 83,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Mitral valve aneurysms are rare complications occurring most commonly in association with aortic valve infective endocarditis. [Decroly 1989, Chua 1990, Northridge 1991, Karalis 1992, Roguin 1996, Mollod 1997, Vilacosta 1997, Cai 1999, Vilacosta 1999, Teskey 1999, Chan 2000, Goh 2000, Marcos- Alberca 2000] While the mechanism of the development of this lesion is unclear, complications such as perforation can occur and lead to significant mitral regurgitation. [Decroly 1989, Karalis 1992, Teskey 1999, Vilacosta 1999]; The case of a 69-year-old male with Streptococcus Sanguis aortic valve endocarditis and associated anterior mitral leaflet aneurysm is presented. Following surgery, tissue pathology of the excised lesion revealed myxomatous degeneration and no active endocarditis or inflammatory cells. This may add support to the hypothesis that physical stress due to severe aortic insufficiency and structural weakening, without infection of the anterior mitral leaflet, can lead to the development of this lesion.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "6406368",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/6406368/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "6406368",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Murine encephalitozoonosis model for studying the host-parasite relationship of a chronic infection.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 101,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Encephalitozoon cuniculi caused chronic nonlethal infections in euthymic BALB/cAnN mice, whereas athymic BALB/cAnN-nu mice died from infection. Specific, anamnestic, transferable, and acquired responses against E. cuniculi were expressed by infected euthymic mice. Resistance to lethal disease appears to be T-cell dependent. Immune serum failed to protect infected athymic mice, whereas the transfer of T-enriched spleen cells from E. cuniculi-sensitized euthymic donors prevented lethal E. cuniculi infections in athymic mice. These findings indicate that murine encephalitozoonosis may be an excellent system for studies of a chronic infection in an immunologically well-characterized host.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

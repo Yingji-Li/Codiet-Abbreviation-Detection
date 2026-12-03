@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9662399",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9662399/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "9662399",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "An L-type calcium-channel gene mutated in incomplete X-linked congenital stationary night blindness. The locus for the incomplete form of X-linked congenital stationary night blindness (CSNB2) maps to a 1.1-Mb region in Xp11.23 between markers DXS722 and DXS255. We identified a retina-specific calcium channel alpha1-subunit gene (CACNA1F) in this region, consisting of 48 exons encoding 1966 amino acids and showing high homology to L-type calcium channel alpha1-subunits. Mutation analysis in 13 families with CSNB2 revealed nine different mutations in 10 families, including three nonsense and one frameshift mutation. These data indicate that aberrations in a voltage-gated calcium channel, presumably causing a decrease in neurotransmitter release from photoreceptor presynaptic terminals, are a frequent cause of CSNB2.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

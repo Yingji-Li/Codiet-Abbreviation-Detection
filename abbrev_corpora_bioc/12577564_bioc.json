@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12577564",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12577564/",
+    "dataset": "ALICE",
+    "journal": "Vestnik khirurgii imeni I. I. Grekova",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12577564",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Immunopathogenesis of severe wounds and traumas: possibilities of immune correction].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 87,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The authors describe the present-day views on the nature of immune dysfunctions in severe traumas. Based on personal clinical experiences and literature data the authors discuss the role of immune dysfunctions in pathogenesis of the traumatic disease. Special attention is given to the role of the immune system in the development of the life-threatening condition: polyorganic insufficiency whose formation mainly results from disorganization and functional failure of the system of immune reactivity. Clinical investigations have shown high effectiveness of early administration for severe wounds and traumas of a new means of immunocorrection--yeast recombinant interleukin-2 of man (preparation Roncoleukin). The administration of this immunocorrector in complex schemes of intensive therapy of the victims was shown to prevent the development of severe pyo-septic pathology and perfectly change the course of the traumatic disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

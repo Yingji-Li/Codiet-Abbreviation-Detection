@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15113624",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15113624/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15113624",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Phospholipid-based microemulsion formulation of all-trans-retinoic acid for parenteral administration.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 103,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "All-trans-retinoic acid (ATRA) shows anti-cancer activities, especially in patients with acute promyelocytic leukemia. Due to the highly variable bioavailability of ATRA and induction of its own metabolism after oral treatment, development of alternative parenteral dosage form is required. The principal aim of this study was to develop a parenteral formulation of ATRA by overcoming its solubility limitation by utilizing phospholipid-based microemulsion system as a carrier. Microemulsion was prepared with pharmaceutically acceptable ingredients such as soybean oil and phospholipids. The mean particle diameter and polydispersity of ATRA microemulsion could be decreased to be applicable for parenteral administration by modulation of composition of microemulsion. The loading concentration of ATRA in microemulsion increased by increasing the oil contents and also by inclusion of distearoylphosphatidyl-ethanolamine-N-poly(ethyleneglycol) 2000 (DSPE-PEG). Furthermore, loading of ATRA in microemulsion improved the chemical stability of ATRA. The pharmacokinetic profile of ATRA after intravenous injection of microemulsion formulation to rats was similar to that of sodium ATRA. The growth inhibitory effects of ATRA on human cancer HL-60 and MCF-7 cell lines were also similar between free ATRA and microemulsion formulation of ATRA, suggesting that its anti-cancer activity was not impaired by loading in microemulsion. Our study herein demonstrates that phospholipid-based microemulsion may provide an alternative parenteral formulation of ATRA.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

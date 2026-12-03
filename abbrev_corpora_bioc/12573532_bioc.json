@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12573532",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12573532/",
+    "dataset": "ALICE",
+    "journal": "Brain research. Molecular brain research",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12573532",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The Cu,Zn superoxide dismutase in neuroblastoma SK-N-BE cells is exported by a microvesicles dependent pathway.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 112,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The antioxidant enzyme Cu,Zn superoxide dismutase has so far been considered costitutively expressed and exclusively localized into cytosol. In this paper we investigated Cu,Zn superoxide dismutase export in neuroblastoma SK-N-BE cells by flow cytometry analysis, confocal immunofluorescence analysis and enzyme-linked immunosorbed assay. Immunofluorescence analysis shows that the enzyme is exported by microvesicular granules; moreover the treatment of cells with brefeldin A and with 2-deoxy-D-glucose and sodium azide strongly decreases the amount of CuZn superoxide dismutase detected in the medium. Therefore the involvement of ATP-dependent mechanisms, likely including BFA-sensitive intracytoplasmic vesicles in Cu,Zn SOD export from SK-N-BE cells, has to be hypothesized. Microvesicular-mediated Cu,Zn SOD export in neurons could represent a relevant phenomenon able to influence cell excitability that is affected by reactive oxygen species.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

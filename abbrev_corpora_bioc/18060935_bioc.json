@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "18060935",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/18060935/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "18060935",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Pregnancy-associated spontaneous coronary artery dissection.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 61,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Spontaneous coronary artery dissection is a rare cause of acute myocardial infarction that occurs particularly in women during the pregnancy and in the postpartum period. We describe a dramatic case of pregnancy-related spontaneous left main coronary artery dissection that resulted in acute myocardial infarction with severe left ventricular dysfunction and was complicated by acute heart failure and cardiogenic shock. Urgent revascularization and restoration of myocardial perfusion that were performed in this case resulted in marked left ventricular function recovery and clinical improvement.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

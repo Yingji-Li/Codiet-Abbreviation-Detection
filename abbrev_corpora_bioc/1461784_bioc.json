@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1461784",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1461784/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1461784",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Evaluation of blood sugar self-monitoring of diabetic children and its educational applications]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 98,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In diabetics children's education is important to \"make\" information, but it's important also to verify whether informations are given correctly. By use of computerized system it's possible to control the quality of self-management (number of glycemias, change in doses of insulin, values of HbA1c) and to determine the \"know\" and the \"know how\".",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

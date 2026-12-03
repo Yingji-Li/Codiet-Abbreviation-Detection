@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12533930",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12533930/",
+    "dataset": "ALICE",
+    "journal": "Huan jing ke xue= Huanjing kexue",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12533930",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Treatment of drilling wastewater from oil field by using yeast].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 66,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Two strains of yeast, namely Wickerhamiella domercqii and Candida boidinii, were acquired through screening from soil samples contaminated by drilling wastewater. A TOC removal of 40.5% was acquired when the mixture of the two yeast strains was used for drilling wastewater treatment, a little higher than that with activated sludge acclimated with wastewater (35.2%). Some organic compounds in the fraction of molecular weight above 60,000 were found to be biodegradable.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

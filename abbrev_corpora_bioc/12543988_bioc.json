@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12543988",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12543988/",
+    "dataset": "ALICE",
+    "journal": "The Journal of burn care & rehabilitation",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12543988",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Pediatric pain control practices of North American Burn Centers.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 65,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This study investigated pediatric pain control practices in North American Burn Centers using a mail-in survey. Questions were asked regarding pain control practices, pain assessment methods, and perceived treatment efficacy for inpatients and outpatients in four age groups. Eighty-two centers responded with 111 surveys. Intravenous morphine was the most frequently used analgesic for wound care pain. The most common background pain medications were intravenous morphine, acetaminophen with codeine, and acetaminophen alone. The use of long-acting medications increased with increasing age. Additional areas reported in the text include nonpharmacologic and pharmacologic adjuvants, treatment of itching, pain assessment, outpatient pain management, and efficacy of pain control and assessment practices. There have been great advances in pediatric burn pain control and assessment in recent years, but room for improvement remains. This study provides a basis for evaluation and comparison among burn centers. It further highlights areas that may warrant additional study and intervention.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

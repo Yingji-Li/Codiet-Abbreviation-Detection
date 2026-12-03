@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10102269",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10102269/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10102269",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Vertebrate slit, a secreted ligand for the transmembrane protein roundabout, is a repellent for olfactory bulb axons. The olfactory bulb plays a central role in olfactory information processing through its connections with both peripheral and cortical structures. Axons projecting from the olfactory bulb to the telencephalon are guided by a repulsive activity in the septum. The molecular nature of the repellent is not known. We report here the isolation of vertebrate homologs of the Drosophila slit gene and show that Slit protein binds to the transmembrane protein Roundabout (Robo). Slit is expressed in the septum whereas Robo is expressed in the olfactory bulb. Functionally, Slit acts as a chemorepellent for olfactory bulb axons. These results establish a ligand-receptor relationship between two molecules important for neural development, suggest a role for Slit in olfactory bulb axon guidance, and reveal the existence of a new family of axon guidance molecules.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

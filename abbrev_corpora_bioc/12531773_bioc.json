@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12531773",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12531773/",
+    "dataset": "ALICE",
+    "journal": "The American journal of sports medicine",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12531773",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A review of the special tests associated with shoulder examination. Part I: the rotator cuff tests.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 100,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Careful examination of the shoulder is an essential component in forming a diagnosis of problems in this area. A number of tests have been described that are claimed to improve diagnostic accuracy by specifically examining one component of the shoulder complex. Many of these tests are eponymous, and there is confusion about not only how to perform them but also what conclusion to draw from the results. This article attempts to clarify the tests used to examine the rotator cuff by presenting them as described by the original authors with the additional aim of providing a source for those wishing to refresh their knowledge without the need to refer to the original source material.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

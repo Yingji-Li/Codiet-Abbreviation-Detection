@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10962033",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10962033/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10962033",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "CIKS, a connection to Ikappa B kinase and stress-activated protein kinase. Pathogens, inflammatory signals, and stress cause acute transcriptional responses in cells. The induced expression of genes in response to these signals invariably involves transcription factors of the NF-kappaB and AP-1/ATF families. Activation of NF-kappaB factors is thought to be mediated primarily via IkappaB kinases (IKK), whereas that of AP-1/ATF can be mediated by stress-activated protein kinases (SAPKs; also named Jun kinases or JNKs). IKKalpha and IKKbeta are two catalytic subunits of a core IKK complex that also contains the regulatory subunit NEMO (NF-kappaB essential modulator)/IKKgamma. The latter protein is essential for activation of the IKKs, but its mechanism of action is not known. Here we describe the molecular cloning of CIKS (connection to IKK and SAPK/JNK), a previously unknown protein that directly interacts with NEMO/IKKgamma in cells. When ectopically expressed, CIKS stimulates IKK and SAPK/JNK kinases and it transactivates an NF-kappaB-dependent reporter. Activation of NF-kappaB is prevented in the presence of kinase-deficient, interfering mutants of the IKKs. CIKS may help to connect upstream signaling events to IKK and SAPK/JNK modules. CIKS could coordinate the activation of two stress-induced signaling pathways, functions reminiscent of those noted for tumor necrosis factor receptor-associated factor adaptor proteins.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

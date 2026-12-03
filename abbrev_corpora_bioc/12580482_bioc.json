@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12580482",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12580482/",
+    "dataset": "ALICE",
+    "journal": "Journal of chromatography. A",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12580482",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Fast supercritical fluid extraction and high-resolution gas chromatography with electron-capture and flame photometric detection for multiresidue screening of organochlorine and organophosphorus pesticides in Brazil's medicinal plants.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 236,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A description is given of a rapid and environmentally friendly method to determine organochlorine and organophosphorus pesticide multiresidues--malathion, methidathion, fenitrothion, fenthion, parathion-ethyl, parathion-methyl, lindane, hexachlorobenzene, chlorothalonil, tetradifon, alpha-endosulfan, beta-endosulfan and dieldrin-in Passiflora alata Dryander and pasiflora edulis Sims. f. flavicarpa Deg. leaves by supercritical fluid extraction and high-resolution gas chromatography with electron-capture and flame photometric detection (HRGC-ECD/FPD). The mild extraction conditions [pure CO2; 100 bar (1 bar = 10(5) Pa) and 40 degrees C (p = 0.62 g/ml); 5 min static+10 min dynamic extraction time; ODS trap and elution with 1 ml n-hexane at 2 ml/min] allow for direct analysis by HRGC-ECD/FPD with no prior cleaning procedure. The method provides. in accordance with the validation criteria of the European Pharmacopoeia, analytical results that are similar or even better than the official procedures, and is simpler, faster and cheaper. Mean recoveries of 69.8-107.1% were obtained, with 1.4-14.7% reproducibility (RSD). The method was applied to analyse commercial samples of Passiflora L. from Brazil. Twenty-three percent of the samples showed the presence of the organochlorine or organophosphorus pesticide residue investigated.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9178757",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9178757/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9178757",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Localization of ligand-binding domains of human corticotropin-releasing factor receptor: a chimeric receptor approach.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 119,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Two CRF receptors, CRFR1 and CRFR2, have recently been cloned and characterized. CRFR1 shares 70% sequence identity with CRFR2, yet has much higher affinity for rat/human CRF (r/hCRF) than CRFR2. As a first step toward understanding the interactions between rat/human CRF and its receptor, the regions that are involved in receptor-ligand binding and/or receptor activation were determined by using chimeric receptor constructs of the two human CRFR subtypes, CRFR1 and CRFR2, followed by generating point mutations of the receptor. The EC50 values in stimulation of intracellular cAMP of the chimeric and mutant receptors for the peptide ligand were determined using a cAMP-dependent reporter system. Three regions of the receptor were found to be important for optimal binding of r/hCRF and/or receptor activation. The first region was mapped to the junction of the third extracellular domain and the fifth transmembrane domain; substitution of three amino acids of CRFR1 in this region (Val266, Tyr267, and Thr268) by the corresponding CRFR2 amino acids (Asp266, Leu267, and Val268) increased the EC50 value by approximately 10-fold. The other two regions were localized to the second extracellular domain of the CRFR1 involving amino acids 175-178 and His189 residue. Substitutions in these two regions each increased the EC50 value for r/hCRF by approximately 7- to 8-fold only in the presence of the amino acid 266-268 mutation involving the first region, suggesting that their roles in peptide ligand binding might be secondary.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

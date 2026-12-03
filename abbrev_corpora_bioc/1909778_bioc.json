@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1909778",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1909778/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1909778",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Demonstration of an unstable variant of pyruvate dehydrogenase protein (E1) in cultured fibroblasts from a patient with congenital lactic acidemia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 148,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The deficiency of pyruvate dehydrogenase enzyme complex causes congenital lactic acidemia and devastating neurologic abnormalities in newborns and children. In the majority of cases, the basic defect appears to be in the pyruvate dehydrogenase (E1) component, which consists of two subunits, alpha and beta. Whereas some patients are deficient of a single subunit, in other patients both subunits of E1 are missing. To find out why two proteins were deficient, we investigated the cultured fibroblasts of a female patient who had missing E1-alpha and E1-beta protein bands on Western blot. Radiolabeling-immunoprecipitation studies with 35S-methionine revealed that patient fibroblasts synthesized normal sized precursor E1-alpha and E1-beta proteins, which were presumably transported into mitochondria and processed into normal sized mature proteins. However, pulse-chase analysis showed that alpha- and beta-proteins were degraded rapidly compared to normal. Our findings proved that alpha- and beta-subunits were synthesized and processed normally but failed to form a stable structure for incorporation into the pyruvate dehydrogenase complex.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

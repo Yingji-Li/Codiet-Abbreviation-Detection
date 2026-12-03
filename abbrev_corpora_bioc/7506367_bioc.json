@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7506367",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7506367/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7506367",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Radiation-induced micronucleus formation in mouse bone marrow after low dose exposures.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 88,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The incidence of micronucleus formation was studied at 12, 24 and 36 h post-irradiation in the polychromatic (PCE) and normochromatic (NCE) erythrocytes of the bone marrow of mice whole-body exposed to 0, 3, 9, 18, 36, 54 and 72 cGy of 60Co gamma-radiation. It was observed that the frequency of micronucleated polychromatic erythrocytes (MPCE) increased with the increase in exposure dose at all the post-irradiation time periods studied. Similarly, the frequency of micronucleated normochromatic erythrocytes (MNCE) also increased with the increase in exposure dose and the increase for both MPCE and MNCE was dose related. The dose-response relationship was linear-quadratic for both MPCE and MNCE. The study of mitotic index revealed that a dose as low as 9 cGy is capable of reducing the mitotic index significantly at 24 h post-irradiation and the dose response was linear-quadratic. However, no significant decline in the mitotic index was observed at 12 and 36 h post-irradiation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

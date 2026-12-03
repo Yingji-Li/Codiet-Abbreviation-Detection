@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12522679",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12522679/",
+    "dataset": "ALICE",
+    "journal": "Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12522679",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Factor V Leiden mutation and patent foramen ovale in ischemic stroke.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 70,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We report a 47-years-old male with ischemic stroke, whose arteriographic and echocardiographic investigations did not reveal any steno-occlusive arterial disease or embolic source from the left cardiac chambers. A transesophageal echocardiogram showed a patent foramen ovale (PFO), whilst laboratory screening for coagulation abnormalities showed heterozygosity for factor V Leiden mutation. The significance of the association of PFO with factor V Leiden mutation is discussed as a possible cause of ischemic stroke through paradoxical embolism from a venous source. The high prevalence of these two conditions in the general population is emphasized and the indication for anticoagulant therapy is discussed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

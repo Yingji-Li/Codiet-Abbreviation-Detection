@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12546143",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12546143/",
+    "dataset": "ALICE",
+    "journal": "IEEE transactions on ultrasonics, ferroelectrics, and frequency control",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12546143",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Anisotropy in domain engineered 0.92Pb(Zn1/3 Nb2/3)O3-0.08PbTiO3 single crystal and analysis of its property fluctuations.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 123,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The orientation dependence of slowness and electromechanical coupling coefficients of 0.92Pb(Zn1/3 Nb2/3)O3-0.08PbTiO3 (PZN-8%PT) domain engineered single crystal was analyzed based on the measured complete set of elastic, piezoelectric, and dielectric constants. There exist one quasi-longitudinal, one quasi-shear, and one pure shear wave in each of the [100]-[010], [010]-[001], and [001]-[110] planes. The slowness of the quasi-shear wave exhibits strong anisotropy in all three planes, and the coupling coefficient k33 and k31 reach their maximum in [001] and [110] directions of cubic axis, respectively. Because the composition of PMN-8%PT system is very close to the morphotropic phase boundary, the extraordinary large piezoelectric coefficients d31 and d33, and high coupling coefficient k33 are very sensitive to compositional variation. We have performed error analysis and proposed an improved characterization scheme to derive a complete data set with best consistency.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

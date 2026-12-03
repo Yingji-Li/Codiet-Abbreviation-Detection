@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12567518",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12567518/",
+    "dataset": "ALICE",
+    "journal": "Zhong yao cai = Zhongyaocai = Journal of Chinese medicinal materials",
+    "year": "1998"
+  },
+  "documents": [
+    {
+      "id": "12567518",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Blossom and growth of pangdahai at Hainan Island].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 52,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Two species of Pangdahai--Scaphium lychnophorum Pierre and Scaphium wallichii Schoott & Endl. were introduced into Hainan Island in 1970s. Over a long-term observation and investigation at four different trial points, the results showed the main limited factor of the cultivation was typhoon; only in Nada area, northwest in Hainan Island, the upper two species grown well and bloomed after 14-16 years of planting, but not fruit. The analysis of the causes of the non-blossom and fruitlessness have also been made in this article.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12564395",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12564395/",
+    "dataset": "ALICE",
+    "journal": "The journal of pastoral care & counseling : JPCC",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12564395",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "If chaplaincy understands health care reform, will it hurt the profession less?",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 80,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The author summarizes the work of three authorities who present diverse views concerning health care reform. He suggests that these viewpoints will help chaplaincy more clearly understand clinical and administrative situations and promote creative adjustment to reform efforts.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12528504",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12528504/",
+    "dataset": "ALICE",
+    "journal": "Zhongguo Zhong yao za zhi = Zhongguo zhongyao zazhi = China journal of Chinese materia medica",
+    "year": "2001"
+  },
+  "documents": [
+    {
+      "id": "12528504",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Studies on polysaccharides in different development stages of Armillaria mellea (Vahl.: Fr.) Quel].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 101,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: To study the polysaccharides in different development stages of Armillaria mellea. METHOD: Polysaccharides in rhizomorph, fruit-body, mycelia and its fermenting liquor of A. mellea were extracted, isolated and purified. The properties contents, molar ratio and molecular weight of the polysaccharides were determined by IR spectra, HPLC, GPC and gel chromatography. RESULT: The polysaccharides in mycelia and its fermenting liquor contained only glucose, the sugar contents were 9.00% in mycelia and 0.87 g.(100 ml)-1 in fermenting liquor respectively. The polysaccharides in both rhizomorph and fruit-body consisted of glucose and xylose, and the molar ratio was 1:14 in rhizomorph and 1:10 in fruit-body respectively; the polysaccharide contents were 1.12% in rhizomorph and 2.27% in fruit-body. The molecular weight of these polysaccharides was about 10,000-70,000. CONCLUSION: The experimental results supply important scientific data for developing A. mellea as a medicine.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

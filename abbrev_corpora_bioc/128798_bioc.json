@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "128798",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/128798/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "128798",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Major objectives of pathogenic therapy of septicemia]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 55,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "On the bases of the published data and their own experience the authors outline the context of the functional biochemical alterations that give an orientation in the choice of the major objectives of pathogenic therapy in the course of septicemias. Analysis of the frequency and intensity of these alterations make it possible to establish therapeutical priorities. In this sense it is demonstrated that hyperazotemia, hyperalbuminemia, low alkaline reserve, elevated serum lactate and a decrease in the plasma Na+/K+ ratio are characteristic of septicemia with a state of toxiinfectious shock.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

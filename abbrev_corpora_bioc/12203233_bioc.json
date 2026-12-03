@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12203233",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12203233/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12203233",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Some properties of ion trajectories in the radial plane of an axially symmetric ion trap.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 90,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In this article we analyse the trajectories of externally generated ions injected in the radial plane into the ion trap. The shape of the envelope curves for two-dimensional (2D) ion trajectories is determined. Conditions under which these envelope curves can be transformed into circles are found. We show that the amplitude of ion oscillations is a minimum in this case and that this mode corresponds to optimised ion trapping conditions. Also we discuss a ring-shaped ion trap mass spectrometer electrode system which consists of two ring electrodes, and which utilises ion trajectories with circular envelope curves.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

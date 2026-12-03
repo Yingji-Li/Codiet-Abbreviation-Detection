@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10192385",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10192385/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10192385",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A mutation in OTOF, encoding otoferlin, a FER-1-like protein, causes DFNB9, a nonsyndromic form of deafness. Using a candidate gene approach, we identified a novel human gene, OTOF, underlying an autosomal recessive, nonsyndromic prelingual deafness, DFNB9. The same nonsense mutation was detected in four unrelated affected families of Lebanese origin. OTOF is the second member of a mammalian gene family related to Caenorhabditis elegans fer-1. It encodes a predicted cytosolic protein (of 1,230 aa) with three C2 domains and a single carboxy-terminal transmembrane domain. The sequence homologies and predicted structure of otoferlin, the protein encoded by OTOF, suggest its involvement in vesicle membrane fusion. In the inner ear, the expression of the orthologous mouse gene, mainly in the sensory hair cells, indicates that such a role could apply to synaptic vesicles.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9109640",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9109640/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9109640",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Delayed spontaneous alternation in intact and cerebellectomized control and lurcher mutant mice: differential role of cerebellar cortex and deep cerebellar nuclei.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 164,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Lurcher mutant (+/Lc) mice exhibit a massive loss of neurons in the cerebellar cortex and in the inferior olivary nucleus while deep cerebellar nuclei are essentially intact. To discriminate the respective participation of the cerebellar cortex and deep structures in learning and memory, the authors subjected 3- to 6-month-old +/Lc mice to a delayed spontaneous alternation task to test their working and long-term spatial memories. Results show that wild type (+/+) mice alternated above chance even after a 1-hr delay between the forced and choice trials, whereas in +/Lc mice, long-term memory was impaired. Cerebellectomized +/+ mice behave as +/Lc mice (working memory was preserved but long-term memory was not), whereas in the cerebellectomized +/Lc mice, both working and long-term memories were altered. These results are discussed in terms of relationships between the cerebellum and the hippocampus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

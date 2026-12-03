@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "515678",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/515678/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "515678",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Acoustically evoked potential: dependence upon age.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 52,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The slow components of the potentials evoked acoustically by pure tones (1 kHz, 0 to 90 dB HL) were compared between two groups of subjects. All subjects of one group were 22 years old; the members of the other group had an average age of 63 years. The P2-latencies of the older subjects were significantly shorter for 60, 75 and 90 dB HL than those of the younger group. This finding was interpreted as a sign of a decreased efferent inhibition of several nuclei of the auditory pathway in the older subjects. No significant difference between the two groups could be found for the amplitudes (N1/P2), the exponent of the intensity function, or the latencies of P1 and N1.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

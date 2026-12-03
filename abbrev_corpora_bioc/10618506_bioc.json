@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10618506",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10618506/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10618506",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Methods for quantifying phagocytosis and bacterial killing by human neutrophils.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 81,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This paper reviews a variety of methods available for quantifying phagocytosis and bacterial killing by neutrophils. We outline the advantages and disadvantages of each technique, with the selection of a technique for research or analytical purposes being dependent on the information required and the resources available. A detailed protocol is provided for a comprehensive microbiological technique that measures both phagocytosis and killing in a single assay, along with a kinetic analysis for measuring and calculating separate rate constants for the two events. The kinetic analysis can be easily adapted to other methods to give the same quantitative information.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12565941",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12565941/",
+    "dataset": "ALICE",
+    "journal": "Bioorganic & medicinal chemistry letters",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12565941",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "2,3-Diarylbenzopyran derivatives as a novel class of selective cyclooxygenase-2 inhibitors.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 92,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A new series of cyclooxygenase-2(COX-2) inhibitors with naturally occurring flavone as the main skeleton has been synthesized and their biological activities were evaluated for cyclooxygenase inhibitory activity. Rational structural modifications were applied to potent COX-2 inhibitors to obtain the desired pharmacokinetic profiles for improved oral anti-inflammatory activity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

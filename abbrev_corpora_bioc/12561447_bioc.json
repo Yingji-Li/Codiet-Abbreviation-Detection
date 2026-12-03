@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12561447",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12561447/",
+    "dataset": "ALICE",
+    "journal": "Ai zheng = Aizheng = Chinese journal of cancer",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12561447",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Research advances on bladder cancer associated genes].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 56,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Bladder cancer is the most common urinary tumors in China. Carcinogenesis of bladder is a multistep process. Accumulation of abnormal genotypes in a long period leads to malignant phenotypes. The genes associated with bladder carcinogenesis include oncogenes (such as H-ras, FGFR3, erbB2, CCND1, mdm2), tumor suppressor genes (such as INK4A/ARF, Rb, TP53, PTEN, TSC1, PTCH, DBCCR1), and DNA mismatch repair genes, etc. In this review, the authors discussed the recent research advances on the genes associated with bladder carcinoma.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

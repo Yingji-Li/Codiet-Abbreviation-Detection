@@ -1,0 +1,1159 @@
+{
+  "source": "Auto-CORPus (XML)",
+  "date": "20261102",
+  "key": "autocorpus_fulltext.key",
+  "infons": {
+    "pmcid": "PMC9910174",
+    "pmid": "36776393",
+    "doi": "10.3389/fimmu.2022.1012016",
+    "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9910174/",
+    "journal": "Frontiers in Immunology",
+    "pub_type": "Immunology",
+    "year": "2022",
+    "license": "This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does not comply with these terms."
+  },
+  "documents": [
+    {
+      "id": "PMC9910174",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Aging augments obesity-induced thymic involution and peripheral T cell exhaustion altering the âobesity paradoxâ",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 113,
+          "infons": {
+            "section_title_1": "Keywords",
+            "iao_name_1": "keywords section",
+            "iao_id_1": "IAO:0000630"
+          },
+          "text": "obesity; T cell; immunotherapy; inflammaging; aging; thymic involution; PD-1",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 190,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Introduction",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The incidence of obesity, a condition characterized by systemic chronic inflammation, has reached pandemic proportions and is a poor prognostic factor in many pathologic states. However, its role on immune parameters has been diverse and at times contradictory. We have previously demonstrated that obesity can result in what has been called the âobesity paradoxâ which results in increased T cell exhaustion, but also greater efficacy of immune checkpoint blockade in cancer treatment.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 677,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Methods",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The role of obesity, particularly in the context of aging, has not been robustly explored using preclinical models. We therefore evaluated how age impacts the immune environment on T cell development and function using diet-induced obese (DIO) mice.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 927,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Results",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We observed that DIO mice initially displayed greater thymopoiesis but then developed greater thymic involution over time compared to their lean counterparts. Both aging and obesity resulted in increased T cell memory conversion combined with increased expression of T cell exhaustion markers and Treg expansion. This increased T cell immunosuppression with age then resulted in a loss of anti-tumor efficacy by immune checkpoint inhibitors (ICIs) in older DIO mice compared to the younger DIO counterparts.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 1435,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Discussion",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "These results suggest that both aging and obesity contribute to T cell dysfunction resulting in increased thymic involution. This combined with increased T cell exhaustion and immunosuppressive parameters affects immunotherapy efficacy reducing the advantage of obesity in cancer immunotherapy responses.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 1740,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Obesity is defined by the accumulation of excessive body fat and is associated with poorer health outcomes overall. These include decreased life expectancy and worse prognostic indicators for a wide spectrum of diseases including diabetes mellitus, cardiovascular disorders, osteoarthritis, and cancer (1â3). The prevalence of obesity has been on the rise with more than 1.9 billion adults worldwide being characterized as overweight and obese in 2015 (4). With such a large fraction of the population being afflicted by obesity the need to understand how this affliction influences disease progression, treatment, and prevention has become more pressing and relevant. Importantly, obesityâs connection with chronic low-grade inflammation has been described as a potential mediator of disease pathology by acting as a nonspecific stimulus for the immune system (5â8). Although, increased inflammation can lead to pathology it is not inherently detrimental and may also allow for proper immune functioning. This contributes to the âobesity paradoxâ in which some of the same processes affected by obesity can result in different outcomes contingent on the context, extent, and overall net effect. Obesity-associated inflammation also has been associated with increased aging parameters, referred to as âinflammagingâ (9â11). This is believed to occur by a variety of mechanisms and affects every tissue and cell-type differently. With regard to effects on immune function, obesity has been generally regarded as promoting immunosuppressive pathways (12, 13) and displaying heightened pro-inflammatory responses to various pathogens or stimuli (14â16).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 3391,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "The impact of obesity on T cells has been under increased scrutiny due to the differential effects of obesity on not only T cell development but also hematopoiesis in general where both stimulatory and inhibitory effects have been reported (17â20). This duality of obesity centers around the presence of a nutrient-rich environment, including increases in IGF-1 but also the chronic pro-inflammatory state all of which affect immune status. All immune cell components, both with their development and function, are affected by obesity. With T cells, there has been considerable interest on effects upon the thymus. The thymus is critical for both T cell development and for naÃ¯ve T cell output, but also undergoes involution with aging. However, using preclinical models, the effects of obesity on thymus size has been inconclusive with separate reports demonstrating seemingly contrary observations; one described increased thymus size in obesity while another reported increased thymic involution (21, 22). Notably, T cell function and obesity, has been more consistent with suppression. Both in humans and in diet indued obese (DIO) mouse models obesity has been associated with impaired T cell memory responses to different pathogens leading to poorer outcomes (23â25). Further, we have reported that obesity can both increase T cell memory conversion and generate T cells that exhibit an exhaustive phenotype (26). A significant factor in preclinical modeling of obesity centers on important variables such as the diet used to induce obesity and the time needed for this to occur.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 4977,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Aging has also been demonstrated to markedly affect T cell development and function. In particular, aging is associated relatively early on with a reduction of naÃ¯ve T cell numbers due to thymic involution (27â30). This then leads to an increased reliance on long-lived memory T cells for responses, yet aging is also associated with increased T cell dysfunction due to expression of exhaustion markers (i.e., PD-1, TIM3, LAG3) which dampen effector functions. The question arises as to the effects of obesity over time on T cell responses, particularly when evaluating cancer immunotherapy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 5569,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Thus, the understanding of how obesity directly contributes to aging and how these two mediators of inflammation modulate the immunes system in tandem still requires elucidation. We have previously reported that obesity can be seen as a paradox in immunotherapy treatment; where obesity promotes tumorigenesis and yet also results in greater cancer immunotherapy efficacy by checkpoint blockade in bothhumans and mouse preclinical models (26). In this study we build on our understandings of obesity by widening our scope considering questions of how aging and obesity are intertwined. To answer these questions, we used the DIO model looking at various time points following exposure to HFD. We report that DIO mice initially had greater thymic cellularity but underwent a more rapid and significantly greater thymic involution over time. We also observed increased memory T cell and Treg content in the DIO mice which also displayed a greater exhaustive phenotype. Notably, this observed exhaustive phenotype in DIO mice significantly increased with aging compared to lean counterparts. More importantly, we observed that this increased exhaustive phenotype in older DIO mice resulted in loss of anti-tumor efficacy using immune checkpoint blockade compared to younger DIO mice demonstrating potential limits regarding the advantages of obesity in the âobesity paradoxâ. These studies demonstrate that the impact of obesity on T cell status and function is also contingent on age.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 7052,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Mice",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "Male C57BL/6 mice were obtained from Jackson or Taconic farms and housed under specific-pathogen-free conditions in animal facilities at The University of California Davis or at Roswell Park. All animal protocols were approved by the UC Davis or Roswell Park Institutional Animal Care and Use Committee (IACUC) and all studies adhered to the ethical standards set by the respective IACUC. Control and DIO mice were generated through use of open-source feeding of either 10% fat (D12450J and S4031) or 60% fat (D12492 and S3282) diets (obtained from Research Diets Inc/Bio-Serv). Once mice reached the ages of 6- to 8- weeks old special diets were initiated and mice remained on their respective diets continuously following diet initiation. Mice were weighed regularly, and weights were collected for each cohort as a part of routine monitoring.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 7898,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Tumor cell lines and treatment",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "Lewis Lung Carcinoma (3LL, CRL-1642) was obtained from the American Type Culture Collection (ATCC). Control and DIO C57BL/6 mice were challenged via subcutaneous injection in right hind flank with 1x106 3LL cells suspended in 100ul of PBS. Mice challenged with tumor received daily monitoring and tumors were measured using calipers every 2-3 days. Tumor volume was calculated using the equation length (mm) x width2 (mm2) x 0.5. In experiments where tumor bearing mice received treatment mice were administered a loading dose of 500ug of either anti-PD-1 (Clone: 29 F.1A12, BioXCell) or rat IgG (Jackson ImmunoResearch Laboratories, Inc.) intraperitoneal in 200ul of PBS. Subsequent doses were given every other day following initial loading dose for a total of six doses.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 8672,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Antibodies and flow cytometry (mouse)",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "Staining was performed on single cell suspensions of spleen, thymus, tumor, and mouse peripheral blood. Tissues were harvested and mechanically homogenized and filtered in preparation for staining. Cells were stained for viability using Zombie Red (BioLegend), Zombie NIR (BioLegend) or Fixable Viability Dye 780 (Invitrogen). Fc blocking was performed by incubating cells with Fc Block (anti-CD16/32 clone 93) for 15 minutes followed by a surface stain of fluorochrome-conjugated monoclonal antibodies (a list is provided below) in staining buffer (phosphate-buffered saline + 3% Nu serum). For stains involving intracellular markers cells were permeabilized using Cytofix/Cytoperm (BD Biosciences) for 20 min and washed prior to use of intracellular antibodies or was performed with a FOXP3/transcription factor fixation/permeabilization kit (eBiosciences) according to the manufacturerâs specification. Antibodies: PB-anti-CD45 (30-F11), PB-anti-CD44 (IM7), APC-Cy7-anti-CD45 (30-F11), BV711-anti-CD4 (RM4â5), BV785-anti-CD3 (17A2), BV605-anti-CD8a (53â6.7), Alexa Fluor 700-anti-Ki67 (16A8), FITC-anti-PD-1 (RMP1â30), PE-anti-Tim3 (RMT3â23), PerCP-eFluor 710-anti-Lag3 (eBioC9B7W), and PE-Cy7-anti-CD62L (MEL-14). Additional antibody clones used include: CD45 (clone I3/2.3), CD4 (L3T4), CD8 (53-6.7), CD25 (PC61), PD-1 (29F.1A12) FoxP3(150D/E4) and Ki67 (11F6).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 10039,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Metabolomics",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "Blood was collected via tail vein bleed or cardiac puncture in accordance with UC Davis IACUC guidelines and serum was obtained through use of BD microtainer separation tubes (365967). Serum Glucose (Fisher Diagnostics Middletown, VA) and blood Hemogobin A1c (Diazyme Poway, CA) enzymatic assays were performed by UC Davis Mouse Metabolic Phenotyping Center (MMPC). Serum Leptin was measured using an electro-chemiluminescent assay (Meso Scale Discovery).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 10495,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Magnetic resonance imaging",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "All mice used for imaging were anesthetized using a combination of isoflurane and oxygen prior to scanning on a Biospec 70/30 7.0-Tesla small-animal magnetic resonance imaging (MRI) system (Bruker Biospin Inc.) using a 60-mm quadrature transmitter/receiver coil for whole-body imaging. Scanning protocols and procedures were done as previously described (31).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 10855,
+          "infons": {
+            "section_title_1": "Methods",
+            "section_title_2": "Statistical analysis",
+            "iao_name_1": "methods section",
+            "iao_id_1": "IAO:0000317"
+          },
+          "text": "Graphs and statistical analysis were prepared using Prism software (GraphPad Software Inc., CA USA). Data were expressed as meanâÂ±âs.e.m. For analysis of three or more groups, analysis of variance (ANOVA) was performed with a Bonferroni or Tukey post-hoc test, when appropriate. Analysis of differences between two normally distributed test groups was performed using the Studentâs t-test. Correlations drawn between thymus cellularity and body weight were evaluated through use of a runs test. P values were considered statistically significant if Pâ<â0.05. Statistical outliers were identified using Grubbâs test. Statistical differences in survival were determined by log rank (MantelâCox) analysis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 11558,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Effects of HFD on weight gain and metabolism over time",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "When assessing clinically obesity is often diagnosed through assessment of Body Mass Index (BMI); a positive diagnosis is considered any BMI greater than 30Kg/m2. When using mouse models to study obesity BMI is less feasible and criteria for obesity are often set either by weight, a weight differential compared to mice on a control diet or a combination of these two metrics. This can pose difficulties for modeling obesity and can make a study dependent upon the strain of mouse or model used as both the type of diet used and the diet duration can have significant effects. Examples of this can be seen with mouse strains such as BLAB/c, which we and others have reported to be resistant or have variable weight gain when placed on HFD (31, 32). Here we performed our assessment using male C57BL/6 mice placed on control or High Fat Diet (HFD) consisting of 60% fat by lard for a period of four months. We observed that, mice given HFD gained significantly more weight than control counterparts ( Figure 1A ). Further, to better determine the fat accumulation in DIO mice, we performed magnetic resonance imaging (MRI) which demonstrated significantly greater body fat content in DIO mice than control diet mice ( Figure 1B ). Many studies using DIO models are usually performed after several weeks to months on diet and used at approximately 6-7 months of age which is at variance with most preclinical studies using much younger mice. We therefore evaluated cohorts of C57BL/6 mice, maintained on control or HFD diets, from six to twenty months in age and observed that DIO mice maintained increased body weight even at advanced age despite notable increases in control mice ( Figure 1C ). Metabolic consequences of obesity include glucose intolerance and diabetes. Accordingly, glucose and Hemoglobin A1c were assessed and resulted in significantly increased glucose and Hemoglobin A1c in the six-seven-month DIO cohort ( Figure 1D ). Leptin levels were also observed to be higher in the DIO recipients regardless of age ( Figure 1D ). These observations confirm phenotypic differences between lean and DIO mice and that this differential in weight and adiposity is maintained with advanced age.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 13761,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Obesity induces early thymopoiesis but also greater thymic decline",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "Conflicting reports using DIO mouse models identified contrasting data on the role obesity plays in both lymphopoiesis and thymopoiesis (21, 22). However, key differences between these reports involved both the diets and the age of the mice assessed which may have contributed to these seemingly contradictory outcomes. We performed an assessment of the relationship between thymic cellularity on DIO mice at different ages. Starting with mice as young as six-seven months we were able to confirm that at least early on, DIO mice presented with a larger thymus than their lean counterparts as determined by total thymus cellularity following mechanical processing ( Figure 2A ). However, this effect dissipated markedly over time. Significantly greater thymic involution was observed in the DIO mice by nineteen months with the DIO mice consistently demonstrating increased reduction. More than a sixfold decrease in cellularity by nineteen months was observed in DIO mice compared to the decreased involution and cell loss associated with lean control mice ( Figure 2B ). To validate our observation, we next evaluated the proportional impact of body weight on thymic cellularity. We did so by narrowing the assessment on six-seven month, twelveâthirteen-month, and sixteen-nineteen-month-old mice ( Supplemental Tables 1, 2 ). From this we interrogated the correlation between body weight and thymic cellularity to help elucidate whether the larger size of the animal alone correlated with increased thymic cellularity ( Supplemental 1A ). We observed that in the younger six-seven-month groups DIO mice had greater weight and cellularity but did not have a greater proportional increase. Similarly, lean mice also did not demonstrate a significant association of increased thymic cellularity with increased body weight. Even in advanced age, at sixteen-nineteen-months the association of increased body weight with increased thymic cellularity was absent with body weight having no correlation on the size of the thymus. To better capture the relationship between obesity and thymic involution, we examined the proportional relationship of thymic cellularity per gram of total body weight ( Figure 2C ). From this we observed minimal differences in the thymic ratio to body weight at six-seven months, but we observed significant involution at advanced age where DIO mice underwent greater involution and had far fewer cells per total body weight. We then determined if the composition of the thymus differed between lean and DIO mice and whether this may have contributed to our observations in involution. We assessed through flow cytometry to delineate thymic T cells from thymic epithelium and were able to evaluate thymic sub populations. We observed minimal difference between lean and DIO CD4/CD8 double positive cells or other subset populations both by percentage and total numbers ( Figure 2D ; Supplemental 1B, C ).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 16691,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Obesity induces early thymopoiesis but also greater thymic decline",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "We then assessed the level of apoptosis of the thymocytes in DIO and control mice. Prior reports examining the thymus using obese mice deficient in leptin have been problematic given that leptin itself has been demonstrated to affect thymocyte survival, especially in stress situations (22, 33, 34). We observed significant differences in thymocyte apoptosis of six month lean and DIO mice with the latter demonstrating greater early apoptosis as determined by annexin V positivity ( Figure 2E ). Signs of apoptosis were observed most notably in the CD4/CD8 double positive subset ( Figures 2E ; Supplemental 1D, E ). These data suggest obesity may have dual roles on T cell development in which at earlier stages the increased leptin and nutrient-rich environment promotes increased thymopoiesis. However, as the DIO mice age significantly greater thymic involution occurs which results in greater reduction of naÃ¯ve T cell output.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 17624,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "DIO mice demonstrate increased T cell memory cells which is further increased with aging",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "We have previously reported that younger DIO mice have a greater proportion of CD44+ memory T cells than lean controls (26). In this study, we next determined whether this elevated memory conversion and phenotype in DIO mice increased or remained consistent over time. To examine this question, we collected the peripheral blood of five- and eleven-month DIO and control diet mice for immune phenotyping. T cell assessment via flow cytometry evaluating the central memory (CD44+ CD62L+), effector memory (CD44+ CD62L-), naÃ¯ve (CD44- CD62L+) and double negative (CD44- CD62L-) compartments was performed ( Figure 3A ). The data confirmed elevated memory content in total CD3+ T cells particularly in the CD8 population of DIO mice. Not surprisingly in the older groups both lean and DIO mice increased in their overall memory T cell compartment, yet the extent of this increase was markedly different with large increases observed in older DIO mice while the naÃ¯ve compartment significantly decreased ( Figures 3B, C ). Percentages and fold change in T cell subsets were all far higher in aged DIO mice than in lean counterparts with increases of nearly four times more memory conversion ( Supplemental Figures 2A, B ). These data confirm that DIO mice, both young and old, demonstrate increased T cell memory conversion. Further, while naÃ¯ve to memory conversion occurs routinely during aging, this is accelerated under obesity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 19053,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Aging and obesity both contribute to increased exhausted T-cell phenotypes and immunosuppressive Treg populations",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "We and others have previously demonstrated that obesity contributes to an increased exhaustive T cell phenotype (26, 35). T cell exhaustion a condition that arises in the presences of chronic antigen stimulation most notably during chronic viral infection or cancer is often defined by decreased proliferative capacity and functionality, but also through surrogate cellular surface markers of exhaustion including PD-1, Tim3, and Lag3 which have been demonstrated to be increased with aging (36â38). Reports have also identified obesity as a clear inducer of exhaustion marker expression, particularly in adipose tissue T cells (39). To evaluate the impact of obesity and advanced age in the periphery we again started through collection of peripheral blood. We assessed key T cell exhaustive markers including PD-1, Tim3 and Lag3 and evaluated both young and aged lean and DIO mice ( Figures 4A, B ). We observed that in peripheral blood five-month-old lean and DIO mice demonstrated minimal difference in exhaustive marker expression in CD3 T cells. Assessment of mice on control diets with increased age, demonstrated minor differences in exhaustive markers including increases in PD-1 expression. However, eleven-month DIO mice saw significant increases in all the exhaustive markers with levels that were three to four-fold higher than T cells from DIO mice at five months of age or with age-matched control mice. We further gated solely on memory CD3 T cells to determine if these increases in exhaustive markers were dependent on naÃ¯ve T cell activation, and we observed that increased trends in exhaustive markers were maintained ( Supplemental Figure 3A ). These data indicate that aging and obesity in combination markedly augments an exhaustive phenotype compared to lean controls with increases in PD-1, Tim3, and Lag3.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 20885,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Aging and obesity both contribute to increased exhausted T-cell phenotypes and immunosuppressive Treg populations",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "We then assessed other T cell subsets associated with obesity and aging; notably CD4+ Tregs (40, 41). Flow cytometry analysis was performed on the spleens of five-month-old lean and DIO mice to determine the population of Tregs (CD45+CD3+CD4+FoxP3+CD25+) ( Supplemental Figure 3B ). Significantly elevated populations of Treg cells in DIO mice when comparing to lean mice ( Figure 4C ) were observed. Further analysis revealed that DIO mice had a higher proportion of Tregs displaying indicators of an activated effector phenotype. These included heightened expression of PD-1 in the general Tregs pool ( Figure 4D ), as well as Tregs displaying a CD44high or CD44highCD62Llow profile (so called effector or âeTregsâ), which were found more prominently in DIO mice ( Figure 4E ). An elevated ratio of eTregs to CD8 T cells ( Figures 4F ), indicative of heightened immunosuppressive function, was also found. These eTregs also displayed significantly heightened proliferation, as determined via Ki-67 staining, and both proliferating and non-proliferating Tregs expressed elevated PD-1 levels in DIO mice ( Figures 4F, G ). These data suggests that the obese environment supports Treg expansion and activation, potentially contributing to further immune suppression and T cell function impairment.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 22182,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Aging and obesity both contribute to increased exhausted T-cell phenotypes and immunosuppressive Treg populations",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "Next, we sought to determine how the obese environment impacted both CD4+ and CD8+ subsets in terms of expression of exhaustion markers. Five-month-old lean and DIO mice splenic CD4+ T conventional (Tcon) cells (CD45+CD3+CD4+CD8-CD25-Foxp3-) were analyzed via flow cytometry. The DIO mice were determined to have significantly higher levels of baseline PD-1 expression by Tcon cells ( Figure 4H ). It was also noted that in DIO mice a larger fraction of Tcons displayed an effector phenotype (CD44+/CD62L-; Figures 4I ). These cells also showed heightened PD-1 positivity compared to those of lean controls ( Figure 4J ). The same phenomenon was observed in cytotoxic CD8 T cells (CD45+CD3+CD4- CD8+), with both general CD8+ ( Figure 4K ), effector, and central memory T cells ( Figures 4L, M ) subsets displayed significantly elevated levels of PD-1 ( Figure 4KâM ). As in our analysis of circulating T cells, reduced naÃ¯ve cell pools in both CD4+ cand CD8+ T cell compartments were seen among the splenocytes of DIO mice ( Figure 4IâL ). This data is indicative of obesity driving exhaustion in helper and cytotoxic T cell subsets, which could impair immune responses during an immune challenge suggesting potentially greater suppression with obesity which can be compounded by increased exhaustion with age.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 23493,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Aging ameliorates the increased anti-tumor efficacy of ICI in DIO mice",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "We have previously demonstrated that ICI using anti-PD-1 resulted in greater efficacy in six month DIO mice compared to lean diet mice using a variety of tumors and being confirmed clinically with anti-tumor efficacy responses (26). With this background and our observation that aged DIO mice displayed greater prevalence of classic T cell exhaustion markers in the periphery we wanted to explore the impact that aging may play in combination with obesity in modulating immunotherapy responses. It has been reported that there is decreased tumor cell line growth in murine models with advanced age and we determined if increased tumor progression in DIO mice occurred as has been observed by us and others (42â44). Twelve month lean and DIO mice were subcutaneously implanted with lung adenocarcinoma cells (3LL) and mice were assessed for tumor growth. From initial observations over the course of two weeks we noted that tumor growth was significantly greater in the DIO mice suggesting that even in age, obesity still promotes greater tumor progression. Once we established DIO tumors still grew faster with increased age, we next collected tumor tissue from twelve-month lean and DIO mice and performed RNA sequencing on the tumors. We investigated for key differences in immune exhaustive signatures, but surprisingly found minimal differences within the tumors in the lean and DIO mice at advanced age (Data not shown) even though increased peripheral T cell exhaustion was observed. To interrogate the efficacy of anti-PD-1 inhibition on anti-tumor responses in DIO mice, we compared male DIO mice at nine- and nineteen-months of age. We used an anti-PD-1 monotherapy regimen described previously in which younger DIO mice demonstrated significantly greater anti-tumor efficacy compared to lean control recipients (26) ( Figure 5A ). At baseline both nine- and nineteen-month-old mice demonstrated a significant differential in body weight between lean and DIO groups confirming that advanced age did not significantly decrease the bodyweight of DIO mice ( Figure 5B ). Additionally, assessment of peripheral T cells through flow cytometry revealed that even at the advanced age of nineteen months DIO mice still maintained elevated levels of PD-1 when compared to lean counterparts and more generally an increased exhaustive phenotype ( Supplemental Figure 4A ).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 25864,
+          "infons": {
+            "section_title_1": "Results",
+            "section_title_2": "Aging ameliorates the increased anti-tumor efficacy of ICI in DIO mice",
+            "iao_name_1": "results section",
+            "iao_id_1": "IAO:0000318"
+          },
+          "text": "The tumor kinetic results illustrate that the nine- month DIO mice treated with anti-PD-1 demonstrated again increased efficacy with significant decreases in tumor volume compared to isotype-treated controls and lean mice experienced minimal impact of treatment in agreement with previous data and reports ( Figure 5C ). In marked contrast, the nineteen-month DIO mice receiving anti-PD-1 treatment, unlike their younger counterparts demonstrated insignificant anti-tumor responses ( Figure 5D ). This would be consistent with the increased exhaustion profile of the T cells we observed and the lack of differences in immune signatures observed in the tumors of the aged DIO and lean recipients. We then assessed the tumor infiltrate via flow cytometry and found increased immune cells within the tumor, notably T cells, in the younger DIO, but not in those of advanced age ( Figures 5E, F ). These observations suggest that although obesity can confer heightened efficacy with anti-PD-1 monotherapy in tumor models, this advantage can be mitigated by the additional immune modulatory impact of aging.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 26966,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Our observations reiterate that the immune modulatory effects of obesity can exacerbate immune aging. We show that obesity both drives lymphopoiesis and engages thymic aging which results in enhanced memory conversion in DIO mice over lean controls. This T cell conversion escalates to the point that aged DIO mice have several fold greater increases in memory T cells than lean controls. Interestingly young DIO mice did not demonstrate significantly different exhaustive markers in peripheral blood at this earlier time point, but this changed markedly with increased age. In each case PD-1, Tim3 and Lag3 all were significantly increased in older DIO mice providing evidence that obesity and aging together is sufficient to induce an outwardly exhaustive phenotype in T cells. We show that regardless of age DIO mice demonstrate increased tumor progression. By immune phenotyping, we were able to delineate a state of terminal dysfunction induced by the combination of obesity and aging in which the increased efficacy of anti-PD-1 checkpoint blockade previously characterized in obesity is diminished and lost. Considering cancer is a disease that predominately afflicts those of increasing age the implications for this interplay and the different facets of inflammaging will need further study to determine which trends are clinically relevant and reflect patient outcomes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 28346,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "We did not observe overt metabolic effects between aged lean and DIO mice despite being on HFD diet for months; we did not observe significant increases between six month and twelve-to-thirteen-month DIO resting glucose or hemoglobin A1c, but significant differences between lean and DIO mice at six months of age as previously reported (26) although it is likely the advanced age DIO mice are insulin-resistant which adds another variable regarding mechanisms contributing to immune dysfunction. More in-depth studies are needed to address the metabolic effects of this and other HFD diets over time on organ function and immune status. The differences in dieting systems including the use of HFD vs. western diets or the extent to which mice are maintained on these diets are well known and need to be considered when attempting to extrapolate preclinical modeling to the human condition as all likely contribute to effects. It will also be important to address sex-linked parameters on obesity-immune effects given reports that high BMI male patients responded with greater anti-tumor efficacy compared to high BMI females (44) as well as how age may influence outcome. Recent preclinical studies have indicated that sex-linked differences with obesity and immunotherapy can be observed (45) and it will be important to assess both aging and obesity over time as well as potential impact on the tumor type being modeled.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29770,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Defining the most appropriate preclinical modeling of obesity can be challenging. Obesity modeling can range from using mice strains genetically deficient in leptin or its receptor ob/ob and db/db mice respectively, which gain weight even when on normal diets, or by placing different strains of mice on specific high-fat diets (HFD) to induce obesity over time (46â48). While the former means can interrogate many question revolving around the lack of leptin or its receptor, they may also include aspects unrelated to body fat deposition. Use of a high fat diet (HFD) which often ranges from a composition of 45-60% fat-based calories is a common means of generating a DIO mouse and avoids complexities associated with a Western Diet which also includes high sugars. There are significant variables however, and include: the type of fat source, strain of the mouse used, the extent of time on the diet (which can range from weeks to months), the extent of weight gain determined to be considered âobeseâ, age when placed on the diet, as well as sex-linked effects. Metabolic parameters affected, such hyperglycemia or glucose intolerance can vary widely based on these parameters. Arguably, the DIO model is a better means of recapitulating the human obesity state versus the leptin deficient models which also can have developmental issues on immune and non-immune cell-types. The fact that obesity is a chronic condition that often goes on for years makes taking age into account of particular importance as our results indicate that increased immune effects are observed when obesity and aging are combined.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 31383,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "We have illustrated support for previous findings from Trottier et al. that the environment which obesity creates does promote thymopoiesis and the generation of a larger thymus, which is not simply a proportional increase based on the size of the mouse (21). These increases in cellular production are likely metabolically driven perhaps by growth factors including IGF1, which is known to stimulate lymphopoiesis (49, 50). However, this effect is time sensitive and after six-seven months in age thymic decline increases and thymic aging is accelerated. Yang et al. reported increased thymic involution being driven by obesity and on the surface it would appear to be at odds with the data presented by Trottier et al. (22). However, there were also important differences in the type of diet applied (45% HFD versus 60% HFD) as well as time on diet before assessment. Our data would suggest that obesity can indeed have dual effects on thymopoiesis which may be time-contingent but ultimately, a net negative effect can be associated with it due to both increased thymic involution as well as increased memory T cell conversion.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 32514,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "We have observed that obesity promotes increased T cell exhaustion and Treg activity and others have validated and connected the associated with greater tumorigenesis (35). And although some studies have had difficulty identifying exhaustion in DIO mouse models looking at the appropriate tissues is key (51); combined effects of obesity and the age of mice can dramatically influence the severity of exhaustion observed. We were able to observe a scaling effect in which obesity drastically increased in key exhaustive markers, which suggests with advanced age obesity may promote terminal exhaustion and dual expression of inhibitory markers including PD-1, Tim3 and Lag3 that can detrimentally affect the potential rescue of the cell (52, 53). When evaluating the implications of obesityâs impact on T cells in the context of cancer, we can first look at parallels with viral infection. Under infection obesity can lead to severe impairment of T cells particularly by rendering a memory response ineffective ultimately preventing adequate viral control (23, 24, 54, 55). In this study we observed that advanced age was able to impair efficacy of anti-PD-1 immune inhibition in aged obese mice that was otherwise effective in younger obese mice. Recent literature has confirmed similar findings with resistance to anti-PD-1 blockade in aged mice implicating suppression of TCR signaling, and defects in memory cell differentiation as potential causes (56).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 33973,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Overall, with prevalence of obesity increasing in cancer patient populations, and with increased age being a factor in cancer occurrence, further and more comprehensive studies taking both these factors into account are needed (57). Better characterization of the dynamics of immune status in the context of aging along with obesity are required both to understand potential impairment of immunotherapies but also to better understand the biology of how inflammaging affects T cell priming, memory conversion, metabolism, and T cell effector function.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 34525,
+          "infons": {
+            "section_title_1": "Data availability statement",
+            "iao_name_1": "availability section",
+            "iao_id_1": "IAO:0000611"
+          },
+          "text": "The data presented in the study are deposited in the NCBI BioProject repository, accession number PRJNA925221.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 34636,
+          "infons": {
+            "section_title_1": "Ethics statement",
+            "iao_name_1": "ethical approval section",
+            "iao_id_1": "IAO:0000620"
+          },
+          "text": "Animal studies were reviewed and approved by the Institutional Animal Care and Use Committees of either Roswell Park or the University of California Davis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 34792,
+          "infons": {
+            "section_title_1": "Author contributions",
+            "iao_name_1": "author contributions section",
+            "iao_id_1": "IAO:0000323"
+          },
+          "text": "LV and CC performed experiments, analyzed results, and co-wrote the article. ZW, LK and CD performed experiments and edited the article. SY, RS, KS performed experiments and data analysis. JB designed experiments, performed data analysis, and edited the article. EA, AM, and RC edited the article. WM directed the project, designed experiments, interpreted results, and co-wrote the article. All authors contributed to the article and approved the submitted version.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 35259,
+          "infons": {
+            "section_title_1": "Acknowledgments",
+            "iao_name_1": "acknowledgements section",
+            "iao_id_1": "IAO:0000324"
+          },
+          "text": "We would like to acknowledge the NIDDK, NHLBI, and the Mouse Metabolic Phenotyping Center (MMPC) at UC Davis who helped with metabolomic assessments.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 35409,
+          "infons": {
+            "section_title_1": "Funding Statement",
+            "iao_name_1": "funding source declaration section",
+            "iao_id_1": "IAO:0000623"
+          },
+          "text": "This was work funded by NIH grant R01 CA214048. Additionally, this work was supported in part by a Lung Cancer Discovery Award from the American Lung Association (JB), institutional startup and project development funds from Roswell Park as well as NIH 1R01CA255515-01A1 (JB and SY). Work involved the use of the Flow and Image Cytometry and Laboratory Animal Shared Resources at Roswell Park supported by National Cancer Institute (NCI) grant P30-CA016056. Research reported in this publication was in part supported by the National Cancer Institute of the National Institutes of Health under Award Number R01CA240751. The content is solely the responsibility of the authors and does not necessarily represent the official views of the National Institutes of Health.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 36177,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "1 Pischon T Nimptsch K. Obesity and risk of cancer: An introductory overview. In: Pischon T Nimptsch K, editors. Obesity and cancer. Cham : Springer International Publishing ( 2016 ) 1 â 15. doi:Â  10.1007/978-3-319-42542-9_1 27909899",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 36416,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "2 Barton M Baretella O Meyer MR. Obesity and risk of vascular disease: importance of endothelium-dependent vasoconstriction. Br J Pharmacol ( 2012 ) 165 ( 3 ): 591 â 602. doi: 10.1111/j.1476-5381.2011.01472.x 21557734 PMC3315033",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 36648,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "3 Ejerblad E Fored CM Lindblad P Fryzek J McLaughlin JK NyrÃ©n O. Obesity and risk for chronic renal failure. JASN ( 2006 ) 17 ( 6 ): 1695â702. doi: 10.1681/ASN.2005060638 16641153",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 36831,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "4 Chooi YC Ding C Magkos F. The epidemiology of obesity. Metabolism ( 2019 ) 92 : 6 â 10. doi: 10.1016/j.metabol.2018.09.005 30253139",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 36968,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "5 de Heredia FP GÃ³mez-MartÃ­nez S Marcos A. Obesity, inflammation and the immune system. Proc Nutr Soc ( 2012 ) 71 ( 2 ): 332â8. doi: 10.1017/S0029665112000092 22429824",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 37139,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "6 Wellen KE Hotamisligil GS. Inflammation, stress, and diabetes. J Clin Invest ( 2005 ) 115 ( 5 ): 1111â9. doi: 10.1172/JCI25102 PMC1087185 15864338",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 37291,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "7 Hotamisligil GS. Inflammation and metabolic disorders. Nature ( 2006 ) 444 ( 7121 ): 860â7. doi: 10.1038/nature05485 17167474",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 37422,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "8 Karczewski J ÅledziÅska E Baturo A JoÅczyk I Maleszko A Maleszko A. Obesity and inflammation. Eur Cytokine Netw ( 2018 ) 29 ( 3 ): 83 â 94. doi: 10.1684/ecn.2018.0415 30547890",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 37603,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "9 Kennedy BK Berger SL Brunet A Campisi J Cuervo AM Epel ES. Geroscience: Linking aging to chronic disease. Cell ( 2014 ) 159 ( 4 ): 709â13. doi: 10.1016/j.cell.2014.10.039 PMC4852871 25417146",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 37799,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "10 Salvioli S Monti D Lanzarini C Conte M Pirazzini C Baca MG. Immune system, cell senescence, aging and longevity - inflamm-aging reappraised. Current Pharmaceutical Design ( 2013 ) 19 ( 9 ): 1675â9. 23589904",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 38012,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "11 Kirkwood KL. Inflammaging. Immunol Investigations ( 2018 ) 47 ( 8 ): 770â3. doi: 10.1080/08820139.2018.1552392 PMC7250180 31282801",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 38149,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "12 Solt CM Hill JL Vanderpool K Foster MT. Obesity-induced immune dysfunction and immunosuppression: TEM observation of visceral and subcutaneous lymph node microarchitecture and immune cell interactions. Hormone Mol Biol Clin Invest ( 2019 ) 39 ( 2 ). doi:Â  10.1515/hmbci-2018-0083/html 31136298",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 38448,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "13 Okwan-Duodu D Umpierrez GE Brawley OW Diaz R. Obesity-driven inflammation and cancer risk: role of myeloid derived suppressor cells and alternately activated macrophages. Am J Cancer Res ( 2013 ) 3 ( 1 ): 21 â 33. 23359288 PMC3555202",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 38688,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "14 Yang H Youm YH Vandanmagsar B Ravussin A Gimble JM Greenway F. Obesity increases the production of proinflammatory mediators from adipose tissue T cells and compromises TCR repertoire diversity: Implications for systemic inflammation and insulin resistance. J Immunol ( 2010 ) 185 ( 3 ): 1836â45. doi: 10.4049/jimmunol.1000021 PMC4829921 20581149",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 39041,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "15 Kim SJ Choi Y Choi YH Park T. Obesity activates toll-like receptor-mediated proinflammatory signaling cascades in the adipose tissue of mice. J Nutr Biochem ( 2012 ) 23 ( 2 ): 113â22. doi: 10.1016/j.jnutbio.2010.10.012 21414767",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 39275,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "16 Hukshorn CJ Lindeman JH Toet KH Saris WH Eilers PH Westerterp-Plantenga MS. Leptin and the proinflammatory state associated with human obesity. J Clin Endocrinol Metab ( 2004 ) 89 ( 4 ): 1773â8. doi: 10.1210/jc.2003-030803 15070944",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 39513,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "17 Emmons R Niemiro GM Lisio MD. Hematopoiesis with obesity and exercise: Role of the bone marrow niche. Exercise Immunology Review ( 2017 ) 23. 28224968",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 39670,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "18 Ambrosi TH Scialdone A Graja A Gohlke S Jank AM Bocian C. Adipocyte accumulation in the bone marrow during obesity and aging impairs stem cell-based hematopoietic and bone regeneration. Cell Stem Cell ( 2017 ) 20 ( 6 ): 771 â 784.e6. doi: 10.1016/j.stem.2017.02.009 28330582 PMC5459794",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 39962,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "19 Lee JM Govindarajah V Goddard B Hinge A Muench DE Filippi MD. Obesity alters the long-term fitness of the hematopoietic stem cell compartment through modulation of Gfi1 expression. J Exp Med ( 2017 ) 215 ( 2 ): 627â44. doi: 10.1084/jem.20170690 PMC5789409 29282250",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 40233,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "20 Patel VS Ete Chan M Rubin J Rubin CT. Marrow adiposity and hematopoiesis in aging and obesity: Exercise as an intervention. Curr Osteoporos Rep ( 2018 ) 16 ( 2 ): 105â15. doi: 10.1007/s11914-018-0424-1 PMC5866776 29476393",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 40461,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "21 Trottier MD Naaz A Li Y Fraker PJ. Enhancement of hematopoiesis and lymphopoiesis in diet-induced obese mice. PNAS 109 ( 20 ): 7622â9. doi:Â  10.1073/pnas.1205129109 PMC3356670 22538809",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 40652,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "22 Yang H Youm YH Vandanmagsar B Rood J Kumar KG Butler AA. Obesity accelerates thymic aging. Blood ( 2009 ) 114 ( 18 ): 3803â12. doi: 10.1182/blood-2009-03-213595 PMC2773495 19721009",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 40839,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "23 Sheridan PA Paich HA Handy J Karlsson EA Hudgens MG Sammon AB. Obesity is associated with impaired immune response to influenza vaccination in humans. Int J Obes ( 2012 ) 36 ( 8 ): 1072â7. doi: 10.1038/ijo.2011.208 PMC3270113 22024641",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 41080,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "24 Karlsson EA Sheridan PA Beck MA. Diet-induced obesity impairs the T cell memory response to influenza virus infection. J Immunol ( 2010 ) 184 ( 6 ): 3127â33. doi: 10.4049/jimmunol.0903220 20173021",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 41283,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "25 Smith AG Sheridan PA Harp JB Beck MA. Diet-induced obese mice have increased mortality and altered immune responses when infected with influenza virus. J Nutr ( 2007 ) 137 ( 5 ): 1236â43. doi: 10.1093/jn/137.5.1236 17449587",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 41513,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "26 Wang Z Aguilar EG Luna JI Dunai C Khuat LT Le CT. Paradoxical effects of obesity on T cell function during tumor progression and PD-1 checkpoint blockade. Nat Med ( 2019 ) 25 ( 1 ): 141â51. doi: 10.1038/s41591-018-0221-5 PMC6324991 30420753",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 41760,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "27 Fagnoni FF Vescovini R Passeri G Bologna G Pedrazzoni M Lavagetto G. Shortage of circulating naive CD8+ T cells provides new insights on immunodeficiency in aging. Blood ( 2000 ) 95 ( 9 ): 2860â8. doi: 10.1182/blood.V95.9.2860.009k35_2860_2868 10779432",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 42019,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "28 Appay V Sauce D. Naive T cells: The crux of cellular immune aging ? Experimental Gerontology ( 2014 ) 54 : 90â3. doi: 10.1016/j.exger.2014.01.003 24440387",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 42179,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "29 Palmer D. The effect of age on thymic function. Front Immunol ( 2013 ) 4 : 316. doi:Â  10.3389/fimmu.2013.00316 24109481 PMC3791471",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 42316,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "30 Palmer S Albergante L Blackburn CC Newman TJ. Thymic involution and rising disease incidence with age. Proc Natl Acad Sci ( 2018 ) 115 ( 8 ): 1883â8. doi: 10.1073/pnas.1714478115 PMC5828591 29432166",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 42521,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "31 Khuat LT Vick LV Choi E Dunai C Merleev AA Maverakis E. Mechanisms by which obesity promotes acute graft-Versus-Host disease in mice. Front Immunol ( 2021 ) 12 : 752484. doi:Â  10.3389/fimmu.2021.752484 34707616 PMC8542879",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 42749,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "32 James BR Tomanek-Chalkley A Askeland EJ Kucaba T Griffith TS Norian LA. Diet-induced obesity alters dendritic cell function in the presence and absence of tumor growth. J Immunol ( 2012 ) 189 ( 3 ): 1311â21. doi: 10.4049/jimmunol.1100587 PMC3401274 22745381",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 43013,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "33 Howard JK Lord GM Matarese G Vendetti S Ghatei MA Ritter MA. Leptin protects mice from starvation-induced lymphoid atrophy and increases thymic cellularity in ob/ob mice. J Clin Invest ( 1999 ) 104 ( 8 ): 1051â9. doi: 10.1172/JCI6762 PMC408574 10525043",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 43272,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "34 Hick RW Gruver AL Ventevogel MS Haynes BF Sempowski GD. Leptin selectively augments thymopoiesis in leptin deficiency and lipopolysaccharide-induced thymic atrophy. J Immunol ( 2006 ) 177 ( 1 ): 169â76. doi: 10.4049/jimmunol.177.1.169 PMC1993881 16785512",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 43533,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "35 Kado T Nawaz A Takikawa A Usui I Tobe K. Linkage of CD8+ T cell exhaustion with high-fat diet-induced tumourigenesis. Sci Rep ( 2019 ) 9 ( 1 ): 12284. doi: 10.1038/s41598-019-48678-0 31439906 PMC6706391",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 43742,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "36 Blank CU Haining WN Held W Hogan PG Kallies A Lugli E. Defining âT cell exhaustion.â. Nat Rev Immunol ( 2019 ) 19 ( 11 ): 665â74. doi: 10.1038/s41577-019-0221-9 PMC7286441 31570879",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 43929,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "37 Cai MC Zhao X Cao M Ma P Chen M Wu J. T-Cell exhaustion interrelates with immune cytolytic activity to shape the inflamed tumor microenvironment. J Pathology. ( 2020 ) 251 ( 2 ): 147â59. doi: 10.1002/path.5435 32222046",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 44154,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "38 Pauken KE Wherry EJ. Overcoming T cell exhaustion in infection and cancer. Trends Immunol ( 2015 ) 36 ( 4 ): 265â76. doi: 10.1016/j.it.2015.02.008 PMC4393798 25797516",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 44327,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "39 Porsche CE Delproposto JB Geletka L OâRourke R Lumeng CN. Obesity results in adipose tissue T cell exhaustion. JCI Insight ( 2021 ) 6 ( 8 ): e139793. doi: 10.1172/jci.insight.139793 33724954 PMC8119198",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 44535,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "40 Zhao L Sun L Wang H Ma H Liu G Zhao Y. Changes of CD4+CD25+Foxp3+ regulatory T cells in aged balb/c mice. J Leukocyte Biol ( 2007 ) 81 ( 6 ): 1386â94. doi: 10.1189/jlb.0506364 17369496",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 44726,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "41 Jagger A Shimojima Y Goronzy JJ Weyand CM. Regulatory T cells and the immune aging process: A mini-review. GER ( 2014 ) 60 ( 2 ): 130â7. doi: 10.1159/000355303 PMC4878402 24296590",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 44912,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "42 Age-related tumor growth in mice is related to integrin Î± 4 in CD8+ T cells. Available at: https://insight.jci.org/articles/view/122961. 10.1172/jci.insight.122961 PMC6238736 30385729",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 45101,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "43 Obesity has a systemic effect on immune cells in naÃ¯ve and cancer-bearing mice. Available at: https://www.mdpi.com/1422-0067/22/16/8803. 10.3390/ijms22168803 PMC8395769 34445503",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 45284,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "44 Mendonsa AM Chalfant MC Gorden LD VanSaun MN. Modulation of the leptin receptor mediates tumor growth and migration of pancreatic cancer cells. PloS One ( 2015 ) 10 ( 4 ): e0126686. doi: 10.1371/journal.pone.0126686 25919692 PMC4412670",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 45526,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "45 Chakraborty B Byemerwa J Shepherd J Haines CN Baldi R Gong W. Inhibition of estrogen signaling in myeloid cells increases tumor immunity in melanoma. J Clin Invest ( 2021 ) 131 ( 23 ). doi: 10.1172/JCI151347 PMC8631601 34637400",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 45759,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "46 Dubuc PU. The development of obesity, hyperinsulinemia, and hyperglycemia in ob/ob mice. Metabolism ( 1976 ) 25 ( 12 ): 1567â74. doi: 10.1016/0026-0495(76)90109-8 994838",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 45935,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "47 Shafrir E. Development and consequences of insulin resistance: lessons from animals with hyperinsulinaemia. Diabetes Metab ( 1996 ) 22 ( 2 ): 122â31. 8792092",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 46099,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "48 Bagnol D Al-Shamma HA Behan D Whelan K Grottick AJ. Diet-induced models of obesity (DIO) in rodents. Current Protocols in Neuroscience ( 2012 ) 59 ( 1 ): 9â38. 10.1002/0471142301.ns0938s59 22470151",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 46303,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "49 Clark R Strasser J McCabe S Robbins K Jardieu P. Insulin-like growth factor-1 stimulation of lymphopoiesis. J Clin Invest ( 1993 ) 92 ( 2 ): 540â8. doi: 10.1172/JCI116621 PMC294885 8349796",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 46498,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "50 Clark R. The somatogenic hormones and insulin-like growth factor-1: Stimulators of lymphopoiesis and immune function. Endocrine Reviews ( 1997 ) 18 ( 2 ): 157â79. 10.1210/edrv.18.2.0296 9101135",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 46698,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "51 Dyck L Prendeville H Raverdeau M Wilk MM Loftus RM Douglas A. Suppressive effects of the obese tumor microenvironment on CD8 T cell infiltration and effector function. J Exp Med ( 2022 ) 219 ( 3 ): e20210042. doi:Â  10.1084/jem.20210042 35103755 PMC8932531",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 46960,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "52 Wherry EJ. T Cell exhaustion. Nat Immunol ( 2011 ) 12 ( 6 ): 492â9. doi: 10.1038/ni.2035 21739672",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 47064,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "53 Odorizzi PM Pauken KE Paley MA Sharpe A Wherry EJ. Genetic absence of PD-1 promotes accumulation of terminally differentiated exhausted CD8+ T cells. J Exp Med ( 2015 ) 212 ( 7 ): 1125â37. doi: 10.1084/jem.20142237 PMC4493417 26034050",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 47305,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "54 Misumi I Starmer J Uchimura T Beck MA Magnuson T Whitmire JK. Obesity expands a distinct population of T cells in adipose tissue and increases vulnerability to infection. Cell Rep ( 2019 ) 27 ( 2 ): 514â24. doi: 10.1016/j.celrep.2019.03.030 PMC6652206 30970254",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 47572,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "55 Green WD Beck MA. Obesity impairs the adaptive immune response to influenza virus. Ann Am Thorac Soc 14 ( Supplement 5 ): S406â9. doi:Â  10.1513/AnnalsATS.201706-447AW PMC5711276 29161078",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 47765,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "56 Nakajima Y Chamoto K Oura T Honjo T. Critical role of the CD44lowCD62Llow CD8+ T cell subset in restoring antitumor immunity in aged mice. Proc Natl Acad Sci ( 2021 ) 118 ( 23 ): e2103730118. doi: 10.1073/pnas.2103730118 34088845 PMC8201912",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 48012,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "57 Drijvers JM Sharpe AH Haigis MC. The effects of age and systemic metabolism on anti-tumor T cell responses. eLife ( 2020 ) 9 : e62420. doi: 10.7554/eLife.62420 33170123 PMC7655106",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

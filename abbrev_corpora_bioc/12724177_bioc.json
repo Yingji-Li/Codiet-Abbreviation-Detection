@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12724177",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12724177/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12724177",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The amygdala and psychopathology studies in epilepsy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 54,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The results of volumetric studies of the amygdala and hippocampus in patients with epilepsy who also have psychopathology are described. The main data relate to the increased size of the amygdala in patients with epilepsy and psychosis. The associations between the amygdala and affective disorders, notably dysthymia and euphoria, are also discussed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

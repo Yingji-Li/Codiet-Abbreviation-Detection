@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12538511",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12538511/",
+    "dataset": "ALICE",
+    "journal": "Development (Cambridge, England)",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12538511",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Temporal and cellular requirements for Fms signaling during zebrafish adult pigment pattern development.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 105,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Ectothermic vertebrates exhibit a diverse array of adult pigment patterns. A common element of these patterns is alternating dark and light stripes each comprising different classes of neural crest-derived pigment cells. In the zebrafish, Danio rerio, alternating horizontal stripes of black melanophores and yellow xanthophores are a prominent feature of the adult pigment pattern. In fms mutant zebrafish, however, xanthophores fail to develop and melanophore stripes are severely disrupted. fms encodes a type III receptor tyrosine kinase expressed by xanthophores and their precursors and is the closest known homologue of kit, which has long been studied for roles in pigment pattern development in amniotes. In this study we assess the cellular and temporal requirements for Fms activity in promoting adult pigment pattern development. By transplanting cells between fms mutants and either wild-type or nacre mutant zebrafish, we show that fms acts autonomously to the xanthophore lineage in promoting the striped arrangement of adult melanophores. To identify critical periods for fms activity, we isolated temperature sensitive alleles of fms and performed reciprocal temperature shift experiments at a range of stages from embryo to adult. These analyses demonstrate that Fms is essential for maintaining cells of the xanthophore lineage as well as maintaining the organization of melanophore stripes throughout development. Finally, we show that restoring Fms activity even at late larval stages allows essentially complete recovery of xanthophores and the development of a normal melanophore stripe pattern. Our findings suggest that fms is not required for establishing a population of precursor cells during embryogenesis but is required for recruiting pigment cell precursors to xanthophore fates, with concomitant effects on melanophore organization.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

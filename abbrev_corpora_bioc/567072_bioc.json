@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "567072",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/567072/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "567072",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Effect of cesium, lithium and rubidium on several effects of morphine]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 72,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The effect of chlorous salts of cesium, lithium, and rubidium on the analgetic action of morphine (according to the vocalization test) and also on the pattern of the dependence on it (according to the so-called \"two-bottle test\") was studied. As shown, the salts under investigation decreased both the algesic reaction threshold and the duration of morphine-induced analgesia; cesium chloride proved most active in this respect. All the compounds studied decrease the morphine preference coefficient. The greatest effect was found in cesium chloride which decreased the morphine preference coefficient 40-fold as compared to the control.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

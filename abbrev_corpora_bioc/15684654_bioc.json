@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15684654",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15684654/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15684654",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Spinal axonal injury induces brief downregulation of ionotropic glutamate receptors and no stripping of synapses in cord-projection central neurons.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 149,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Spinal cord injury often damages the axons of cord-projecting central neurons. To determine whether their excitatory inputs are altered following axonal injury, we used rat rubrospinal neurons as a model and examined their excitatory input following upper cervical axotomy. Anterograde tracing showed that the primary afferents from the cerebellum terminated in a pattern similar to that of control animals. Ultrastructurally, neurons in the injured nucleus were contacted by excitatory synapses of normal appearance, with no sign of glial stripping. Since cerebellar fibers are glutamatergic, we examined the expression of ionotropic receptor subunits GluR1-4 and NR1 for AMPA and NMDA receptors, respectively, in control and injured neurons using immunolabeling methods. In control neurons, GluR2 appeared to be low as compared to GluR1, GluR3, and GluR4, while NR1 labeling was intense. Following unilateral tractotomy, the levels of expression of each subunit in axotomized neurons appeared to be normal, with the exception that they were lower than those of control neurons of the nonlesioned side at 2-6 days postinjury. These findings suggest that axotomized neurons are only temporarily protected from excitotoxicity. This is in sharp contrast to the responses of central neurons that innervate peripheral targets, in which both synaptic stripping and reduction of their ionotropic glutamate receptor subunits persist following axotomy. The absence of an injury-induced trimming of afferents and stripping of synapses and the lack of a persistent downregulation of postsynaptic receptors might enable injured cord-projection neurons to continue to control their supraspinal targets during most of their postinjury survival. Although this may support neurons by providing trophic influences, it nevertheless may subject them to excitotoxicity and ultimately lead to their degenerative fate.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

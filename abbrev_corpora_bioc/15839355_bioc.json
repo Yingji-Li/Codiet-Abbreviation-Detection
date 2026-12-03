@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15839355",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15839355/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15839355",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Developments in megavoltage cone beam CT with an amorphous silicon EPID: reduction of exposure and synchronization with respiratory gating.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 140,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We have studied the feasibility of a low-dose megavoltage cone beam computed tomography (MV CBCT) system for visualizing the gross tumor volume in respiratory gated radiation treatments of nonsmall-cell lung cancer. The system consists of a commercially available linear accelerator (LINAC), an amorphous silicon electronic portal imaging device, and a respiratory gating system. The gantry movement and beam delivery are controlled using dynamic beam delivery toolbox, a commercial software package for executing scripts to control the LINAC. A specially designed interface box synchronizes the LINAC, image acquisition electronics, and the respiratory gating system. Images are preprocessed to remove artifacts due to detector sag and LINAC output fluctuations. We report on the output, flatness, and symmetry of the images acquired using different imaging parameters. We also examine the quality of three-dimensional (3D) tomographic reconstruction with projection images of anthropomorphic thorax, contrast detail, and motion phantoms. The results show that, with the proper choice of imaging parameters, the flatness and symmetry are reasonably good with as low as three beam pulses per projection image. Resolution of 5% electron density differences is possible in a contrast detail phantom using 100 projections and 30 MU. Synchronization of image acquisition with simulated respiration also eliminated motion artifacts in a moving phantom, demonstrating the system's capability for imaging patients undergoing gated radiation therapy. The acquisition time is limited by the patient's respiration (only one image per breathing cycle) and is under 10 min for a scan of 100 projections. In conclusion, we have developed a MV CBCT system using commercially available components to produce 3D reconstructions, with sufficient contrast resolution for localizing a simulated lung tumor, using a dose comparable to portal imaging.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

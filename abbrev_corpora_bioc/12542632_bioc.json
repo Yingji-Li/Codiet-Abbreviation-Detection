@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12542632",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12542632/",
+    "dataset": "ALICE",
+    "journal": "Insect molecular biology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12542632",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Cloning and characterization of a 70 kDa heat shock cognate gene (HSC70) from two species of Chironomus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 105,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In the present study we carried out the isolation and characterization of an HSC70 gene from two midges, Chironomus tentans and C. yoshimatsui. The HSC70 cDNAs are approximately 2424 (C. tentans) and 2464 bp (C. yoshimatsui) long, and contain 1950 and 1956 bp open reading frames, respectively. Analysis of genomic DNA revealed the presence of two introns in these genes. The 5' untranslated regions of the HSC70 genes are adenosine-rich, a feature found in inducible HSP70 genes. The nucleotide and amino acid sequences exhibit high identity with cytosolic HSC70s from other Dipterans. Northern hybridization indicated that HSC70 is expressed at all developmental stages, from embryo to adult, and Southern hybridization confirmed the presence of multiple HSP70 genes in Chironomus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

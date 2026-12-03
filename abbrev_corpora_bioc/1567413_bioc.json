@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1567413",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1567413/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "1567413",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning and characterization of a human angiotensin II type 1 receptor. A human liver cDNA library was screened using a rat type 1 angiotensin II receptor cDNA coding sequence as a probe. cDNA clones were isolated which encoded a protein of 359 amino acids that shared 94.4% and 95.3% identify to rat and bovine type 1 angiotensin II receptors, respectively. Ligand binding studies of the cloned receptor expressed in COS cells suggested that it is pharmacologically a type 1 angiotensin II receptor subtype. Electrophysiological studies of the receptor expressed in Xenopus laevis oocytes revealed that it could functionally couple to a second messenger system leading to the mobilization of intracellular stores of calcium. Southern and Northern blot analyses indicated that the cloned receptor is represented as a single copy in the human genome and is expressed in many tissues of different histogenic origin with the exception of brain, where mRNA transcripts were barely detectable.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

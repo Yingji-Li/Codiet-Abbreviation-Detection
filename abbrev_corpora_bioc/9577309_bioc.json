@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9577309",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9577309/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9577309",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Glutathione peroxidase (EC 1.11.1.9) and superoxide dismutase (EC 1.15.1.1) activities in riboflavin-deficient rats infected with Plasmodium berghei malaria.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 158,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Riboflavin deficiency interferes with the growth and multiplication of malaria parasites as well as the host response to malaria. The objective of the present work was to determine the effects of riboflavin deficiency on erythrocyte glutathione peroxidase (EC 1.11.1.9; GPx) and superoxide dismutase (EC 1.15.1.1; SOD) in rats infected with Plasmodium berghei malaria. Riboflavin in its co-enzyme form, FAD, is required by glutathione reductase (EC 1.6.4.1) to regenerate GSH and GSH is an important cellular antioxidant both in its own right and also as a substrate for the enzyme GPx. Weanling rats were deprived of riboflavin for 8 weeks before intraperitoneal injection of 1 x 10(6) P. berghei parasites. Control animals were weight-matched to the respective riboflavin-deficient group. At 10 d post-infection, parasite counts were higher in the weight-matched control group than the riboflavin-deficient group (P = 0.004). GPx activity was higher in erythrocytes of rats parasitized with P. berghei than comparable non-infected rats regardless of riboflavin status (P < 0.05). As mature erythrocytes do not synthesize new protein, the higher GPx activities were probably due to the presence of the parasite protein. In erythrocytes from riboflavin-deficient rats, GPx activity tended to be lower than in those rats fed on diets adequate in riboflavin (weight-matched controls) whether parasitized or not, but the difference was not significant. Neither riboflavin deficiency nor malaria had any effect on erythrocyte SOD activity. It was concluded that riboflavin deficiency has no marked effect on erythrocyte GPx or SOD activity in the rat.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

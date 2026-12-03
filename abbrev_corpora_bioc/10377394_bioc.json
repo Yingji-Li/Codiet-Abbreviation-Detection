@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10377394",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10377394/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10377394",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "NFAT5, a constitutively nuclear NFAT protein that does not cooperate with Fos and Jun. NFAT transcription factors are related to NF-kappaB/Rel proteins and form cooperative complexes with Fos and Jun on DNA. We have identified an NFAT-related protein, NFAT5, which differs from the conventional NFAT proteins NFAT1-4 in its structure, DNA binding, and regulation. NFAT5 contains a NFAT-like Rel homology domain, conserves the DNA contact residues of NFAT1-4, and binds DNA sequences similar to those found in the regulatory regions of well-characterized NFAT-dependent genes. However, it lacks the majority of Fos/Jun contact residues and does not bind cooperatively with Fos and Jun to DNA. Unlike NFAT1-4, whose nuclear import is tightly regulated by calcineurin-mediated dephosphorylation, NFAT5 is a constitutively nuclear phosphoprotein regardless of calcineurin activation. These features suggest that unlike the conventional NFAT proteins, NFAT1-4, which activate gene transcription by integrating inputs from calcium/calcineurin and protein kinase C/mitogen-activated protein kinase signaling pathways, NFAT5 participates in as-yet-unidentified signaling pathways in diverse immune and nonimmune cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

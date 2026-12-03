@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12520157",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12520157/",
+    "dataset": "ALICE",
+    "journal": "Circulation journal : official journal of the Japanese Circulation Society",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12520157",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Determinants of the development of mitral regurgitation in pacing-induced heart failure.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 89,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The pacing-induced heart failure model provides an opportunity to assess the structural and functional determinants of mitral regurgitation (MR) in dilated cardiomyopathy. This study aimed to evaluate MR to better understand the multitude of factors contributing to its development. Heart failure was induced by rapid ventricular pacing (230 beats/min) in 40 mongrel dogs. Left ventricular (LV) size and MR were evaluated echocardiographically. LV contractility was analyzed using a conductance catheter. MR increased to mild in 12 animals (regurgitant orifice area, 0.06+/-0.05 cm(2)), moderate in 15 (0.14+/-0.07 cm(2)), and severe in 13 (0.34+/-0.16 cm(2)). The grade of MR had an inverse relationships with E(max) (the slope of the end-systolic pressure-volume relationship, p<0.01) and dE/dt (the slope of the maximum rate of change of pressure-end-diastolic volume [V(ED)] relationship, p<0.01) and positive relationships with V(ED) and end-diastolic cross-sectional areas and lengths (p<0.05) by univariate analysis. The dE/dt had an independently significant (p<0.01) relationship by multivariable logistic regression. Many factors influence the development of MR and because of its similarity to the clinical situation, this model can be used to investigate MR and heart failure, as well as new surgical therapies.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

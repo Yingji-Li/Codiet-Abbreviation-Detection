@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12546776",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12546776/",
+    "dataset": "ALICE",
+    "journal": "Dermatology online journal",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12546776",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Massive infestation of cutanea larva migrans.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 46,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cutaneous larva migrans is a tropical disease that typically is acquired on exposed surfaces in patients who have been sitting or lying on moist ground or other surfaces which have been contaminated by dog or cat feces. A patient is reported who presented with typical, severely pruritic, migratory plaques after sleeping on a wet, bus station floor.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

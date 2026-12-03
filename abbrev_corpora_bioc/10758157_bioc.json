@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10758157",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10758157/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10758157",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "RNA polymerase I transcription factor Rrn3 is functionally conserved between yeast and human. We have cloned a human cDNA that is related to the RNA polymerase I transcription factor Rrn3 of Saccharomyces cerevisiae. The recombinant human protein displays both sequence similarity and immunological crossreactivity to yeast Rrn3 and is capable of rescuing a yeast strain carrying a disruption of the RRN3 gene in vivo. Point mutation of an amino acid that is conserved between the yeast and human proteins compromises the function of each factor, confirming that the observed sequence similarity is functionally significant. Rrn3 is the first RNA polymerase I-specific transcription factor shown to be functionally conserved between yeast and mammals, suggesting that at least one mechanism that regulates ribosomal RNA synthesis is conserved among eukaryotes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

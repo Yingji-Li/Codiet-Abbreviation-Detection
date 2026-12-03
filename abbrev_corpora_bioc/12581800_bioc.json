@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12581800",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12581800/",
+    "dataset": "ALICE",
+    "journal": "Experimental gerontology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12581800",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The mitochondrial DNA A3243G mutation in Werner's syndrome.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 60,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: The contribution of the A3243G mutation in mitochondria DNA (mtDNA) to diabetes mellitus (DM) in Werner's syndrome (WS) was studied. PATIENTS AND METHOD: DNA samples from peripheral white blood cells (WBCs) originating from 24 Japanese WS patients aged 30-56 were used. For control, 239 subjects aged 15-95 were also used. The mtDNA was amplified using specific primers. After HaeIII digestion, the ratio of the A3243G mutation was compared. RESULTS: The ratio of the A3243G mutation is 0.45+/-0.13% in WS, which is statistically insignificant from those in the control groups at various age. The mutation types of WRN in genomic DNA did not affect the ratio of the A3243G mtDNA mutation. No significant difference was observed concerning to the ratios among the WS patients with and without DM, and also controls. Furthermore, no significant difference was observed in the ratios of A3243G mutation among controls from various age groups. CONCLUSION: The A3243G mutation in mtDNA does not accumulated in WBCs from WS. Mitochondria A3243G mutation may not contribute to the pathogenesis of DM observed in WS.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

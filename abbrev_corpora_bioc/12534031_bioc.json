@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12534031",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12534031/",
+    "dataset": "ALICE",
+    "journal": "La Tunisie medicale",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12534031",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Diagnostic and surgical strategy for parathyroid adenoma].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 60,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "From a retrospective study carrying on 8 patients operated for sporadic parathyroid adenoma, we underline the place of medical imagery which allowed the detection of parathyroid adenoma in 7 cases. For all our patients the exploration of thyroid space was bilateral, seeking parathyroid glands. The authors discuss the stages and the various processes of the surgical strategy for parathyroid glands' exploration.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

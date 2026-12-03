@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12563984",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12563984/",
+    "dataset": "ALICE",
+    "journal": "Lin chuang er bi yan hou ke za zhi = Journal of clinical otorhinolaryngology",
+    "year": "1999"
+  },
+  "documents": [
+    {
+      "id": "12563984",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Noso-orbital related disease: an analysis of 39 cases].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 57,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: To enhance the Diagnostic and therapeutic levels of naso-orbital diseases. METHOD: Thirty-nine cases of naso-orbital diseases were analyzed retrospectively. RESULT: Among the 39 cases, 7 had no nasal symptoms. 9 had their symptoms mainly confined to eyes and were initially consulted with ophtalmologists. 1 case was consulted with neurologist at first. The main pathologies were as following: bony absorption of orbit wall in inflammatory disorders; compression, displacement and bony absorption of orbit wall in benign tumors and mucoceles; bony destruction in malignant tumors. Tranmatic fractures might involve multiple bony structures. CONCLUSION: Nosal and orbital organs are closely related anatomically. Imaging investigations are important in diagnosis of naso-orbital related diseases. CT is helpful for early diagnosis. Treatment for benign tumors is mainly by operation, while malignant tumors should be treated by operation and radiotherapy together.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

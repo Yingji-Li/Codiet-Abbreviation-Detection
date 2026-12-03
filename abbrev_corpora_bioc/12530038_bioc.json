@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12530038",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12530038/",
+    "dataset": "ALICE",
+    "journal": "Anticancer research",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12530038",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Clinical usefulness of chemosensitivity test for advanced colorectal cancer.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 77,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We assessed the usefulness of the 3-(4,5-dimethylthiazol-2-yl)-2,5-diphenyl tetrazolium bromide (MTT) assay in the evaluation of appropriate adjuvant cancer chemotherapy for patients with advanced colorectal cancer. We analyzed 405 cases of colorectal cancer treated between January 1990 and August 1999 in terms of the MTT assay and survival outcome. Patients with Dukes' C and D were classified into a \"surgery alone\" group (n = 53), a \"sensitive\" group who received drugs that had a greater than 50% inhibition rate by MTT assay (n = 23), or \"resistant\"\" group who were insensitive to the chemotherapy drugs (n = 124). Statistically significant differences in survival outcome were observed between the groups, with the sensitive group showing significantly better survival compared with the resistant group (p = 0.0158) and the surgery-alone group (p = 0.0004). Our results suggest that the MTT assay may be useful in evaluating the optimum adjuvant chemotherapy for patients with advanced colorectal cancer.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

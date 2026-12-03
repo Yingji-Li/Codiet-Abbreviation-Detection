@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12532469",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12532469/",
+    "dataset": "ALICE",
+    "journal": "World journal of gastroenterology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12532469",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Relationship between expression of E-cadherin-catenin complex and clinicopathologic characteristics of pancreatic cancer.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 122,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "AIM: To investigate the expression of E-cadherin and alpha-catenin and beta-catenin in pancreatic carcinoma and its relationship with the clinicopathologic characteristics, and clarify the mechanism of invasion and metastasis of pancreatic cancer. METHODS: The expression of E-cadherin and alpha-, beta-catenin was examined in 47 cases of infiltrative ductal adenocarcinoma of pancreas and 12 adult normal pancreatic tissues by immunohistochemical technique. RESULTS: The immunoreactivity of E-cadherin and alpha-, beta-catenin was expressed by normal ductal and acinar cells with strong membranous staining at the intercellular border in 12 cases of adult normal pancreatic tissues. Abnormal expression of E-cadherin and alpha-, beta-catenin in 47 pancreatic carcinoma tissues was demonstrated in 53.2 %, 61.7 % and 68.1 %, respectively. Both abnormal expression of E-cadherin and alpha-catenin significantly correlated with differentiation, lymph node and liver metastases (P<0.05, respectively), whereas aberrant beta-catenin expression only correlated with lymph node and liver metastases (P<0.001). Abnormal E-cadherin and alpha-, beta-catenin expression was not associated with tumor size, invasion and survival time of patients (P>0.05, all). CONCLUSION: Pancreatic cancer likely occurs in case of E-cadherin-catenin complex genes mutations or deletions and abnormal expression of proteins, which significantly correlate with the biologic character of the tumor and lymph node and liver metastases. It is suggested that the abnormal E-cadherin-catenin complex expression plays an important role in the development and progression of tumor, and thus may become a new marker in pancreatic cancer metastasis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1192655",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1192655/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1192655",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Diagnosis and prognosis of acute cervical spinal cord injury.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 62,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The diagnosis of complete or incomplete quadriplegia and designation of functional levels can be accurately determined during the first 24 hours after injury in virtually all cases of severe traumatic quadriplegia. The prognosis for recovery depends upon an understanding of regeneration of nerve roots following injury and the significance of return of involuntary reflex activity. A realistic prognosis and accurate evaluation of various forms of treatment depend upon accurate documentation of the pattern of sensory and motor deficits.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

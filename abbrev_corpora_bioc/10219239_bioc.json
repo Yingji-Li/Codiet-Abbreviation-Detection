@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10219239",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10219239/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10219239",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "MiRP1 forms IKr potassium channels with HERG and is associated with cardiac arrhythmia. A novel potassium channel gene has been cloned, characterized, and associated with cardiac arrhythmia. The gene encodes MinK-related peptide 1 (MiRP1), a small integral membrane subunit that assembles with HERG, a pore-forming protein, to alter its function. Unlike channels formed only with HERG, mixed complexes resemble native cardiac IKr channels in their gating, unitary conductance, regulation by potassium, and distinctive biphasic inhibition by the class III antiarrhythmic E-4031. Three missense mutations associated with long QT syndrome and ventricular fibrillation are identified in the gene for MiRP1. Mutants form channels that open slowly and close rapidly, thereby diminishing potassium currents. One variant, associated with clarithromycin-induced arrhythmia, increases channel blockade by the antibiotic. A mechanism for acquired arrhythmia is revealed: genetically based reduction in potassium currents that remains clinically silent until combined with additional stressors.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12529796",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12529796/",
+    "dataset": "ALICE",
+    "journal": "Journal of neurology",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12529796",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Creatine monohydrate in myotonic dystrophy: a double-blind, placebo-controlled clinical study.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 95,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We assessed safety and efficacy of creatine monohydrate (Cr) in myotonic dystrophy (DM1) in a double-blind, cross-over trial. Thirty-four patients with defined DM1 were randomized to receive Cr and placebo for eight weeks (10.6 g day 1-10, 5.3 g day 11-56) in one of 2 treatment sequences. There was no significant improvement using manual and quantitative muscle strength, daily-life activities, and patients' own global assessment comparing verum with placebo administration. Cr supplementation was well tolerated without clinically relevant side effects, but did not result in significant improvement of muscle strength or daily-life activities.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10632589",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10632589/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10632589",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A novel human opsin in the inner retina. Here we report the identification of a novel human opsin, melanopsin, that is expressed in cells of the mammalian inner retina. The human melanopsin gene consists of 10 exons and is mapped to chromosome 10q22. This chromosomal localization and gene structure differs significantly from that of other human opsins that typically have four to seven exons. A survey of 26 anatomical sites indicates that, in humans, melanopsin is expressed only in the eye. In situ hybridization histochemistry shows that melanopsin expression is restricted to cells within the ganglion and amacrine cell layers of the primate and murine retinas. Notably, expression is not observed in retinal photoreceptor cells, the opsin-containing cells of the outer retina that initiate vision. The unique inner retinal localization of melanopsin suggests that it is not involved in image formation but rather may mediate nonvisual photoreceptive tasks, such as the regulation of circadian rhythms and the acute suppression of pineal melatonin. The anatomical distribution of melanopsin-positive retinal cells is similar to the pattern of cells known to project from the retina to the suprachiasmatic nuclei of the hypothalamus, a primary circadian pacemaker.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

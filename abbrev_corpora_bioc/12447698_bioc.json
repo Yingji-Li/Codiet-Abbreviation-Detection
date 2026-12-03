@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12447698",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12447698/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12447698",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Induction of RECK by nonsteroidal anti-inflammatory drugs in lung cancer cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 80,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Nonsteroidal anti-inflammatory drugs (NSAIDs) are known to exert anti-angiogenic and anti-metastatic activity both in vitro and in vivo. Block of angiogenesis and metastasis by NSAIDs has been found to be mediated partly via suppression of matrix metalloproteinase (MMP) activity. However, the molecular mechanism of this inhibitory action has not been well defined. Recent works demonstrated that a membrane-anchored MMP inhibitor RECK may potently suppress MMP-2 and -9 activity to inhibit angiogenesis and metastasis in vitro and in vivo. In this study, we test the possibility that NSAIDs may up-regulate RECK to inhibit MMP activity. RT-PCR analyses showed that NS398 and aspirin up-regulated RECK mRNA level in CL-1 human lung cancer cells. Additionally, NSAIDs increased RECK protein level as detected by immunoblotting. Since RECK is a membrane-anchored glycoprotein, we also performed immunofluorescent staining to assess the expression of RECK on cell surface. Our results showed that fluorescent intensity of RECK was obviously increased after NSAID treatment. Moreover, induction of RECK by NSAIDs was associated with reduction of MMP-2 activity. We also found that NSAID-activated RECK expression might not be mediated via inhibition of cyclo-oxygenases (COXs) because addition of prostaglandin E(2) (PGE(2)) could not counteract the effect of NSAIDs and overexpression of COX-2 could not down-regulate RECK. Taken together, our results suggest that induction of RECK expression may be one of the mechanisms by which NSAIDs suppress MMP activity to block angiogenesis and metastasis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

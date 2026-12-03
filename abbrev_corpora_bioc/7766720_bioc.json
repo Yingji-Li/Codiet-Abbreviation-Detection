@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7766720",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7766720/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7766720",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Quantitative analysis of fosinopril sodium by capillary zone electrophoresis and liquid chromatography.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 104,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A capillary zone electrophoresis (CZE) method was developed for the quantitative analysis of fosinopril sodium. Validation parameters of the CZE method were evaluated and compared to an existing LC method. In terms of precision and sensitivity. LC performance was superior to that of the CZE method for this application. The CZE method achieved better selectivity for several degradants of interest within a much shorter analysis time than did the LC method. Effects of detection wavelength, applied voltage and buffer concentration on optimization of the CZE method are presented. Effects of diluent composition on capillary loading and peak behaviour are also discussed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

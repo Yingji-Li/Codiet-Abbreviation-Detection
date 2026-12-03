@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12533947",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12533947/",
+    "dataset": "ALICE",
+    "journal": "Roczniki Akademii Medycznej w Bialymstoku (1995)",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12533947",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Zoosporic and conidial fungi within the Podlasie stretch of the river bug.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 75,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Zoosporic and conidial fungi species and environmental factors in 5 various sites of the Podlasie stretch of the river Bug were studied. Samples of water were collected in October 1999 and April 2000 for hydrochemical analysis and the order to determine the number of fungal species. Buckwheat-seeds, hemp-seeds, cellophane and snake exuviae were used as bait during the exposure in laboratory. Sixty-four zoosporic fungus species and forty-six conidial species were found in various sites of the Podlasie stretch of the river Bug. 8 species were recorded for the first time from Poland.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3603106",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3603106/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3603106",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Diagnosis of diseases of the lumbar spine: correlation of computerized tomography with myelography and clinical findings.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 122,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Data from 339 patients referred for evaluation of suspected lumbar disease were studied retrospectively to correlate findings in the routine clinical evaluation with results of computed tomography and myelography. Clinical features from the patients' history that correlated with an abnormal CT and myelogram included age greater than or equal to 40, a history of previous surgery, and absence of a history of injury. Signs from the physical examination that correlated included reduced lumbar motion, a motor or sensory deficit, abnormal reflexes, and reduced capacity for straight leg-raising or walking. Using a clinical score incorporating these variables, we suggest a diagnostic strategy to promote more efficient and selective use of CT scans and myelograms. We project that the use of this diagnostic approach can reduce the number of myelograms ordered in a similar population by more than 50%.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

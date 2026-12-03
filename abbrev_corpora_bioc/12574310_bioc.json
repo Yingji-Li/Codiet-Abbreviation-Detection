@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12574310",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12574310/",
+    "dataset": "ALICE",
+    "journal": "Journal of clinical microbiology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12574310",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Molecular typing of Clostridium perfringens from a food-borne disease outbreak in a nursing home: ribotyping versus pulsed-field gel electrophoresis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 150,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In 1998, 21 inhabitants of a German nursing home fell ill with acute gastroenteritis after consumption of minced beef heart (P. Graf and L. Bader, Epidemiol. Bull. 41:327-329, 2000). Two residents died during hospital treatment. Seventeen Clostridium perfringens strains were collected from two different dishes and from patients' stool samples and autopsy materials. A majority of these isolates was not typeable by restriction fragment length polymorphism-pulsed-field gel electrophoresis (PFGE). Subsequent ribotyping of C. perfringens distinguished four different groups. The same ribopattern was detected in a minced beef heart dish, in autopsy material from the two deceased patients, and additionally in stool samples from six further residents who had fallen ill with diarrhea. Three further ribopatterns from food and autopsy materials could be differentiated. As chromosomal macrorestriction with subsequent PFGE is generally regarded more useful than ribotyping for molecular strain analysis, four selected isolates were lysed in parallel with a standard protocol and two nucleases inhibiting modifications. Neither of these methods could differentiate all of the isolates. These results suggest that PFGE with the current standard protocols is not able to characterize all C. perfringens isolates from food-borne disease investigations and that ribotyping is still a helpful method for molecular identification of clonal relationships.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

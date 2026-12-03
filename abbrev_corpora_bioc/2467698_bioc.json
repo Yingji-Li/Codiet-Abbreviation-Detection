@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2467698",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2467698/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2467698",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Continuum model of voltage-dependent gating. Macroscopic conductance, gating current, and single-channel behavior.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 115,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "It is assumed that the conformational change of the voltage-gated channel is continuous, characterized by movement along a generalized one-dimensional reaction coordinate, x, varying from 0 to 1. This large conformational change is coupled to the movement of most of the gating charge. Superimposed on this large movement is a smaller, very fast conformational change that opens or closes the channel. The large conformational change perturbs the channel so that opening is favored near x = 1 and closing is favored near x = 0. The movement along the x axis is described by a generalized Nernst-Planck equation, whereas the open-close transition is modeled as a discrete reaction-rate process. The macroscopic conductance, gating current, and single-channel behavior of a simple, linearized version of the model is described. Although the model has only seven adjustable constants (about the same as would be required for a conventional three-state model), it can mimic the behavior of the delayed rectified K+ channel with 12 or more closed states. The single-channel behavior of the model can have bursts of rapid openings and closings, separated by long closed times. If the conformational change is assumed to correspond to the rotation and translation of charged helices, then this model can be used to estimate the effective rotational diffusion coefficient of the helix. Such calculations for the delayed rectifier K+ channel indicate that the motion must be very restricted.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

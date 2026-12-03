@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12548117",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12548117/",
+    "dataset": "ALICE",
+    "journal": "Transplantation",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12548117",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Tolerance induction in rats, using a combination of anti-CD154 and donor splenocytes, given once on the day of transplantation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 128,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: Donor-specific tolerance induction remains an attractive objective that generates much research in the field of transplantation. Unfortunately, most of the protocols available involve pregraft conditioning, making these treatments incompatible with clinical applications. METHODS: LEW.1A rats were grafted with histoincompatible LEW.1W hearts. On the day of transplantation, recipients were treated with anti-CD40L combined with donor splenocytes. The hearts were evaluated for graft survival; cellular infiltrate and intragraft cytokines were determined using real-time reverse transcriptase-polymerase chain reaction. Tolerance induction was assessed by skin grafting and adoptive transfers. RESULTS: The combination of a single injection of anti-CD40L and donor splenocytes, given on the day of surgery, allowed 40% of cardiac allografts to survive long-term (mean survival time=66.3 day). The cellular composition or the extent of graft infiltrate was not modified but was associated with a massive decrease of proinflammatory cytokines expression within the graft. Long-term survivors accepted donor-matched skin grafts, and leukocytes harvested from these animals transferred tolerance into irradiated freshly grafted recipients. CONCLUSION: A combination of costimulation blockade and donor cells, given once at the time of transplantation, is sufficient to induce allograft tolerance in rats.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

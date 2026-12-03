@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12587499",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12587499/",
+    "dataset": "ALICE",
+    "journal": "Acta chirurgiae orthopaedicae et traumatologiae Cechoslovaca",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12587499",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Bilateral fractures of the femoral head (Pipkin I and Pipkin II)].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 68,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The author describes a rare case of bilateral dislocation of the hip joint accompanied by fracture of the femur head. The fracture (Pipkin I) on the left side was treated conservatively and the fracture (Pipkin II) on the right side surgically. At 18 months of follow-up, both fractures were healed but the fragment of the operated femoral head had a tendency to develop osteoporosis. Aseptic necrosis was absent, as evidenced by bone scan. Both hip joints, however, showed signs of developing arthritis, with clinical findings being less serious on the non-operated joint. The author discuses all cases of bilateral Pipkin fractures reported in the literature and be concluded that there is no report on a coincident occurrence of type I and type II fractures. When comparing conservative and surgical approaches to similar types of fractures, the author recommends the use of conservative therapy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

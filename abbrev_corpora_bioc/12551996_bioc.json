@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12551996",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12551996/",
+    "dataset": "ALICE",
+    "journal": "Journal of virology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12551996",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "B cells and antibody play critical roles in the immediate defense of disseminated infection by West Nile encephalitis virus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 125,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "West Nile virus (WNV) causes severe central nervous system (CNS) infection primarily in humans who are immunocompromised or elderly. In this study, we addressed the mechanism by which the immune system limits dissemination of WNV infection by infecting wild-type and immunodeficient inbred C57BL/6J mice with a low-passage WNV isolate from the recent epidemic in New York state. Wild-type mice replicated virus extraneuronally in the draining lymph nodes and spleen during the first 4 days of infection. Subsequently, virus spread to the spinal cord and the brain at virtually the same time. Congenic mice that were genetically deficient in B cells and antibody (microMT mice) developed increased CNS viral burdens and were vulnerable to lethal infection at low doses of virus. Notably, an approximately 500-fold difference in serum viral load was detected in micro MT mice as early as 4 days after infection, a point in the infection when low levels of neutralizing immunoglobulin M antibody were detected in wild-type mice. Passive transfer of heat-inactivated serum from infected and immune wild-type mice protected micro MT mice against morbidity and mortality. We conclude that antibodies and B cells play a critical early role in the defense against disseminated infection by WNV.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12524264",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12524264/",
+    "dataset": "ALICE",
+    "journal": "Biophysical journal",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12524264",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "On the role of stochastic channel behavior in intracellular Ca2+ dynamics.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 75,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "I present a stochastic model for intracellular Ca(2+) oscillations. The model starts from stochastic binding and dissociation of Ca(2+) to binding sites on a single subunit of the IP(3)-receptor channel but is capable of simulating large numbers of clusters for many oscillation periods too. I find oscillations with variable periods ranging from 17 s to 120 s and a standard deviation well in the experimentally observed range. Long period oscillations can be perceived as nucleation phenomenon and can be observed for a large variety of single channel dynamics. Their period depends on the geometric characteristics of the cluster array. Short periods are in the range of the time scale of channel dynamics. Both long and short period oscillations occur for parameters with a nonoscillatory deterministic regime.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

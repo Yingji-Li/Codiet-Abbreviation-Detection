@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2153829",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2153829/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2153829",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Potential antitumor agents. 59. Structure-activity relationships for 2-phenylbenzimidazole-4-carboxamides, a new class of \"minimal\" DNA-intercalating agents which may not act via topoisomerase II.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 197,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A series of substituted 2-phenylbenzimidazole-4-carboxamides has been synthesized and evaluated for in vitro and in vivo antitumor activity. These compounds represent the logical conclusion to our search for \"minimal\" DNA-intercalating agents with the lowest possible DNA-binding constants. Such \"2-1\" tricyclic chromophores, of lower aromaticity than the structurally similar 2-phenylquinolines, have the lowest DNA binding affinity yet seen in the broad series of tricyclic carboxamide intercalating agents. Despite very low in vitro cytotoxicities, several of the compounds had moderate levels of in vivo antileukemic effects. However, the most interesting aspect of their biological activity was the lack of cross-resistance shown to an amsacrine-resistant P388 cell line, suggesting that these compounds may not express their cytotoxicity via interaction with topoisomerase II.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

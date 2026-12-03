@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10725373",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10725373/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10725373",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Molecular cloning and characterization of a distinct human phosphodiesterase gene family: PDE11A. We report here the cloning, expression, and characterization of human PDE11A1, a member of a distinct cyclic nucleotide phosphodiesterase (PDE) family. PDE11A exhibits < /=50% amino acid identity with the catalytic domains of all other PDEs, being most similar to PDE5, and has distinct biochemical properties. The human PDE11A1 cDNA isolated contains a complete open reading frame encoding a 490-amino acid enzyme with a predicted molecular mass of 55,786 Da. At the N terminus PDE11A1 has a single GAF domain homologous to that found in other signaling molecules, including PDE2, PDE5, PDE6, and PDE10, which constitutes a potential allosteric binding site for cGMP or another small ligand. Tissue distribution studies indicate that PDE11A mRNA occurs at highest levels in skeletal muscle, prostate, kidney, liver, pituitary, and salivary glands and testis. PDE11A is expressed as at least three major transcripts of approximately 10.5, approximately 8.5, and approximately 6.0 kb, thus suggesting the existence of multiple subtypes. This possibility is further supported by the detection of three distinct proteins of approximately 78, approximately 65, and approximately 56 kDa by Western blotting of human tissues for PDE11A isoforms. Recombinant human PDE11A1 hydrolyzes both cGMP and cAMP with K(m) values of 0.52 microM and 1.04 microM, respectively, and similar V(max) values. Therefore, PDE11A represents a dual-substrate PDE that may regulate both cGMP and cAMP under physiological conditions. PDE11A is sensitive to the nonselective PDE inhibitor 3-isobutyl-1-methylxanthine (IBMX) as well as zaprinast and dipyridamole, inhibitors that are generally considered relatively specific for the cGMP-selective PDEs, with IC(50) values of 49.8 microM, 12.0 microM, and 0.37 microM, respectively.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

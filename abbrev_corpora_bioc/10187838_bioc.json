@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10187838",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10187838/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10187838",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Molecular cloning and characterization of a human uronyl 2-sulfotransferase that sulfates iduronyl and glucuronyl residues in dermatan/chondroitin sulfate. A partial-length human cDNA with a predicted amino acid sequence homologous to a previously described heparan sulfate iduronyl 2-sulfotransferase (Kobayashi, M., Habuchi, H., Yoneda, M., Habuchi, O., and Kimata, K. (1997) J. Biol. Chem. 272, 13980-13985) was obtained by searching the expressed sequence-tagged data bank. Northern blot analysis was performed using this homologous cDNA as a probe, which demonstrated ubiquitous expression of messages of 5.1 and 2.0 kilobases in a number of human tissues and in several human cancer cell lines. Since the human lymphoma Raji cell line had the highest level of expression, it was used to isolate a full-length cDNA clone. The full-length cDNA was found to contain an open reading frame that predicted a type II transmembrane protein composed of 406 amino acid residues. The cDNA in a baculovirus expression vector was expressed in Sf9 insect cells, and cell extracts were then incubated together with 3'-phosphoadenosine 5'-phospho[35S]sulfate and potential glycosaminoglycan acceptors. This demonstrated substantial sulfotransferase activity with dermatan sulfate, a small degree of activity with chondroitin sulfate, but no sulfotransferase activity with desulfated N-resulfated heparin. Analysis of [35S]sulfate-labeled disaccharide products of chondroitin ABC, chondroitin AC, and chondroitin B lyase treatment demonstrated that the enzyme only transferred sulfate to the 2-position of uronyl residues, which were preponderantly iduronyl residues in dermatan sulfate, but some lesser transfer to glucuronyl residues of chondroitin sulfate.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10619428",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10619428/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10619428",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Solution structure of the CIDE-N domain of CIDE-B and a model for CIDE-N/CIDE-N interactions in the DNA fragmentation pathway of apoptosis. Apoptotic DNA fragmentation and chromatin condensation are mediated by the caspase-activated DFF40/ CAD nuclease, which is chaperoned and inhibited by DFF45/ICAD. CIDE proteins share a homologous regulatory CIDE-N domain with DFF40/CAD and DFF45/ ICAD. Here we report the solution structure of CIDE-N of human CIDE-B. We show that the CIDE-N of CIDE-B interacts with CIDE-N domains of both DFF40 and DFF45. The binding epitopes are similar and map to a highly charged bipolar surface region of CIDE-B. Furthermore, we demonstrate that the CIDE-N of CIDE-B regulates enzymatic activity of the DFF40/ DFF45 complex in vitro. Based on these results and mutagenesis data, we propose a model for the CIDE-N/ CIDE-N complex and discuss the role of this novel bipolar interaction in mediating downstream events of apoptosis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

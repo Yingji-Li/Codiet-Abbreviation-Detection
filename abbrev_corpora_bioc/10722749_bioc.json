@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10722749",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10722749/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10722749",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Identification of endoglycan, a member of the CD34/podocalyxin family of sialomucins. CD34 and podocalyxin are structurally related sialomucins, which are expressed in multiple tissues including vascular endothelium and hematopoietic progenitors. These glycoproteins have been proposed to be involved in processes as diverse as glomerular filtration, inhibition of stem cell differentiation, and leukocyte-endothelial adhesion. Using homologies present in the cytoplasmic tails of these proteins, we have identified a novel member of this family, which we designate endoglycan. This protein shares a similar overall domain structure with the other family members including a sialomucin domain, but also possesses an extremely acidic amino-terminal region. In addition, endoglycan contains several potential glycosaminoglycan attachment sites and is modified with chondroitin sulfate. Endoglycan mRNA and protein were detected in both endothelial cells and CD34(+) bone marrow cells. Thus, CD34, podocalyxin, and endoglycan comprise a family of sialomucins sharing both structural similarity and sequence homology, which are expressed by both endothelium and multipotent hematopoietic progenitors. While the members of this family may perform overlapping functions at these sites, the unique structural features of endoglycan suggest distinct functions for this molecule.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

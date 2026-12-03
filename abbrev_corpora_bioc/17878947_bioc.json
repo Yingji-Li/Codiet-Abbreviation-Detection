@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "17878947",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/17878947/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "17878947",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Comparative analysis of E2F family member oncogenic activity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 62,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The E2F family of transcription factors consists of nine members with both distinct and overlapping functions. These factors are situated downstream of growth factor signaling cascades, where they play a central role in cell growth and proliferation through their ability to regulate genes involved in cell cycle progression. For this reason, it is likely that the members of the E2F family play a critical role during oncogenesis. Consistent with this idea is the observation that some tumors exhibit deregulated expression of E2F proteins. In order to systematically compare the oncogenic capacity of these family members, we stably over-expressed E2F1 through 6 in non-transformed 3T3 fibroblasts and assessed the ability of these transgenic cell lines to grow under conditions of low serum, as well as to form colonies in soft agar. Our results show that these six E2F family members can be divided into three groups that exhibit differential oncogenic capacity. The first group consists of E2F2 and E2F3a, both of which have strong oncogenic capacity. The second group consists of E2F1 and E2F6, which were neutral in our assays when compared to control cells transduced with vector alone. The third group consists of E2F4 and E2F5, which generally act to repress E2F-responsive genes, and in our assays demonstrated a strong capacity to inhibit transformation. Our results imply that the pattern of expression of these six E2F family members in a cell could exert a strong influence over its susceptibility to oncogenic transformation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

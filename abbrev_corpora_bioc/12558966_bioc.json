@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12558966",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12558966/",
+    "dataset": "ALICE",
+    "journal": "Journal of neurochemistry",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12558966",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Level of haem oxygenase does not obligatorily reflect the sensitivity of PC12 cells to an oxidative shock induced by glutathione depletion.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 140,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In order to investigate the function of haem oxygenase in neuronal cell death or survival, we have determined in PC12 cells whether induction of haem oxygenase mRNA and protein or inhibition of haem oxygenase activity may be able to modulate the cell response to an oxidative stress. Inhibition of glutathione biosynthesis by buthionine sulfoximine (BSO) has indeed been demonstrated, in this cell line, to decrease the intracellular content of glutathione and to trigger a gradual and programmed cell death. Inhibition of haem oxygenase by zinc protoporphyrin IX, a potent inhibitor of this enzyme, or by a recently described peptidic inhibitor, induced a significant decrease in the toxicity of BSO. This protective action was not due to an alteration in the metabolism of glutathione and was still observed when the protecting agent was added several hours after BSO treatment. Induction of haem oxygenase-1 mRNA and protein by either haemin or pyrrolidine dithiocarbamate was associated with no protection or a significant reduction in the toxicity of BSO respectively. Our results indicate that induction of haem oxygenase-1 is not obligatorily associated with an improved resistance towards oxidative stress and suggest that a byproduct of haem degradation may also become detrimental.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "153303",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/153303/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "153303",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Correlation the laevocardiogram and plain chest films in the presence of myocardial insufficiency (author's transl)]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 118,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A correlation was attempted in 106 patients with myocardial insufficiency between linear and volume parameters of the laevocardiogram and the corresponding parameters on plain chest films, as well as between pressure measurements and the degree of pulmonary congestion. Measurements on the plain radiograph provide only limited information on the function of the myocardium and the severity of myocardial lesion respectively. Nevertheless, they are of some value during the course of the disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

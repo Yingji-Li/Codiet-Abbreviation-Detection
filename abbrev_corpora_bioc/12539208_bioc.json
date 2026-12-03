@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12539208",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12539208/",
+    "dataset": "ALICE",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12539208",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Leg muscle strength is reduced in Parkinson's disease and relates to the ability to rise from a chair.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 103,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Individuals with Parkinson's disease (PD) have difficulties rising from a chair; however, factors contributing to this inability have never been investigated. We compared lower extremity strength between individuals with PD and healthy controls and quantified the relationships between strength and the ability to rise from a chair. Ten men with mild PD and 10 sex- and age-matched controls performed maximal concentric, isokinetic knee and hip extensor torque on an isokinetic dynamometer to quantify muscle strength. Subjects also rose from a chair at their comfortable pace without the use of their arms and the duration of this task provided a measure of sit-to-stand (STS) ability. Subjects with PD were tested in an on- and off-medication state on different days. Mean hip and knee extensor torques were lower in subjects with PD, with greater deficits found at the hip. Greater hip strength was related to better STS ability in subjects with PD while greater knee strength was related to better STS ability in controls. These results show that individuals with mild PD generate smaller extremity forces compared to controls. Reduced strength, particularly at the hip, may be one factor that contributes to the difficulty of persons with PD to rise from a chair.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

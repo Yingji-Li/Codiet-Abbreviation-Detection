@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15501181",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15501181/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15501181",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Fructose-2,6-bisphosphate: a traffic signal in plant metabolism.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 65,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Fructose-2,6-bisphosphate (Fru-2,6-P(2)) regulates key reactions of the primary carbohydrate metabolism in all eukaryotes. In plants, Fru-2,6-P(2) coordinates the photosynthetic carbon flux into sucrose and starch biosynthesis. The use of transgenic plants has allowed the regulatory models to be tested by modifying the Fru-2,6-P(2) levels and the enzymes regulated by Fru-2,6-P(2). Genes for the bifunctional plant enzyme that synthesizes and degrades Fru-2,6-P(2) have been isolated and molecular characterization has provided new insight into structure and molecular regulation of the enzyme. Advances in Fru-2,6-P(2) physiology and molecular biology are discussed. These advances have not only enlightened in vivo operation of Fru-2,6-P(2) but also revealed that the Fru-2,6-P(2) regulatory system is highly complex and interacts with other regulatory mechanisms.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

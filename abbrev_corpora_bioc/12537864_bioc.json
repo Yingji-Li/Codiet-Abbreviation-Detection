@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12537864",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12537864/",
+    "dataset": "ALICE",
+    "journal": "Twin research : the official journal of the International Society for Twin Studies",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12537864",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A gerontological cohort study of aged twins: the Osaka University Aged Twin Registry.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 86,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We describe subject recruitment and research results from the Osaka University Aged Twin Registry (OUATR). The research focus of OUATR is the genetic and environmental contributions to physical-cognitive-mental aging which we examined in Japanese twins in later adulthood. Within this large-scale registry (12,000 pairs) of oriental twins born between 1900 and 1935, approximately 10% of participants are MZ twins reared apart from early childhood. Two hundred and fifty pairs have had comprehensive medical examinations, including various blood chemical panels, lymphocyte subtests, WAIS (Wechsler Adult Intelligence Scale), and urine analysis. The future foci of this study are primarily on longevity, decline of cognitive functions with aging, bio-physiological functions, lifestyle and behavior genetics, and psycho-spiritual functions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

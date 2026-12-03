@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9230439",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9230439/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "9230439",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A minK-HERG complex regulates the cardiac potassium current I(Kr). MinK is a widely expressed protein of relative molecular mass approximately 15K that forms potassium channels by aggregation with other membrane proteins. MinK governs ion channel activation, regulation by second messengers, and the function and structure of the ion conduction pathway. Association of minK with a channel protein known as KvLQT1 produces a voltage-gated outward K+ current (I[sK]) resembling the slow cardiac repolarization current (I[Ks]). HERG, a human homologue of the ether-a-go-go gene of the fruitfly Drosophila melanogaster, encodes a protein that produces the rapidly activating cardiac delayed rectifier (I[Kr]). These two potassium currents, I(Ks) and I(Kr), provide the principal repolarizing currents in cardiac myocytes for the termination of action potentials. Although heterologously expressed HERG channels are largely indistinguishable from native cardiac I(Kr), a role for minK in this current is suggested by the diminished I(Kr) in an atrial tumour line subjected to minK antisense suppression. Here we show that HERG and minK form a stable complex, and that this heteromultimerization regulates I(Kr) activity. MinK, through the formation of heteromeric channel complexes, is thus central to the control of the heart rate and rhythm.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

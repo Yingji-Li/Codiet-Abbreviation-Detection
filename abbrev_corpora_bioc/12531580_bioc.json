@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12531580",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12531580/",
+    "dataset": "ALICE",
+    "journal": "Lancet (London, England)",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12531580",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Stimulation of Staphylococcus epidermidis growth and biofilm formation by catecholamine inotropes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 99,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: Bacterial colonisation of indwelling medical devices by coagulase-negative staphylococci is a prevalent risk in intensive-care units. Factors determining biofilm formation and progression to catheter- related infection are incompletely understood. We postulated that administration of inotropic agents via indwelling intravenous catheters may stimulate growth and formation of biofilms by Staphylococcus epidermidis. METHODS: Inocula representing physiologically relevant infecting doses of S epidermidis were incubated in a minimum medium supplemented with fresh human plasma in the presence or absence of pharmacological concentrations of norepinephrine or dobutamine. Biofilm formation on polystyrene and medical-grade silicone was examined. After incubation, cultures were assessed for growth and formation of biofilms by colony counting and scanning electronmicroscopy. The production of exopolysaccharide, a major constituent of S epidermidis biofilms, was also assessed by use of immunofluorescence microscopy. FINDINGS: Incubation of S epidermidis with catecholamine inotropes in the presence of human plasma resulted in a significant increase in growth compared with control on both polystyrene and silicone surfaces, with pronounced increases in biofilm formation as visualised by scanning electronmicroscopy. Experiments with transferrin labelled with radioactive iron showed the ability of catecholamine inotropes to facilitate acquisition of iron by S epidermidis. Immunofluorescence microscopy revealed extensive exopolysaccharide production associated with S epidermidis biofilms. INTERPRETATION: The ability of catecholamine inotropic drugs to stimulate bacterial proliferation and biofilm formation may be an aetiological factor in the development of intravascular catheter colonisation and catheter-related infection. The removal of iron from transferrin for subsequent use by S epidermidis is a possible mechanism by which catecholamine inotropes stimulate bacterial growth as biofilms.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

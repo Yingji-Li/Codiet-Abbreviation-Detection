@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10412980",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10412980/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10412980",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Inherited human Caspase 10 mutations underlie defective lymphocyte and dendritic cell apoptosis in autoimmune lymphoproliferative syndrome type II. Caspases are cysteine proteases that mediate programmed cell death in phylogenetically diverse multicellular organisms. We report here two kindreds with autoimmune lymphoproliferative syndrome (ALPS) type II, characterized by abnormal lymphocyte and dendritic cell homeostasis and immune regulatory defects, that harbor independent missense mutations in Caspase 10. These encode amino acid substitutions that decrease caspase activity and interfere with death receptor-induced apoptosis, particularly that stimulated by Fas ligand and TRAIL. These results provide evidence that inherited nonlethal caspase abnormalities cause pleiotropic apoptosis defects underlying autoimmunity in ALPS type II.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

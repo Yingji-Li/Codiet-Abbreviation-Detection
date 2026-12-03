@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12510539",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12510539/",
+    "dataset": "ALICE",
+    "journal": "Harvard business review",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12510539",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Holes at the top. Why CEO firings backfire.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 44,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "When a company does well, its CEO is showered with money and adulation. When it does poorly, the CEO gets the blame--and the boot. For better or worse, investors now view chief executives as the primary determinant of corporate performance. But the reality is that most companies perform no better after they dismiss their CEOs than they did in the years leading up to the dismissals. Worse, the organizational disruption created by a rushed firing can leave a company with deep and lasting scars. Far from being a silver bullet, the replacement of a CEO often amounts to little more than a self-inflicted wound. The blame for such poor results, the author argues, lies squarely with boards of directors. Boards often lack the strategic understanding of the business necessary to give due diligence to choosing a replacement CEO. Concern over restoring investor confidence quickly--rather than doing what's right for the company--drives the selection process. And all too often, companies continue to be dogged by the same old problems after the new CEOs come on board. But a good board can make a CEO replacement pay off if its members first develop a better understanding of the business context, worry less about pleasing the investment community and more about a replacement's strategic fit, and take an active role in overseeing the new CEO and the performance and direction of the company. In the long run, such approaches are likely to foster stability at the helm--making it less likely a company will have to fire its CEO in the first place.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10674598",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10674598/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "10674598",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Endobag extractor to remove masses during laparoscopy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 55,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: Intra-abdominal masses are removed during laparoscopy using different types of endobags. However, in many cases the specimens are larger than the trocar or the incision in the abdomen, with a potential risk of endobag rupture. INSTRUMENT: We developed an instrument to facilitate extraction of an endobag during laparoscopy without the need for a conventional minilaparotomy. The endobag extractor has three removable diverging blades that symmetrically enlarge the operative canal in the abdominal wall if spread after sharp extension of the skin incision. The full endobag can be drawn through the canal without the risk of endobag rupture because the size of the canal can be individualized, building a funnel. EXPERIENCE: We removed various kinds of ovarian tumors, specimens from salpingo-oophorectomies, and other specimens in 22 cases. CONCLUSION: This new instrument allows easy removal of surgical specimens during laparoscopy without conventional minilaparotomy, regardless of the type of endobag used. We believe this instrument lessens the risk of endobag rupture.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10099934",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10099934/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10099934",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "2E4 (kaptin): a novel actin-associated protein from human blood platelets found in lamellipodia and the tips of the stereocilia of the inner ear. Platelet activation, crucial for hemostasis, requires actin polymerization, yet the molecular mechanisms by which localized actin polymerization is mediated are not clear. Here we report the characterization of a novel actin-binding protein, 2E4, originally isolated from human blood platelets and likely to be involved in the actin rearrangements occurring during activation. 2E4 binds to filamentous (F)-actin by F-actin affinity chromatography and is eluted from F-actin affinity columns and extracted from cells with ATP. Its presence at the leading edge of platelets spread on glass and in the lamellipodia of motile fibroblasts suggests a role in actin dynamics. Using localization to obtain clues about function, we stained the sensory epithelium of the embryonic inner ear to determine whether 2E4 is at the barbed end of actin filaments during their elongation. Indeed, 2E4 was present at the tips of the elongating stereocilium. 2E4 is novel by DNA sequence and has no identifiable structural motifs. Its unusual amino acid sequence, its ATP-sensitive actin association and its location at sites of actin polymerization in cells suggest 2E4 plays a unique role in the actin rearrangements that accompany platelet activation and stereocilia formation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

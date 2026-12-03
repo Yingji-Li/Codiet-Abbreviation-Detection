@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12510275",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12510275/",
+    "dataset": "ALICE",
+    "journal": "Chemical communications (Cambridge, England)",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12510275",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Cathodically activated nucleophilic aromatic substitution of hydrogen: a novel electrochemical mechanism.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 106,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cathodically activated nucleophilic aromatic substitution of hydrogen (SNArH) is reported for the first time; the 1,3,5-trinitrobenzene radical anion reacts with the nucleophile N-methylformamide leading to high yields of the sigma H-complex radical anion; this intermediate can be easily oxidised electrochemically by means of a three-electron mechanism giving rise to the nucleophilic aromatic substitution product (NASH product) in good yield.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

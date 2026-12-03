@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11224728",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11224728/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11224728",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Role of corticosteroids in stable chronic obstructive pulmonary disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 73,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Evidence supporting or refuting the use of corticosteroids in the treatment of patients with chronic obstructive pulmonary disease (COPD) has only recently become available, and evidence is still missing for a number of important clinical issues. Results from four large studies on the long-term effects of inhaled corticosteroids on COPD and other controlled studies on the more short-term effects of inhaled corticosteroids provide evidence that regular treatment with these drugs is only appropriate for a limited group of patients with COPD. These include symptomatic COPD patients with documented spirometric response to inhaled corticosteroids or those with a forced expiratory volume in 1 second (FEV(1)) less than 50% predicted and repeated exacerbations requiring treatments with antibiotics or oral corticosteroids.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

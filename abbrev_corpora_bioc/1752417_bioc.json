@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1752417",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1752417/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1752417",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Permanent rescue of a non-Mendelian mutation of Paramecium by microinjection of specific DNA sequences.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 104,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The mutant Paramecium tetraurelia cell line d48 is unable to express the serotype A protein on its surface. Although the A gene is intact in the micronuclei of d48, the A gene copies in the macronucleus contain a large deletion eliminating virtually the entire coding sequence. Previous studies showed that microinjection of a plasmid containing the entire A gene into the macronucleus of d48 permanently restored A expression after autogamy. Together with other data, this result suggests that in wild type cells the A gene in the old macronucleus ensures the presence of a cytoplasmic factor that prevents A gene deletions at autogamy. In d48, where there are few, if any copies of the intact A gene in the old macronucleus, deletions occur during macronuclear formation. To elucidate the specific molecular mechanisms involved in this unusual phenomenon, we attempted to define the region(s) of the A gene necessary for rescuing d48. We show that microinjection of a 4.5-kb internal A gene fragment is sufficient for proper processing at autogamy and leads to permanent rescue of d48; i.e., the rescued strain is indistinguishable from wild type. Thus, rescue of d48 does not require upstream transcriptional control sequences, intact A mRNA or A serotype protein. We also show that various fragments of the A gene have the ability to rescue d48 to different extents, some being more efficient than others. We find no evidence to suggest that the A gene gives rise to a small stable RNA that might act as or encode a cytoplasmic factor. Molecular mechanisms that may be involved in the rescue of d48 are discussed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

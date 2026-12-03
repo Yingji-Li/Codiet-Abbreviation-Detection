@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2377798",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2377798/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2377798",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Incidence and clinical significance of rhythm disorders in the elderly]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 73,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The goal of this study was the evaluation of cardiac arrhythmias in an unselected population of elderly patients by 24-hour Holter electrocardiography. An elevated incidence of hyperkinetic (62%) and hypokinetic arrhythmias (22.7%) were detected. Following a critical review of the literature, the Authors conclude that even in hyperkinetic arrhythmias a conservative approach is advisable without indiscriminate therapeutic treatment. This review also confirmed the clinical utility of ambulatory monitoring in the detection of arrhythmias, otherwise underestimated, mainly in asymptomatic patients.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

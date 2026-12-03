@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10222154",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10222154/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10222154",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "cDNA cloning and characterization of PD1: a novel human testicular protein with different expressions in various testiculopathies. A novel human cDNA sequence has been isolated from human testis cDNA library. This sequence, named PD1, reveals an open reading frame encoding a protein of 520 amino acids. A partial sequence similarity has been found with the RBM gene involved in the regulation of human spermatogenesis. Northern blot analysis for PD1 mRNA from several human tissues demonstrated two distinct transcripts of 2.7 (more abundant) and 4.0 kb and revealed that PD1 is expressed in testis and to a lesser extent also in spleen, thymus, and prostate. Immunohistochemical analysis of human testis showed that this protein is detected in the cytoplasm of Sertoli cells. Antibodies against a rhPD1 fragment were used for Western blot analysis, which confirmed the presence of a 60-kDa molecule in crude extract of human testicular cells obtained from fine-needle aspiration and showed different patterns in various testiculopathies, suggesting a role for such gene in human spermatogenesis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

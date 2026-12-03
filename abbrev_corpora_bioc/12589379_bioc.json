@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12589379",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12589379/",
+    "dataset": "ALICE",
+    "journal": "Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12589379",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Induction of metabolic hypofunction and neurochemical deficits after chronic intermittent exposure to phencyclidine: differential modulation by antipsychotic drugs.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 165,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Numerous human imaging studies have revealed an absolute or relative metabolic hypofunction within the prefrontal cortex, thalamus and temporal lobes of schizophrenic patients. The former deficit correlates with cognitive deficits and negative symptoms, whereas the latter correlates with positive symptomologies. There is also general consensus that schizophrenia is associated with decreased parvalbumin expression in the prefrontal cortex. Since the drug phencyclidine can induce a psychosis resembling schizophrenia in humans, we have examined whether repeated phencyclidine (PCP) treatment to rats could produce similar metabolic and neurochemical deficits to those occurring in schizophrenia and whether these deficits could be modulated by antipsychotic drugs. We demonstrate here that chronic intermittent exposure to PCP (2.58 mg kg(-1) i.p.) elicits a metabolic hypofunction, as demonstrated by reductions in the rates of glucose utilization, within the prefrontal cortex, reticular nucleus of thalamus and auditory system, key structures displaying similar changes in schizophrenia. Moreover, chronic PCP treatment according to this regime also decreases parvalbumin mRNA expression in the rat prefrontal cortex and reticular nucleus of the thalamus. Chronic coadministration of haloperidol (1 mg kg(-1) day(-1)) or clozapine (20 mg kg(-1) day(-1)) with PCP did not modulate PCP-induced reductions in metabolic activity in the rat prefrontal cortex, but reversed deficits in the structures of the auditory system. Clozapine, but not haloperidol, reversed PCP-induced decreases in parvalbumin expression in prefrontal cortex GABAergic interneurons, whereas both drugs reversed the deficits in the reticular nucleus of the thalamus. These data provide important new information, which strengthen the validity of chronic PCP as a useful animal model of schizophrenia, when administered according to this protocol. Furthermore, we propose that reversal of PCP-induced reductions in parvalbumin expression in the prefrontal cortex may be a potential marker of atypical antipsychotic activity in relation to amelioration of cognitive deficits and negative symptoms of schizophrenia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12560799",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12560799/",
+    "dataset": "ALICE",
+    "journal": "International journal of palliative nursing",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12560799",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Meeting complex needs: an analysis of Macmillan nurses' work with patients.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 76,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Macmillan nurses, working as Clinical Nurse Specialists (CNS), are in many ways the public face of specialist palliative care in the UK. However, the way in which they manage their clinical workload is not well understood. Questions about this aspect of their work have emerged from a large-scale evaluation of Macmillan nursing in 12 sites in the Trent and Thames regions of the UK, funded by Macmillan Cancer Relief. This article focuses on how Macmillan nurses enact their patient care role, drawing on caseload data, diaries and semi-structured interviews from the wider evaluation. It concentrates on the following issues: characteristics of referred patients; nature of interventions given; division of time between different aspects of the CNS role; nurses' perceptions of their patient-care role. Findings suggest that activities associated with direct patient care account for the majority of nurses' time, with little time spent in any other individual aspect of the CNS role. The delivery of care to older patients at the end of life is a major part of Macmillan nurses' clinical role. Issues relating to the educational and support needs of Macmillan nurses are raised.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

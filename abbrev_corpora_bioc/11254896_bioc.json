@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11254896",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11254896/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "11254896",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The impact of phospholipid transfer protein (PLTP) on HDL metabolism.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 70,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "High-density lipoproteins (HDL) play a major protective role against the development of coronary artery disease. Phospholipid transfer protein (PLTP) is a main factor regulating the size and composition of HDL in the circulation and plays an important role in controlling plasma HDL levels. This is achieved via both the phospholipid transfer activity of PLTP and its capability to cause HDL conversion. The present review focuses on the impact of PLTP on HDL metabolism. The basic characteristics and structure of the PLTP protein are described. The two main functions of PLTP, PLTP-mediated phospholipid transfer and HDL conversion are reviewed, and the mechanisms and control, as well as the physiological significance of these processes are discussed. The relationship between PLTP and the related cholesteryl ester transfer protein (CETP) is reviewed. Thereafter other functions of PLTP are recapitulated: the ability of PLTP to transfer cholesterol, alpha-tocopherol and lipopolysaccharide (LPS), and the suggested involvement of PLTP in cellular cholesterol traffic. The discussion on PLTP activity and mass in (patho)physiological settings includes new data on the presence of two forms of PLTP in the circulation, one catalytically active and the other inactive. Finally, future directions for PLTP research are outlined.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

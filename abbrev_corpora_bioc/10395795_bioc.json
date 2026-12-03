@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10395795",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10395795/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10395795",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A human nucleobase transporter-like cDNA (SLC23A1): member of a transporter family conserved from bacteria to mammals. A family of related polytopic membrane proteins that mediate the transport of nucleobases has been extended to Homo sapiens by the cloning of a full-length human cDNA that encodes a nucleobase transporter-like protein. The protein is predicted to contain 11-14 transmembrane-spanning regions, exhibits 20-28% overall sequence identity to fungal and bacterial transporters, and contains a conserved signature motif found in this family. Fluorescence in situ hybridization localized the gene (HGMW-approved symbol SLC23A1) to human chromosome 20p13. Human nucleobase transporter-like mRNA was present in all tissues examined, with lower levels found in heart, skeletal muscle, and ovary. Expression of the 60-kDa cDNA-encoded protein was demonstrated by an in vitro transcription-translation approach. The identification of this nucleobase transporter-like protein will allow the further elucidation of the interaction of human cells with physiological nucleobases and pharmacologically important drugs such as 5-F-uracil, dideoxynucleosides, and acyclic nucleosides.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

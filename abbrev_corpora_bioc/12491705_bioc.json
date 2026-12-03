@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12491705",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12491705/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12491705",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[The \"candlestick\" technique for the correction of certain types of congenital metacarpal synotosis]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 101,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Metacarpal synostosis is a rare congenital hand malformation requiring only occasionally a surgical correction. However in case of divergent epiphyses there is a progressive accentuation of the deformity. In the \"Y\" type of symmetrical synostosis, the authors propose a trapezoidal osteotomy with upside down relocation allowing realignement of the epiphyses without distant bone donor site.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

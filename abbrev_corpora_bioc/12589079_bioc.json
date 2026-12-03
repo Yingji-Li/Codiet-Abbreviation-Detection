@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12589079",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12589079/",
+    "dataset": "ALICE",
+    "journal": "Journal of Korean medical science",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12589079",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Current status of the institutional review boards in Korea: constitution, operation, and policy for protection of human research participants.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 143,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The institutional review board is crucial to ensure the scientific and ethical quality of human participant research. This paper analyzes a survey on the current constitution and operation of institutional review boards (IRBs) in Korea, conducted by the Korean Association of Institutional Review Boards in April 2002. Out of 74 IRBs, 63 responded to the survey (85.1% response rate). IRB membership has a male-to-female ratio of approximately 80:20, a predominance of male clinicians (60%) and an underrepresentation of community people unaffiliated to the institutions (less than 10%). Most IRBs (around 80%) confine the scope of their reviews to the clinical evaluation of drugs or devices, leaving the remaining areas of research involving human participants untouched. As their role is limited, the majority of IRBs do not operate actively: 72% of responding IRBs reviewed less than one protocol per month in 2001. Sixty two percent of institutions have never discussed the need for insuring research participants' risks or making indemnity arrangements. This survey reveals many shortcomings and points for improvement by the institutional support bodies, including the need to establish regular education programs for IRB members and investigators.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

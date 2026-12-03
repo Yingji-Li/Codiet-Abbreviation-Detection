@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2588229",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2588229/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2588229",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Genetic variation and genetic diseases]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 41,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Detailed knowledge of the genetic make-up of individuals, revealed by examination of their DNA, is emerging as a significant component in medical diagnosis. Sometimes direct examination of DNA can determine whether a mutant gene is present or not. In other instances the genetic constitution of an individual can be inferred by use of genetic markers known to be close to the gene. The applications of this new level of knowledge are far reaching, extending to disease predisposition to several illness and responses to infectious agents. The use of DNA polymorphisms associated with linked DNA segments should permit diagnosis of hitherto undetectable disease states and also chromosomal localization of the loci responsible. The eventual isolation of the gene itself should lead to a better understanding of the molecular basis of inherited disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

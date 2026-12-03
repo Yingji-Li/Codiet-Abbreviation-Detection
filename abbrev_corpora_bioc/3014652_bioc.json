@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3014652",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3014652/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "3014652",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Studies of the human c-myb gene and its product in human acute leukemias. The myb gene is the transforming oncogene of the avian myeloblastosis virus (AMV); its normal cellular homolog, c-myb, is conserved across a broad span of evolution. In humans, c-myb is expressed in malignant hematopoietic cell lines and in primary hematopoietic tumors. Partial complementary DNA clones were generated from blast cells of patients with acute myelogenous leukemia. The sequences of the clones were compared to the c-myb of other species, as well as the v-myb of AMV. In addition, the carboxyl terminal region of human c-myb was placed in an expression vector to obtain protein for the generation of antiserum, which was used to identify the human c-myb gene product. Like v-myb, this protein was found within the nucleus of leukemic cells where it was associated with the nuclear matrix. These studies provide further evidence that c-myb might be involved in human leukemia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

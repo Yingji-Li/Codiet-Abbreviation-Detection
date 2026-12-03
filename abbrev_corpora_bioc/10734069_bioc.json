@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10734069",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10734069/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10734069",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Basolateral sorting signals differ in their ability to redirect apical proteins to the basolateral cell surface. Polarized sorting of membrane proteins in epithelial cells is mediated by cytoplasmic basolateral signals or by apical signals in the transmembrane or exoplasmic domains. Basolateral signals were generally found to be dominant over apical determinants. We have generated chimeric proteins with the cytoplasmic domain of either the asialoglycoprotein receptor H1 or the transferrin receptor, two basolateral proteins, fused to the transmembrane and exoplasmic segments of aminopeptidase N, an apical protein, and analyzed them in Madin-Darby canine kidney cells. Whereas both cytoplasmic sequences induced endocytosis of the chimeras, only that of the transferrin receptor mediated basolateral expression in steady state. The H1 fusion protein, although still largely sorted to the basolateral side in biosynthetic surface transport, was subsequently resorted to the apical cell surface. We tested whether the difference in sorting between trimeric wild-type H1 and the dimeric aminopeptidase chimera was caused by the number of sorting signals presented in the oligomers. Consistent with this hypothesis, the H1 signal was fully functional in a tetrameric fusion protein with the transmembrane and exoplasmic domains of influenza neuraminidase. The results suggest that basolateral signals per se need not be dominant over apical determinants for steady-state polarity and emphasize an important contribution of the valence of signals in polarized sorting.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

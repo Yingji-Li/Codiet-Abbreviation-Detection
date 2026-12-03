@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "14726277",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/14726277/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "14726277",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Effects of heating procedures on deoxynivalenol, nivalenol and zearalenone levels in naturally contaminated barley and wheat.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 126,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The influence of heating temperature and time on deoxynivalenol (DON), nivalenol (NIV) and zearalenone (ZEA) contents in naturally co-contaminated barley and wheat was investigated intending to establish the basis for a decontamination model of Fusarium mycotoxins in cereals. The standard toxins and whole barley powder samples were heated in a convection oven at 140, 160, 180, 200, or 220 degrees C, and kernel subsamples (200 g each) were roasted in an experimental rotary gas-fired roaster at 150, 180 or 220 degrees C. All treatments resulted in a time-temperature-dependent decomposition of the toxins; the logarithm of the toxin remaining % presented a linear relationship with heating time. The lines equations were used to estimate the half (H) and decimal (D) decomposition times (time required to destroy 50 or 90% of the toxin, respectively). DON and NIV H and D decomposition times were similar and 50% shorter for heated standards than for whole barley powder. ZEA standard values were considerably longer, while whole barley powder values were comparable with those of DON and NIV. At 220 degrees C, D decomposition times of DON, NIV and ZEA heated standards were 11, 10 and 85 min, respectively, while the values obtained in whole barley powder were the same for the three toxins (25 min). The determination of H and D decomposition values constitutes a basis to understand the heating stability nature of each toxin.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12554079",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12554079/",
+    "dataset": "ALICE",
+    "journal": "Molecular and biochemical parasitology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12554079",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Replication of the Plasmodium falciparum apicoplast DNA initiates within the inverted repeat region.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 101,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The 35kb apicoplast genomes (plDNA) of Plasmodium falciparum and Toxoplasma gondii share close sequence similarity but differ in their in vivo topologies. Although sequence analysis of tandem repeats of T. gondii plDNA has suggested the presence of replication initiation sites within the inverted repeat region, the replication origins (ori) of the P. falciparum circular plDNA have not been identified. Using 5' end-labelled nascent DNA as probe, we demonstrate that the ori of P. falciparum plDNA is localised within the inverted repeat region. Our results also indicate the presence of two initiation sites within each inverted repeat segment of the circular plDNA of P. falciparum suggestive of a four D-loop/bi-directional ori mechanism of DNA replication.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

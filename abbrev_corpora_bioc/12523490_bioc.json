@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12523490",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12523490/",
+    "dataset": "ALICE",
+    "journal": "Polish journal of pharmacology",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12523490",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Effect of cocaine and amphetamine on biosynthesis of proenkephalin and prodynorphin in some regions of the rat limbic system.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 126,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A vast body of evidence points to the role of the limbic system in the mechanism of drug dependence. Opioid peptides localized in the limbic system may play a role in central effects of substances of abuse. The goal of the present study was to investigate the influence of acutely and chronically administered drugs of abuse, cocaine and amphetamine on biosynthesis of prodynorphin and proenkephalin in the rat amygdala, the structure involved in the mechanism of drug addiction. Acute injection of cocaine (20 mg/kg ip every hour for 3 h) or amphetamine (2.5 mg/kg) did not changed or decreased the level of proenkephalin mRNA in the central nucleus of the amygdala. In contrast, the level of prodynorphin mRNA was significantly increased in this structure after cocaine. Repeated cocaine administration (20 mg/kg ip every hour for 3 h, for 5 days) had no effect on the proenkephalin and prodynorphin mRNA in the central nucleus of the amygdala. Chronic amphetamine (2.5 mg/kg twice daily for 5 days) administration decreased proenkephalin and increased prodynorphin mRNA level in the central nucleus of the amygdala (at 24 and 48 h). Moreover, significant increase in prodynorphin mRNA level was observed in the hippocampal dentate gyrus after acute (cocaine) and chronic (cocaine, amphetamine) administration of the psychostimulants. The observed adaptive changes in the activity of two opioid systems in two structures of the limbic system, central nucleus of amygdala and hippocampus, may contribute to the neurochemical mechanism of drug addiction after psychostimulants. These studies also indicate that the changes in opioid gene expression in the central nucleus of the amygdala are not parallel to those observed in the nucleus accumbens after cocaine and amphetamine, which suggests that peptidergic systems in the structures of extended amygdala might be regulated by different neurochemical mechanisms after psychostymulant administration.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

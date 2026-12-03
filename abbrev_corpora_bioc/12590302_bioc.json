@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12590302",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12590302/",
+    "dataset": "ALICE",
+    "journal": "Die Naturwissenschaften",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12590302",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Adult eclosion timing of the onion fly, Delia antiqua, in response to daily cycles of temperature at different soil depths.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 124,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "For insects pupating in the soil, the day/night temperature cycle may provide a primary time cue (Zeitgeber) for adult eclosion to occur at an appropriate time of the day. In the soil, however, the phase of temperature cycle is delayed with depth because of the low heat conductivity of the soil. Therefore pupae located deeper in the soil may compensate for the depth-dependent phase delay of Zeitgeber to avoid mistimed emergence. We examined the adult eclosion timing of the onion fly, Delia antiqua, pupating at different depths in soil and under various thermoperiods in the laboratory to determine if such compensation indeed occurs. We found that D. antiqua is able to compensate for the depth-dependent phase delay of the Zeitgeber by advancing the eclosion timing in response to the amplitude of the temperature cycle decreasing with depth.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

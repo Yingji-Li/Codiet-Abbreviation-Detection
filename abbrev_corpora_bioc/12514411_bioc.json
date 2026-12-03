@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12514411",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12514411/",
+    "dataset": "ALICE",
+    "journal": "Journal of acquired immune deficiency syndromes (1999)",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12514411",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The clinical spectrum of hepatitis C virus in HIV coinfection.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 63,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The biochemical, virologic, and histologic spectrum of hepatitis C virus (HCV) in 66 consecutive patients with HIV-HCV coinfection and 119 HCV controls was compared: 86% of coinfected patients had CD4 counts >200 cells/mm3, 51% had a normal alanine aminotransferase (ALT) value, the mean HCV RNA titer was 5.7 log IU/mL, 92% of coinfected patients were of genotype 1, and the mean histologic activity index was 6.86 with advanced fibrosis in 32% of patients. The biochemical, virologic, and histologic findings of HCV in coinfected patients were similar to those observed in HCV controls. For both groups of patients, no clinical, biochemical, or virologic factors could reliably identify patients with advanced fibrosis or cirrhosis, underscoring the importance of liver biopsy in the evaluation of these patients. The spectrum of liver disease in coinfection includes a significant proportion of patients with normal ALT values, and excluding these patients from previous studies has led to an overestimation of HCV disease severity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

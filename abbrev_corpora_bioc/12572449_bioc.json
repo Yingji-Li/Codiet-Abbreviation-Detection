@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12572449",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12572449/",
+    "dataset": "ALICE",
+    "journal": "Zhong yao cai = Zhongyaocai = Journal of Chinese medicinal materials",
+    "year": "1997"
+  },
+  "documents": [
+    {
+      "id": "12572449",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Character of emergence for the seeds of Ephedra sinica].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 58,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The experimental results on the germinating of Ephedra sinica seeds and sowing show: the seeds of E. sinica are not sensitive to illumination, but very sensitive to humidity; the effects of soil, the depth of sowing and irrigation on emergence are very notable, but not remarkable to covering which can be used to prevent measure.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

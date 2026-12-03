@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12814679",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12814679/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "12814679",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Safety and tolerability of the dual 5alpha-reductase inhibitor dutasteride in the treatment of benign prostatic hyperplasia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 125,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: The objective of this paper is to examine safety and tolerability data from a number of recently completed clinical trials with the novel, dual 5alpha-reductase inhibitor, dutasteride. METHODS: Intent-to-treat analyses were conducted on data for dutasteride 0.5 mg/day for drug-related adverse events, clinical laboratory test results, and prostate-specific antigen (PSA) levels derived from four large, randomised, double-blind clinical trials (n=5655). Further data were derived from a randomised, double-blind combination study of dutasteride 0.5 mg/day and tamsulosin 0.4 mg/day (n=327), and several safety studies conducted in healthy volunteers. RESULTS: Data from two-year blinded clinical studies demonstrate that dutasteride is well tolerated, with a profile comparable with that of placebo. The exception is a modestly elevated incidence of impotence, decreased libido, ejaculation disorders, and gynaecomastia. Clinical laboratory test abnormalities were reported by <1% of patients treated with dutasteride, and abnormal values occurred with similar frequency versus placebo-treated patients. In a healthy volunteer study, when dutasteride was administered daily for 1 year, it did not significantly affect bone metabolism markers, bone mineral density or lipid profiles. Dutasteride reduced total serum PSA concentrations by approximately 50% following 6, 12, and 24 months of treatment but had no effect on free-to-total PSA levels. The safety profile of dutasteride did not differ from that of finasteride in a large, parallel-group, comparator trial. Additionally, when dutasteride was used in combination with an alpha(1)-blocker, the drug-related adverse event profiles were as would be expected for the individual agents. CONCLUSIONS: Considered together, these data demonstrate dutasteride to be well-tolerated.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

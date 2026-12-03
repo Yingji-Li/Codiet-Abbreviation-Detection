@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10737974",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10737974/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10737974",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "VMD2 mutations in vitelliform macular dystrophy (Best disease) and other maculopathies. Mutations in the gene VMD2 are associated with autosomal dominant vitelliform macular dystrophy (Best disease). VMD2 is expressed in the retinal pigment epithelium and codes for a 585 amino acid putative transmembrane protein with undetermined functional properties. To date, 48 different mutations, predominantly missense, have been described in Best disease families. These mutations generally affect amino acids in the first 50% of the protein, and occur in four distinct clusters possibly representing regions of functional importance. VMD2 has also been investigated in other macular diseases. Mutations have been documented in a significant percentage of patients with adult vitelliform macular dystrophy (AVMD) and in a single case of \" bull's-eye \" maculopathy. Results of analysis in two large series of individuals with age-related macular degeneration (AMD) suggest that VMD2 does not play a major role in this prevalent disorder.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

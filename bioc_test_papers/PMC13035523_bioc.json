@@ -1,0 +1,1033 @@
+{
+  "source": "Auto-CORPus (XML)",
+  "date": "20261102",
+  "key": "autocorpus_fulltext.key",
+  "infons": {
+    "pmcid": "PMC13035523",
+    "pmid": "41924607",
+    "doi": "10.3389/fonc.2026.1717614",
+    "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13035523/",
+    "journal": "Frontiers in Oncology",
+    "pub_type": "Case Report",
+    "year": "2026",
+    "license": "This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does not comply with these terms."
+  },
+  "documents": [
+    {
+      "id": "PMC13035523",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "BRAF class II-III mutations in NSCLC: a single center experience",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 65,
+          "infons": {
+            "section_title_1": "Keywords",
+            "iao_name_1": "keywords section",
+            "iao_id_1": "IAO:0000630"
+          },
+          "text": "BRAF; class II mutations; non-small cell lung cancer; target therapy; TKI",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 139,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Background",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Currently, there is no consensus on the optimal treatment sequence for NSCLC patients with class II-III BRAF mutations, where standard of care implies immunochemotherapy and scarce data on targeted therapy is available.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 359,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Materials and methods",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This is an observational, single centre case series of 9 patients collected in a Cancer Institute in Italy diagnosed with NSCLC with a BRAF class II or III mutation between 2020 and April 2025. All clinico-pathological data were anonymously collected with patient consent if they were alive at the time of data collection (2025). All patients were discussed by the Institutional Molecular Tumor Board. When feasible, off-label targeted therapy with dabrafenib and trametinib was administered. Data on type of BRAF mutation, variant allele frequency, co mutations, and clinical outcomes are reported. Progression-free survival was measured in patients treated with dabrafenib and trametinib; overall survival for all patients. Toxicities related to targeted therapy were graded using CTCAE v5.0.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 1154,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Results",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The most common mutation was BRAF G469 (class IIb), observed in 4 of 9 patients. Median age was 76 years. Only three patients received dabrafenib and trametinib for longer than one month, achieving stable disease as the best response. Among these patients, median progression-free survival was 7.5 months and median overall survival was 18.7 months. Across the entire cohort, median overall survival was 16.6 months. Independently of the prior treatment received, only one patient experienced grade 3 treatment-related toxicity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 1683,
+          "infons": {
+            "section_title_1": "Abstract",
+            "section_title_2": "Conclusions",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This case series highlights the clinical heterogeneity and poor prognosis of NSCLC patients with BRAF class II-III mutations. While dabrafenib and trametinib were well tolerated, treatment feasibility was restricted. These findings emphasize the urgent need for more robust research to identify effective therapeutic strategies for this molecular subgroup.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 2040,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Mutations in the v-Raf murine sarcoma viral oncogene homolog B (BRAF) are detected in approximately 2% of patients with advanced non-small-cell lung cancer (NSCLC) (1). Three classes of BRAF mutations have been identified on the basis of their biological and signaling mechanisms (2). Unlike the most common V600 mutations (class I), which produce high kinase activity and signal as monomers (3), class II mutations cause intermediate-to-high kinase activity through constitutively active dimers (4), independent of rat sarcoma virus (RAS) regulation. Furthermore, class II mutations have been subclassified based on the specific domains of the BRAF gene they affect: class IIa mutations occur within the activation segment (e.g., L597, T599, and K601), whereas class IIb mutations occur in the glycine-rich p-loop (e.g., G464 and G469) (Figure 1). On the other hand, class III mutations are located in the P-loop (G466), catalytic loop (N581) and DFG motif (D594) and are associated with a lack of or impaired BRAF kinase activity (Figure 1). Thus, the signaling activity with these mutations depends on activation/inactivation of other pathway protagonists such as CRAF, RAS, RTK or NF1 (4, 8).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 3237,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "While BRAF V600E (Class I) is the most prevalent variant, comprehensive genomic analyses now reveal that non-V600 mutations could be more frequent both considering all cancers and NSCLC, with Class II-III alterations together accounting for approximately 35% of all BRAF mutations in cancer (5).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 3533,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Compared to class I, class II-III mutations are most likely observed in current or former smokers (6) and are associated with an elevated risk of developing brain metastases (p â¤ 0.01) (7); as per molecular profile, an increased incidence of co-mutations, a higher tumour mutational burden, and a lower PDâL1 expression are reported (8, 9). Unlike class I tumors, which rarely harbor concurrent MAPK pathway alterations, class II-III BRAF-mutant NSCLCs frequently co-occur with alterations in KRAS, NRAS, NF1, and CRAF (10, 11).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 4062,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "These clinical and pathological characteristics may, though partially, explain the significantly poorer prognosis of these patients compared to those with class I mutations (12), adding to the absence of effective targeted therapies.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 4296,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "In fact, while current guidelines recommend targeted therapies (dabrafenib plus trametinib or encorafenib plus binimetinib) as preferred first-line or subsequent treatment for BRAF V600-mutant patients (13, 14), there are no FDA- or EMA-approved targeted therapies for BRAF class II-III mutant NSCLC. Conventional type I BRAF inhibitors (e.g., vemurafenib, dabrafenib) are ineffective against class II dimers, and recent prospective trials of next-generation RAF inhibitors have yielded disappointing results so far (15). Chemotherapy and immunotherapyâdespite modest and variable efficacyâremain the only reimbursed options (16, 17).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 4931,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "In this case series, we describe the clinical features and outcomes of a small group of patients with BRAF class II-III mutations who received off-label dabrafenib and trametinib at the IRCCS CRO Aviano, Italy, and contextualize these findings within the rapidly evolving therapeutic landscape for this underserved NSCLC subgroup.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 5262,
+          "infons": {
+            "section_title_1": "Introduction",
+            "iao_name_1": "introduction section",
+            "iao_id_1": "IAO:0000316"
+          },
+          "text": "Patients were selected from our Molecular Tumour Board historical records and clinical registry, consecutively from 2020. Costs of the off-target therapy with dabrafenib and trametinib were entirely covered by our hospital.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 5486,
+          "infons": {
+            "section_title_1": "Case series",
+            "section_title_2": "Case 1",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "An elderly woman, non-smoker, presented to her primary care physician towards the end of 2020 with a persistent cough unresponsive to antibiotic therapy. Total body imaging revealed a nodule in the upper lobe of the right lung along with multiple ipsilateral ground-glass opacities. An 18F-FDG PET-CT scan then showed multiple thoracic lymphadenopathies. The diagnostic bronchoscopy only allowed a cytologic diagnosis of lung adenocarcinoma with a PD-L1 Tumour Proportion Score (TPS) <1%, since the sample was not sufficient to perform next-generation sequencing (NGS).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 6056,
+          "infons": {
+            "section_title_1": "Case series",
+            "section_title_2": "Case 1",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "In February 2021 a liquid biopsy was performed, not detecting EGFR, BRAF or MET alterations at the time (Institutional NGS panel). Therefore, first line treatment with carboplatin, pemetrexed and pembrolizumab was started, since the patient was symptomatic but had a performance status (PS) ECOG score 1 and only medication-controlled hypertension as comorbidity. After 4 cycles a partial response was achieved and maintenance therapy with pemetrexed and pembrolizumab was continued. Due to the sustained response and the thoracic confinement of the disease, in October 2021, after 4 cycles of maintenance therapy, radical radiotherapic treatment to the remaining lung nodule and lymphadenopathy was performed (60Gy/25fr).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 6779,
+          "infons": {
+            "section_title_1": "Case series",
+            "section_title_2": "Case 1",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "After completing the treatment, pembrolizumab and pemetrexed were resumed and maintained until February 2024, when a CT scan showed progressive thoracic disease. Another liquid biopsy performed at that time showed no alterations in the MET, EGFR and BRAF genes. In order to obtain a complete molecular profile, a new bronchoscopy was then executed. The new lung tissue biopsy analyses revealed a BRAF K601E mutation with Variant Allele Frequency (VAF) 22%. After multidisciplinary review in the Institutional Molecular Tumour Board (MTB), an off-label authorisation for second line treatment with dabrafenib and trametinib was accorded. Therefore, in May 2024 the patient started dabrafenib and trametinib at full standard dose. The treatment is still ongoing; the patient has had a clinical improvement and CT scans reveal stable disease up until April 2025.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 7639,
+          "infons": {
+            "section_title_1": "Case series",
+            "section_title_2": "Case 2",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "An elderly male with a history of multiple relapsing papillary urothelial carcinomas, treated with transurethral resection of the bladder (TURB) until 2023, and a previous diagnosis of prostate cancer treated with radiotherapy in 2010, underwent routine follow-up with thoracic and abdominal CT in January 2024. Imaging revealed a newly detected pulmonary lesion in the right hilar region measuring 40 Ã 26 mm, with initial involvement of the right lower bronchus. Additional findings included a smaller ipsilateral sub-centimetric nodule and a right hilar lymphadenopathy measuring 26 Ã 15 mm.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 8234,
+          "infons": {
+            "section_title_1": "Case series",
+            "section_title_2": "Case 2",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "The patient was an active smoker with a cumulative exposure of 70 pack-years and had a history of arterial hypertension. In February 2024, a diagnostic bronchoscopy was performed. Histopathological examination confirmed lung adenocarcinoma (TTF-1 positive, GATA3 negative) with a PD-L1 TPS of 3â5%.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 8533,
+          "infons": {
+            "section_title_1": "Case series",
+            "section_title_2": "Case 2",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "A PET-CT scan was conducted to better define the TNM stage, revealing further pulmonary and lymph node involvement, consistent with stage IV disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 8683,
+          "infons": {
+            "section_title_1": "Case series",
+            "section_title_2": "Case 2",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "In the meantime, NGS on tissue sample identified a BRAF V471F mutation (VAF 34%). The case was reviewed by the Institutional MTB. Off-label first line treatment with dabrafenib-trametinib was advised in this instance due to factors such as age and PS (ECOG 1, Karnofsky 70%), which made target therapy preferable to the -standard of care- chemo-immunotherapy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 9043,
+          "infons": {
+            "section_title_1": "Case series",
+            "section_title_2": "Case 2",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "Treatment started in May 2024 at a reduced dose (dabrafenib 150 + 75 mg and trametinib 1.5 mg die) as a precaution in consideration of age. The first radiologic re-evaluation with PET-CT scan showed a decreased 18F-FDG uptake of all lesions and a dimensional reduction of some of the lymphadenopathies. Unfortunately, in November 2024 a new concomitant localised urothelial carcinoma was diagnosed. Due to rapid clinical deterioration, further diagnostic and therapeutic interventions were not feasible. The patient passed away in December 2024.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 9589,
+          "infons": {
+            "section_title_1": "Case series",
+            "section_title_2": "Case 3",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "Another elderly male presented to the emergency department in December 2023 with severe back pain. His medical history included atrial fibrillation requiring pacemaker implantation, arterial hypertension, and hypertrophic cardiomyopathy. He was a former smoker (20 pack-years, ceased over 30 years earlier).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 9897,
+          "infons": {
+            "section_title_1": "Case series",
+            "section_title_2": "Case 3",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "CT imaging revealed widespread neoplastic disease involving the liver, bones, and central nervous system (CNS), with a dominant pulmonary lesion in the left lower lobe (35 Ã 26 mm) and multiple bilateral pulmonary nodules, suggestive of primary lung cancer. Diagnostic bronchoscopy confirmed NSCLC and upon NGS a BRAF K601E mutation was found (VAF 2%).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 10250,
+          "infons": {
+            "section_title_1": "Case series",
+            "section_title_2": "Case 3",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "Considering the presence of CNS involvement and actionable mutation, first-line treatment with dabrafenib and trametinib was initiated at standard dosing in December 2023, following discussion in the Institutional MTB. Denosumab and palliative radiotherapy to the hip were also commenced due to extensive bone involvement and pain.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 10582,
+          "infons": {
+            "section_title_1": "Case series",
+            "section_title_2": "Case 3",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "The patient showed a rapid clinical response to these treatments, and the first radiologic re-evaluation in March 2024 showed a partial response in the bones, liver and CNS lesions (Figures 2, 3).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 10779,
+          "infons": {
+            "section_title_1": "Case series",
+            "section_title_2": "Case 3",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "However, by May 2024, disease progression was observed, particularly in pulmonary and skeletal sites, with re-exacerbation of pain, while CNS lesions remained stable.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 10946,
+          "infons": {
+            "section_title_1": "Case series",
+            "section_title_2": "Case 3",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "Palliative radiotherapy was delivered to the scapula and spine, and immunotherapy with cemiplimab was initiated based on PD-L1 expression (TPS 60%).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 11095,
+          "infons": {
+            "section_title_1": "Case series",
+            "section_title_2": "Case 3",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "In August 2024, the patient presented with paraesthesia and hyposthenia in the right upper limb, and an urgent head CT scan revealed new multiple CNS metastases. However, a PET-CT scan showed partial response on all extrathoracic metastatic sites, prompting whole brain radiotherapy (WBRT) (20Gy/5fr) in September 2024, with symptomatic improvement. Cemiplimab was continued until December 2024, when further CNS progression occurred, leading to clinical deterioration. Best supportive care was provided until the patientâs death in March 2025.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 11640,
+          "infons": {
+            "section_title_1": "Case series",
+            "section_title_2": "Other cases",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "An elderly man with no history of smoking was diagnosed with NSCLC in April 2024. NGS analysis revealed a BRAF K601E mutation (VAF 5.6%) and a PD-L1 TPS negative. PET-CT scan revealed stage IV disease for lymphnodal involvement. After discussion of the case in the Institutional MTB, in consideration of age and comorbidity (precedent nephrectomy with chronic kidney disease), an off label authorisation for dabrafenib and trametinib treatment was suggested. Unfortunately, the patient experienced rapid decline in general conditions after the first weeks of treatment and died before the first re-evaluation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 12250,
+          "infons": {
+            "section_title_1": "Case series",
+            "section_title_2": "Other cases",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "An elderly woman with a previous DLBCL was diagnosed with NSCLC during follow-up for the hematologic malignancy. Bilateral lung nodules constituted a stage IV disease, and NGS revealed a BRAF G469S mutation (VAF 19.2%). In consideration of previous treatments for the hematological disease, age and PS, an off-label request for dabrafenib and trametinib treatment was issued. The patient started treatment in July 2024 but stopped it after just a few days for grade 3 nausea and grade 1 vomiting. Stereotactic Body Radiation Therapy (SBRT) on the growing lesions was therefore performed, and the patient went on follow-up until May 2025 when progressive disease showed on the CT-scan.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 12935,
+          "infons": {
+            "section_title_1": "Case series",
+            "section_title_2": "Other cases",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "A patient in his 60s was admitted to our Hospital for uncontrolled pain and important weight loss (-25 kg in 4 months) in August 2024. He was a heavy smoker and a drinker, and though diagnostic procedures were carried out revealing a NSCLC with BRAF D594N and STK11 I177F mutations (VAF 5.5% and 6.5% respectively), treatment could not be started due to general conditions. He had a high burden of disease (metastasis to the bone, pleura, lymphnodes and adrenal glands) and died a few months later.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 13434,
+          "infons": {
+            "section_title_1": "Case series",
+            "section_title_2": "Other cases",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "A woman about the same age presented to the emergency department in December 2024 with CNS symptoms (speech disorder and right sided weakness). She was an active smoker. Diagnostic imaging identified a single CNS lesion suspicious for secondary metastasis. Surgical resection of this lesion was performed and upon histologic examination lung adenocarcinoma with BRAF G469V was diagnosed (VAF 64%). Neurologic symptoms improved after surgery and radiotherapy on the surgical field. In consideration of the CNS involvement and the BRAF mutation, first-line treatment with dabrafenib and trametinib was recommended after MTB discussion. However, the patient refused systemic treatment.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 14117,
+          "infons": {
+            "section_title_1": "Case series",
+            "section_title_2": "Other cases",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "An active smoker and young patient (<60 years old at diagnosis) received first line treatment with carboplatin and pemetrexed in a different Institution from January 2022 to September 2024 for metastatic NSCLC (for CNS and pleural involvement). Since CNS involvement at diagnosis required WBRT associated with high doses of steroids, the patient was not a candidate for first-line immunotherapy. When referred to our Centre, an NGS was performed revealing a BRAF G469V mutation (VAF 25%). The patient suspended pemetrexed due to renal toxicity with maintained partial response and is now continuing her follow-up scans with no signs of progressive disease so far. Therefore, systemic targeted therapy was not considered for this patient, but the case was nevertheless discussed in the Institutional MTB and dabrafenib and trametinib will be considered in case of progressive disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 15001,
+          "infons": {
+            "section_title_1": "Case series",
+            "section_title_2": "Other cases",
+            "iao_name_1": "document part",
+            "iao_id_1": "IAO:0000314"
+          },
+          "text": "The youngest patient (<60 years old) was a male former smoker who developed haemoptysis in the summer of 2024. Upon investigation, in December a diagnosis of lung adenocarcinoma with metastasis in the brain, lymphnodes and bone was made. A BRAF G469A mutation was found in NGS (VAF 57.2%); however, the patient suffered a fatal stroke before any treatment could be started.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 15375,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "This is a relatively large case series of NSCLC patients with BRAF class II-III mutations treated -or considered for treatment- with targeted therapy in a single center.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 15545,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "All of the patients included had stage IV disease at diagnosis, accounting for the aggressiveness of BRAF mutated tumours. Principal clinical and outcome data are reported in Table 1.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 15729,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "The most important evidence from our small cohort was that only 3 of 9 patients were able to receive the treatment for more than 1 month. In fact, median duration of treatment was 5 cycles, while registrational trials of dabrafenib-trametinib in BRAF V600E mutated NSCLC report a median duration of 10â11 months (18, 19).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 16051,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Best response in those who received at least one dose of treatment was stable disease, but with partial response for CNS lesions. Median progression-free survival (PFS) and overall survival (OS) in this subgroup of patients were 7.5 and 18.7 months, respectively, while in the whole series median OS was 16.6 months. These data are consistent with what is currently reported in literature for class II mutations (12, 17). The patient with class III mutation had a very short overall survival (7.3 months), again consistent with what is reported in literature, though he did not receive any systemic treatment and thus no firm conclusion can be drawn (12). We considered PFS as time from treatment start to treatment discontinuation (either for radiological or clinical progressive disease or patients decision, whichever came last) and OS as time from initial diagnosis to death or last follow-up.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 16949,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "A possible explanation of the worse prognosis of our patients, of which many were not even able to receive systemic treatment, is the biological aggressiveness reported with class II-III BRAF mutations (7). Moreover, the advanced age of most of the patients in our cohort must be taken into account, since the median age was 76 years, more advanced than the one reported in the registrational trials (18, 19). This differentiates BRAF-mutated cohorts from other known NSCLC actionable oncogenic alterations (AGAs) like ALK, which are more often found in younger patients (20).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 17526,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Independently of the prior treatment received (including immunotherapy), patients who took dabrafenib-trametinib for more than 1 month did not experience grade 3 toxicity. In our series, â (80%) patients had a dose interruption, only 2 a dose reduction (one of them started treatment at a lower dose as a precaution due to older age, the other had grade 3 nausea in the first week and discontinued the treatment). This underlines the safety of the anti-BRAF/anti-MEK combination, not different from the registrational trial where only patients with BRAF V600E mutations were included (18). No additional toxicities were observed even in the patient who received immunotherapy after progression to targeted therapy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 18241,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Interestingly, only 2 patients had received another systemic treatment before dabrafenib and trametinib (one chemo-immunotherapy) with good response. Similarly, one patient was treated with immunotherapy alone after failure of targeted therapy. This still leaves open the question of which is the best sequence of treatments for these patients and the role of immunotherapy, especially in low PD-L1 or patients with CNS metastasis where its efficacy is lower (12, 21). In fact, other international experiences previously reported inconsistent benefit from immunotherapy independently of treatment sequence as well as lack of efficacy of dabrafenib and trametinib across not only different mutation classes, but also different mutation in the same class, hinting at the need for further characterisation and a better understanding of the surrounding molecular landscape with the many co-mutations (10).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 19143,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "As highlighted in our series, patients with CNS metastases at diagnosis may benefit from first-line targeted therapy, given its enhanced ability to penetrate the bloodâbrain barrier and its greater efficacy in controlling intracranial disease. In fact, intracranial efficacy of dabrafenib and trametinib in BRAF V600E mutated NSCLC was reported up to 80% (as ORR in patients with brain metastasis at baseline) (19), while for immunotherapy intracranial efficacy reported was 39% with chemo-immunotherapy, but no data in BRAF mutated patients have been reported (22) as these patients are frequently excluded from clinical trials.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 19773,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Of note, 3 of the 4 patients with brain metastases at diagnosis received radiotherapy (WBRT or SBRT). One of them received the radiotherapy after dabrafenib and trametinib, and two of them never received the targeted treatment. These two patients were on corticosteroids â a contraindication to immunotherapy â at the time of first-line treatment start. This could constitute one of the criteria aiding the choice in multidisciplinary boards.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 20216,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Consistent with previous reports, nearly half of our cohort had a history of either active or past smoking. PD-L1 expression was generally low, with only 1 patient having a TPS > 50%.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 20400,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "The G469 (class IIb) mutation was the predominant mutation (4/9), accounting for approximately half of the cases as reported in Western cohorts; the K601 (class IIa) mutation was detected in 3 patients. In previous studies (6), the sensitivity of G469-mutant cells to dabrafenib plus trametinib was inconsistent, whereas the K601 mutation was shown to predict responsiveness to BRAF inhibitors in melanoma cells. These findings suggest that class IIa-mutant NSCLC patients, in particular, could represent a promising target population for BRAF/MEK-targeted therapy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 20966,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Interestingly, one patient had a STK11 co-mutation which is a recognized poor prognostic factor (23). However, this patient was not able to receive any treatment and no conclusion can be made on its significance when combined with a BRAF class II mutation. Co-mutations relations with BRAFi efficacy or prognosis in these patients are largely unexplored, though reported- especially TP53 (24, 25). Presence of more MAPK pathway co-alterations that could account for reduced sensitivity to BRAF inhibitors (10). With the advent of more extensive NGS use and broader panels, hopefully more data will be available in the future. It will be advisable to evaluate the role of these co-mutations in a prospective study, as recently done with other AGAs and targeted therapies (26).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 21742,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "In one of our patients, NGS performed on plasma samples failed to identify the BRAF driver mutation. This may depend on several factors, including the burden of the disease and the associated circulating tumour DNA shedding disease (our patient only had thoracic disease), the sensitivity and the timing of the different tests. Despite the increasing adoption of liquid biopsy in clinical practice, its concordance with tissue analysis and therefore its reliability remains subject to debate. In patients with NSCLC, the overall concordance rate between tissue and plasma NGS has been reported to be approximately 70% (27). However, specific data on BRAF mutations, particularly non-V600E variants, are limited and largely lacking. This paucity of evidence does not allow definitive recommendations regarding the use of liquid biopsy for this subgroup of patients.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 22607,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "To optimise the interpretation of NGS findingsâwhether derived from tissue or plasmaâdiscussion of rare or ambiguous results within a multidisciplinary MTB is essential. It allowed us to gather all the available biological information before any clinical decision.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 22872,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Unfortunately, during the time of diagnosing and treating our patients, no clinical trials in this setting were available in our centre. However, it is worth noting that most of our patients, for clinical conditions or CNS involvement, would probably not have met usual inclusion criteria. This underlines a critical unmet clinical need for more real-world-like trials, especially in these rare subgroups in which standard numerous clinical trials would probably fail due to slow accrual. Interest is growing and some promising are being published on pna-RAF inhibitors such as exarafenib (28).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 23467,
+          "infons": {
+            "section_title_1": "Discussion",
+            "iao_name_1": "discussion section",
+            "iao_id_1": "IAO:0000319"
+          },
+          "text": "Taking everything into consideration, targeted therapy cannot be consistently recommended over standard of treatment for patients with class II-III BRAF mutated NSCLC, in absence of prospective data. However, our case series shows that a personalised approach considering targeted therapy in the continuum of care of these patients should be taken into consideration and discussed on a case by case basis in multidisciplinary boards. Enrollment in clinical trials should be the first choice whenever possible, and efforts should be made to promote such trials in a subgroup that is proving not so rare with the advance of molecular analysis and more targeted therapies available.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 24147,
+          "infons": {
+            "section_title_1": "Conclusions",
+            "iao_name_1": "conclusion section",
+            "iao_id_1": "IAO:0000615"
+          },
+          "text": "The combination of dabrafenib and trametinib in BRAF non-V600E mutated NSCLC is currently not approved in Europe. Given the limited data, the use of dabrafenib and trametinib in patients with non V600E BRAF mutations could be considered on a case-by-case basis, ideally within the context of a clinical trial. Here we report a relatively large BRAF class II-III mutated NSCLC case series, but more solid research is needed to better understand the best treatment course in this patient population.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 24645,
+          "infons": {
+            "section_title_1": "Conclusions",
+            "iao_name_1": "conclusion section",
+            "iao_id_1": "IAO:0000615"
+          },
+          "text": "Consultation within a multidisciplinary oncology team and MTB and consideration of clinical trial opportunities are recommended to explore potential treatment options.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 24813,
+          "infons": {
+            "section_title_1": "Funding Statement",
+            "iao_name_1": "funding source declaration section",
+            "iao_id_1": "IAO:0000623"
+          },
+          "text": "The author(s) declared that financial support was not received for this work and/or its publication.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 24914,
+          "infons": {
+            "section_title_1": "Footnotes",
+            "iao_name_1": "footnote section",
+            "iao_id_1": "IAO:0000325"
+          },
+          "text": "Edited by: Jorge J Nieva, University of Southern California, United StatesReviewed by: Lorenzo Belluomini, University of Verona, ItalyUrska Janzic, University Clinic of Pulmonary and Allergic Diseases Golnik, Slovenia",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 25132,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "1 Nguyen-Ngoc T Bouchaab H Adjei AA Peters S. BRAF alterations as therapeutic targets in non-small-cell lung cancer. J Thorac Oncol Off Publ Int Assoc Study Lung Cancer. ( 2015 ) 10 : 1396â403. doi:Â  10.1097/JTO.0000000000000644 26301799",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 25376,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "2 Yao Z Yaeger R Rodrik-Outmezguine VS Tao A Torres NM Chang MT. Tumours with class 3 BRAF mutants are sensitive to the inhibition of activated RAS. Nature. ( 2017 ) 548 : 234â8. doi:Â  10.1038/nature23291 28783719 PMC5648058",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 25607,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "3 Yaeger R Corcoran RB. Targeting alterations in the RAF-MEK pathway. Cancer Discov. ( 2019 ) 9 : 329â41. doi:Â  10.1158/2159-8290.CD-18-1321 30770389 PMC6397699",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 25774,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "4 Wan PTC Garnett MJ Roe SM Lee S Niculescu-Duvaz D Good VM. Mechanism of activation of the RAF-ERK signaling pathway by oncogenic mutations of B-RAF. Cell. ( 2004 ) 116 : 855â67. doi:Â  10.1016/s0092-8674(04)00215-6 15035987",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 26005,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "5 Owsley J Stein MK Porter J In GI Salem M O'Day S. Prevalence of class I-III BRAF mutations among 114,662 cancer patients in a large genomic database. Exp Biol Med. ( 2021 ) 246 : 31â9. doi:Â  10.1177/1535370220959657 33019809 PMC7797994",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 26249,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "6 Tissot C Couraud S Tanguy R Bringuier P-P Girard N Souquet P-J. Clinical characteristics and outcome of patients with lung cancer harboring BRAF mutations. Lung Cancer Amst Neth. ( 2016 ) 91 : 23â8. doi:Â  10.1016/j.lungcan.2015.11.006 26711930",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 26501,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "7 Dagogo-Jack I Martinez P Yeap BY Ambrogio C Ferris LA Lydon C. Impact of BRAF mutation class on disease characteristics and clinical outcomes in BRAF-mutant lung cancer. Clin Cancer Res. ( 2019 ) 25 : 158â65. doi:Â  10.1158/1078-0432.CCR-18-2062 30224342",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 26763,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "8 Bortolot M Torresan S De Carlo E Bertoli E Stanzione B Del Conte A. Navigating therapeutic challenges in BRAF-mutated NSCLC: Non-V600 mutations, immunotherapy, and overcoming resistance. Int J Mol Sci. ( 2024 ) 25 : 12972. doi:Â  10.3390/ijms252312972 39684685 PMC11641714",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 27043,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "9 Offin M Pak T Mondaca S Montecalvo J Rekhtman N Halpenny D. P1.04â39 Molecular characteristics, immunophenotype, and immune checkpoint inhibitor response in BRAF non-V600 mutant lung cancers. J Thorac Oncol. ( 2019 ) 14 : S455. doi:Â  10.1016/j.jtho.2019.08.942 41777705 ",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 27323,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "10 Lu K Shen JP Lopez-Diaz FJ Leal A Mambetsariev I Parikh K. Diversity of BRAF mutations in non-small cell lung cancer and implications on treatment. NPJ Precis Oncol. ( 2025 ) 9 : 335. doi:Â  10.1038/s41698-025-01089-z 41152458 PMC12568928",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 27570,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "11 Wu H Feng J Lu S Huang J. A large-scale, multicenter characterization of BRAF G469V/A-mutant non-small cell lung cancer. Cancer Med. ( 2024 ) 13 : e7305. doi:Â  10.1002/cam4.7305 38770647 PMC11106686",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 27778,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "12 Kropf-Sanchen C Rasokat A Christopoulos P Wenzel C Wehler T Rost M. Treatment outcome of NSCLC patients with BRAF non-V600E mutations: a retrospective, multicentre analysis within the national Network Genomic Medicine (nNGM) Lung Cancer in Germany. ESMO Open. ( 2025 ) 10 : 105124. doi:Â  10.1016/j.esmoop.2025.105124 40664146 PMC12281862",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 28125,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "13 NCCN Clinical Practice Guidelines in Oncology- Non Small Cell Lung Cancer V 4. ( 2026 ). ",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 28219,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "14 Hendriks LE Kerr KM JMenis J Mok TS Nestle U Passaro A. Oncogene-addicted metastatic non-small-cell lung cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up. Ann Oncol. ( 2023 ) 34 : 339â57. doi:Â  10.1016/j.annonc.2022.12.009 36872130",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 28491,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "15 Dziadziuszko R Damian S Gadgeel S Garralda E Italiano A Kim JE. 624P Belvarafenib in patients (pts) with BRAF class II or III alteration-positive tumours: TAPISTRY study. Ann Oncol. ( 2024 ) 35 : S498â9. doi:Â  10.1016/j.annonc.2024.08.691 41777705 ",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 28750,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "16 Mazieres J Cropet C MontanÃ© L Barlesi F Souquet PJ Quantin X. Vemurafenib in non-small-cell lung cancer patients with BRAFV600 and BRAFnonV600 mutations. Ann Oncol Off J Eur Soc Med Oncol. ( 2020 ) 31 : 289â94. doi:Â  10.1016/j.annonc.2019.10.022 31959346",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29014,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "17 Dankner M Wang Y Fazelzad R Johnson B Nebhan CA Dagogo-Jack I. Clinical activity of mitogen-activated protein kinase-targeted therapies in patients with non-V600 BRAF-mutant tumors. JCO Precis Oncol. ( 2022 ) 6 : e2200107. doi:Â  10.1200/PO.22.00107 35977349 PMC10530862",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29293,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "18 Planchard D Besse B Groen HJM Hashemi SMS Mazieres J Kim TM. Phase 2 study of dabrafenib plus trametinib in patients with BRAF V600E-mutant metastatic NSCLC: Updated 5-year survival rates and genomic analysis. J Thorac Oncol Off Publ Int Assoc Study Lung Cancer. ( 2022 ) 17 : 103â15. doi:Â  10.1016/j.jtho.2021.08.011 34455067",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29629,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "19 Swalduz A Beau-Faller M Planchard D Mazieres J Bayle-Bleuez S Debieuvre D. Real-world efficacy of the dabrafenib-trametinib (D-T) combination in BRAF V600E-mutated metastatic non-small cell lung cancer (NSCLC): Results from the IFCT-2004 BLaDE cohort. Lung Cancer Amst Neth. ( 2025 ) 199 : 108038. doi:Â  10.1016/j.lungcan.2024.108038 39616778",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 29981,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "20 Chevallier M Borgeaud M Addeo A Friedlaender A. Oncogenic driver mutations in non-small cell lung cancer: Past, present and future. World J Clin Oncol. ( 2021 ) 12 : 217â37. doi:Â  10.5306/wjco.v12.i4.217 33959476 PMC8085514",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 30214,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "21 Marin-Acevedo JA Bandikatla SV Thapa R Puri S Chen D-T Hicks K. P2.11A.17 Impact of mutation class and smoking status in BRAF-mutant non-small cell lung cancer (NSCLC) treated with immune checkpoint inhibitors (ICI). J Thorac Oncol. ( 2024 ) 19 : S259â60. doi:Â  10.1016/j.jtho.2024.09.467 41777705 ",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 30523,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "22 Gautschi O Drilon A Milia J Lusque A Mhanna L Li B. MA04.03 Immunotherapy for non-small cell lung cancers (NSCLC) with oncogenic driver mutations: New results from the global IMMUNOTARGET Registry. J Thorac Oncol. ( 2018 ) 13 : S367. doi:Â  10.1016/j.jtho.2018.08.342 41777705 ",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 30810,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "23 Manolakos P Ward LD. A critical review of the prognostic and predictive implications of KRAS and STK11 mutations and co-mutations in metastatic non-small lung cancer. J Pers Med. ( 2023 ) 13 : 1010. doi:Â  10.3390/jpm13061010 37373999 PMC10304809",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 31065,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "24 Wiesweg M Alaffas A Rasokat A Saalfeld DC Rost M Assmann C. Treatment sequences in BRAF-V600âmutated NSCLC: First line targeted therapy versus first-line (chemo-) immunotherapy. J Thorac Oncol. ( 2025 ) 20 : 1328â35. doi:Â  10.1016/j.jtho.2025.04.016 40345491",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 31333,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "25 Sakai T Matsumoto S Ueda Y Shibata Y Ikeda T Nakamura A. Clinicogenomic features and targetable mutations in NSCLCs harboring BRAF non-V600E mutations: A multi-institutional genomic screening study (LC SCRUM-Asia). J Thorac Oncol. ( 2023 ) 18 : 1538â49. doi:Â  10.1016/j.jtho.2023.07.024 37543207",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 31638,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "26 Padda SK Redman MW Gerber DE Minichiello K Mehta DR Mashru SH. S1900E: A phase II study examining impact of co-mutations on sotorasib for previously treated stage IV/recurrent KRAS G12C mutated (MUT) non squamous (Non-sq) non-small cell lung cancer (NSCLC) (ECOG-ACRIN led Lung-MAP Sub study). JCO. ( 2025 ) 43 : 8518. doi:Â  10.1200/JCO.2025.43.16_suppl.8518 40980778 ",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 32017,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "27 Rolfo C Mack P Scagliotti GV Aggarwal C Arcila ME Barlesi F. Liquid biopsy for advanced NSCLC: A consensus statement from the International Association for the Study of Lung Cancer. J Thorac Oncol Off Publ Int Assoc Study Lung Cancer. ( 2021 ) 16 : 1647â62. doi:Â  10.1016/j.jtho.2021.06.017 34246791",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 32326,
+          "infons": {
+            "section_title_1": "References",
+            "iao_name_1": "references section",
+            "iao_id_1": "IAO:0000320"
+          },
+          "text": "28 Gambardella V McKean M Kim R Kato S Cassier P Mehnert JM. Phase I clinical trial evaluating safety, tolerability, and early activity of Exarafenib (KIN-2787), a highly selective pan-RAF inhibitor, in BRAF-altered solid tumors or NRAS-mutant melanoma. JCO Oncol Adv. ( 2026 ) 3 : e2500114. doi:Â  10.1200/OA-25-00114 41735675 ",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

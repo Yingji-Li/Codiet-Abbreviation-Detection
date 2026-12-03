@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12595449",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12595449/",
+    "dataset": "ALICE",
+    "journal": "Infection and immunity",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12595449",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Experimental Pseudomonas aeruginosa keratitis in interleukin-10 gene knockout mice.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 84,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Pseudomonas aeruginosa keratitis is one of the most destructive diseases of the cornea. The host response to this infection is critical to the outcome. The cytokine interleukin-10 (IL-10) is thought to play an important role in modulating excessive inflammation and antimicrobial defenses. We have found that in IL-10(-/-) mice there is a significant decrease in bacterial load in corneas at 7 days postchallenge with P. aeruginosa. This decrease was accompanied by a reduction in neutrophil numbers in the cornea and changes in cytokine levels compared to those of wild-type mice. A characteristic increase in neovascularization in the cornea was found in the IL-10(-/-) mice. This increased angiogenesis correlated with an increased expression of KC, whereas the kinetics of macrophage inflammatory peptide 2 expression correlated with neutrophil numbers. This finding suggests that KC may play a role in corneal angiogenesis. The source of IL-10 in mouse corneas was identified as a subpopulation of infiltrating cells and keratocytes. This study demonstrates that IL-10 plays an important role in regulating the balance of inflammatory mediators during P. aeruginosa infection of the cornea.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12510414",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12510414/",
+    "dataset": "ALICE",
+    "journal": "La Clinica terapeutica",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12510414",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Higher blood pressure load (baric impact) in normotensives with endothelial dysfunction: a paraphysiological status of \"pre-hypertension\".",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 139,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "PURPOSE: The present study investigated the blood pressure (BP) load (L), namely Baric Impact (BI), in normotensives with and without endothelial dysfunction (ED). The aim was to detect baric differences supporting the thesis that the ED is associated with vasopressant effects that are responsible for a paraphysiological condition of higher BP (pre-hypertension) even in normotensives. MATERIALS AND METHODS: Thirty-eight normotensives were investigated in their endothelium-dependent vasomotricity by mean of the non-invasive post-ischemic brachial artery vasodilation test. Additionally, their underwent a non-invasive ambulatory (A) BP monitoring (M) over the 24-h span in order to confirm that they were not hypertensive. The ABPM served also to compute the systolic (S) and diastolic (D) BI. RESULTS: The ED was detected in eight normotensives of the investigated group. These cases with ED were found to show a significantly higher SBI and DBI as compared to the normotensives without ED. CONCLUSIONS: The significant elevation of the SBI and DBI in normotensives with ED is an evidence convincing that a dysfunctional endothelium is responsible for vasopressant effects that cause a paraphysiological status of \"pre-hypertension\".",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12525979",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12525979/",
+    "dataset": "ALICE",
+    "journal": "RoFo : Fortschritte auf dem Gebiete der Rontgenstrahlen und der Nuklearmedizin",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12525979",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Chest radiography: ROC phantom study of four different digital systems and one conventional radiographic system].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 115,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "PURPOSE: To compare the diagnostic quality of five different radiographic systems used in chest radiography for visualization of differently configured, clinically relevant pathologic pulmonary structures. MATERIALS AND METHODS: Four digital detector systems using as detection unit a CsI/aSi-based flat panel detector, a transparent imaging plate, a selenium detector and a conventional storage phosphor plate were analyzed for this study, as well as an asymmetrical film-screen system. The analyzed imaging material consisted of radiographs of an anthropomorphic chest-phantom with superimposed simulated pulmonary structures. The images were evaluated for different pathologic structures by a newly developed multiple structure ROC (ms-ROC). RESULTS: The performance of each system was found to have a strong structure-related variability. The flat panel detector system had the best overall performance. The theoretical advantage of the 4k-matrix of the transparent imaging plate over the 3k-matrix of the flat panel detector was only confirmed for reticular structures. CONCLUSIONS: In addition to comparing the image quality of the different systems, this study shows that the performance of a radiographic system depends on the structure to be analyzed. The modified ROC (ms-ROC) provides valid results with less effort.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

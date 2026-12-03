@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12580355",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12580355/",
+    "dataset": "ALICE",
+    "journal": "Special care in dentistry : official publication of the American Association of Hospital Dentists, the Academy of Dentistry for the Handicapped, and the American Society for Geriatric Dentistry",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12580355",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Experience and assessment of pain in individuals with cognitive impairments.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 77,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The authors review the literature on pain experience and pain assessment in people with cognitive impairments, focusing on individuals with dementia and mental retardation. The impact of cognitive impairments on pain sensation is not well understood, although some observations have been published. For example, research suggests that pain experience can be influenced by neuropathological processes in the brain and memory impairments. Reporting of pain decreases as cognitive impairment increases. In addition, poor verbal skills lead to difficulties in communicating pain. Pain assessment depends primarily on one's ability to describe the dimensions of pain. Individuals with limited ability to report pain can use pain assessment methods that rely on simple cognitive tasks. For individuals who have no ability to report pain, an outside observer must describe the discomfort experienced by interpreting the patient's body language. The authors conclude that further research is needed to develop valid and reliable assessment methods for people with cognitive impairments.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

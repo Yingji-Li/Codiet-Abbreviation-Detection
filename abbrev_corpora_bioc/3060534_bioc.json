@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3060534",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3060534/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3060534",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "AIDS-associated lymphomas.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 27,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Patients with HIV infection, like immunosuppressed transplant recipients, are at high risk for the development of non-Hodgkin's lymphoma. These are high-grade lymphomas of B cell origin. Most patients present with advanced extralymphatic disease, and primary lymphoma of the central nervous system has frequently been reported. The cause of the non-Hodgkin's lymphomas in the setting of HIV infection remains unclear. In contrast to those lymphomas observed in transplant recipients, Epstein-Barr virus DNA sequences have been identified in a minority of AIDS-associated lymphomas. Response to therapy in these patients has been disappointing. Response rates to chemotherapy have been lower than those observed in other lymphoma patients, and treatment has been complicated by lack of adequate bone marrow reserve and the occurrence of frequent opportunistic infections. Survivals have been short. Good performance status and absence of a prior AIDS diagnosis are important predictors of response and survival. Although Hodgkin's disease has been observed in HIV-infected patients, epidemiologic data are not suggestive of a direct causal relationship. Hodgkin's disease in this setting is characterized by poor prognosis histologic pattern, advanced disease, and median survivals of less than 1 year.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15953820",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15953820/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15953820",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Is hypercholesterolemia a risk factor for Alzheimer's disease?",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 63,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "There is considerable attention being given to the association of Alzheimer's disease and cholesterol homeostasis. To that end, some have suggested that elevated cholesterol levels are a risk factor for Alzheimer's disease. If elevated cholesterol is a risk factor for Alzheimer's disease, then it would be expected that patients with Alzheimer's disease would have elevated serum and brain cholesterol levels. Studies were reviewed that have examined cholesterol levels in Alzheimer's patients and control subjects, including prospective studies, and based on that review, the conclusion is reached that the majority of studies do not support elevated cholesterol levels in serum and brain as a risk factor for Alzheimer's disease. Alternative hypotheses are discussed, including cholesterol domains and subgroups of individuals with hypercholesteremia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

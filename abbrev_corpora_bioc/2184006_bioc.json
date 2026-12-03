@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2184006",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2184006/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2184006",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Managing elevated blood lipid concentrations. Who, when and how?",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 65,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Patients with elevated serum cholesterol concentrations, particularly men, should be treated to lessen their chance of subsequent morbidity from coronary heart disease. Reduction of elevated triglyceride levels is more contentious, but is justified in severely affected individuals. The levels requiring treatment can only be judged by consideration of the overall clinical setting, including patient age and sex, the presence of other risk factors and the particular lipoprotein abnormality. In general, relative youth, male sex, a low level of high density lipoprotein (HDL) cholesterol and a strong family history of coronary heart disease will favour vigorous therapy. The possibility that hyperlipoproteinaemia is secondary to some other metabolic disorder should be considered, particularly in regard to elevated triglyceride levels.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

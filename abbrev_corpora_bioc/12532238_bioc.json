@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12532238",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12532238/",
+    "dataset": "ALICE",
+    "journal": "Brazilian journal of medical and biological research = Revista brasileira de pesquisas medicas e biologicas",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12532238",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Cholesterol changes the fatty acid composition of rat enterocytes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 67,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The effect of free cholesterol on the fatty acid composition and growth of rat fetal enterocytes was investigated in the absence and presence of 10% (v/v) fetal calf serum. Cholesterol caused a significant reduction of cell number after 6 and 12 h in culture. The fatty acid composition of enterocytes cultured in the presence of serum was also changed by the presence of 20 microM cholesterol. The fatty acid profile was determined by HPLC using fluorescence detection (325 nm excitation and 395 nm emission). Cholesterol (20 microM) increased the proportion (given in percentage of the total fatty acids) of the following fatty acids in cultured cells: lauric (by 42%), oleic (by 34%), linoleic (by 44%) and gamma-linolenic (by 20%) acids and reduced the proportion of palmitic (by 12%), stearic (by 20%), arachidonic (by 21%) and docosahexaenoic (by 44%) acids. In addition to modifying the content of individual fatty acids, cholesterol increased the polyunsaturated/saturated fatty acid ratio from 0.48 to 0.67 and the unsaturation index from 67.12 to 75.30. This is the first evidence that cholesterol modifies fatty acid composition possibly via de novo fatty acid synthesis and desaturation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

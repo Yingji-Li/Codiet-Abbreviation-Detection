@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11210186",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11210186/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "11210186",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning, expression and chromosomal location of NKX6B TO 10Q26, a region frequently deleted in brain tumors. Nkx6-2 (former Gtx) is a murine-homeobox-containing gene localized distally on Chromosome (Chr) 7. Analysis of the expression pattern, together with DNA binding assays, suggests that this gene product might be important for differentiated oligodendrocyte function and in the regulation of myelin gene expression. We now report on the cloning and characterization of the human homolog (NKX6B). DNA sequence analysis of an 11-kb genomic fragment revealed that the complete human gene spans 1.2 kb and is composed of three exons. NKX6B is predicted to encode a polypeptide of 277 amino acids with 97% identity to mouse Nkx6-2. Northern blot experiments showed that NKX6B expression is tightly controlled in a tissue-specific fashion with the highest site of expression being the brain. Finally, using STS content mapping and RH analyis, we demonstrated that NKX6B maps to the 10q26, a region where frequent loss of heterozygosity has been observed in various malignant brain tumors. These results may implicate NKX6B as a candidate tumor suppressor gene for brain tumors, particularly for oligodendrogliomas.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

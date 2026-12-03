@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12560405",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12560405/",
+    "dataset": "ALICE",
+    "journal": "The journals of gerontology. Series A, Biological sciences and medical sciences",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12560405",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Morphological and functional characteristics of skeletal muscle fibers from hormone-replaced and nonreplaced postmenopausal women.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 131,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We tested the hypothesis that cross-bridge mechanisms of contraction differed in early postmenopausal women who did or did not receive hormone replacement therapy (HRT). Vastus lateralis biopsies were obtained from 17 postmenopausal women (49-57 years old), 8 of whom were on HRT for the previous 24 +/- 5 months and 9 of whom were never on HRT. Electrophoresis and enzyme histochemistry revealed that fiber myosin heavy chain (MHC) isoform distribution, the cross-sectional area (CSA) of slow and fast fibers, and the relative CSA occupied by each, were similar for HRT and non-HRT groups. Single permeabilized fibers containing type IIa MHC had greater Ca(2+)-activated peak specific force, unloaded shortening velocity, and peak power than fibers containing type I MHC, but in all cases the values for HRT and non-HRT groups were similar. In this cross-sectional study, we found no evidence that Ca(2+)-activated fiber function, MHC isoform distribution, or relative CSA occupied by slow and fast fibers differed between HRT and non-HRT groups.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

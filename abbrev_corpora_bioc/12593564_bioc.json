@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12593564",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12593564/",
+    "dataset": "ALICE",
+    "journal": "Indian journal of pathology & microbiology",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12593564",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Covert bacteriuria in nephrotic syndrome.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 42,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Prevalence of covert bacteriuria in patients of nephrotic syndrome admitted for kidney biopsy was studied in 205 patients. Age ranged from 10 years to 65 years. 148 patients were male and 57 were female. Prevalence of covert bacteriuria was found in 38 patients (18.53%). In bacteriuric patients 30 were male, 8 were female. Escherichia coli was the commonest organism grown in bacteriuric patients (30 or 78.9%). Serum albumin was low and 24-hour urinary protein excretion was high in bacteriuric patients in comparison to abacteriuric patients. In bacteriuric patients membranous nephropathy was the commonest histopathological finding present in 15 patients (39.47%).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

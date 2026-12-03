@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "14569753",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/14569753/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "14569753",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Aerodigestive amyloidosis presenting as acute asthma.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 54,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Aerodigestive amyloidosis is a rare disorder characterized by fibrillar protein deposition in the aerodigestive tree. We present a case of a 19-year-old Chinese gentleman whose diagnosis was initially missed as he presented with features suggestive of severe bronchial asthma and was intubated and ventilated. He subsequently presented 2 years later with severe stridor and required emergency tracheostomy. Current literature is reviewed for the histopathology, common clinical features, radiological findings and treatment options for aerodigestive amyloidosis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

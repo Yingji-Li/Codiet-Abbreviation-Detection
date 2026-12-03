@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9869643",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9869643/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9869643",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The Vestigial and Scalloped proteins act together to directly regulate wing-specific gene expression in Drosophila",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 115,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A small number of major regulatory (selector) genes have been identified in animals that control the development of particular organs or complex structures. In Drosophila, the vestigial gene is required for wing formation and is able to induce wing-like outgrowths on other structures. However, the molecular function of the nuclear Vestigial protein, which bears no informative similarities to other proteins, was unknown. Here, we show that Vestigial requires the function of the Scalloped protein, a member of the TEA family of transcriptional regulators, to directly activate the expression of genes involved in wing morphogenesis. Genetic and molecular analyses reveal that Vestigial regulates wing identity by forming a complex with the Scalloped protein that binds sequence specifically to essential sites in wing-specific enhancers. These enhancers also require the direct inputs of signaling pathways, and the response of an enhancer can be switched to another pathway through changes in signal-transducer binding sites. Combinatorial regulation by selector proteins and signal transducers is likely to be a general feature of the tissue-specific control of gene expression during organogenesis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

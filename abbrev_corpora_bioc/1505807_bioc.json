@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1505807",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1505807/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1505807",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Heparin neutralization by an extract of the human placenta: measurements and the concept of placental barrier to heparin.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 122,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A soluble extract from human placenta was found to neutralize heparin in a factor Xa-dependent heparin assay system. In comparison with serum the antiheparin activity of placenta tissue is 10 times higher (extract from 1 g of placenta neutralizes 8.94 +/- 3.31 IU of heparin; 1 ml of serum approximately 1 IU). The substance neutralizing heparin has not been identified, but it has been found that it is nondialyzable, is not adsorbed on heparin-Sepharose, and does not act progressively. It was suggested that the substance(s) responsible for the antiheparin effect in vitro might contribute to the failure of heparin to penetrate the placenta in vivo (placental barrier to heparin).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

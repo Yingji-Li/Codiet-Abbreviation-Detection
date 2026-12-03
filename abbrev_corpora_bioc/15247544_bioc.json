@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15247544",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15247544/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15247544",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Epilepsy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 10,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "PURPOSE OF REVIEW: The purpose of this review is to consider the current and potential role of neuroimaging from an epilepsy perspective, and to illustrate that by combining appropriate imaging techniques, neuroimaging can contribute greatly to elucidating the basic mechanisms of the various forms of epileptic disorders. RECENT FINDINGS: New magnetic resonance imaging sequences (magnetization transfer imaging) and positron emission tomography ligands (serotonergic system) were biologically validated in large groups of patients with localization-related epilepsies. Investigations in genetically determined homogenous patient populations (PAX6, juvenile myoclonic epilepsy) have strengthened the link between genetic defects and neuropathological targets (anterior commissure, thalamus). Magnetic resonance spectroscopy and electroencephalogram-triggered functional magnetic resonance imaging provided converging evidence for a key role of the thalamus in the generation of generalized seizures. The role of functional magnetic resonance imaging in identifying eloquent areas of cortex and its relationship to structural lesions, in particular malformations of cortical development, has been further elucidated. Longitudinal magnetic resonance imaging studies reported progressive volume loss after febrile convulsions and in active epilepsy. SUMMARY: Neuroimaging is essential for improving the efficacy and safety of therapeutic, in particular, surgical procedures. Investigations of larger, more homogenous genetic disorders and longitudinal rather than cross-sectional neuroimaging studies have advanced our knowledge about the cause and effect of epileptic disorders, and will ultimately link defects in molecular genetics with specific neuropathological targets.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

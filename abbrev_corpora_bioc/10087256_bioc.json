@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10087256",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10087256/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10087256",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A conserved biogenesis pathway for nucleoporins: proteolytic processing of a 186-kilodalton precursor generates Nup98 and the novel nucleoporin, Nup96. The mammalian nuclear pore complex (NPC) is comprised of approximately 50 unique proteins, collectively known as nucleoporins. Through fractionation of rat liver nuclei, we have isolated >30 potentially novel nucleoporins and have begun a systematic characterization of these proteins. Here, we present the characterization of Nup96, a novel nucleoporin with a predicted molecular mass of 96 kD. Nup96 is generated through an unusual biogenesis pathway that involves synthesis of a 186-kD precursor protein. Proteolytic cleavage of the precursor yields two nucleoporins: Nup98, a previously characterized GLFG-repeat containing nucleoporin, and Nup96. Mutational and functional analyses demonstrate that both the Nup98-Nup96 precursor and the previously characterized Nup98 (synthesized independently from an alternatively spliced mRNA) are proteolytically cleaved in vivo. This biogenesis pathway for Nup98 and Nup96 is evolutionarily conserved, as the putative Saccharomyces cerevisiae homologues, N-Nup145p and C-Nup145p, are also produced through proteolytic cleavage of a precursor protein. Using immunoelectron microscopy, Nup96 was localized to the nucleoplasmic side of the NPC, at or near the nucleoplasmic basket. The correct targeting of both Nup96 and Nup98 to the nucleoplasmic side of the NPC was found to be dependent on proteolytic cleavage, suggesting that the cleavage process may regulate NPC assembly. Finally, by biochemical fractionation, a complex containing Nup96, Nup107, and at least two Sec13- related proteins was identified, revealing that a major sub-complex of the NPC is conserved between yeast and mammals.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

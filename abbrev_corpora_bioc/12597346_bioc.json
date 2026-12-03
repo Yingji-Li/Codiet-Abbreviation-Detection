@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12597346",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12597346/",
+    "dataset": "ALICE",
+    "journal": "Expert review of anticancer therapy",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12597346",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Management of clinical stage I nonseminomatous germ-cell testis tumors.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 72,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Nonseminomatous germ-cell tumors of the testis, the most common cancer in young adult males, are highly curable. Clinical Stage I disease represents almost a third of the patients. Three treatment strategies are currently available: surveillance, postorchiectomy chemotherapy and retroperitoneal lymph node dissection. Factors predictive of extratesticular involvement have been described, thus making it possible to tailor treatment to risk. New imaging procedures also permit staging and prediction of outcome. Decision-making is shared between the patient and his oncologist. Economic issues are better understood but should be further studied.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

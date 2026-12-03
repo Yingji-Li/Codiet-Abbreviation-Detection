@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10601267",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10601267/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10601267",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Chemoattractant receptors activate distinct pathways for chemotaxis and secretion. Role of G-protein usage. Human leukocyte chemoattractant receptors activate chemotactic and cytotoxic pathways to varying degrees and also activate different G-proteins depending on the receptor and the cell-type. To determine the relationship between G-protein usage and the biological and biochemical responses activated, receptors for the chemoattractants formyl peptides (FR), platelet-activating factor (PAFR), and leukotriene B(4) (BLTR) were transfected into RBL-2H3 cells. Pertussis toxin (Ptx) served as a Galpha(i) inhibitor. These receptors were chosen to represent the spectrum of G(i) usage as Ptx had differential effects on their ability to induce calcium mobilization, phosphoinositide hydrolysis, and exocytosis with complete inhibition of all responses by FR, intermediate effects on BLTR, and little effect on PAFR. Ptx did not affect ligand-induced phosphorylation of PAFR and BLTR but inhibited phosphorylation of FR. In contrast, chemotaxis to formylmethionylleucylphenylalanine, leukotriene B(4), and platelet-activating factor was completely blocked by Ptx. Wortmannin, a phosphotidylinositol 3-kinase inhibitor, also completely blocked ligand-induced chemotaxis by all receptors but did not affect calcium mobilization or phosphoinositide hydrolysis; however, it partially blocked the exocytosis response to formylmethionylleucylphenylalanine and the platelet-activating factor. Membrane ruffling and pseudopod extension via the BLTR was also completely inhibited by both Ptx and wortmannin. These data suggest that of the chemoattractant receptors studied, G-protein usage varies with FR being totally dependent on G(i), whereas BLTR and PAFR utilize both G(i) and a Ptx-insensitive G-protein. Both Ptx-sensitive and -insensitive G-protein usage can mediate the activation of phospholipase C, mobilization of intracellular calcium, and exocytosis by chemoattractant receptors. Chemotaxis, however, had an absolute requirement for a G(i)-mediated pathway.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

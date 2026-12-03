@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "11054569",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/11054569/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "11054569",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Rab6c, a new member of the rab gene family, is involved in drug resistance in MCF7/AdrR cells. A new Rab6 homolog cDNA, Rab6c, was discovered by a hypermethylated DNA fragment probe that was isolated from a human multidrug resistant (MDR) breast cancer cell line, MCF7/AdrR, by the methylation sensitive-representational difference analysis (MS-RDA) technique. Rab6c was found to be under-expressed in MCF7/AdrR and MES-SA/Dx5 (a human MDR uterine sarcoma cell line) compared with their non-MDR parental cell lines. MCF7/AdrR cells expressing the exogenous Rab6c exhibited less resistance to several anti-cancer drugs, such as doxorubicin (DOX), taxol, vinblastine, and vincristine, than the control cells containing the empty vector. Flow cytometry experiments confirmed that the transfectants' diminished resistance to DOX was caused by increased drug accumulation induced by the exogenous Rab6c. These results indicate that Rab6c is involved in drug resistance in MCF7/AdrR cells.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

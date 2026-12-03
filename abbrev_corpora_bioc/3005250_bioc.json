@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3005250",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3005250/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3005250",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The role of Ca2+ and Ca2+-activated phospholipid-dependent protein kinase in degranulation of human neutrophils.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 113,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The degranulation reactions of human neutrophils induced by 1-oleoyl-2-acetylglycerol (OAG), phorbol 12-myristate 13-acetate (PMA), and calcium ionophore A23187 or their combinations, were studied. OAG in the absence of the Ca2+-ionophore A23187 stimulated the releases of both lysozyme and lactoferrin, constituents of the specific granules, but did not stimulate the release of beta-glucuronidase, an enzyme of the azurophil granules. Electron microscopy revealed a selective decrease in the numbers of the specific granules in this case. The combined effects of A23187 at a concentration higher than 0.1 microM and OAG were essentially additive. W-7, known to be an inhibitor of both Ca2+-activated phospholipid-dependent protein kinase (C-kinase) and calmodulin, inhibited the degranulation induced by OAG or PMA, while it inhibited the reaction induced by A23187 less markedly. The release of lysozyme reached a plateau at about 0.1 microM A23187 and increased again at higher concentrations of A23187. The observations suggest that degranulation can be induced by the activation of the C-kinase, and the degranulation by A23187 at low concentrations may be due to the activation of the C-kinase; the effects of A23187 at high concentrations, however, could not be explained only in terms of the activation of the C-kinase.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

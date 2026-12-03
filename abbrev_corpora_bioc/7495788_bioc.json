@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7495788",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7495788/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7495788",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Antimicrobial peptide pores in membranes detected by neutron in-plane scattering.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 82,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Antimicrobial peptides isolated from the host defense systems of animals have been shown to exert their activity directly on the lipid bilayer of cell membranes, but the antimicrobial mechanisms are not clear, due chiefly to the difficulty of discerning the high-order structures formed by these peptides in membranes. Previously we have shown that these peptides insert into the membrane when their concentrations exceed a lipid-dependent critical value. With neutron in-plane scattering we now show that inserted alamethicin creates aqueous pores approximately greater than 18 A in diameter. The density of pores is consistent with the assumption that all of the alamethicin is involved in pore formation. Pores were not detected below the critical concentration. Thus concentration-dependent pore formation appears to be the molecular mechanism of antimicrobial action.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

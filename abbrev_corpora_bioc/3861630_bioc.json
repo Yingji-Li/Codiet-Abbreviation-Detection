@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3861630",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3861630/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3861630",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Pancreatic metastases in bone sarcomas: CT demonstration.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 58,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Two patients with bone sarcomas were found to have pancreatic masses on routine follow-up CT. Although pancreatic metastasis most often occurs in a setting of widely disseminated disease, it may occur as an isolated finding, most often asymptomatic. It may also be responsible for clinical pancreatitis. Both of these presentations have significant implications for further management.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

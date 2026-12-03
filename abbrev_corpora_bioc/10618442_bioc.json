@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10618442",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10618442/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10618442",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning and characterization of PDE7B, a cAMP-specific phosphodiesterase. A member of the phosphodiesterase (PDE)7 family with high affinity and specificity for cAMP has been identified. Based on sequence homologies, we designate this PDE as PDE7B. The full-length cDNA of PDE7B is 2399 bp, and its ORF sequence predicts a protein of 446 amino acids with a molecular mass of 50.1 kDa. Comparison of the predicted protein sequences of PDE7A and PDE7B reveals an identity of 70% in the catalytic domain. Northern blotting indicates that the mRNA of PDE7B is 5.6 kb. It is most highly expressed in pancreas followed by brain, heart, thyroid, skeletal muscle, eye, ovary, submaxillary gland, epididymus, and liver. Recombinant PDE7B protein expressed in a Baculovirus expression system is specific for cAMP with a K(m) of 0.03 microM. Within a series of common PDE inhibitors, it is most potently inhibited by 3-isobutyl-1-methylxanthine with an IC(50) of 2.1 microM. It is also inhibited by papaverine, dipyridamole, and SCH51866 at higher doses. PDE7A and PDE7B exhibit the same general pattern of inhibitor specificity among the several drugs tested. However, differences in IC(50) for some of the drugs suggest that isozyme selective inhibitors can be developed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

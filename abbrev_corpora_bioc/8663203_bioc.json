@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8663203",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8663203/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "8663203",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "cDNA cloning and expression of a novel human UDP-N-acetyl-alpha-D-galactosamine. Polypeptide N-acetylgalactosaminyltransferase, GalNAc-t3. The glycosylation of serine and threonine residues during mucin-type O-linked protein glycosylation is carried out by a family of UDP-GalNAc:polypeptide N-acetylgalactosaminyltransferases (GalNAc-transferase). Previously two members, GalNAc-T1 and -T2, have been isolated and the genes cloned and characterized. Here we report the cDNA cloning and expression of a novel GalNAc-transferase termed GalNAc-T3. The gene was isolated and cloned based on the identification of a GalNAc-transferase motif (61 amino acids) that is shared between GalNAc-T1 and -T2 as well as a homologous Caenorhabditis elegans gene. The cDNA sequence has a 633-amino acid coding region indicating a protein of 72.5 kDa with a type II domain structure. The overall amino acid sequence similarity with GalNAc-T1 and -T2 is approximately 45%; 12 cysteine residues that are shared between GalNAc-T1 and -T2 are also found in GalNAc-T3. GalNAc-T3 was expressed as a soluble protein without the hydrophobic transmembrane domain in insect cells using a Baculo-virus vector, and the expressed GalNAc-transferase activity showed substrate specificity different from that previously reported for GalNAc-T1 and -T2. Northern analysis of human organs revealed a very restricted expression pattern of GalNAc-T3.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1324173",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1324173/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "1324173",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Characterization of SAF-A, a novel nuclear DNA binding protein from HeLa cells with high affinity for nuclear matrix/scaffold attachment DNA elements. We identified four proteins in nuclear extracts from HeLa cells which specifically bind to a scaffold attachment region (SAR) element from the human genome. Of these four proteins, SAF-A (scaffold attachment factor A), shows the highest affinity for several homologous and heterologous SAR elements from vertebrate cells. SAF-A is an abundant nuclear protein and a constituent of the nuclear matrix and scaffold. The homogeneously purified protein is a novel double stranded DNA binding protein with an apparent molecular weight of 120 kDa. SAF-A binds at multiple sites to the human SAR element; competition studies with synthetic polynucleotides indicate that these sites most probably reside in the multitude of A/T-stretches which are distributed throughout this element. In addition we show by electron microscopy that the protein forms large aggregates and mediates the formation of looped DNA structures.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

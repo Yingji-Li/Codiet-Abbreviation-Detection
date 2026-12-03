@@ -1,0 +1,43 @@
+{
+  "source": "MEDSTRACT abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9881974",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9881974/",
+    "dataset": "MEDSTRACT"
+  },
+  "documents": [
+    {
+      "id": "9881974",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "RelB is essential for the development of myeloid-related CD8alpha- dendritic cells but not of lymphoid-related CD8alpha+ dendritic cells",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 137,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The transcription factor RelB had been shown to be important for dendritic cell (DC) development, but the type of DC involved was not clear. Here, we report that RelB mRNA is expressed strongly in CD8alpha- DEC-205- DC but only weakly in CD8alpha+ DEC-205+ DC. In addition, CD8alpha+ DEC-205+ DC are present and functional in RelB null mice, the DC deficiency being mainly in the CD8alpha- DEC-205- population. By constructing bone-marrow chimeric mice, we demonstrate that the partial deficiency in RelB null thymic DC is a secondary effect of disrupted thymic architecture. However, the deficiency in splenic CD8alpha- DEC-205- DC is a direct, stem cell intrinsic effect of the RelB mutation. Thus, RelB selectively regulates a myeloid-related DC lineage.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

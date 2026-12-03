@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10792047",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10792047/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10792047",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Phosphorylation of protein kinase N by phosphoinositide-dependent protein kinase-1 mediates insulin signals to the actin cytoskeleton. Growth factors such as insulin regulate phosphatidylinositol 3-kinase-dependent actin cytoskeleton rearrangement in many types of cells. However, the mechanism by which the insulin signal is transmitted to the actin cytoskeleton remains largely unknown. Yeast two-hybrid screening revealed that the phosphatidylinositol 3-kinase downstream effector phosphoinositide-dependent protein kinase-1 (PDK1) interacted with protein kinase N (PKN), a Rho-binding Ser/Thr protein kinase potentially implicated in a variety of cellular events, including phosphorylation of cytoskeletal components. PDK1 and PKN interacted in vitro and in intact cells, and this interaction was mediated by the kinase domain of PDK1 and the carboxyl terminus of PKN. In addition to a direct interaction, PDK1 also phosphorylated Thr(774) in the activation loop and activated PKN. Insulin treatment or ectopic expression of the wild-type PDK1 or PKN, but not protein kinase Czeta, induced actin cytoskeleton reorganization and membrane ruffling in 3T3-L1 fibroblasts and Rat1 cells that stably express the insulin receptor (Rat1-IR). However, the insulin-stimulated actin cytoskeleton reorganization in Rat1-IR cells was prevented by expression of kinase-defective PDK1 or PDK1-phosphorylation site-mutated PKN. Thus, phosphorylation by PDK1 appears to be necessary for PKN to transduce signals from the insulin receptor to the actin cytoskeleton.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

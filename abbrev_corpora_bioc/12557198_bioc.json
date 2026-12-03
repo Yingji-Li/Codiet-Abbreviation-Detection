@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12557198",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12557198/",
+    "dataset": "ALICE",
+    "journal": "Developmental dynamics : an official publication of the American Association of Anatomists",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12557198",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Old questions, new tools, and some answers to the mystery of fin regeneration.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 79,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Pluridisciplinary approaches led to the notion that fin regeneration is an intricate phenomenon involving epithelial-mesenchymal and reciprocal exchanges throughout the process as well as interactions between ray and interray tissue. The establishment of a blastema after fin amputation is the first event leading to the reconstruction of the missing part of the fin. Here, we review our knowledge on the origin of the blastema, its formation and growth, and of the mechanisms that control differentiation and patterning of the regenerate. Our current understanding results from studies of fin regeneration performed in various teleost fish over the past century. We also report the recent breakthroughs that have been made in the past decade with the arrival of a new model, the zebrafish, Danio rerio, which now offers the possibility to combine cytologic, molecular, and genetic analyses and open new perspectives in this field.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

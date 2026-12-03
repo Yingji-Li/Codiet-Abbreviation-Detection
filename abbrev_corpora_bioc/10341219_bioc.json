@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10341219",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10341219/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10341219",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Teneurin-1, a vertebrate homologue of the Drosophila pair-rule gene ten-m, is a neuronal protein with a novel type of heparin-binding domain. The Drosophila gene ten-m is the first pair-rule gene not encoding a transcription factor, but an extracellular protein. We have characterized a highly conserved chicken homologue that we call teneurin-1. The C-terminal part harbors 26 repetitive sequence motifs termed YD-repeats. The YD-repeats are most similar to the core of the rhs elements of Escherichia coli. Related repeats in toxin A of Clostridium difficile are known to bind specific carbohydrates. We show that recombinantly expressed proteins containing the YD-repeats of teneurin-1 bind to heparin. Furthermore, heparin lyase treatment of extracts of cells expressing recombinant YD-repeat protein releases this protein from high molecular mass aggregates. In situ hybridization and immunostaining reveals teneurin-1 expression in neurons of the developing visual system of chicken and Drosophila. This phylogenetic conservation of neuronal expression from flies to birds implies fundamental roles for teneurin-1 in neurogenesis. This is supported by the neurite outgrowth occurring on substrates made of recombinant YD-repeat proteins, which can be inhibited by heparin. Database searches resulted in the identification of ESTs encoding at least three further members of the teneurin family of proteins. Furthermore, the human teneurin-1 gene could be identified on chromosome Xq24/25, a region implied in an X-linked mental retardation syndrome.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

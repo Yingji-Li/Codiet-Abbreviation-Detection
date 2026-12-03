@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12555623",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12555623/",
+    "dataset": "ALICE",
+    "journal": "Annales de cardiologie et d'angeiologie",
+    "year": "2001"
+  },
+  "documents": [
+    {
+      "id": "12555623",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Indications of automatic ventricular implantable defibrillator. Implications for daily practice].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 99,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The authors were the redactors of the Guidelines of the French Society of Cardiology for the indications of the automatic implantable defibillator, derived from the available indication in USA, and from the ulteriorly performed controlled studies. Three Class-I indications were selected: 1) circulatory arrest due to ventricular tachycardia (VT) or fibrillation (VF) whithout acute curable aetiology. 2) sustained VT with underlying heart disease and contractile alterations. 3) non-sustained VT with prior myocardial infarction and LVEF < 35% with inductible despite maximal drug therapy. Class-II indications were also three: 1) inheritable disease with high risk of sudden death without known effective therapy. 2) Syncope in patients with underlying heart disease and inductible VT or VF during electrophysiologic study. 3) VT or VF in patients in list for heart transplant.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

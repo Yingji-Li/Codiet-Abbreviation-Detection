@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12562480",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12562480/",
+    "dataset": "ALICE",
+    "journal": "Paediatric anaesthesia",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12562480",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Myotonic dystrophy and paediatric anaesthesia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 47,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Myotonic dystrophy is a neuromuscular condition inherited in an autosomal dominant fashion, and is most commonly diagnosed in the neonatal period. With improving levels of care, these patients are now presenting more commonly for anaesthesia. We review the clinical features of the condition, and then discuss the steps in the anaesthetic process, outlining the anaesthetic implications of myotonic dystrophy at each stage.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

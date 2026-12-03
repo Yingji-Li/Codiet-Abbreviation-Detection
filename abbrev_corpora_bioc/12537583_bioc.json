@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12537583",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12537583/",
+    "dataset": "ALICE",
+    "journal": "Comparative hepatology",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12537583",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A prospective assessment of the inter-laboratory variability of biochemical markers of fibrosis (FibroTest) and activity (ActiTest) in patients with chronic liver disease.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 172,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: Biochemical markers for liver fibrosis (FibroTest) and necroinflammatory features (ActiTest) are an alternative to liver biopsy in patients with chronic hepatitis C. Our aim was to assess the inter-laboratory variability of these tests, and their 6 components (gamma-glutamyl transpeptidase, alanine aminotransferase, alpha2-macroglobulin, haptoglobin, apolipoprotein A1, and total bilirubin) and to identify factors associated with this variability. RESULTS: Serum of 24 patients with chronic hepatitis C or severe alcoholic liver disease were prospectively recorded and analyzed in one reference center and in 8 additional laboratories. When gamma-glutamyl transpeptidase and alanine aminotransferase were expressed in international units, there was no significant difference between laboratories in the results of FibroTest or ActiTest; kappa statistics were greater than 0.50 with only 0.8% of cases (3/384) with a discordance of more than one stage. The main factor significantly associated with variability was the expression of gamma-glutamyl transpeptidase and alanine aminotransferase, as multiples of upper limit of reference values. The use of standardized method with pyridoxal phosphate reduced the variability of alanine aminotransferase expression, and standardized original Szasz method reduced the variability of gamma-glutamyl transpeptidase expression. CONCLUSIONS: The variability of FibroTest and ActiTest was acceptable without clinical consequences for the prediction of the stage of liver fibrosis and grade of activity. Standardized methods and assay calibration should be used and expression of alanine aminotransferase and gamma-glutamyl transpeptidase in multiples of the upper limit of reference values should not be employed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

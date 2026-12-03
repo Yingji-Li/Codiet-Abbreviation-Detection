@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10094503",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10094503/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10094503",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Crocalbin: a new calcium-binding protein that is also a binding protein for crotoxin, a neurotoxic phospholipase A2. Utilizing Marathon-ready cDNA library and a gene-specific primer corresponding to a partial amino acid sequence determined previously, the complete nucleotide sequence for the cDNA of crocalbin, which binds crotoxin (a phospholipase A2) and Ca2+, was obtained by polymerase chain reaction. The open reading frame of the cDNA encodes a novel polypeptide of 315 amino acid residues, including a signal sequence of 19 residues. This protein contains six potential Ca(2+)-binding domains, one N-glycosylation site, and a large amount of acidic amino acid residues. The ability to bind Ca2+ has been ascertained by calcium overlay experiment. Evidenced by sequence similarity in addition, it is concluded that crocalbin is a new member of the reticulocalbin family of calcium-binding proteins.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

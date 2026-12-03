@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12595622",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12595622/",
+    "dataset": "ALICE",
+    "journal": "Rheumatology (Oxford, England)",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12595622",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Association of damage with autoantibody profile, age, race, sex and disease duration in systemic lupus erythematosus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 118,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "OBJECTIVE: To determine if there is any association between autoantibody profile and damage in a cohort of patients with systemic lupus erythematosus (SLE). METHODS: A prospective cohort of SLE patients attending two SLE clinics in Birmingham was analysed. All patients fulfilled ARA criteria for SLE. Detailed clinical and serological information was recorded at each visit. Damage according to the Systemic Lupus International Collaborating Clinics/American College of Rheumatology Damage Index (SLICC/ACR DI) was recorded 6-monthly and the last score in the year 2000 or prior to death was used in the analysis. Univariate analysis was performed with the chi(2) test, Fisher's exact test or univariate analysis of variance. Multivariate analysis was done with binary logistic regression. RESULTS: A total of 348 patients (326 females) were studied, comprising 208 Caucasians, 65 Afro-Caribbeans, 59 Asians, four Orientals and 12 others. There were 32 (9.2%) deaths and 156 (44.8%) patients had damage recorded during follow-up. The presence of damage showed no significant association with race, sex or anti-cardiolipin, anti-Ro, anti-La, anti-Sm, anti-RNP and anti-dsDNA antibodies. Only age, disease duration and other antibodies to extractable nuclear antigens (ENA) were found to be associated with the presence of damage. When individual organ damage was analysed, the only significant associations were of anti-Ro with ocular damage and of other anti-ENA antibodies (anti-Scl-70 and/or anti-Jo-1) with premature gonadal failure. Other autoantibodies were not predictive of damage in individual organs. CONCLUSIONS: Although autoantibodies are useful in diagnosis and predicting disease activity in SLE, they do not appear to be useful in predicting damage in SLE.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

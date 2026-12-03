@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9484800",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9484800/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9484800",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Cholesteryl ester hydroperoxide formation in myoglobin-catalyzed low density lipoprotein oxidation: concerted antioxidant activity of caffeic and p-coumaric acids with ascorbate.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 179,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Two diet-derived phenolic acids, caffeic and p-coumaric acids, interplayed with ascorbate in the protection of low density lipoproteins (LDL) from oxidation promoted by ferrylmyoglobin. Ferrylmyoglobin, a two-electron oxidation product from the reaction of metmyoglobin and H2O2, was able to oxidize LDL, degrading free cholesterol and cholesteryl esters. Upon exposure to ferrylmyoglobin, LDL became rapidly depleted of cholesteryl arachidonate and linoleate, which turn into the corresponding hydroperoxides. Cholesteryl oleate and cholesterol were, comparatively, more resistant to oxidation. Caffeic (2 microM) and p-coumaric (12 microM) acids efficiently delayed oxidations, as reflected by an increase in the lag times required for linoleate hydroperoxide and 7-ketocholesterol formation as well as for cholesteryl linoleate consumption. At the same concentration, ascorbate, a standard water-soluble antioxidant, was less efficient than the phenolic acids. Additionally, phenolic acids afforded a protection to LDL that, conversely to ascorbate, extends along the time, as inferred from the high levels of cholesteryl linoleate and cholesteryl arachidonate left after 22 hr of oxidation challenging. Significantly, the coincubation of LDL with ascorbate and each of the phenolic acids resulted in a synergistic protection from oxidation. This was inferred from the lag phases of cholesteryl linoleate hydroperoxide (the major peroxide found in LDL) formation in the presence of mixtures of ascorbate with phenolic acids longer than the sum of individual lag phases of ascorbate and the phenolic acids. A similar description could be drawn for the accumulation of a late product of oxidation, 7-ketocholesterol. It is concluded that ferrylmyoglobin induces a typical pattern of LDL lipid peroxidation, the oxidation rate of cholesteryl esters being a function of unsaturation; furthermore, there is a synergistic antioxidant activity of diet-derived phenolic acids with ascorbate in the protection of LDL from oxidation, a finding of putative physiological relevance.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

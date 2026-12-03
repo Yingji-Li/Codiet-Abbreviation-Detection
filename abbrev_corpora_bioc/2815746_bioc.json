@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2815746",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2815746/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2815746",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Two-step removal of Kehr's drain from the common bile duct]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 61,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The removal of Kehr's drain from the common bile duct is not an indifferent procedure. In about 5% of cases complications develop, as described. Two-step removal of T drain prevents accumulation of bile around the defect in the common bile duct and development of such complications as massive escape of bile, septic complications, biliary peritonitis. In a group of 167 patients with T drain in whom the drain was removed in one step, three cases of serious complications developed, and in the group of 120 patients with two-step removal of T drain no complications were noted.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

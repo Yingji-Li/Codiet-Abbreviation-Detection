@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12508150",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12508150/",
+    "dataset": "ALICE",
+    "journal": "The Journal of infectious diseases",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12508150",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Human lactoferrin impairs virulence of Shigella flexneri.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 58,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Lactoferrin is a glycoprotein present in most human mucosal secretions, including human milk. Lactoferrin is bacteriostatic in low iron media and, in some settings, bactericidal. Lactoferrin impairs ability of Shigella flexneri serotype 5 strain M90T to invade HeLa cells. To determine the mechanism by which lactoferrin decreases invasiveness of Shigella organisms, its effect on the major virulence proteins responsible for bacterial uptake by host cells was evaluated. Lactoferrin induced degradation of invasion plasmid antigens IpaB and, to a lesser extent, IpaC, the key proteins responsible for bacteria-directed phagocytosis by mammalian cells. The lipid A-binding N-terminal portion of lactoferrin (residues 1-33) induces release of invasion antigens but does not induce degradation of IpaBC. Lactoferrin does not directly degrade previously released invasion plasmid antigens but works by making IpaBC susceptible to breakdown by surface-expressed protease(s).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

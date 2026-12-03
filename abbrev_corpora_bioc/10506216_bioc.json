@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10506216",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10506216/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10506216",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Characterization of the Shank family of synaptic proteins. Multiple genes, alternative splicing, and differential expression in brain and development. Shank1, Shank2, and Shank3 constitute a family of proteins that may function as molecular scaffolds in the postsynaptic density (PSD). Shank directly interacts with GKAP and Homer, thus potentially bridging the N-methyl-D-aspartate receptor-PSD-95-GKAP complex and the mGluR-Homer complex in synapses (Naisbitt, S., Kim, E., Tu, J. C. , Xiao, B., Sala, S., Valtschanoff, J., Weinberg, R. J., Worley, P. F., and Sheng, M. (1999) Neuron 23, 569-582; Tu, J. C., Xiao, B., Naisbitt, S., Yuan, J. P., Petralia, R. S., Brakeman, P., Doan, A., Aakalu, V. K., Lanahan, A. A., Sheng, M., and Worley, P. F. (1999) Neuron 23, 583-592). Shank contains multiple domains for protein-protein interaction including ankyrin repeats, an SH3 domain, a PSD-95/Dlg/ZO-1 domain, a sterile alpha motif domain, and a proline-rich region. By characterizing Shank cDNA clones and RT-PCR products, we found that there are four sites for alternative splicing in Shank1 and another four sites in Shank2, some of which result in deletion of specific domains of the Shank protein. In addition, the expression of the splice variants is differentially regulated in different regions of rat brain during development. Immunoblot analysis of Shank proteins in rat brain using five different Shank antibodies reveals marked heterogeneity in size (120-240 kDa) and differential spatiotemporal expression. Shank1 immunoreactivity is concentrated at excitatory synaptic sites in adult brain, and the punctate staining of Shank1 is seen in developing rat brains as early as postnatal day 7. These results suggest that alternative splicing in the Shank family may be a mechanism that regulates the molecular structure of Shank and the spectrum of Shank-interacting proteins in the PSDs of adult and developing brain.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

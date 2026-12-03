@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8804431",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8804431/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "8804431",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Molecular cloning of rat phosphatidylinositol synthase cDNA by functional complementation of the yeast Saccharomyces cerevisiae pis mutation.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 142,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Phosphatidylinositol synthase (CDP-1,2-diacyl-sn-glycerol: 3-phosphatidyltransferase, EC 2.7.8.11) catalyzes the formation of phosphatidylinositol and CMP from CDP-diacylglycerol and myo-inositol. We have cloned a phosphatidylinositol synthase cDNA from rat brain by functional complementation of the yeast pis mutation, which is defective in phosphatidylinositol synthase. The deduced protein comprised 213 amino acids with a calculated molecular mass of 23,613 Da. The predicted protein sequence is highly homologous to the previously determined yeast phosphatidylinositol synthase sequence. The cDNA hybridized to a 1.7-kb mRNA that was abundantly expressed in rat brain and kidney.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

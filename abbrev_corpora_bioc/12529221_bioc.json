@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12529221",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12529221/",
+    "dataset": "ALICE",
+    "journal": "Journal of motor behavior",
+    "year": "1996"
+  },
+  "documents": [
+    {
+      "id": "12529221",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Influence of Destabilization on the Temporal Characteristics of lquot;Volitionalrquot; Stepping.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 97,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Previous work suggests that there may be fundamental differences between compensatory stepping responses evoked by postural perturbation and visually cued \"volitional\" stepping (e.g., gait initiation). In contrast to visual cueing, postural destabilization evokes an array of sensory inputs that are intrinsically linked to the mobilization of rapid compensatory responses. The hypothesis examined in this study was that this fundamental difference would lead to distinct changes in the temporal characteristics of the stepping response. Six healthy young adults were instructed to step quickly in response to either visual cueing or anterioposterior platform motion. Both forward and backward stepping responses were characterized, using measures of vertical ground reaction force. A stereotypical temporal patterning of the stepping response occurred in both stimulus conditions and both directions of stepping, and anticipatory postural adjustments were evident in all trials. However, postural destabilization led to a more rapid initiation and execution of the temporal pattern, in comparison with visually cued responses. The most pronounced effect was seen in the duration of the response, which was reduced by a factor of two, with approximately proportional foreshortening of both the preparatory and swing phases. The results suggest that sensory information conveying a state of instability has a distinct influence on the characteristics of a subsequent stepping reaction. The persistence of the anticipatory postural adjustments suggests that the failure to see this element of the response in previous studies may reflect fundamental differences between volitional and unplanned compensatory stepping.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

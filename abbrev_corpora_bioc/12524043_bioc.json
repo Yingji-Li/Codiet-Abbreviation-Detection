@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12524043",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12524043/",
+    "dataset": "ALICE",
+    "journal": "Comparative biochemistry and physiology. Part B, Biochemistry & molecular biology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12524043",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Purification and partial characterization of feline classical pancreatic lipase.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 81,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Classical pancreatic lipase has been purified and partially characterized in many species. The objective of this project was to purify feline classical pancreatic lipase (fPL) from pancreatic tissue and partially characterize this protein. Pancreata were collected from cats (Felis catus) euthanized for unrelated research projects. Fat was removed by trimming away grossly visible fat and by extraction in organic solvents. The delipidated pancreatic extract was further purified by extracting the enzymes in a Tris-buffer containing two different protease inhibitors, benzamidine and phenylmethylsulfonyl fluoride, followed by anion-exchange, size-exclusion, and cation-exchange chromatography. Feline pancreatic lipase was successfully purified from feline pancreatic tissue. The purified product showed a single band on sodium dodecyl sulfate polyacrylamide gel electrophoresis with a molecular mass of approximately 52.5 kDa. Exact molecular mass was determined by mass spectrometry as 52.4 kDa. Approximate specific absorbance at 280 nm of fPL was 1.18 for a 1 mg/ml solution. N-terminal amino acid sequence of the first 25 amino acid residues showed the sequence Lys-Glu-Ile-?-Phe-Pro-Arg-Leu-Gly-?-Phe-Ser-Asp-Asp-Ala-Pro-Trp-Ala-Gly-Ile-Ala-Gln-Arg-Pro-Leu. This sequence showed close homology with the amino acid sequence of classical pancreatic lipase in other species.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

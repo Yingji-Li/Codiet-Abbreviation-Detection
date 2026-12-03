@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12570654",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12570654/",
+    "dataset": "ALICE",
+    "journal": "Physical review letters",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12570654",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Liquid crystal formation in suspensions of hard rodlike colloidal particles: direct observation of particle arrangement and self-ordering behavior.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 148,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We successfully prepared monodisperse, hard rodlike colloidal particles with a wide range of length-to-width ratios (L/W). In their suspensions liquid crystals, or nematic (N) and smectic (Sm) phases, spontaneously appeared. The size of the particles made it possible to directly observe their arrangement and dynamics with an optical microscope. The phase behavior observed exhibited an I (isotropic)-Sm transition for L/W=3.5-8.0 and I-N-Sm transitions for L/W=10-35. In pre-Sm transition regions, lateral clustering of the particles and subsequent layering of the clusters were observed exactly.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

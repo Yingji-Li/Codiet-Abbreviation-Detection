@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12555130",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12555130/",
+    "dataset": "ALICE",
+    "journal": "Journal of cardiac failure",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12555130",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Cardiac myocyte remodeling in hypertrophy and progression to failure.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 70,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Contracting myocytes are highly variable in size and generally resemble elliptical cylinders in shape. Although their arrangement within the ventricular wall is rather complex, their length runs in a tangential manner, and their transverse axis runs transmurally. Consequently, it was proposed many years ago that changes in myocyte length (L) may contribute to chamber dilatation while myocyte transverse growth may be largely responsible for wall thickening during cardiac hypertrophy. In recent years, the development of more efficient, comprehensive, and precise methods of measuring cardiac myocyte dimensions has confirmed this. Specifically, pressure overloading during the compensated phase leads to concentric hypertrophy, which is characterized by an increase in myocyte cross-sectional area (CSA). Volume overloading during the compensated phase leads to a proportional increase in chamber diameter/wall thickness, which is characterized by increased L and CSA. Excessive myocyte lengthening (from series sarcomere addition) without a further change in CSA, appears to be the primary cellular alteration leading to chamber dilatation in the progression to failure. This event occurs long before the development of symptomatic heart failure. Understanding and targeting the associated abnormal signaling underlying this cellular change should have considerable clinical consequences.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

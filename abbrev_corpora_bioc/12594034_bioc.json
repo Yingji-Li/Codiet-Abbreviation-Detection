@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12594034",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12594034/",
+    "dataset": "ALICE",
+    "journal": "FEMS microbiology letters",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12594034",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Broad and complex antifungal activity among environmental isolates of lactic acid bacteria.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 92,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "More than 1200 isolates of lactic acid bacteria isolated from different environments were screened for antifungal activity in a dual-culture agar plate assay. Approximately 10% of the isolates showed inhibitory activity and 4% showed strong activity against the indicator mould Aspergillus fumigatus. The antifungal spectra for 37 isolates with strong activity and five isolates with low or no activity were determined. Several of the strains showed strong inhibitory activity against the moulds A. fumigatus, Aspergillus nidulans, Penicillium commune and Fusarium sporotrichioides, and also against the yeast Rhodotorula mucilaginosa. Penicillium roqueforti and the yeasts Pichia anomala and Kluyveromyces marxianus were not inhibited. Several isolates showed reduced antifungal activity after storage and handling. The majority of the fungal inhibitory isolates were identified by 16S rDNA sequencing as Lactobacillus coryniformis. Lactobacillus plantarum and Pediococcus pentosaceus were also frequently identified among the active isolates. The degree of fungal inhibition was not only related to production of lactic or acetic acid. In addition, antifungal cyclic dipeptides were identified after HPLC separation and several other active fractions were found suggesting a highly complex nature of the antifungal activity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

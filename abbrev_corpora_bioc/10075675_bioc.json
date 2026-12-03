@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10075675",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10075675/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10075675",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Sec24 proteins and sorting at the endoplasmic reticulum. COPII proteins are necessary to generate secretory vesicles at the endoplasmic reticulum. In yeast, the Sec24p protein is the only COPII component in which two close orthologues have been identified. By using gene knock-out in yeast, we found that the absence of one of these Sec24 orthologues resulted in a selective secretion defect for a subset of proteins released into the medium. Data base searches revealed the existence of an entire family of Sec24-related proteins in humans, worms, flies, and plants. We identified and cloned two new human cDNAs encoding proteins homologous to yeast Sec24p, in addition to two human cDNAs already present within the data bases. The entire Sec24 family identified to date is characterized by clusters of highly conserved residues within the 2/3 carboxyl-terminal domain of all the proteins and a divergent amino terminus domain. Human (h) Sec24 orthologues co-immunoprecipitate with hSec23Ap and migrate as a complex by size exclusion chromatography. Immunofluorescence microscopy confirmed that these proteins co-localize with hSec23p and hSec13p. Together, our data suggest that in addition to its role in the shaping up of the vesicle, the Sec23-24p complex may be implicated in cargo selection and concentration.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

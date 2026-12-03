@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10620806",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10620806/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10620806",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cholesterol binds to synaptophysin and is required for biogenesis of synaptic vesicles. Here, to study lipid-protein interactions that contribute to the biogenesis of regulated secretory vesicles, we have developed new approaches by which to label proteins in vivo, using photoactivatable cholesterol and glycerophospholipids. We identify synaptophysin as a major specifically cholesterol-binding protein in PC12 cells and brain synaptic vesicles. Limited cholesterol depletion, which has little effect on total endocytic activity, blocks the biogenesis of synaptic-like microvesicles (SLMVs) from the plasma membrane. We propose that specific interactions between cholesterol and SLMV membrane proteins, such as synaptophysin, contribute to both the segregation of SLMV membrane constituents from plasma-membrane constituents, and the induction of synaptic-vesicle curvature.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

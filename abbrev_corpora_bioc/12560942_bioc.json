@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12560942",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12560942/",
+    "dataset": "ALICE",
+    "journal": "Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12560942",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Post-traumatic stress disorder associated with suspected lung cancer and bereavement: 4-year follow-up and review of the literature.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 133,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We report here a patient who developed post-traumatic stress disorder (PTSD) after being given a diagnosis of suspected lung cancer. The symptoms of PTSD continued even after it had been confirmed that the lesion was benign after all. A 73-year-old man was referred to our psychiatric outpatient clinic for depressed mood, appetite loss and difficulty in sleeping. On examination the patient explained that he had become preoccupied with intrusive thoughts and memories since his diagnosis of suspected lung cancer and that although he had been told the lesion was not malignant, he had distressing memories of that period and was experiencing severe psychological distress. The patient also explained that he had experienced the death of a close friend through lung cancer and he had a deep fear of developing lung cancer himself. In this patient, the psychological distress evoked by the diagnosis of suspected cancer was severe enough to induce the symptoms of PTSD even though the tumor was benign. From the clinical point of view, it could provide useful information if liaison psychiatrists were to ask patients about any experience of losing significant others to the same disease and this might be helpful in gaining an understanding of the disease process.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10051327",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10051327/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10051327",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "PHF2, a novel PHD finger gene located on human chromosome 9q22. We have isolated and characterized a novel PHD finger gene, PHF2, which maps to human Chromosome (Chr) 9q22 close to D9S196. Its mouse homolog was also characterized and mapped to the syntenic region on mouse Chr 13. The predicted human and mouse proteins are 98% identical and contain a PHD finger domain, eight possible nuclear localization signals, two potential PEST sequences, and a novel conserved hydrophobic domain. Northern analysis shows widespread expression of PHF2 in adult tissues, while in situ hybridization on mouse embryos reveals staining in the neural tube and dorsal root ganglia significantly above a ubiquitous low level expression signal. From its expression pattern and its chromosomal localization, PHF2 is a candidate gene for hereditary sensory neuropathy type I, HSN1.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

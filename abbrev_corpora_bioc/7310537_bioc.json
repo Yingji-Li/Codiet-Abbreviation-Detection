@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7310537",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7310537/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7310537",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Intestinal synthesis and absorption of vitamin B-12 in channel catfish.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 72,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A feeding experiment conducted in a controlled environment and using a vitamin B12-deficient, but otherwise nutritionally complete, purified diet revealed that intestinal microorganisms in channel catfish synthesized approximately 1.4 ng of vitamin B12 per gram of bodyweight per day. Removal of cobalt from the diet or supplementation with an antibiotic (succinylsulfathiazole) significantly reduced the rate of intestinal synthesis and liver stores of vitamin B12. Radiolabeled vitamin B12 in the blood, liver, kidneys, and spleen of fish fed 60Co in the diet indicated that the intestinally synthesized vitamin was absorbed by the fish. The primary route of absorption was directly from the digestive tract into the blood because coprophagy was prevented in the rearing aquariums and the amount of vitamin B12 dissolved in the aquarium water was too low for gill absorption. Dietary supplementation of vitamin B12 was not necessary for normal growth and erythrocyte formation in channel catfish in a 24-week feeding period. A longer period, however, may have caused a vitamin deficiency since liver-stored vitamin B 12 decreased between the 2nd and 24th weeks.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

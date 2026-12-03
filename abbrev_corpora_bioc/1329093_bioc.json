@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1329093",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1329093/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "1329093",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Expression cloning of a cDNA encoding UDP-GlcNAc:Gal beta 1-3-GalNAc-R (GlcNAc to GalNAc) beta 1-6GlcNAc transferase by gene transfer into CHO cells expressing polyoma large tumor antigen. A cDNA encoding UDP-GlcNAc:Gal beta 1-3GalNAc-R (GlcNAc to GalNAc) beta 1-6GlcNAc transferase (EC 2.4.1.102), which forms critical branches in O-glycans, has been isolated by an expression cloning approach using Chinese hamster ovary (CHO) cells. Increased activity of this enzyme and the concomitant occurrence of the O-glycan core 2 structure [Gal beta 1-3(GlcNAc beta 1-6)GalNAc] has been observed in a variety of biological processes, such as T-cell activation and immunodeficiency due to the Wiskott-Aldrich syndrome and AIDS. Since CHO cells do not express this enzyme, CHO cell lines were established to stably express polyoma large tumor (T) antigen, which enables transient expression cloning. Because the antibody used was found to detect most efficiently the oligosaccharide products attached to leukosialin, the CHO cells were also stably transfected with leukosialin cDNA. By using this particular CHO cell line, a cDNA that encodes a protein determining the formation of the core 2 structure was isolated from an HL-60 cDNA library. The cDNA sequence predicts a protein with type II membrane topology, as has been found for all other mammalian glycosyltransferases cloned to date. The expression of the presumed catalytic domain as a fusion protein with the IgG binding domain of protein A enabled us to demonstrate unequivocally that the cDNA encodes the core 2 beta-1,6-N-acetylglucosaminyltransferase, the enzyme responsible for the formation of Gal beta 1-3(GlcNAc beta 1-6)GalNAc structures. No activity with this enzyme was detected toward the acceptors for other beta 1-6GlcNAc transferases.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

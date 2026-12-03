@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12512732",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12512732/",
+    "dataset": "ALICE",
+    "journal": "Medical physics",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12512732",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A Monte Carlo based phase space model for quality assurance of intensity modulated radiotherapy incorporating leaf specific characteristics.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 141,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Dose calculations for intensity modulated radiation therapy (IMRT) require an accurate description of the radiation field defined by the multileaf collimator. A previously developed Monte Carlo phase space model has been modified to provide accurate dose verification for IMRT treatments on a Novalis linear accelerator. We have incorporated into the model the effects of the multileaf collimator geometry, including leaf transmission, interleaf leakage, the rounded leaf tips and the effects of leaf sequencing, as well as the beam divergence and energy variation across the field. The modified source model was benchmarked against standard depth dose and profile measurements, and the agreement between the calculation and measurement is within the AAPM Task Group No. 53 criteria for all benchmark fields used. Film dosimetry was used to evaluate the model for IMRT sequences and plans, and the ability of the model to account for leaf sequencing effects is also demonstrated.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12531702",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12531702/",
+    "dataset": "ALICE",
+    "journal": "Chemosphere",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12531702",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Decolorization of structurally different synthetic dyes using cobalt(II)/ascorbic acid/hydrogen peroxide system.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 113,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The cobalt(II)/ascorbic acid/hydrogen peroxide system was used for decolorization of azo, acridine, anthraquinone, thiazine and triphenylmethane dyes. More than 90% decolorization was obtained with all dyes except Remazol Brilliant Blue R (75%). With other transition metals the system was less efficient. With copper, higher concentration and prolonged incubation time was necessary to obtain the same extent of decolorization. The rate of decolorizaton was not affected by pH in the range of 3-9. The reaction is very fast, with more than 90% decolorization being attained within 15 min. The system produces hydroxyl radicals which are responsible for the decolorization.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

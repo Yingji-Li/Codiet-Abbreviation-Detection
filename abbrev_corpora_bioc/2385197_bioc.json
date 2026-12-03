@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "2385197",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/2385197/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "2385197",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Optimal design of radiation compensators.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 42,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A method to achieve the optimal design of radiation therapy compensating filters in multibeam situations is proposed. Dose distribution is optimized such that it approaches the prescribed value in the target zone, is minimized everywhere else, and does not exceed designated limits at vulnerable regions. Field shapes, sizes, and weights, together with filter thicknesses that take into account missing tissues and body heterogeneities, are calculated as a result of this process. The dose distribution, after the application of the calculated filters and beams, is also predicted. The method is rigorous, and its accuracy depends only upon the accuracy of the applied dose calculation method. Examples are discussed and verified using data obtained from Theraplan 300L treatment planning system.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

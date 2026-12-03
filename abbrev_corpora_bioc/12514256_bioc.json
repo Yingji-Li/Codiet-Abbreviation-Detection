@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12514256",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12514256/",
+    "dataset": "ALICE",
+    "journal": "Plant & cell physiology",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12514256",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Bipolar localization of putative photoreceptor protein for phototaxis in thermophilic cyanobacterium Synechococcus elongatus.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 126,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We identified an open reading frame from a database of the entire genome of Synechococcus elongatus, the product of which was very similar to pixJ1, which was proposed as photoreceptor gene for phototaxis in Synechocystis sp. PCC6803 [Yoshihara et al. (2000) Plant Cell Physiol. 41: 1299]. The mRNA of S. elongatus pixJ (SepixJ) was expressed in vivo as a part of the product of an operon. SePixJ was detected exclusively in the membrane fraction after cell fractionation. Immunogold labeling of SePixJ in ultra-thin sections indicated that it existed only in both ends of the rod-shaped cell; probably bound with the cytoplasmic membrane.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

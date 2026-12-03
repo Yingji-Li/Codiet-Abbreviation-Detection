@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7824954",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7824954/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "7824954",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Cloning of an intrinsic human TFIID subunit that interacts with multiple transcriptional activators. TFIID is a multisubunit protein complex comprised of the TATA-binding protein (TBP) and multiple TBP-associated factors (TAFs). The TAFs in TFIID are essential for activator-dependent transcription. The cloning of a complementary DNA encoding a human TFIID TAF, TAFII55, that has no known homolog in Drosophila TFIID is now described. TAFII55 is shown to interact with the largest subunit (TAFII230) of human TFIID through its central region and with multiple activators--including Sp1, YY1, USF, CTF, adenoviral E1A, and human immunodeficiency virus-type 1 Tat proteins--through a distinct amino-terminal domain. The TAFII55-interacting region of Sp1 was localized to its DNA-binding domain, which is distinct from the glutamine-rich activation domains previously shown to interact with Drosophila TAFII110. Thus, this human TFIID TAF may be a co-activator that mediates a response to multiple activators through a distinct mechanism.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

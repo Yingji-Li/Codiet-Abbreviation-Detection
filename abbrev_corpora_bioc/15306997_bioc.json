@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "15306997",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/15306997/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "15306997",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Clinical manifestation of norovirus gastroenteritis in health care settings.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 77,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Noroviruses are generally believed to cause relatively mild gastroenteritis of short duration in otherwise healthy adults. However, outbreaks in health care settings are common and affect vulnerable populations. During 2002-2003, a total of 4 major hospitals, 11 community hospitals, and 135 nursing homes in the county of Avon, England, were prospectively monitored for outbreaks of gastroenteritis. For 482 hospital staff, 166 nursing home staff, and 266 nursing home residents, the median duration of norovirus gastroenteritis was 2 days, with 75% achieving complete recovery within 3 days. The median duration of norovirus gastroenteritis for 730 hospital patients was 3 days (75% of the patients achieved complete recovery within 5 days), which was significantly longer than that for all other groups (P<.001). Therefore, infection in hospitalized persons may be more severe than that in other groups in the community at large. This increased duration of acute illness should be considered when implementing measures to prevent transmission in hospital settings.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

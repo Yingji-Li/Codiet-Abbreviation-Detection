@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "3006826",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/3006826/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "3006826",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Interaction of thymosin fraction 3 with opiate receptors]",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 59,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Using the radioreceptor method thymosin fraction 3 was demonstrated to displace 3H-morphine and 3H-naloxone from opiate receptor of crude membrane fraction of the rat brain. The value of EC50 ratio in the presence and absence of 100 mM NaCl seems to indicate that thymosin contains one or several partial agonists of morphine. Furthermore, the peptide nature of these ligands is suggested on the basis of enzymatic treatment data. The possible role of opioid peptides in the realization of thymus endocrine functions is discussed.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

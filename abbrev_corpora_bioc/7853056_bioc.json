@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "7853056",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/7853056/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "7853056",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The clinical evaluation tool: a measure of the quality of clinical performance of baccalaureate nursing students.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 114,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This article describes an approach to the evaluation of students' clinical performance. Specifically, the paper describes: (a) the history of the evaluation of clinical performance in nursing education; (b) the development of the Clinical Evaluation Tool (CET), an instrument designed to measure the clinical performance of nursing students across settings; and (c) the relationships between basic baccalaureate nursing students' scores on the CET and the following variables: age, college credits earned prior to entry to the program, grade point average at entry, college aptitude, and moral reasoning.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

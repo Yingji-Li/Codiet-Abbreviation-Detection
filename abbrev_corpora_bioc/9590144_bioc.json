@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9590144",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9590144/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9590144",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "High-dose cytarabine-containing chemotherapy with or without granulocyte colony-stimulating factor for children with acute leukemia.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 133,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "We sought to determine the role of granulocyte colony-stimulating factor (G-CSF) as an adjunct therapy in high-dose cytarabine-containing chemotherapy (HD C/T) for children with acute leukemia. Seventeen patients, aged 9 months to 18 years old, 8 ALL and 9 AML, were treated with cytarabine (Ara-C) 1 g/m2 q12h for 8 doses with mitoxantrone, idarubicin, VP-16, or asparaginase. A total of 71 courses of HD C/T was given. G-CSF was not used in 14 courses (Group A). Prophylactic G-CSF was given in 57 courses (Group B) as 200 microg/m2/d SC started one day after the completion of HD C/T and continued until the neutrophil recovery was maintained. The incidences of sepsis per course in Group A and Group B were 35.7% (5/14) and 40.4% (23/57), respectively. While 2 patients in Group A died of sepsis or pneumonia, none in Group B died. The mortality and delay in chemotherapy were fewer in Group B (P = 0.037 and 0.0006, respectively, Fisher exact test). There was a shorter average number of days of neutrophil <500/cumm, antibiotic usage, fever, and hospital stay in Group B (11, 8, 5, 17 days in Group B vs. 21, 17, 10, 37 days in Group A; P = 0.0001, log-rank test; 0.0006, 0.0023, 0.0001, Wilcoxon rank sum test, respectively). The incidence of neutropenic fever was lower in Group B, but the difference did not reach statistical significance (P = 0.06, Fisher exact test). We conclude that G-CSF as an adjunct therapy in HD C/T is effective in reducing mortality, days of neutropenia, antibiotic usage, fever, hospital stay, and frequency of delay in chemotherapy. The efficacy of this treatment approach requires further testing in a randomized, controlled trial.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

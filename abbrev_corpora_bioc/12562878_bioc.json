@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12562878",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12562878/",
+    "dataset": "ALICE",
+    "journal": "Journal of dental research",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12562878",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Resolution of inflammation: a new paradigm for the pathogenesis of periodontal diseases.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 89,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The periodontal diseases are infectious diseases caused by predominantly Gram-negative bacteria. However, as our understanding of the pathogenesis of the periodontal diseases grows, it is becoming clear that most of the tissue damage that characterizes periodontal disease is caused by the host response to infection, not by the infectious agent directly. Investigation into the mechanism of action of host-mediated tissue injury has revealed that the neutrophil plays an important role in destruction of host tissues. In this paper, we review the biochemical pathways and molecular mediators that are responsible for regulation of the inflammatory response in diseases such as periodontitis, with a focus on lipid mediators of inflammation. Pro-inflammatory mediators, such as prostaglandins and leukotrienes, are balanced by counter-regulatory signals provided by a class of molecules called lipoxins. The role of lipoxins in the control and resolution of inflammation is discussed, as is the possibility of the development of new therapeutic strategies for the control and prevention of neutrophil-mediated tissue injury in inflammatory diseases like periodontitis.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

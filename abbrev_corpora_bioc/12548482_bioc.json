@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12548482",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12548482/",
+    "dataset": "ALICE",
+    "journal": "Gesundheitswesen (Bundesverband der Arzte des Offentlichen Gesundheitsdienstes (Germany))",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12548482",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Perceived general health and mortality].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 42,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Many international studies underline the importance of the health indicator \"perceived general health\" (PGH). For Germany, only few Longitudinal studies are available from recent years, dealing with the question whether PGH is a predictor for overall mortality. Based on a Mortality-Follow-up Study (n = 7212) under the auspices of the Federal Institute for Population Research the importance of the indicator PGH for the prediction of the mortality experience in the general population has been analysed for the period 1984 - 1998. The age-adjusted relative risk of \"less than good health\" for overall mortality is 2.11 (p <0.001) for males and 2.05 (p <0.001) for females (reference category: \"good/very good health\"). The relative risks for \"poor health\" are 4.32 (p <0,001) in males and 3.07 (p <0.001) in females. An inclusion of several control variables remarkably reduces these relative risks. The results indicate that the indicator \"perceived general health\" is an important predictor of overall mortality in Germany.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

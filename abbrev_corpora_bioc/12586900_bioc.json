@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12586900",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12586900/",
+    "dataset": "ALICE",
+    "journal": "Plant physiology",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12586900",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Expression of cytosolic and plastid acetyl-coenzyme A carboxylase genes in young wheat plants.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 95,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Expression of cytosolic and plastid acetyl-coenzyme A carboxylase (ACCase) gene families at the mRNA level was analyzed in developing wheat (Triticum aestivum) plants. The major plastid ACCase mRNA level is high in the middle part of the plant and low in roots and leaf blades. An alternative plastid ACCase transcript initiated at a different promoter and using an alternative 5' splice site for the first intron accumulates to its highest level in roots. Cytosolic ACCase mRNA also consists of two species, one of which is present at approximately a constant level, whereas the other accumulates to a high level in the lower sheath section. It is likely that different promoters are also responsible for the two forms of cytosolic ACCase mRNA. The abundances of cytosolic and plastid ACCase mRNAs in the sheath section of the plant are similar. ACCase protein level is significantly lower in the leaf blades, in parallel with changes in the total ACCase mRNA level. Homoeologous ACCase genes show the same expression patterns and similar mRNA levels, suggesting that none of the genes was silenced or acquired new tissue specificity after polyploidization.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

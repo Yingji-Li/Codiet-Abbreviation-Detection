@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "10402458",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10402458/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "10402458",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "A visual screen of a GFP-fusion library identifies a new type of nuclear envelope membrane protein. The nuclear envelope (NE) is a distinct subdomain of the ER, but few membrane components have been described that are specific to it. We performed a visual screen in tissue culture cells to identify proteins targeted to the NE. This approach does not require assumptions about the nature of the association with the NE or the physical separation of NE and ER. We confirmed that screening a library of fusions to the green fluorescent protein can be used to identify proteins targeted to various subcompartments of mammalian cells, including the NE. With this approach, we identified a new NE membrane protein, named nurim. Nurim is a multispanning membrane protein without large hydrophilic domains that is very tightly associated with the nucleus. Unlike the known NE membrane proteins, it is neither associated with nuclear pores, nor targeted like lamin-associated membrane proteins. Thus, nurim is a new type of NE membrane protein that is localized to the NE by a distinct mechanism.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

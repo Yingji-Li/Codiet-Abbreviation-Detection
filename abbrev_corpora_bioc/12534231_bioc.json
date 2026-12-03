@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12534231",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12534231/",
+    "dataset": "ALICE",
+    "journal": "Arkhiv patologii",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12534231",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Secondary autoimmune syndrome and immunomodulating lymphotropic therapy in acute pancreatitis].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 97,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Immune status and condition of regional lymphoid tissue were studied in 28 patients with various forms of acute pancreatitis untreated with immunomodulating therapy and in 12 patients receiving combined therapy including lymphotropic regional therapy with T-activin. Acute pancreatitis patients were found to have aquired immunodeficiency, secondary autoimmune syndrome and reaction of toxic immune complexes the severity of which decreased under the action of T-activin therapy.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

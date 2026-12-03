@@ -1,0 +1,31 @@
+{
+  "source": "BIOADI abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "8890164",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/8890164/",
+    "dataset": "BIOADI"
+  },
+  "documents": [
+    {
+      "id": "8890164",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Association of inhibitory tyrosine protein kinase p50csk with protein tyrosine phosphatase PEP in T cells and other hemopoietic cells. p50csk is a tyrosine protein kinase (TPK) that represses the activity of Src family TPKs. We previously showed that Csk is a potent negative regulator of antigen receptor signaling in T lymphocytes and that its Src homology (SH) 3 and SH2 domains are required to inhibit these signals. To test the idea that the Csk SH3 and SH2 domains mediate interactions with other cellular proteins, we attempted to identify Csk-associated polypeptides using the yeast two-hybrid system. The results of our experiments demonstrated that Csk physically associates with PEP, a protein tyrosine phosphatase (PTP) expressed in hemopoietic cells. Further analyses revealed that this interaction was mediated by the Csk SH3 domain and by a proline-rich region (PPPLPERTP) in the non-catalytic C-terminal portion of PEP. The association between Csk and PEP was documented in transiently transfected Cos-1 cells and in a variety of cells of hemopoietic lineages, including T cells. Additional analyses demonstrated that the association between Csk and PEP is highly specific. Together, these data indicated that PEP may be an effector and/or a regulator of p50csk in T cells and other hemopoietic cells. Moreover, they allowed the identification of PEP as the first known ligand for the Csk SH3 domain.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12517778",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12517778/",
+    "dataset": "ALICE",
+    "journal": "Cancer research",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12517778",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Microarray reveals differences in both tumors and vascular specific gene expression in de novo CD5+ and CD5- diffuse large B-cell lymphomas.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 141,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Malignant lymphoma is a heterogeneous disease with different clinical features. Among diffuse large B-cell lymphomas (DLBCLs), a unique subtype has been identified recently based on cell surface marker CD5 and clinicopathological features. These de novo CD5(+) DLBCLs account for approximately 10% of all of the DLBCLs and have poorer prognosis. To additionally understand this subtype of DLBCLs at the molecular level and to find genes that are differentially expressed in de novo CD5(+) DLBCLs, CD5(-) DLBCLs, and mantle cell lymphomas, which also have poor prognosis, we performed gene expression profiling using cDNA microarray technology. Data from a total of 9 samples of CD5(-) DLBCLs, 11 samples of de novo CD5(+) DLBCLs, and 10 samples of mantle cell lymphomas were acquired. A series of genes were identified that distinguish these three types of lymphomas. Among DLBCL cases, integrin beta1 and/or CD36 adhesion molecules were overexpressed in most cases of CD5(+) DLBCL. An immunohistochemical confirmation study revealed that integrin beta1 was expressed on lymphoma cells, which may account for the high extranodal involvement and poor prognosis of CD5(+) DLBCLs. In contrast, CD36 was overexpressed on vascular endothelia in CD5(+) DLBCLs, although there was no difference in vascularity detected by von Wilbrand factor antibody between CD5(+) and CD5(-) DLBCLs. Those results suggest that CD5(+) and CD5(-) DLBCLs have different gene expression signatures in both tumor cells and their vascular systems.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

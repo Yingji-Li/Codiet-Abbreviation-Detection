@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12501004",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12501004/",
+    "dataset": "ALICE",
+    "journal": "Canadian journal of applied physiology = Revue canadienne de physiologie appliquee",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12501004",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Canadian population trends in leisure-time physical activity levels, 1981-1998.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 80,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Age, sex, geographic and temporal trends in leisure-time physical activity levels were examined using data from five national surveys conducted between 1981 and 1998. Physical activity energy expenditure (AEE) was higher among men compared to women, and in younger versus older adults. AEE increased from Eastern to Western Canada, with a significant temporal trend of increasing AEE. The prevalence of physical inactivity (expending <12.6 kJ x kg(-1) x day(-1) has decreased; however, it remains high (women: 77%; men: 74%). The high prevalence of physical inactivity emphasizes the importance of population-level physical activity surveillance and interventions.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

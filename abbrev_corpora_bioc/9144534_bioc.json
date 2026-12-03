@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "9144534",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/9144534/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "9144534",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Functional expression of human p21(WAF1/CIP1) gene in rat glioma cells suppresses tumor growth in vivo and induces radiosensitivity.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 133,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "This study reports the successful growth suppression of a rat glioblastoma model (RT-2) both in vitro and in vivo by the insertion of p21(WAF1/CIP1), a negative cell cycle regulatory gene, into the tumor cells. Greater than 95% of the tumor cells expressed p21 protein after being infected with pCL based p21 retrovirus at 4x M.O.I. (multiplicity of infection). The p21-infected cells showed a 91% reduction in colony forming efficiency and a 66% reduction in growth rate. More prominent p21 staining was found in cells exhibiting histologic evidence of senescence. Intracranial implantation of the infected cells showed complete disappearance of the p21-infected cells at day 10 and long-term survival of the animals compared to controls. Injection of pCLp21 virus into tumor established in situ showed tumor necrosis and gene expression. In a clonogenic radiation survival assay, a 93% reduction of surviving colonies of p21-infected cells was seen in comparison to vector-infected control cells and to p53-infected cells after exposure to 8 Gy (800 rads).",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

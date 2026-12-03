@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12560043",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12560043/",
+    "dataset": "ALICE",
+    "journal": "Journal of pharmaceutical and biomedical analysis",
+    "year": "2003"
+  },
+  "documents": [
+    {
+      "id": "12560043",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "A selective HPLC method for determination of lercanidipine in tablets.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 71,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "An HPLC reversed phase method using both UV (356 nm) and electrochemical (1000 mV) detection was developed in order to determine lercanidipine in commercial tablets. Repeatability and reproducibility were adequate. For quantification we have used the calibration plot method for lercanidipine concentration ranging between 1 x 10(-5) and 1 x 10(-4) M. Also, the proposed method is sufficiently selective to distinguish the parent drug and the degradation products after hydrolysis, photolysis or chemical oxidation. Furthermore, the typical excipients included in the drug formulation (talc, lactose, cornstarch, microcrystalline cellulose, carboxymethylcellulose and magnesium stearate) do not interfere with the selectivity of the method. Finally, the proposed chromatographic method was successfully applied to the quantitative determination of lercanidipine in commercial tablets.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

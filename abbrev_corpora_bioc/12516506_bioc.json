@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12516506",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12516506/",
+    "dataset": "ALICE",
+    "journal": "Australian family physician",
+    "year": "2002"
+  },
+  "documents": [
+    {
+      "id": "12516506",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Eat less, walk more. Enjoyable eating for type 2 diabetes.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 59,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "BACKGROUND: Lifestyle management is the basis of diabetes treatment. In most cases, healthy eating, activity and weight loss can result in significant improvements in blood glucose, lipids and overall health. General practitioners have a key role in encouraging and supporting patients with diabetes to make lifestyle changes. OBJECTIVE: This article outlines the general lifestyle nutritional recommendations of type 2 diabetes and provides practical ideas for GPs to help patients achieve lifestyle goals. DISCUSSION: Although lifestyle is the cornerstone of diabetes management, it is the most difficult part of management to implement. Adherence to recommended eating and activity schedules is low. A complete dietary assessment requires input from a dietitian and support from the GP.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

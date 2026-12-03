@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "1352819",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/1352819/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "1352819",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "Supersensitivity of isolated atria from diabetic rats to adenosine and methacholine: modulation by pertussis toxin.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 116,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "The chronotropic response of isolated right atria obtained from rats made diabetic 14-15 weeks previously by streptozotocin, was compared with age-matched controls. Diabetic rat atria are significantly more sensitive to the negative chronotropic actions of adenosine and of methacholine. Pretreating both control and diabetic rats with 2.5 mg kg-1 pertussis toxin attenuated the negative chronotropic effects of methacholine and adenosine on isolated atria, although diabetic atria still displayed a significantly greater sensitivity to these agonists (P less than 0.05-0.001). The negative chronotropic effects of methacholine and adenosine on both control and diabetic atria were abolished following pretreatment with higher doses of pertussis toxin (10 mg kg-1). These results suggest that pertussis toxin-sensitive G proteins may be involved in the supersensitivity of diabetic hearts to methacholine and adenosine.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

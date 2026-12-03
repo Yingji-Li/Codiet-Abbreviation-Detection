@@ -1,0 +1,43 @@
+{
+  "source": "Ab3P abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "5060948",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/5060948/",
+    "dataset": "Ab3P"
+  },
+  "documents": [
+    {
+      "id": "5060948",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "The effect of intrauterine contraceptive device (IUD) on pregnancy in the rabbit.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 82,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "Rabbits were inserted with 10 cm of Silastic tubing in 1 uterine horn; blastocysts were collected from the control or treated horn on Pregnancy Day 5 and transferred to the opposite horn. 16 of 22 (72%) blastocysts implanted into an IUD horn failed to survive to Day 23. 10 of 16 (62.5%) blastocysts transferred to the control horn were found implanted on Day 12 and 9 pups were delivered. In other rabbits with su rgical anastomosis between the 2 horns, 99.5% of implantations survived from Day 12 to 23 in control horns, but only 20% in IUD horns. The leukocyte counts was markedly elevated in IUD horns and only moderately in control horns. These data indicate that the antifertility effect of the IUD is largely due to its direct contact with the developing embryos and the endometrium.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

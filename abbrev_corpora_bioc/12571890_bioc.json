@@ -1,0 +1,45 @@
+{
+  "source": "ALICE abbreviation corpus",
+  "date": "20261120",
+  "key": "abbrev_corpora_answer_key.csv",
+  "infons": {
+    "pmid": "12571890",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/12571890/",
+    "dataset": "ALICE",
+    "journal": "Zhong yao cai = Zhongyaocai = Journal of Chinese medicinal materials",
+    "year": "1999"
+  },
+  "documents": [
+    {
+      "id": "12571890",
+      "infons": {},
+      "passages": [
+        {
+          "offset": 0,
+          "infons": {
+            "section_title_1": "document title",
+            "iao_name_1": "document title",
+            "iao_id_1": "IAO:0000305"
+          },
+          "text": "[Study on activities of eight kinds of traditional Chinese medicine against urogential Chlamydia trachomatis].",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        },
+        {
+          "offset": 111,
+          "infons": {
+            "section_title_1": "Abstract",
+            "iao_name_1": "textual abstract section",
+            "iao_id_1": "IAO:0000315"
+          },
+          "text": "In order to screen the susceptibilities of urogenital chlamydia trachomatis (CT) to 8 kinds of traditional Chinese medicine by microculture technigue of McCoy cell in Vitro. The results showed that 8 kinds of Chinese medicines all had activities against urogenital CT. Their minimal inhibitory concentrations (MIC) were from 0.49 mg/ml to 15.63 mg/ml. The number and the volume of inclusions were reducing gradually, disappeared finally. These traditional Chinese medicines hadn't any action of cytotoxicity to McCoy cell. The result of this study will be useful for the further study.",
+          "sentences": [],
+          "annotations": [],
+          "relations": []
+        }
+      ],
+      "relations": []
+    }
+  ]
+}
