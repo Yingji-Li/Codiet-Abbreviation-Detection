@@ -23,6 +23,8 @@ class ResolveRequest:
     contexts: list[str]                 # bracketed occurrence first
     tier: Literal[2, 3] = 3
     proposed: str | None = None         # tier 2: the rule long form
+    alternative: str | None = None      # tier 2: a second, different candidate (another
+                                        # stage-1 system's long form), shown beside it
 
 
 class LLMAnswer(BaseModel):
@@ -149,7 +151,13 @@ YOU WILL RECEIVE THE TERM, AN OPTIONAL PROPOSED LONG FORM, AND UP TO THREE NUMBE
 
 def _request_block(req: ResolveRequest) -> str:
     ctx = "\n".join(f"[{i + 1}] {c}" for i, c in enumerate(req.contexts))
-    if req.tier == 2 and req.proposed:
+    if req.tier == 2 and req.proposed and req.alternative:
+        task = (f'TERM: "{req.abbreviation}"\n'
+                f'PROPOSED LONG FORM: "{req.proposed}"\n'
+                f'ALTERNATIVE LONG FORM: "{req.alternative}"\n'
+                f'(TWO SYSTEMS DISAGREE: PICK THE ONE THE TEXT SUPPORTS, OR CORRECT IT IF '
+                f'BOTH ARE WRONG)')
+    elif req.tier == 2 and req.proposed:
         task = (f'TERM: "{req.abbreviation}"\n'
                 f'PROPOSED LONG FORM: "{req.proposed}" (CHECK THE BOUNDARIES; CORRECT IT IF WRONG)')
     else:

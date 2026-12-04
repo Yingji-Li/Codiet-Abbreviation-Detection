@@ -350,20 +350,128 @@ def predict_spans(model, tok, text, max_len, stride, device):
             spans.append(cur)
     out = []
     for s, e, kind, conf in spans:
-        while s < e and text[s] in EDGE_PUNCT:
-            s += 1
-        while e > s and text[e - 1] in EDGE_PUNCT:
-            e -= 1
+        s, e = _trim_edges(text, s, e)
         if e > s:
             out.append((s, e, kind, conf))
     return out
 
 
+OPEN_TO_CLOSE = {"(": ")", "[": "]", "{": "}"}
+CLOSE_TO_OPEN = {v: k for k, v in OPEN_TO_CLOSE.items()}
+
+
+def _balanced_close(span: str) -> bool:
+    """Does the closing bracket at the end of span close an opening one inside it?"""
+    close = span[-1]
+    depth = 0
+    for c in span[:-1]:
+        if c == CLOSE_TO_OPEN[close]:
+            depth += 1
+        elif c == close and depth:
+            depth -= 1
+    return depth > 0
+
+
+def _match_open(span: str) -> int:
+    """Index in span of the bracket closing the one at span[0], or -1."""
+    open_ = span[0]
+    depth = 0
+    for i, c in enumerate(span):
+        if c == open_:
+            depth += 1
+        elif c == OPEN_TO_CLOSE[open_]:
+            depth -= 1
+            if depth == 0:
+                return i
+    return -1
+
+
+def _balanced_open(span: str) -> bool:
+    """Is the opening bracket at the start of span closed inside it (and is the span
+    not just wrapped in that pair, as in "(PGE(2))")?"""
+    i = _match_open(span)
+    return 0 < i < len(span) - 1
+
+
+def _trim_edges(text, s, e):
+    """Strip punctuation from a span's edges, but keep brackets that belong to the
+    term: "PGE(2)" and "K(+)" keep their ")", "(+)-catechin" its "(". A bracket
+    whose partner is outside the span is stripped as before."""
+    changed = True
+    while changed and e > s:
+        changed = False
+        c = text[s]
+        if c in OPEN_TO_CLOSE and e - s > 1 and _match_open(text[s:e]) == e - s - 1:
+            s, e = s + 1, e - 1                    # wrapped: "(PGE(2))" -> "PGE(2)"
+            changed = True
+            continue
+        if c in EDGE_PUNCT and not (c in OPEN_TO_CLOSE and _balanced_open(text[s:e])):
+            s += 1
+            changed = True
+            continue
+        c = text[e - 1]
+        if c in EDGE_PUNCT and not (c in CLOSE_TO_OPEN and _balanced_close(text[s:e])):
+            e -= 1
+            changed = True
+    return _close_brackets(text, s, e)
+
+
+def _close_brackets(text, s, e):
+    """Take in the partner of a bracket the span leaves open, when it sits right at the
+    span's edge: the model's "lgj(2J" is "lgj(2J)"."""
+    if e <= s:
+        return s, e
+    span = text[s:e]
+    for o, c in OPEN_TO_CLOSE.items():
+        if span.count(o) == span.count(c) + 1 and text[e:e + 1] == c:
+            e += 1
+        elif span.count(c) == span.count(o) + 1 and text[s - 1:s] == o:
+            s -= 1
+    return s, e
+
+
+PAREN_BEFORE_SF = re.compile(r"\s*[(\[]\s*$")     # gap of "LF (SF"
+PAREN_BEFORE_LF = re.compile(r"^\s*[(\[]\s*$")    # gap of "SF (LF"
+ATTACHED = re.compile(r"^[)\]]?-?$")              # "(SF)-related", "SF-binding": glued
+
+
+def _join_split_long_forms(text, sfs, lfs):
+    """Rejoin a long form the model split around a short form, as in
+    "tubulointerstitial nephritis antigen (TIN-ag)-related protein (TIN-ag-RP)": the
+    fragment "-related protein" is glued to the ")" closing (TIN-ag), so the long
+    form of TIN-ag-RP runs from "tubulointerstitial" to "protein". The fragment is
+    replaced by the joined span; the first part stays, for TIN-ag."""
+    out = []
+    for l0, l1, kind, conf in lfs:
+        k = l0 - 1 if text[l0 - 1:l0] == "-" else l0       # "(TIN-ag)-|related"
+        close = k - 1 if k > 0 and text[k - 1] in ")]" else None
+        sf = close is not None and next(
+            (s for s in sfs if s[1] <= close and not text[s[1]:close].strip()
+             and PAREN_BEFORE_SF.search(text[max(0, s[0] - 5):s[0]])), None)
+        prev = sf and next((p for p in lfs if p[1] <= sf[0]
+                            and PAREN_BEFORE_SF.fullmatch(text[p[1]:sf[0]])), None)
+        # Only when the fragment can't define the next short form on its own:
+        # "(RP)-high performance liquid chromatography (HPLC)" already starts with H.
+        nxt = next((s for s in sfs if s[0] >= l1
+                    and PAREN_BEFORE_SF.fullmatch(text[l1:s[0]])), None)
+        first = lambda s: next((c.lower() for c in s if c.isalnum()), "")
+        if prev and nxt and first(text[l0:l1]) == first(text[nxt[0]:nxt[1]]):
+            prev = None
+        if prev:
+            out.append((prev[0], l1, kind, min(conf, prev[3])))
+        else:
+            out.append((l0, l1, kind, conf))
+    return out
+
+
 def pair_spans(text, spans):
-    """[(sf, lf, sf_conf, lf_conf)]: each short form takes the closest unused long form
-    beside it, with no sentence break between them."""
+    """[(sf, lf, sf_conf, lf_conf)]: each short form takes an unused long form beside
+    it, with no sentence break between them. The textbook patterns "LF (SF)" and
+    "SF (LF)" come first, then the closest; a long form glued to the ")" after the
+    short form ("(TIN-ag)-related protein", "dsRNA-binding proteins") is never the
+    short form's own."""
     sfs = [s for s in spans if s[2] == "SF"]
-    lfs = [s for s in spans if s[2] == "LF"]
+    lfs = _join_split_long_forms(text, sfs, [s for s in spans if s[2] == "LF"])
     used, pairs = set(), []
     for s0, s1, _, sf_conf in sfs:
         best = None
@@ -373,8 +481,16 @@ def pair_spans(text, spans):
             gap = text[l1:s0] if l1 <= s0 else text[s1:l0] if s1 <= l0 else None
             if gap is None or len(gap) > MAX_PAIR_GAP or re.search(r"[.;]\s", gap):
                 continue
-            if best is None or len(gap) < best[0]:
-                best = (len(gap), j)
+            if l1 <= s0:
+                if not gap:                       # one word: "fooBAR" is not "foo (BAR)"
+                    continue
+                rank = 0 if PAREN_BEFORE_SF.fullmatch(gap) else 1
+            else:
+                if ATTACHED.match(gap):
+                    continue
+                rank = 0 if PAREN_BEFORE_LF.match(gap) else 1
+            if best is None or (rank, len(gap)) < best[0]:
+                best = ((rank, len(gap)), j)
         if best:
             used.add(best[1])
             l0, l1, _, lf_conf = lfs[best[1]]

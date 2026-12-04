@@ -388,8 +388,8 @@ identifier,abbreviation,long_form
 10390358,PCLN-1,paracellin-1
 10390370,NMDA,N-methyl-D-aspartate
 10390370,PP1,protein phosphatase
-10390370,cAMP,-dependent protein kinase
-10390370,PKA,"adenosine 3',5'-monophosphate"
+10390370,cAMP,"adenosine 3',5'-monophosphate"
+10390370,PKA,"adenosine 3',5'-monophosphate (cAMP)-dependent protein kinase"
 10391211,RP,retinitis pigmentosa
 10391213,TGFbeta,transforming growth factor beta
 10391219,CDPX2,dominant Conradi-Hünermann syndrome
@@ -398,7 +398,7 @@ identifier,abbreviation,long_form
 10391219,EBP,sterol-delta8-isomerase
 10391242,FBD,Familial British dementia
 10391244,PHFs,paired helical filaments
-10393963,NQO1,P)H:quinone oxidoreductase 1
+10393963,NQO1,(P)H:quinone oxidoreductase 1
 10393963,HQ,hydroquinone
 10395639,JAM,junctional adhesion molecule
 10395741,AhR,aryl hydrocarbon receptor
@@ -420,8 +420,8 @@ identifier,abbreviation,long_form
 10399917,EN-RAGE,extracellular newly identified RAGE-binding protein
 10400640,poly-Q,polyglutamine
 10400640,AR,androgen receptor
-10400669,dsRNA,-binding proteins
-10400669,DRBPs,double-stranded
+10400669,dsRNA,double-stranded
+10400669,DRBPs,double-stranded (dsRNA)-binding proteins
 10400698,ERKs,extracellular-regulated kinases
 10400698,PI 3-kinase,phosphatidylinositol 3-kinase
 10400698,IRS-1,insulin receptor substrate-1
@@ -447,7 +447,7 @@ identifier,abbreviation,long_form
 10406962,GST,glutathione S-transferase
 10407151,IGFBP,insulin-like growth factor binding protein
 10407151,IGF,insulin-like growth factor
-10407151,k(a,association rate
+10407151,k(a),association rate
 10409432,WHS,Wolf-Hirschhorn syndrome
 10409432,PRDS,Pitt-Rogers-Danks syndrome
 10412980,ALPS,autoimmune lymphoproliferative syndrome
@@ -468,7 +468,7 @@ identifier,abbreviation,long_form
 10425299,OCCA,Ovarian clear cell adenocarcinoma
 10426319,RCAS1,receptor-binding cancer antigen expressed on SiSo cells
 10428052,CGNs,cerebellar granule neurons
-10428052,Ca2+]i,intracellular Ca2+ concentration
+10428052,[Ca2+]i,intracellular Ca2+ concentration
 10428971,hDbp5,human Dbp5
 10428971,NPC,nuclear pore complex
 10431820,CMK,megakaryoblastic cell line
@@ -495,8 +495,8 @@ identifier,abbreviation,long_form
 10441328,NLS,nuclear localization sequence
 10444591,MTA,metastasis-associated protein
 10445024,SCF,Skp1
-10446133,B(0+,amino acid transport system
-10446133,hATB(0+,Human ATB(0+
+10446133,B(0+),amino acid transport system
+10446133,hATB(0+),Human ATB(0+)
 10446149,ERK2,extracellular signal-regulated kinase 2
 10449267,PROM,premature rupture of the membranes
 10449773,MDL,Myeloid DAP12-associating lectin
@@ -509,7 +509,7 @@ identifier,abbreviation,long_form
 10452553,Ap(n)A,adenosine oligophosphates
 10455022,PKC,protein kinase C
 10455115,TR,thioredoxin reductase
-10456317,beta(m,beta(muscle
+10456317,beta(m),beta(muscle)
 10456327,AMFR,Autocrine motility factor receptor
 10456937,HBD-1,human beta-defensin-1
 10456937,RBD-1,rat beta-defensin-1
@@ -526,7 +526,7 @@ identifier,abbreviation,long_form
 10468599,Npr3,natriuretic peptide receptor C gene
 10468599,lgj,longjohn
 10468599,stri,strigosus
-10468599,lgj(2J,longjohn-2J
+10468599,lgj(2J),longjohn-2J
 10468599,NPR-C,type C receptor for natriuretic peptides
 10468638,PG,prostaglandin
 10471116,rVLCS,rat very long-chain acyl-CoA synthetase
@@ -674,8 +674,8 @@ identifier,abbreviation,long_form
 10564271,UPR,unfolded protein response
 10564271,ER,endoplasmic reticulum
 10564580,DRR 1,renal cell
-10564661,Su(fu,Suppressor of fused
-10564661,hSu(fu,human Su(fu
+10564661,Su(fu),Suppressor of fused
+10564661,hSu(fu),human Su(fu)
 10567713,HD,homeodomain
 10570961,hsc40,heat shock cognate 40
 10571058,SRF,serum response factor
@@ -713,7 +713,7 @@ identifier,abbreviation,long_form
 10601238,IDH,isocitrate dehydrogenase
 10601267,FR,formyl peptides
 10601267,PAFR,platelet-activating factor
-10601267,BLTR,leukotriene B(4
+10601267,BLTR,leukotriene B(4)
 10601267,Ptx,Pertussis toxin
 10601312,N-SMase,Neutral sphingomyelinase
 10601312,r-N-SMase,Recombinant N-SMase
@@ -822,7 +822,7 @@ identifier,abbreviation,long_form
 10644768,FLIP,-1beta-converting enzyme-inhibitory protein
 10651874,NGF,nerve growth factor
 10651874,PC12,rat pheochromocytoma cells
-10651874,Ca2+]i,intracellular free Ca2+ concentrations
+10651874,[Ca2+]i,intracellular free Ca2+ concentrations
 10652240,TIN-ag,Tubulointerstitial nephritis antigen
 10652240,TBM,tubular basement membrane
 10652240,TIN,nephritis
@@ -938,7 +938,7 @@ identifier,abbreviation,long_form
 10749869,CPE,Clostridium perfringens enterotoxin
 10749877,BACE,Beta-site amyloid precursor protein cleaving enzyme
 10749879,EGF,epidermal growth factor
-10749879,HB-EGF,Heparin-binding epidermal growth factor
+10749879,HB-EGF,Heparin-binding epidermal growth factor (EGF)-like growth factor
 10749879,DT,diphtheria toxin
 10749881,uPA,Urokinase plasminogen activator
 10749881,hAWSMC,human airway smooth muscle cells
@@ -957,7 +957,7 @@ identifier,abbreviation,long_form
 10760592,RGL,RalGDS-like
 10760592,RalGDS,Ral GDP dissociation stimulator
 10760598,SH3,Src homology 3
-10764729,beta(H,beta heavy
+10764729,beta(H),beta heavy
 10764729,betaV,spectrin beta 5
 10764729,HUBSPECV,human betaV spectrin
 10764746,TNF,tumor necrosis factor
@@ -1042,13 +1042,13 @@ identifier,abbreviation,long_form
 10790377,RCL1,RNA terminal phosphate cyclase like
 10792047,PDK1,phosphoinositide-dependent protein kinase-1
 10792047,PKN,protein kinase N
-10792058,MaxiK,Large conductance voltage and Ca(2+)-activated K(+
+10792058,MaxiK,Large conductance voltage and Ca(2+)-activated K(+)
 10792058,CTx,charybdotoxin
 10792058,IbTx,iberiotoxin
 10792058,beta4,subunit
 10794223,TKA,total knee arthroplasty
-10799322,TIN-ag,-related protein
-10799322,TIN-ag-RP,tubulointerstitial nephritis antigen
+10799322,TIN-ag,tubulointerstitial nephritis antigen
+10799322,TIN-ag-RP,tubulointerstitial nephritis antigen (TIN-ag)-related protein
 10799503,1,-1beta converting enzyme
 10799503,Pro-C1,caspase-1
 10799510,TNF,tumor necrosis factor
@@ -1076,7 +1076,7 @@ identifier,abbreviation,long_form
 10801775,JNK,c-Jun amino-terminal kinase
 10801775,MLK2,mixed-lineage kinase 2
 10801778,SMC3,structural maintenance of chromosome 3
-10801811,POBN,4-pyridyl-1-oxide)-N-tert-butylnitrone
+10801811,POBN,(4-pyridyl-1-oxide)-N-tert-butylnitrone
 10801814,MUK,MAPK upstream kinase
 10801814,MBIP,MUK-binding inhibitory protein
 10801841,ase,metalloproteinase-
@@ -1095,8 +1095,8 @@ identifier,abbreviation,long_form
 10802669,IR,ionizing radiation
 10803599,PTHrP,PTH-related peptide
 10805756,SOS,Son of Sevenless
-10805756,cAMP,-dependent protein kinase A
-10805756,PKA-Calpha,cyclic AMP
+10805756,cAMP,cyclic AMP
+10805756,PKA-Calpha,cyclic AMP (cAMP)-dependent protein kinase A
 10805756,PTHrP,parathyroid hormone-related peptide
 10805771,UDG,uracil-DNA glycosylase
 10805787,STAT,protein inhibitor of activated signal transducer and activator of transcription
@@ -1165,8 +1165,9 @@ identifier,abbreviation,long_form
 10928700,MRI,magnetic resonance imaging
 10938276,MNAB,membrane-associated nucleic acid-binding protein
 10942362,CXCR3,CXC chemokine receptor 3
-10942362,IFN-gamma,-inducible protein 10
-10942362,gamma IP-10,monokine induced by IFN-gamma
+10942362,IFN-gamma,interferon gamma
+10942362,gamma IP-10,interferon gamma (IFN-gamma)-inducible protein 10
+10942362,Mig,monokine induced by IFN-gamma
 10942362,GM-CSF,granulocyte-macrophage colony-stimulating factor
 10942362,mAb,monoclonal antibody
 10942389,HIV,human immunodeficiency virus
@@ -1212,8 +1213,8 @@ identifier,abbreviation,long_form
 11038399,PASM,pulmonary artery smooth muscle
 11038399,IPA,intrapulmonary arteries
 11038399,TEA,tetraethylammonium ions
-11038399,IK(V,delayed rectifier current
-11038399,IK(N,+ current
+11038399,IK(V),delayed rectifier current
+11038399,IK(N),+ current
 11039843,TMEP,Telangiectasia macularis eruptiva perstans
 11039935,EDA,ectodermal dysplasia
 11039935,XEDAR,X-linked ectodysplasin-A2 receptor
@@ -1240,7 +1241,7 @@ identifier,abbreviation,long_form
 11062248,PKD2,protein kinase D2
 11063725,FA,Fanconi anemia
 11075807,FIF,fibroblast growth factor-2
-11075807,FGF-2,-interacting-factor
+11075807,FGF-2,fibroblast growth factor 2
 11075807,HMM,high molecular mass
 11076072,NO,nitric oxide
 11076072,DAN,"2,3-diaminonaphthalene"
@@ -1253,7 +1254,7 @@ identifier,abbreviation,long_form
 11085512,DTD,DT-diaphorase
 11087743,SDF-1alpha,stromal cell-derived factor-1alpha
 11088029,sCR1,soluble complement receptor type 1
-11088029,sLe(X,sialyl Lewis X
+11088029,sLe(X),sialyl Lewis X
 11095982,ARVD1,arrhythmogenic right ventricular dysplasia/cardiomyopathy
 11102511,SNX,Sorting nexin
 11121057,ORGs,olfactory receptor genes
@@ -1281,13 +1282,13 @@ identifier,abbreviation,long_form
 11207365,BRAF35,BRCA2-Associated Factor 35
 11210186,Chr,Chromosome
 11224728,COPD,chronic obstructive pulmonary disease
-11224728,FEV(1,forced expiratory volume in 1 second
+11224728,FEV(1),forced expiratory volume in 1 second
 11230181,WBS,Williams-Beuren syndrome
 11230181,WBSCR14,WBS critical region gene 14
 11230181,bHLHZip,basic-helix--loop--helix leucine zipper
 11238452,TPR,tetratricopeptide repeat
-11238452,JNK,-interacting proteins
-11238452,JIPs,c-jun NH(2)-terminal kinase
+11238452,JNK,c-jun NH(2)-terminal kinase
+11238452,JIPs,c-jun NH(2)-terminal kinase (JNK)-interacting proteins
 11254896,PLTP,phospholipid transfer protein
 11254896,HDL,High-density lipoproteins
 11254896,CETP,cholesteryl ester transfer protein
@@ -1381,7 +1382,7 @@ identifier,abbreviation,long_form
 11599829,ECG,electrocardiogram
 11606624,p,release probability
 11606624,PP,paired-pulse
-11606624,P(ves1,release probability
+11606624,P(ves1),release probability
 11641404,JAG1,Jagged1
 11641404,JAG2,Jagged2
 1164343,BAC,Sub-Aviation of France
@@ -1395,9 +1396,9 @@ identifier,abbreviation,long_form
 11699806,CES-D,Center for Epidemiologic Studies-Depression Scale
 11720006,HT,Hashimoto thyroiditis
 11720006,CIU,chronic idiopathic urticaria
-11731976,T(a,ambient temperature
+11731976,T(a),ambient temperature
 11739631,ER,endoplasmic reticulum
-11749039,TASK,TWIK-related acid-sensitive K(+
+11749039,TASK,TWIK-related acid-sensitive K(+)
 11754378,BMD,bone mineral density
 11754378,WDTC,well-differentiated thyroid cancer
 11767139,FLU,fluoxetine
@@ -1475,8 +1476,8 @@ identifier,abbreviation,long_form
 12381830,NK1R-ir,neurokinin-1 receptor immunoreactivity
 12381830,RTN/Ppy,retrotrapezoid nucleus/parapyramidal region
 12381830,SP-SAP,substance P-saporin conjugate
-12381830,V(E,Ventilation
-12381830,V(T,tidal volume
+12381830,V(E),Ventilation
+12381830,V(T),tidal volume
 12382231,CRRT,continuous renal replacement therapy
 12397388,HEK293,human embryonic kidney
 12402202,B6,C57BL/6
@@ -1495,7 +1496,7 @@ identifier,abbreviation,long_form
 12447698,NSAIDs,Nonsteroidal anti-inflammatory drugs
 12447698,MMP,matrix metalloproteinase
 12447698,COXs,cyclo-oxygenases
-12447698,PGE(2,prostaglandin E(2
+12447698,PGE(2),prostaglandin E(2)
 12466223,DRG,dorsal root ganglia
 12466223,DSC,dorsal quadrants of spinal cord
 12475894,MCD,methyl-beta-cyclodextrin
@@ -1517,7 +1518,7 @@ identifier,abbreviation,long_form
 12501741,APNs,Advanced Practice Nurses
 12501741,VLBW,very low birth-weight
 12501741,DRGs,diagnostic related groups
-12502385,O(2)(-,superoxide
+12502385,O(2)(-),superoxide
 12502385,MG,methylglyoxal
 12502385,LBCL,lucigenin-based chemiluminesence
 12502735,HDAC3,Histone deacetylase 3
@@ -1536,7 +1537,7 @@ identifier,abbreviation,long_form
 12503830,GABA,gamma-aminobutyric acid
 12504082,IL-21,Interleukin 21
 12504082,IL-21R,IL-21 receptor
-12504082,gamma(c,gamma-chain
+12504082,gamma(c),gamma-chain
 12504096,BCL6,B-cell lymphoma 6
 12504096,ZF,zinc finger
 12504362,DOE,Department of Energy
@@ -1600,7 +1601,7 @@ identifier,abbreviation,long_form
 12508362,CTLs,cytotoxic T lymphocytes
 12508687,FNA,fine needle aspiration
 12509170,RT,RT
-12509485,H(2)O(2,hydrogen peroxide
+12509485,H(2)O(2),hydrogen peroxide
 12509485,DTDP,"2,2'-dithiodipyridine"
 12509485,GSH,glutathione
 12509485,DTT,dithiothreitol
@@ -1608,8 +1609,8 @@ identifier,abbreviation,long_form
 12509495,OSAS,obstructive sleep apnoea syndrome
 12509495,UA,upper airway
 12509495,BAMPS,bilateral anterior magnetic phrenic nerve stimulation
-12509495,P(eff,effective CPAP
-12509495,P(d,driving pressure
+12509495,P(eff),effective CPAP
+12509495,P(d),driving pressure
 12510275,SNArH,nucleophilic aromatic substitution of hydrogen
 12510275,product,nucleophilic aromatic substitution product
 12510414,baric,blood pressure load
@@ -1620,7 +1621,7 @@ identifier,abbreviation,long_form
 12510414,D,diastolic
 12510805,OSF-1,Osteoblast stimulating factor-1
 12510805,PTN,pleiotrophin
-12510805,PLGA,poly(DL-lactic acid-co-glycolic acid
+12510805,PLGA,poly(DL-lactic acid-co-glycolic acid)
 12510844,AS,Acharan sulfate
 12510844,GAG,glycosaminoglycan
 12510844,EP,epinephrine
@@ -1633,7 +1634,7 @@ identifier,abbreviation,long_form
 12511721,UIP,usual interstitial pneumonia
 12511721,SP,Surfactant protein
 12511721,SLX,sialyl SSEA-1
-12511721,CA19-9,sialyl Lewis(a
+12511721,CA19-9,sialyl Lewis(a)
 12511721,BAL,bronchoalveolar lavage
 12511721,NSIP,non-specific interstitial pneumonia
 12511721,BOOP,bronchiolitis obliterans organising pneumonia
@@ -1753,7 +1754,7 @@ identifier,abbreviation,long_form
 12520145,AMI,acute myocardial infarction
 12520157,MR,mitral regurgitation
 12520157,LV,Left ventricular
-12520157,V(ED,end-diastolic volume
+12520157,V(ED),end-diastolic volume
 12520181,MPD,mevalonate pyrophosphate decarboxylase
 12520574,LDLT,living donor liver transplantation
 12520660,GD,Graves' disease
@@ -1782,7 +1783,7 @@ identifier,abbreviation,long_form
 12523483,NI-NT,not infected
 12523483,SCC,Somatic cell counts
 12524043,fPL,feline classical pancreatic lipase
-12524232,E(0,apolipoprotein E-deficient
+12524232,E(0),apolipoprotein E-deficient
 12524232,MPM,mouse peritoneal macrophage
 12524339,TAS,telomere-associated sequence
 12524403,CD,coeliac disease
@@ -1815,7 +1816,7 @@ identifier,abbreviation,long_form
 12527049,IMRT,Intensity modulated radiotherapy
 12527181,Zot,Zonula occludens toxin
 12527181,PI,Protease inhibitors
-12527181,P(app,permeability
+12527181,P(app),permeability
 12527283,ox-UHMWPE,ultra high molecular weight polyethylene
 12527283,PMs,peritoneal macrophages
 12527309,RNase Sa,ribonuclease Sa
@@ -1823,7 +1824,7 @@ identifier,abbreviation,long_form
 12527327,CS,cholesteryl-hemisuccinate
 12527327,Cyt. c,cytochrome c
 12527327,z-VAD-fmk,z-VAD-fluoromethylketone
-12527396,I(M,current
+12527396,I(M),current
 12527396,GTP,guanosine triphosphate
 12527396,APP,amyloid precursor protein
 12527396,PPADS,"pyridoxalphosphate-6-azophenyl-2',4'-disulfonic acid"
@@ -1994,7 +1995,7 @@ identifier,abbreviation,long_form
 12540215,IL-6,interleukin-6
 12540492,AEC,Alveolar epithelial cell
 12540492,ROS,reactive oxygen species
-12540492,deltapsi(m,potential
+12540492,deltapsi(m),potential
 12540492,TMRE,tetremethylrhodamine ethyl ester
 12540531,KCO,ATP-sensitive K(+) channel opener
 12540731,PROCAM,Prospective Cardiovascular Munster Study
@@ -2172,7 +2173,7 @@ identifier,abbreviation,long_form
 12556260,PS,pressure support
 12556260,PEEP,positive end-expiratory pressure
 12556260,PI,negative deflection
-12556260,PTP(tot,pressure-time product
+12556260,PTP(tot),pressure-time product
 12556397,HCMV,human cytomegalovirus
 12556397,CTLs,cytotoxic CD8(+) T lymphocytes
 12556397,MHC,major histocompatibility complex
@@ -2198,14 +2199,14 @@ identifier,abbreviation,long_form
 12559015,PT-HB,posttransfusion hepatitis B
 12559170,HPV,human papillomavirus
 12559373,CRF,corticotropin-releasing factor
-12559373,CCl(4,carbon tetrachloride
+12559373,CCl(4),carbon tetrachloride
 12559543,CKMB,creatine kinase MB
 12559731,CM-chitosan,Carboxymethyl chitosans
 12559731,DD,degrees of deacetylation
 12559731,IR,Infrared spectroscopy
 12559731,GPC,gel-permeation chromatographic
-12559731,R(a,moisture-absorption
-12559731,R(h,retention
+12559731,R(a),moisture-absorption
+12559731,R(h),retention
 12559763,GPCR,G-protein-coupled receptor
 12559847,AGT,alanine:glyoxylate aminotransferase
 12560081,alpha-HL,alpha-hemolysin
@@ -2383,7 +2384,7 @@ identifier,abbreviation,long_form
 12572922,SD,standard deviation
 12573025,SEAP,secreted placental alkaline phosphatase
 12573313,D-R,Dubinin-Radushkevich
-12573313,E(a,activation energy
+12573313,E(a),activation energy
 12573589,NoV,Nodamura virus
 12573661,LPS,lipopolysaccharide
 12573661,HRPE,retinal pigment epithelial
@@ -2400,7 +2401,7 @@ identifier,abbreviation,long_form
 12574276,NIs,inhibitors
 12574276,FA,fluorometric enzyme assay
 12574276,CL,chemiluminescence
-12574276,IC(50,50% inhibitory concentration
+12574276,IC(50),50% inhibitory concentration
 12574310,PFGE,pulsed-field gel electrophoresis
 12574332,EAE,experimental autoimmune encephalomyelitis
 12574332,MS,multiple sclerosis
@@ -2602,7 +2603,7 @@ identifier,abbreviation,long_form
 12589376,ACTH,corticotropin
 12589379,PCP,phencyclidine
 12589545,dg,dark-green
-12589545,hp-2(j,high pigment 2(j
+12589545,hp-2(j),high pigment 2(j)
 12589545,DET1,DEETIOLATED1
 12589554,DH,doubled-haploid
 12589650,dpc,days post coitus
@@ -2695,7 +2696,7 @@ identifier,abbreviation,long_form
 12709582,PMECs,pulmonary microvascular endothelial cells
 12709582,HO-1,heme oxygenase-1
 12721283,TIR,Toll/interleukin-1 receptor
-12724311,Ca2+]i,intracellular Ca2+ concentration
+12724311,[Ca2+]i,intracellular Ca2+ concentration
 12728244,MIT1,mamba intestinal protein 1
 12728244,EG-VEGF,endocrine-gland vascular endothelial growth factor
 12777379,TAP,transporter associated with antigen processing
@@ -2830,12 +2831,12 @@ identifier,abbreviation,long_form
 15108074,hTEP-1,human telomerase-associated pretein
 15108074,hTERT,human telomerase reverse transcriptase
 15113624,ATRA,All-trans-retinoic acid
-15113624,DSPE-PEG,distearoylphosphatidyl-ethanolamine-N-poly(ethyleneglycol
+15113624,DSPE-PEG,distearoylphosphatidyl-ethanolamine-N-poly(ethyleneglycol)
 15120909,BAC,Bacterial artificial chromosome
 15120909,CGH,comparative genomic hybridization
 15120909,CGHa,CGH approach
 15120909,SKY,spectral karyotyping
-15184369,Ca(2+,2+
+15184369,Ca(2+),2+
 15184369,i,Ca
 15214427,ICP-MS,inductively coupled plasma mass spectrometry
 1521837,EG,Ester gum
@@ -2881,7 +2882,7 @@ identifier,abbreviation,long_form
 1541638,PSA,polysialic acid
 1542029,"1,25-(OH)2D3","1,25-dihydroxycholecalciferol"
 15450735,SNPs,single nucleotide polymorphisms
-15501181,"Fru-2,6-P(2","Fructose-2,6-bisphosphate"
+15501181,"Fru-2,6-P(2)","Fructose-2,6-bisphosphate"
 15512816,CLL,chronic lymphocytic leukemia
 15527127,WWTPs,wastewater treatment plants
 15527127,SPE,solid-phase extraction
@@ -3044,7 +3045,7 @@ identifier,abbreviation,long_form
 17252219,QOL,quality of life
 17274543,EUS,endoscopic ultrasonography
 17285587,SCB,silacyclobutane
-17285587,SCB-d(2,-silacyclobutane
+17285587,SCB-d(2),-silacyclobutane
 17285587,HWCVD,hot-wire chemical vapor deposition
 17285587,VUV,vacuum ultraviolet
 17285587,SPI,single-photon ionization
@@ -3150,8 +3151,8 @@ identifier,abbreviation,long_form
 18034444,nbd,"norborna-2,5-diene"
 18045413,UVA,ultraviolet A
 18045413,LED,light-emitting diode
-18045413,OH,hydroxyl radicals
-18045413,H(2)O(2,hydrogen peroxide
+18045413,OH( ),hydroxyl radicals
+18045413,H(2)O(2),hydrogen peroxide
 18060712,fMRI,state functional MRI
 18060712,RSAI,resting-state activity index
 18060712,ADHD,Attention deficit hyperactivity disorder
@@ -3203,8 +3204,8 @@ identifier,abbreviation,long_form
 2246405,EMLA,Eutectic Mixture of Local Anesthetics
 2246405,PDL,pulsed dye laser
 2246405,PWS,port-wine stains
-2271526,poly(dT,deoxythymidylic acid
-2271526,ATP gamma S,adenosine 5'-O-(3-thiotriphosphate
+2271526,poly(dT),deoxythymidylic acid
+2271526,ATP gamma S,adenosine 5'-O-(3-thiotriphosphate)
 2282564,BMD,bone mineral density
 2282564,ATD,antithyroid drugs
 2360884,UBN,upbeat nystagmus
@@ -3246,7 +3247,7 @@ identifier,abbreviation,long_form
 2583120,EF-G,elongation factor G
 2583120,E site,exit site
 2591199,2M,second molt
-2591199,L3(2M,infective larvae
+2591199,L3(2M),infective larvae
 2591199,L3,third stage
 2615092,FCR,Fuji Computed Radiography
 2674130,rac,ras-related C3 botulinum toxin substrate
@@ -3257,7 +3258,7 @@ identifier,abbreviation,long_form
 2677665,u-NAG,urinary N-acetyl-beta-D-glucosaminidase
 2729005,FEV1,forced expiratory volume in 1s
 2730637,Rb,retinoblastoma
-2739739,COUP,chicken ovalbumin upstream promoter) transcription factor
+2739739,COUP,(chicken ovalbumin upstream promoter) transcription factor
 2785715,IL-2,Interleukin-2
 2785715,IL-2R alpha,IL-2 receptor alpha
 2785715,IL-2R beta,IL-2 receptor beta
@@ -3281,7 +3282,7 @@ identifier,abbreviation,long_form
 3008575,BCECF,"2,7-bis(carboxyethyl)-5(6)-carboxyfluorescein"
 3008575,pHi,intracellular
 3008575,pHo,extracellular pH
-3008575,K+]o,K+ concentration
+3008575,[K+]o,K+ concentration
 3014652,AMV,avian myeloblastosis virus
 3062296,NMDA,N-methyl-D-aspartate
 3062296,LH,luteinizing hormone
@@ -3390,7 +3391,7 @@ identifier,abbreviation,long_form
 523186,rPHA,reverse passive haemagglutination
 523186,REC,radioelectrocomplexing
 5334765,FA,fluorescent-antibody
-5409799,FEV(1.0,forced expiratory volumes
+5409799,FEV(1.0),forced expiratory volumes
 5409799,MEFV,maximum expiratory flow-volume
 5409799,VC,vital capacity
 6096681,N2O,Nitrous Oxide
@@ -3499,8 +3500,8 @@ identifier,abbreviation,long_form
 7624774,HPVs,Human papillomaviruses
 7624774,BPV-1,bovine papillomavirus type 1
 7624799,SH2,Src homology 2
-7624799,GTP,-binding proteins
-7624799,G proteins,guanosine triphosphate
+7624799,GTP,guanosine triphosphate
+7624799,G proteins,guanosine triphosphate (GTP)-binding proteins
 7640741,SID,sudden infant death
 7649249,KRAB,Krüppel-associated box
 7651517,LQT3,long QT
@@ -3511,7 +3512,7 @@ identifier,abbreviation,long_form
 7729684,Cdks,Cyclin-dependent kinases
 7729684,CKIs,Cdk inhibitors
 7743998,ICE,interleukin-1 beta converting enzyme
-7761401,Leu-enkephalin,Leu5]enkephalin
+7761401,Leu-enkephalin,[Leu5]enkephalin
 7766720,CZE,capillary zone electrophoresis
 7779959,ABC,avidin-biotin complex
 7779959,ASFV,African swine fever virus
@@ -3655,7 +3656,7 @@ identifier,abbreviation,long_form
 8606489,SMC,smooth muscle cell
 8607462,ASTM,American Society for Testing and Materials
 8607462,SNOMED,Systematized Nomenclature of Medicine
-8632143,P(i,brain Na(+)-dependent inorganic phosphate
+8632143,P(i),brain Na(+)-dependent inorganic phosphate
 8632143,hBNPI,cotransporter
 8636119,GABA,gamma-aminobutyric acid
 8636119,BGT,betaine transporter
@@ -3694,8 +3695,8 @@ identifier,abbreviation,long_form
 8755601,HIV-1,human immunodeficiency virus type 1
 8755601,KORs,kappa opioid receptors
 8774329,OCP,oestrogen containing contraceptive pill
-8774743,TNF,-receptor-associated protein
-8774743,TRAP,tumor-necrosis-factor
+8774743,TNF,tumor-necrosis-factor
+8774743,TRAP,tumor-necrosis-factor (TNF)-receptor-associated protein
 8774743,NAS1,non-ATPase subunit 1
 8786286,NA,noradrenaline
 8786286,SNS,sympathetic nervous system
@@ -3746,7 +3747,7 @@ identifier,abbreviation,long_form
 8965193,HIV,human immunodeficiency virus
 8971156,ARP,Arginine-rich protein
 8978331,INa,Na+ current
-8978331,ICa(L,Ca2+ current
+8978331,ICa(L),Ca2+ current
 8990205,NK-3,neurokinin-3
 8991080,DAP,"2,6-diaminopurine"
 9022669,CNP,C-type natriuretic peptide
@@ -4092,7 +4093,7 @@ identifier,abbreviation,long_form
 9874371,Ci,Cubitus interruptus
 9874371,Ci-155,Ci
 9874371,Fu,Fused
-9874371,Su(fu,Suppressor of Fused
+9874371,Su(fu),Suppressor of Fused
 9874765,NotchIC,cytoplasmic domain of Notch
 9874765,CIR,CBF1 interacting corepressor
 9878755,CRF,C1q-Related Factor
