@@ -5,13 +5,21 @@
     python evaluate.py outputs/bioc_test_papers  # every CSV in one folder
     python evaluate.py results.csv [more.csv ...] [--key KEY.csv] [--summary]
     python evaluate.py outputs/bioc_test_papers --out report.txt   # also saved, UTF-8
-    python evaluate.py outputs/abbrev_corpora_bioc --by-dataset     # per source corpus
 
 A simple CSV (identifier, abbreviation, long_form) is scored as one system.
 A --debug CSV is scored twice: rules only, and rules+LLM.
 For outputs/<name>/ the key is <name>_answer_key.csv (a trailing _bioc is dropped)
 next to this script, else bioc_test_papers_answer_key.csv; --key overrides it.
-recall = correct / key TRUE rows; precision = correct / (correct + wrong_lf + hallucinated).
+
+Three tasks, each with precision (P) and recall (R). "gold" = key rows with Full present
+TRUE; every prediction not matching a gold row (unkeyed, hallucinated) is a false positive.
+    overall     abbreviation and long form both right   P = correct / predicted
+                                                        R = correct / gold, F1 = 2PR/(P+R)
+    short form  the abbreviation is a gold one          P = gold SFs found / predicted
+                                                        R = gold SFs found / gold
+    long form   of the gold SFs found, the long form    P = correct / found SFs given a long form
+                is right                                R = correct / gold SFs found
+One table per dataset (the key's Dataset column) and one overall table follow each key.
 """
 import argparse
 import contextlib
@@ -26,8 +34,6 @@ from main import OUTPUT_ROOT, final_long_form
 HERE = Path(__file__).resolve().parent
 DEFAULT_KEY = HERE / "bioc_test_papers_answer_key.csv"
 SHOW_LISTS = True           # per-term lists; off with --summary
-BY_DATASET = False         # --by-dataset
-DATASETS = None             # {(identifier, abbreviation): {dataset}} with --by-dataset
 
 
 def demojibake(s):
@@ -65,19 +71,19 @@ def load_datasets(path):
             set(filter(None, r["Dataset"].strip().split(";"))) for r in rows if r["PMCID"]}
 
 
-def print_by_dataset(name, pred, key):
-    """Score again within each source corpus. A document belongs to a corpus when one
-    of its key rows does, so predictions in documents with no key rows are left out."""
-    if not DATASETS:
-        return
-    docs = defaultdict(set)
-    for (ident, _), ds in DATASETS.items():
-        for d in ds:
-            docs[d].add(ident)
-    for d in sorted(docs):
-        sub_key = {k: v for k, v in key.items() if d in DATASETS.get(k, ())}
-        sub_pred = {k: v for k, v in pred.items() if k[0] in docs[d]}
-        print_score(f"{name}/{d}"[:22], *score(sub_pred, sub_key))
+def subsets(key, datasets):
+    """[(name, key subset, documents or None)]: one per dataset, then 'overall'.
+    A document belongs to a dataset when one of its key rows does, so predictions in
+    documents with no key rows count only towards 'overall'."""
+    out = []
+    if datasets:
+        docs = defaultdict(set)
+        for (ident, _), ds in datasets.items():
+            for d in ds:
+                docs[d].add(ident)
+        for d in sorted(docs):
+            out.append((d, {k: v for k, v in key.items() if d in datasets.get(k, ())}, docs[d]))
+    return out + [("overall", key, None)]
 
 
 def read_csv(path):
@@ -98,16 +104,26 @@ def score(pred, key):
             out["wrong_lf"].append((k, lf))
     n_true = sum(1 for _, present in key.values() if present)
     c = len(out["correct"])
-    scored = c + len(out["wrong_lf"]) + len(out["hallucinated"])
-    return out, {"n_true": n_true, "recall": c / n_true if n_true else 0.0,
-                 "precision": c / scored if scored else 0.0}
+    found = c + len(out["wrong_lf"])                       # gold short forms found
+    with_lf = c + sum(1 for _, lf in out["wrong_lf"] if lf)
+    div = lambda a, b: a / b if b else 0.0
+    p, r = div(c, len(pred)), div(c, n_true)
+    return out, {"n_true": n_true, "n_pred": len(pred),
+                 "overall": (p, r, div(2 * p * r, p + r)),
+                 "short": (div(found, len(pred)), div(found, n_true)),
+                 "long": (div(c, with_lf), div(c, found))}
+
+
+TASKS = (("overall", "overall"), ("short", "short form"), ("long", "long form"))
+STATS = ("P", "R", "F1")    # overall has all three; short and long forms only P and R
 
 
 def print_score(name, s, m):
-    print(f"  {name:10} correct {len(s['correct']):3}/{m['n_true']}  "
-          f"wrong_lf {len(s['wrong_lf']):2}  hallucinated {len(s['hallucinated']):2}  "
-          f"unkeyed {len(s['unkeyed']):2}  | recall {m['recall']:.3f}  "
-          f"precision {m['precision']:.3f}")
+    print(f"  {name:10} correct {len(s['correct']):4}/{m['n_true']}  "
+          f"wrong_lf {len(s['wrong_lf']):3}  hallucinated {len(s['hallucinated']):3}  "
+          f"unkeyed {len(s['unkeyed']):4}  | "
+          + "  ".join(f"{t} " + " ".join(f"{n} {v:.3f}" for n, v in zip(STATS, m[k]))
+                      for k, t in TASKS))
 
 
 def print_lists(lines):
@@ -126,7 +142,6 @@ def report_simple(path, rows, key):
     s, m = score(pred, key)
     print(f"\n=== {path}")
     print_score("simple", s, m)
-    print_by_dataset("simple", pred, key)
     ok = {k for k, _ in s["correct"]}
     print_lists([
         ("wrong long form", [f"{k[1]}={lf!r} (key {key[k][0]!r})" for k, lf in s["wrong_lf"]]),
@@ -134,7 +149,7 @@ def report_simple(path, rows, key):
         ("unkeyed", [f"{k[1]}={lf!r}" for k, lf in s["unkeyed"]]),
         ("missed", [k[1] for k, (_, present) in key.items() if present and k not in ok]),
     ])
-    return [(Path(path).name, s, m)]
+    return [(Path(path).name, pred)]
 
 
 def report_debug(path, rows, key):
@@ -152,8 +167,6 @@ def report_debug(path, rows, key):
     print(f"LLM statuses: {dict(Counter(r['llm_status'] for r in rows if r['llm_status']))}")
     print_score("rules", sr, mr)
     print_score("rules+LLM", sl, ml)
-    print_by_dataset("rules", rules, key)
-    print_by_dataset("rules+LLM", llm, key)
     ok_rules = {k for k, _ in sr["correct"]}
     ok_llm = {k for k, _ in sl["correct"]}
     print_lists([
@@ -172,7 +185,7 @@ def report_debug(path, rows, key):
                     if r["llm_status"] == "error"][:5]),
     ])
     name = Path(path).name
-    return [(f"{name} [rules]", sr, mr), (f"{name} [rules+LLM]", sl, ml)]
+    return [(f"{name} [rules]", rules), (f"{name} [rules+LLM]", llm)]
 
 
 def key_for(folder):
@@ -201,12 +214,24 @@ def collect(targets, key_override):
     return list(groups.items())
 
 
-def print_table(results):
-    width = max(len(label) for label, _, _ in results)
-    print(f"\n{'system':{width}}  correct    wrong_lf  halluc.  recall  precision")
-    for label, s, m in sorted(results, key=lambda r: -r[2]["recall"]):
-        print(f"{label:{width}}  {len(s['correct']):5}/{m['n_true']:<5} {len(s['wrong_lf']):6}  "
-              f"{len(s['hallucinated']):7}  {m['recall']:6.3f}  {m['precision']:9.3f}")
+def print_tables(results, key, datasets):
+    """One precision/recall table per dataset, then one overall; best overall F1 first."""
+    width = max(len("system"), *(len(label) for label, _ in results))
+    for name, sub_key, docs in subsets(key, datasets):
+        rows = []
+        for label, pred in results:
+            if docs is not None:
+                pred = {k: v for k, v in pred.items() if k[0] in docs}
+            rows.append((label, score(pred, sub_key)[1]))
+        n_true = rows[0][1]["n_true"]
+        print(f"\n--- {name}  ({n_true} gold abbreviations)")
+        cols = [len(rows[0][1][k]) for k, _ in TASKS]
+        print(f"{'':{width}}  " + "".join(f"{t:^{7 * n}}   " for (_, t), n in zip(TASKS, cols)))
+        print(f"{'system':{width}}  "
+              + "".join("".join(f"{x:>7}" for x in STATS[:n]) + "   " for n in cols))
+        for label, m in sorted(rows, key=lambda r: -r[1]["overall"][2]):
+            print(f"{label:{width}}  "
+                  + "".join("".join(f"{v:7.3f}" for v in m[k]) + "   " for k, _ in TASKS))
 
 
 class Tee:
@@ -225,7 +250,7 @@ class Tee:
 
 
 def main(argv=None):
-    global SHOW_LISTS, BY_DATASET
+    global SHOW_LISTS
     p = argparse.ArgumentParser(description=__doc__,
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("results", nargs="*",
@@ -233,11 +258,9 @@ def main(argv=None):
     p.add_argument("--key", help="one answer key for everything (default: chosen per folder)")
     p.add_argument("--summary", action="store_true", help="scores only, no per-term lists")
     p.add_argument("--out", help="also write the report to this file (UTF-8)")
-    p.add_argument("--by-dataset", action="store_true",
-                   help="also score each source corpus (needs a Dataset column in the key)")
+    p.add_argument("--by-dataset", action="store_true", help=argparse.SUPPRESS)  # now always on
     a = p.parse_args(argv)
     SHOW_LISTS = not a.summary
-    BY_DATASET = a.by_dataset
 
     sys.stdout.reconfigure(encoding="utf-8")
     if not a.out:
@@ -249,7 +272,6 @@ def main(argv=None):
 
 
 def run(a):
-    global DATASETS
     targets = a.results or sorted(d for d in Path(OUTPUT_ROOT).glob("*") if d.is_dir())
     groups = collect(targets, a.key)
     if not groups:
@@ -258,15 +280,13 @@ def run(a):
 
     for key_path, paths in groups:
         key = load_key(key_path)
-        DATASETS = load_datasets(key_path) if BY_DATASET else None
         print(f"\n##### key: {Path(key_path).name}  ({len(paths)} output(s))")
         results = []
         for path in paths:
             rows = read_csv(path)
             debug = bool(rows) and "llm_status" in rows[0]
             results += (report_debug if debug else report_simple)(path, rows, key)
-        if len(results) > 1:
-            print_table(results)
+        print_tables(results, key, load_datasets(key_path))
     return 0
 
 
